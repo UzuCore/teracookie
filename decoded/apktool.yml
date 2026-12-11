@@ -1,0 +1,15 @@
+version: 3.0.3
+apkFileName: TeraBox-Reward-Helper-v0.6.0-dpi-font-batch.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 35
+versionInfo:
+  versionCode: 550
+  versionName: 0.9.410
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc

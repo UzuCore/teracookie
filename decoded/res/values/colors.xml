@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Light palette. The dark one lives in values-night/colors.xml and keeps the
+  colours the app shipped with, so switching themes cannot change how dark mode
+  looks.
+
+  The accents are not the dark ones: #9a86ff and #7de3c3 float on white and make
+  text next to them hard to read, so they are pushed darker here. Gold is the
+  clearest case - yellow is unreadable on white, so it becomes a brown.
+  Names and roles match the night file one for one.
+-->
+<resources>
+    <color name="tj_bg">#f5f6fa</color>
+    <color name="tj_panel">#ffffff</color>
+    <color name="tj_panel_alt">#eceff6</color>
+    <color name="tj_line">#e0e4ee</color>
+
+    <color name="tj_text">#161a24</color>
+    <color name="tj_dim">#5b6478</color>
+    <color name="tj_dim2">#8a92a4</color>
+
+    <color name="tj_accent">#6344dc</color>
+    <color name="tj_accent_end">#0a6e50</color>
+    <color name="tj_ok">#0a6e50</color>
+    <color name="tj_warn">#c62a45</color>
+    <color name="tj_gold">#9a6b06</color>
+
+    <color name="tj_track">#e4e7f0</color>
+    <color name="tj_stop_bg">#fde8ec</color>
+    <color name="tj_on_accent">#ffffff</color>
+
+    <color name="tj_pill">#eceff6</color>
+    <color name="tj_pill_live">#ece6ff</color>
+    <color name="tj_pill_done">#e0f5ee</color>
+
+    <color name="tj_av1_bg">#fdf1d8</color>
+    <color name="tj_av1_fg">#8a5f05</color>
+    <color name="tj_av2_bg">#fde4ea</color>
+    <color name="tj_av2_fg">#b02440</color>
+    <color name="tj_av3_bg">#dff5ec</color>
+    <color name="tj_av3_fg">#0a6e50</color>
+</resources>

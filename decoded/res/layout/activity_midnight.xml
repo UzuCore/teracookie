@@ -1,0 +1,776 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tj_bg"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/pagesContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/tj_bg">
+
+        <ScrollView
+            android:id="@+id/mainScroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/tj_bg"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            android:visibility="visible">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="18dp"
+                android:paddingTop="2dp"
+                android:paddingEnd="18dp"
+                android:paddingBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="17dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:background="@drawable/midnight_brand_mark"
+                        android:contentDescription="미드나이트 달 아이콘"
+                        android:gravity="center"
+                        android:text="☾"
+                        android:textColor="@color/tj_text"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="0dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="테라쫀쿠"
+                            android:textColor="@color/tj_text"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="TeraBox 광고 보상 도우미"
+                            android:textColor="@color/tj_dim"
+                            android:textSize="9sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/settingsShortcut"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:background="@drawable/midnight_gear"
+                        android:clickable="true"
+                        android:contentDescription="설정으로 이동"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:onClick="showSettings"
+                        android:text="⚙"
+                        android:textColor="@color/tj_text"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- A-design home: ring, then timeline, then accounts, then the
+                     small facts, then the presets. The watch button sits outside the
+                     scroll so it stays within thumb reach. -->
+
+                <!-- Ring. The number sits on top of the gauge, so both live in one
+                     FrameLayout rather than being stacked. -->
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="6dp">
+
+                    <com.gajae.teraboxhelper.RingGaugeView
+                        android:id="@+id/ringGauge"
+                        android:layout_width="164dp"
+                        android:layout_height="164dp"
+                        android:layout_gravity="center_horizontal" />
+
+                    <LinearLayout
+                        android:layout_width="104dp"
+                        android:layout_height="164dp"
+                        android:layout_gravity="center_horizontal"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/rewardProgressCurrent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:includeFontPadding="false"
+                            android:text="—"
+                            android:textColor="@color/tj_text"
+                            android:textSize="30sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/rewardProgressTotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="/ 200"
+                            android:textColor="@color/tj_dim"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </FrameLayout>
+
+                <!-- Outside the ring: inside it the line was clipped by the stroke. -->
+                <TextView
+                    android:id="@+id/rewardProgressRemaining"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:text="—"
+                    android:textColor="@color/tj_dim"
+                    android:textSize="10sp" />
+
+                <TextView
+                    android:id="@+id/runStatePill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="14dp"
+                    android:background="@drawable/midnight_panel_compact"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="5dp"
+                    android:paddingBottom="5dp"
+                    android:text="대기 중"
+                    android:textColor="@color/tj_accent"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:text="이번 실행"
+                    android:textColor="@color/tj_dim2"
+                    android:textSize="9sp"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="11dp"
+                    android:background="@drawable/midnight_panel"
+                    android:orientation="vertical"
+                    android:padding="12dp"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/timeline1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="아직 실행 기록이 없습니다"
+                        android:textColor="@color/tj_dim"
+                        android:textSize="10sp" />
+
+                    <TextView
+                        android:id="@+id/timeline2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text=""
+                        android:textColor="@color/tj_text"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/timeline3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text=""
+                        android:textColor="@color/tj_dim"
+                        android:textSize="10sp"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/accountsHeading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="5dp"
+                    android:text="계정별 진행"
+                    android:textColor="@color/tj_dim2"
+                    android:textSize="9sp" />
+
+                <LinearLayout
+                    android:id="@+id/accountsCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="11dp"
+                    android:background="@drawable/midnight_panel"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <!-- Account rows are built in code into this container, not
+                         declared here. The card used to hard-code account1..3 (and
+                         briefly account4), so any account past that count was
+                         identified and counted but never drawn. A container removes
+                         the ceiling: fillAccounts adds one row per account it knows.
+                         The first row keeps id account1 so anything holding that
+                         reference still resolves. -->
+                    <LinearLayout
+                        android:id="@+id/accountsRows"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical" />
+
+                    <!-- Current account and its Gold. Kept as its own line because it
+                         is the one row that is always filled in, even before any
+                         other account has run today. -->
+                    <TextView
+                        android:id="@+id/accountInfo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="계정 —"
+                        android:textColor="@color/tj_gold"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- The ring already carries the progress, so the old bar and the
+                     "read from TeraBox" line are gone. rewardProgressSource is kept
+                     but hidden: code still writes to it, and a zero-height view is
+                     cheaper than chasing every writer. -->
+                <TextView
+                    android:id="@+id/rewardProgressSource"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="1sp"
+                    android:visibility="gone" />
+
+                <ProgressBar
+                    android:id="@+id/rewardProgressBar"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:max="200"
+                    android:progress="0"
+                    android:progressDrawable="@drawable/midnight_progress"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="5dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/midnight_panel_compact"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="TeraBox"
+                            android:textColor="@color/tj_dim"
+                            android:textSize="9sp" />
+
+                        <TextView
+                            android:id="@+id/teraboxStatus"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="상태 확인 중"
+                            android:textColor="@color/tj_text"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="5dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/midnight_panel_compact"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="접근성 서비스"
+                            android:textColor="@color/tj_dim"
+                            android:textSize="9sp" />
+
+                        <TextView
+                            android:id="@+id/accessStatus"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="상태 확인 중"
+                            android:textColor="@color/tj_dim"
+                            android:textSize="11sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="9dp"
+                    android:background="@drawable/midnight_panel"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:text="보상 횟수"
+                        android:textColor="@color/tj_text"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:id="@+id/roundPresetRow"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <Button android:id="@+id/round1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="0dp" android:minHeight="48dp" android:layout_weight="1" android:minWidth="0dp" android:paddingStart="1dp" android:paddingEnd="1dp" android:singleLine="true" android:text="1" android:textAllCaps="false" android:textSize="8sp" />
+                        <Button android:id="@+id/round5" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:minHeight="48dp" android:layout_weight="1" android:minWidth="0dp" android:paddingStart="1dp" android:paddingEnd="1dp" android:singleLine="true" android:text="10" android:textAllCaps="false" android:textSize="8sp" />
+                        <Button android:id="@+id/round100" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:minHeight="48dp" android:layout_weight="1" android:minWidth="0dp" android:paddingStart="1dp" android:paddingEnd="1dp" android:singleLine="true" android:text="100" android:textAllCaps="false" android:textSize="8sp" />
+                        <Button android:id="@+id/round300" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:minHeight="48dp" android:layout_weight="1" android:minWidth="0dp" android:paddingStart="1dp" android:paddingEnd="1dp" android:singleLine="true" android:text="MAX" android:textAllCaps="false" android:textSize="8sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- The watch button moved out of this scroll and sits above the tab
+                     bar instead; see ctaBar. It is the most-tapped control, so it
+                     should not drift off-screen as this page grows. -->
+
+            </LinearLayout>
+        </ScrollView>
+
+        <ScrollView
+            android:id="@+id/historyPage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/tj_bg"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="18dp"
+                android:paddingTop="20dp"
+                android:paddingEnd="18dp"
+                android:paddingBottom="20dp">
+
+                <TextView
+                    android:id="@+id/historyHeading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="기록"
+                    android:textColor="@color/tj_text"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginBottom="16dp"
+                    android:text="최근 실행 상태와 자동화 로그"
+                    android:textColor="@color/tj_dim"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:id="@+id/eventLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/midnight_panel"
+                    android:fontFamily="sans-serif"
+                    android:lineSpacingExtra="2dp"
+                    android:minHeight="110dp"
+                    android:padding="14dp"
+                    android:text="실행 기록 없음"
+                    android:textColor="@color/tj_text"
+                    android:textIsSelectable="true"
+                    android:textSize="10sp" />
+
+                <Button
+                    android:id="@+id/refreshStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:minHeight="46dp"
+                    android:text="기록 새로고침"
+                    android:textAllCaps="false"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </ScrollView>
+
+        <ScrollView
+            android:id="@+id/settingsPage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/tj_bg"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:overScrollMode="never"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="18dp"
+                android:paddingTop="20dp"
+                android:paddingEnd="18dp"
+                android:paddingBottom="20dp">
+
+                <TextView
+                    android:id="@+id/settingsHeading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="설정"
+                    android:textColor="@color/tj_text"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:layout_marginBottom="18dp"
+                    android:text="자동 실행과 앱 권한을 관리합니다"
+                    android:textColor="@color/tj_dim"
+                    android:textSize="11sp" />
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="7dp"
+                    android:text="기기 적용 상태"
+                    android:textColor="@color/tj_text"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/deviceStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:background="@drawable/midnight_panel"
+                    android:padding="12dp"
+                    android:text=""
+                    android:textColor="@color/tj_dim"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="7dp"
+                    android:text="자동 실행"
+                    android:textColor="@color/tj_text"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <CheckBox
+                    android:id="@+id/dailySchedule"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:background="@drawable/midnight_panel"
+                    android:buttonTint="@color/tj_accent"
+                    android:padding="12dp"
+                    android:text="매일 01:11 자동 실행"
+                    android:textColor="@color/tj_text"
+                    android:textSize="12sp" />
+
+                <CheckBox
+                    android:id="@+id/multiAccount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/midnight_panel"
+                    android:buttonTint="@color/tj_accent"
+                    android:padding="12dp"
+                    android:text="멀티 계정 사용"
+                    android:textColor="@color/tj_text"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/multiAccountHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:layout_marginTop="5dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="보상을 다 받으면 다음 계정으로 전환합니다"
+                    android:textColor="@color/tj_dim"
+                    android:textSize="9sp" />
+
+                <CheckBox
+                    android:id="@+id/aliCheckin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/midnight_panel"
+                    android:buttonTint="@color/tj_accent"
+                    android:padding="12dp"
+                    android:text="알리익스프레스 출석체크"
+                    android:textColor="@color/tj_text"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/aliCheckinHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:layout_marginTop="5dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="실행 시작 시 코인 출석을 1회 처리합니다"
+                    android:textColor="@color/tj_dim"
+                    android:textSize="9sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="7dp"
+                    android:text="화면"
+                    android:textColor="@color/tj_text"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <!-- Tapping cycles 시스템 설정 → 밝게 → 어둡게. One row instead of three
+                     radio buttons: there are only three states and the current one is
+                     always spelled out on the right. -->
+                <LinearLayout
+                    android:id="@+id/themeRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp"
+                    android:background="@drawable/midnight_panel"
+                    android:gravity="center_vertical"
+                    android:minHeight="56dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="테마"
+                        android:textColor="@color/tj_text"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/themeValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="시스템 설정"
+                        android:textColor="@color/tj_accent"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/themeHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:layout_marginTop="5dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:text="눌러서 시스템 설정 · 밝게 · 어둡게 순서로 바꿉니다"
+                    android:textColor="@color/tj_dim"
+                    android:textSize="9sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="7dp"
+                        android:text="권한 설정"
+                    android:textColor="@color/tj_text"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    android:background="@drawable/midnight_panel"
+                    android:orientation="vertical"
+                    android:padding="10dp">
+
+                    <Button
+                        android:id="@+id/accessibilitySettings"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="44dp"
+                        android:text="접근성 서비스 설정"
+                        android:textAllCaps="false"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/notificationSettings"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:minHeight="44dp"
+                        android:text="실행 알림 권한 허용"
+                        android:textAllCaps="false"
+                        android:textSize="12sp"
+                        android:visibility="gone" />
+
+                    <Button
+                        android:id="@+id/brightnessSettings"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:minHeight="44dp"
+                        android:text="밝기 자동 조절 권한 (선택)"
+                        android:textAllCaps="false"
+                        android:textSize="12sp"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+
+    <!-- Fixed watch button. Outside the scroll so it stays within thumb reach
+         however long the home page gets. The activity hides this bar on the history
+         and settings tabs. -->
+    <LinearLayout
+        android:id="@+id/ctaBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="8dp">
+
+        <Button
+            android:id="@+id/startRun"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:paddingStart="12dp"
+            android:paddingTop="11dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="11dp"
+            android:text="▶  시청 시작"
+            android:textAllCaps="false"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/tj_line" />
+
+    <LinearLayout
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/tj_bg"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingTop="3dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="3dp">
+
+        <TextView
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="홈 탭"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="44dp"
+            android:onClick="showHome"
+            android:padding="4dp"
+            android:text="⌂  홈"
+            android:textColor="@color/tj_accent"
+            android:textSize="8sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/navHistory"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="기록 탭"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="44dp"
+            android:onClick="showHistory"
+            android:padding="4dp"
+            android:text="◷  기록"
+            android:textColor="@color/tj_dim"
+            android:textSize="8sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/navSettings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="설정 탭"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="44dp"
+            android:onClick="showSettings"
+            android:padding="4dp"
+            android:text="⚙  설정"
+            android:textColor="@color/tj_dim"
+            android:textSize="8sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

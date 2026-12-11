@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Dark palette. These are the colours the app already used, kept unchanged so
+  adding light mode cannot alter the look people are used to. Every name here has
+  a counterpart in values/colors.xml.
+-->
+<resources>
+    <color name="tj_bg">#0d1117</color>
+    <color name="tj_panel">#1b2230</color>
+    <color name="tj_panel_alt">#1c2230</color>
+    <color name="tj_line">#30394b</color>
+
+    <color name="tj_text">#f1f3f7</color>
+    <color name="tj_dim">#98a2b4</color>
+    <color name="tj_dim2">#7c879b</color>
+
+    <color name="tj_accent">#9a86ff</color>
+    <color name="tj_accent_end">#48d4bc</color>
+    <color name="tj_ok">#7de3c3</color>
+    <color name="tj_warn">#ff8fa3</color>
+    <color name="tj_gold">#f5c451</color>
+
+    <color name="tj_track">#273143</color>
+    <color name="tj_stop_bg">#3a1f28</color>
+    <color name="tj_on_accent">#17121f</color>
+
+    <color name="tj_pill">#1f2735</color>
+    <color name="tj_pill_live">#2a1f3d</color>
+    <color name="tj_pill_done">#1b2f27</color>
+
+    <color name="tj_av1_bg">#3a2a1e</color>
+    <color name="tj_av1_fg">#f5c451</color>
+    <color name="tj_av2_bg">#3d2029</color>
+    <color name="tj_av2_fg">#ff8fa3</color>
+    <color name="tj_av3_bg">#1f3329</color>
+    <color name="tj_av3_fg">#7de3c3</color>
+</resources>

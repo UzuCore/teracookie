@@ -1,0 +1,37601 @@
+.class public final Lcom/gajae/teraboxhelper/Automation;
+.super Ljava/lang/Object;
+.source "Automation.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/gajae/teraboxhelper/Automation$Condition;,
+        Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+    }
+.end annotation
+
+
+# static fields
+.field static final AD_VERDICT_FAIL:I = 0x2
+
+.field static final AD_VERDICT_GOOD:I = 0x0
+
+.field static final AD_VERDICT_MISS:I = 0x1
+
+.field private static final ALI_PKG:Ljava/lang/String; = "com.alibaba.aliexpresshd"
+
+.field private static final AVATAR_X_PERMILLE:I = 0x4f
+
+.field private static final AVATAR_Y_PERMILLE:I = 0x3e
+
+.field private static final CATCHUP_DELAY_MS:J = 0xea60L
+
+.field private static final CHEST_X_PERMILLE:I = 0x35d
+
+.field private static final CHEST_Y_PERMILLE:I = 0x294
+
+.field static final CLOSE_LABELS:[Ljava/lang/String;
+
+.field static final CONFIRM_LABELS:[Ljava/lang/String;
+
+.field private static final CORNER_X_PERMILLE:I = 0x47
+
+.field private static final CORNER_Y_PERMILLE:I = 0x49
+
+.field private static final COUNTDOWN_BUDGET_EXTRA_MS:J = 0x2bf20L
+
+.field private static final CYCLE_STALE_MS:J = 0x927c0L
+
+.field private static final CYCLE_START_DELAY_MS:J = 0x3a98L
+
+.field public static final DAILY_TARGET:I = 0xc8
+
+.field private static final EARLY_CLOSE_PROBE_ENABLED:Z = false
+
+.field private static final END_CARD_MIN_WATCH_MS:J = 0x7530L
+
+.field private static final END_CARD_X_PERMILLE:I = 0x38a
+
+.field private static final END_CARD_Y_PERMILLE:I = 0x68
+
+.field static final ENTRY_FAILURE_LIMIT:I = 0x3
+
+.field private static final FAST_LOAD_WINDOW_MS:J = 0x1770L
+
+.field static final FORBIDDEN_LABELS:[Ljava/lang/String;
+
+.field static final FORCE_STOP_LABELS:[Ljava/lang/String;
+
+.field private static final GOLD_CENTRE_ROW_X_PERMILLE:I = 0x11a
+
+.field private static final GOLD_CENTRE_ROW_Y_PERMILLE:I = 0x2cc
+
+.field private static final GOLD_NUM:Ljava/util/regex/Pattern;
+
+.field static final GOOD_WATCH_LIMIT_MS:J = 0xea60L
+
+.field private static final HOSTED_STORE_ESCAPE_COOLDOWN_MS:J = 0xfa0L
+
+.field private static final INERT_ESCAPE_COOLDOWN_MS:J = 0x3a98L
+
+.field private static final KEY_ACCOUNTS_DAY:Ljava/lang/String; = "accounts_done_day"
+
+.field private static final KEY_ACCOUNTS_DONE:Ljava/lang/String; = "accounts_done_today"
+
+.field private static final KEY_ACCOUNT_ID:Ljava/lang/String; = "account_id"
+
+.field private static final KEY_ACCOUNT_ORDER:Ljava/lang/String; = "account_order"
+
+.field private static final KEY_ALI_CHECKIN:Ljava/lang/String; = "ali_checkin"
+
+.field private static final KEY_ALI_DAY:Ljava/lang/String; = "ali_done_day"
+
+.field private static final KEY_ALLOWANCE_DAY:Ljava/lang/String; = "allowance_done_day"
+
+.field private static final KEY_ALL_SPENT_DAY:Ljava/lang/String; = "all_accounts_spent_day"
+
+.field private static final KEY_CYCLE_AT:Ljava/lang/String; = "account_cycle_booked_at"
+
+.field private static final KEY_CYCLE_COUNT:Ljava/lang/String; = "account_cycle_count"
+
+.field private static final KEY_CYCLE_DAY:Ljava/lang/String; = "account_cycle_day"
+
+.field private static final KEY_CYCLE_PENDING:Ljava/lang/String; = "account_cycle_pending"
+
+.field private static final KEY_GOLD_DAY:Ljava/lang/String; = "gold_seen_day"
+
+.field private static final KEY_GOLD_SEEN:Ljava/lang/String; = "gold_seen"
+
+.field private static final KEY_MULTI_ACCOUNT:Ljava/lang/String; = "multi_account"
+
+.field private static final KEY_NAME_PREFIX:Ljava/lang/String; = "name_of_"
+
+.field private static final KEY_OWED_DAY:Ljava/lang/String; = "owed_runs_day"
+
+.field private static final KEY_OWED_RUNS:Ljava/lang/String; = "owed_runs_today"
+
+.field private static final KEY_SINCE_RESTART:Ljava/lang/String; = "rounds_since_host_restart"
+
+.field private static final KEY_THEME:Ljava/lang/String; = "theme_mode"
+
+.field private static final MAX_ADVANCE_PAGE_TAPS_PER_ROUND:I = 0x6
+
+.field private static final MAX_CYCLES_PER_DAY:I = 0xc
+
+.field private static final MAX_MEDIA_ADVANCE_TAPS_PER_ROUND:I = 0x1
+
+.field private static final MAX_OWED_RUNS_PER_DAY:I = 0x28
+
+.field private static final MAX_RETRIES:I = 0x3
+
+.field private static final MAX_ROUNDS:I = 0x12c
+
+.field private static final MAX_STALL_TAPS_PER_ROUND:I = 0x4
+
+.field private static final MIN_CLAIMED_TIERS:I = 0x3
+
+.field private static final MISSED_SCHEDULE_GRACE_MIN:I = 0x1e
+
+.field private static final NAV_INSET_TAG:Ljava/lang/Object;
+
+.field private static final OWED_START_DELAY_MS:J = 0xafc8L
+
+.field private static final OWN_WINDOW_LOG_INTERVAL_MS:J = 0xbb8L
+
+.field private static final OWN_WINDOW_WAIT_MS:J = 0x1770L
+
+.field private static final PREF_RETRY_COUNT:Ljava/lang/String; = "schedule_retry_count"
+
+.field private static final PREF_RETRY_DAY:Ljava/lang/String; = "schedule_retry_day"
+
+.field private static final PROBE_EVERY_MS:J = 0xfa0L
+
+.field private static final PROBE_FROM_MS:J = 0x1f40L
+
+.field private static final PROGRESS:Ljava/util/regex/Pattern;
+
+.field private static final RETRY_DELAY_MS:J = 0x36ee80L
+
+.field private static final REWARD_RESET_HOUR:I = 0x1
+
+.field private static final ROUNDS_PER_HOST_RESTART:I = 0x32
+
+.field static final SETTINGS_PACKAGES:[Ljava/lang/String;
+
+.field private static final SETTINGS_PKG:Ljava/lang/String; = "com.android.settings"
+
+.field private static final SLOW_LOAD_WINDOW_MS:J = 0x2710L
+
+.field private static final SLOW_START_MEMORY_MS:J = 0x927c0L
+
+.field private static final STALL_HOLD_MS:J = 0x2710L
+
+.field static final STATE_PROGRESS_UNAVAILABLE:I = 0x5
+
+.field private static final STORAGE:Ljava/util/regex/Pattern;
+
+.field private static final STORE_KILL_RECENT_MS:J = 0x4e20L
+
+.field public static final THEME_DARK:I = 0x2
+
+.field public static final THEME_LIGHT:I = 0x1
+
+.field public static final THEME_SYSTEM:I = 0x0
+
+.field static final TOUCH_MARKER_VISIBLE_MS:J = 0x1f4L
+
+.field static final WAIT_LABELS:[Ljava/lang/String;
+
+.field public static final WATCH_WAIT_FLOOR_MS:J = 0xfaL
+
+.field private static final activeService:Lcom/gajae/teraboxhelper/ServiceHandle;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/gajae/teraboxhelper/ServiceHandle<",
+            "Lcom/gajae/teraboxhelper/RewardAccessibilityService;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private static volatile adFamilyLabelFamily:Ljava/lang/String;
+
+.field private static volatile adFamilyLabelRequested:Z
+
+.field private static volatile adFamilyLabelType:Ljava/lang/String;
+
+.field private static volatile adFamilyLabelView:Landroid/view/View;
+
+.field private static volatile adFamilyLabelWindow:Landroid/view/WindowManager;
+
+.field private static adStartFailures:I
+
+.field private static adStartForLoadCheck:J
+
+.field private static volatile adsThisRound:I
+
+.field private static advancePageTaps:I
+
+.field private static volatile badgeAdStartMs:J
+
+.field private static chestTappedThisRound:Z
+
+.field private static consecutiveEntryFailures:I
+
+.field private static countdownSeenAt:J
+
+.field private static final emailsTriedThisRun:Ljava/util/Set;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private static eventSnapshotCache:Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+
+.field private static giftCardFallbackCooldown:Z
+
+.field private static goldCatalogueSeenThisRound:Z
+
+.field private static goldCatchupDone:Z
+
+.field private static goldCentreTried:Z
+
+.field private static goldMenuOpenedThisRound:Z
+
+.field private static lastAdStartMs:J
+
+.field private static lastAdvanceDiagnosticAt:J
+
+.field private static lastBonusBagNodes:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "La/A;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private static lastCloseTapAt:J
+
+.field private static lastCloseTapX:I
+
+.field private static lastCloseTapY:I
+
+.field private static lastHostedStoreEscapeAt:J
+
+.field private static volatile lastInertEscapeAt:J
+
+.field private static lastOwnWindowLogAt:J
+
+.field private static lastPickedEmail:Ljava/lang/String;
+
+.field private static lastPickerLabel:Ljava/lang/String;
+
+.field private static lastProbeAt:J
+
+.field private static volatile lastRewardCountdownSampleAt:J
+
+.field private static volatile lastService:Ljava/lang/Object;
+
+.field private static lastStuckSignature:Ljava/lang/String;
+
+.field private static final loadRetries:Ljava/util/concurrent/atomic/AtomicInteger;
+
+.field private static final loadRetryCountThisRound:Ljava/util/concurrent/atomic/AtomicInteger;
+
+.field private static volatile mbridgePlayableSkipSeenThisAd:Z
+
+.field private static mediaAdvanceTaps:I
+
+.field private static pairingsBackfilled:Z
+
+.field private static pangleAdSeenAt:J
+
+.field private static pickedDisplayName:Ljava/lang/String;
+
+.field private static volatile promoAttemptSeen:I
+
+.field private static final promoCount:Ljava/util/concurrent/atomic/AtomicInteger;
+
+.field private static final promoCountThisAttempt:Ljava/util/concurrent/atomic/AtomicInteger;
+
+.field private static volatile promoRoundSeen:I
+
+.field private static slowStartUntilMs:J
+
+.field private static stallSignature:Ljava/lang/String;
+
+.field private static stallSince:J
+
+.field private static stallTaps:I
+
+.field private static storeKilledAtMs:J
+
+.field private static stuckRepeats:I
+
+.field static volatile usedFallbackCloseLastAd:Z
+
+.field private static volatile vungleAdSeenAt:J
+
+.field private static volatile vungleCloseSeenAt:J
+
+.field private static watchRequestedAtMs:J
+
+.field private static wrongPageEscaped:Z
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 13
+
+    .line 28
+    const-string v0, "(\\d+)\\s*/\\s*(\\d+)"
+
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->PROGRESS:Ljava/util/regex/Pattern;
+
+    const/4 v0, 0x0
+
+    .line 195
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->consecutiveEntryFailures:I
+
+    .line 580
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCatalogueSeenThisRound:Z
+
+    const-wide/16 v1, 0x0
+
+    .line 1085
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastAdvanceDiagnosticAt:J
+
+    .line 1100
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->advancePageTaps:I
+
+    .line 1166
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->mediaAdvanceTaps:I
+
+    .line 1301
+    const-string v3, ""
+
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->stallSignature:Ljava/lang/String;
+
+    .line 1302
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->stallSince:J
+
+    .line 1303
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->stallTaps:I
+
+    .line 1354
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->pangleAdSeenAt:J
+
+    .line 1355
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->vungleAdSeenAt:J
+
+    .line 1356
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->vungleCloseSeenAt:J
+
+    .line 1548
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->wrongPageEscaped:Z
+
+    .line 1549
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->giftCardFallbackCooldown:Z
+
+    .line 2184
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapAt:J
+
+    .line 2185
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapX:I
+
+    .line 2186
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapY:I
+
+    .line 2262
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->adStartForLoadCheck:J
+
+    .line 2347
+    new-instance v4, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-direct {v4}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->loadRetryCountThisRound:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 2359
+    new-instance v4, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-direct {v4}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->loadRetries:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 2379
+    new-instance v4, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-direct {v4}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->promoCount:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    .line 2476
+    new-instance v4, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-direct {v4}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->promoCountThisAttempt:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    const/4 v4, -0x1
+
+    .line 2480
+    sput v4, Lcom/gajae/teraboxhelper/Automation;->promoRoundSeen:I
+
+    .line 2481
+    sput v4, Lcom/gajae/teraboxhelper/Automation;->promoAttemptSeen:I
+
+    .line 2576
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2577
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    .line 2992
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->adsThisRound:I
+
+    .line 2995
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->usedFallbackCloseLastAd:Z
+
+    .line 3227
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->slowStartUntilMs:J
+
+    .line 3252
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->watchRequestedAtMs:J
+
+    .line 3405
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastRewardCountdownSampleAt:J
+
+    .line 3414
+    new-instance v4, Lcom/gajae/teraboxhelper/ServiceHandle;
+
+    invoke-direct {v4}, Lcom/gajae/teraboxhelper/ServiceHandle;-><init>()V
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->activeService:Lcom/gajae/teraboxhelper/ServiceHandle;
+
+    .line 3654
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->storeKilledAtMs:J
+
+    .line 3850
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastHostedStoreEscapeAt:J
+
+    .line 3897
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    .line 3907
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->badgeAdStartMs:J
+
+    .line 4714
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->countdownSeenAt:J
+
+    .line 5155
+    const-string v9, "com.vivo.permissionmanager"
+
+    const-string v10, "com.iqoo.secure"
+
+    const-string v5, "com.android.settings"
+
+    const-string v6, "com.miui.securitycenter"
+
+    const-string v7, "com.oplus.battery"
+
+    const-string v8, "com.coloros.safecenter"
+
+    filled-new-array/range {v5 .. v10}, [Ljava/lang/String;
+
+    move-result-object v4
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->SETTINGS_PACKAGES:[Ljava/lang/String;
+
+    .line 5237
+    const-string v9, "force stop"
+
+    const-string v10, "force-stop"
+
+    const-string v5, "\uac15\uc81c \uc911\uc9c0"
+
+    const-string v6, "\uac15\uc81c\uc911\uc9c0"
+
+    const-string v7, "\uac15\uc81c \uc885\ub8cc"
+
+    const-string v8, "\uac15\uc81c\uc885\ub8cc"
+
+    filled-new-array/range {v5 .. v10}, [Ljava/lang/String;
+
+    move-result-object v4
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->FORCE_STOP_LABELS:[Ljava/lang/String;
+
+    .line 5244
+    const-string v10, "\uac15\uc81c\uc885\ub8cc"
+
+    const-string v11, "force stop"
+
+    const-string v5, "\ud655\uc778"
+
+    const-string v6, "ok"
+
+    const-string v7, "\uac15\uc81c \uc911\uc9c0"
+
+    const-string v8, "\uac15\uc81c\uc911\uc9c0"
+
+    const-string v9, "\uac15\uc81c \uc885\ub8cc"
+
+    filled-new-array/range {v5 .. v11}, [Ljava/lang/String;
+
+    move-result-object v4
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->CONFIRM_LABELS:[Ljava/lang/String;
+
+    .line 5257
+    const-string v11, "\uc0ac\uc6a9 \uc911\uc9c0"
+
+    const-string v12, "\uc0ac\uc6a9\uc911\uc9c0"
+
+    const-string v5, "\uc0ad\uc81c"
+
+    const-string v6, "\uc81c\uac70"
+
+    const-string v7, "uninstall"
+
+    const-string v8, "\uc5ec\uc5d0\uc11c \uc0ad\uc81c"
+
+    const-string v9, "\uc5f0\uacb0 \ud574\uc81c"
+
+    const-string v10, "disable"
+
+    filled-new-array/range {v5 .. v12}, [Ljava/lang/String;
+
+    move-result-object v4
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->FORBIDDEN_LABELS:[Ljava/lang/String;
+
+    .line 5881
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastOwnWindowLogAt:J
+
+    .line 5936
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastProbeAt:J
+
+    .line 5977
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCentreTried:Z
+
+    .line 5987
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldMenuOpenedThisRound:Z
+
+    .line 6183
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->chestTappedThisRound:Z
+
+    .line 6520
+    const-string v4, "(\\d+(?:\\.\\d+)?)\\s*(MB|GB|TB)\\s*/\\s*(\\d+(?:\\.\\d+)?)\\s*(MB|GB|TB)"
+
+    .line 6521
+    invoke-static {v4}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    move-result-object v4
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->STORAGE:Ljava/util/regex/Pattern;
+
+    .line 6797
+    const-string v4, "^\\s*([\\d,]{1,9})\\s*$"
+
+    invoke-static {v4}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    move-result-object v4
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->GOLD_NUM:Ljava/util/regex/Pattern;
+
+    .line 6876
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->adStartFailures:I
+
+    .line 6879
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->lastStuckSignature:Ljava/lang/String;
+
+    .line 6880
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->stuckRepeats:I
+
+    .line 8192
+    const-string v4, "\ub300\uae30"
+
+    const-string v5, "wait"
+
+    filled-new-array {v4, v5}, [Ljava/lang/String;
+
+    move-result-object v4
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->WAIT_LABELS:[Ljava/lang/String;
+
+    .line 8201
+    const-string v4, "close app"
+
+    const-string v5, "close"
+
+    const-string v6, "\uc571 \ub2eb\uae30"
+
+    const-string v7, "\uc571 \uc885\ub8cc"
+
+    const-string v8, "\ub2eb\uae30"
+
+    filled-new-array {v6, v7, v8, v4, v5}, [Ljava/lang/String;
+
+    move-result-object v4
+
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->CLOSE_LABELS:[Ljava/lang/String;
+
+    .line 9033
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastInertEscapeAt:J
+
+    .line 9607
+    new-instance v1, Ljava/util/HashSet;
+
+    invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
+
+    .line 9608
+    invoke-static {v1}, Ljava/util/Collections;->synchronizedSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object v1
+
+    sput-object v1, Lcom/gajae/teraboxhelper/Automation;->emailsTriedThisRun:Ljava/util/Set;
+
+    .line 9643
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCatchupDone:Z
+
+    .line 10953
+    new-instance v1, Ljava/lang/Object;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    sput-object v1, Lcom/gajae/teraboxhelper/Automation;->NAV_INSET_TAG:Ljava/lang/Object;
+
+    .line 11416
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->pickedDisplayName:Ljava/lang/String;
+
+    .line 11424
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->lastPickedEmail:Ljava/lang/String;
+
+    .line 11427
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->lastPickerLabel:Ljava/lang/String;
+
+    .line 11589
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->pairingsBackfilled:Z
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 30
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static accent(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10913
+    const-string v0, "tj_accent"
+
+    const v1, -0x657901
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method static synthetic access$000()I
+    .locals 1
+
+    .line 19
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->chipElapsedSeconds()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method static synthetic access$100(Landroid/view/WindowManager;Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    .locals 0
+
+    .line 19
+    invoke-static/range {p0 .. p5}, Lcom/gajae/teraboxhelper/Automation;->addAdFamilyLabelOnMain(Landroid/view/WindowManager;Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method static synthetic access$200()Landroid/view/View;
+    .locals 1
+
+    .line 19
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    return-object v0
+.end method
+
+.method static synthetic access$300()Ljava/lang/String;
+    .locals 1
+
+    .line 19
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method static synthetic access$400(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+    .locals 0
+
+    .line 19
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->adLabelScreenOn(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method static synthetic access$500(Landroid/view/WindowManager;Landroid/view/View;ZJ)V
+    .locals 0
+
+    .line 19
+    invoke-static {p0, p1, p2, p3, p4}, Lcom/gajae/teraboxhelper/Automation;->removeAdFamilyLabel(Landroid/view/WindowManager;Landroid/view/View;ZJ)V
+
+    return-void
+.end method
+
+.method static synthetic access$600()Ljava/lang/String;
+    .locals 1
+
+    .line 19
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method static synthetic access$700(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+    .locals 0
+
+    .line 19
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findForceStopButton(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static synthetic access$800(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+    .locals 0
+
+    .line 19
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findForceStopConfirm(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+    .locals 5
+
+    .line 6590
+    const-string v0, ""
+
+    .line 0
+    const-string v1, "|"
+
+    const/4 v2, 0x0
+
+    if-eqz p1, :cond_2
+
+    .line 6590
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    goto :goto_0
+
+    .line 6594
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 6595
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v4, "accounts_done_day"
+
+    invoke-interface {p0, v4, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_1
+
+    return v2
+
+    .line 6598
+    :cond_1
+    const-string v3, "accounts_done_today"
+
+    invoke-interface {p0, v3, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return v2
+.end method
+
+.method private static accountEmailFromNodes(Ljava/util/List;)Ljava/lang/String;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)",
+            "Ljava/lang/String;"
+        }
+    .end annotation
+
+    .line 11732
+    const-string v0, ""
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 11735
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 11736
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 11739
+    :cond_2
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 11740
+    iget-object v3, v1, La/A;->c:Ljava/lang/String;
+
+    if-eqz v3, :cond_3
+
+    iget-object v1, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v3, "/tv_email"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    .line 11741
+    invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_3
+    const/16 v1, 0x40
+
+    .line 11743
+    invoke-virtual {v2, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    if-lez v1, :cond_1
+
+    const/16 v1, 0x20
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    if-gez v1, :cond_1
+
+    const/16 v1, 0x2a
+
+    .line 11744
+    invoke-virtual {v2, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    if-ltz v1, :cond_1
+
+    .line 11745
+    invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4
+    return-object v0
+.end method
+
+.method public static accountGold(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    .locals 3
+
+    const-string v0, "gold_"
+
+    .line 10739
+    const-string v1, ""
+
+    if-eqz p0, :cond_1
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    goto :goto_0
+
+    .line 10743
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    :cond_1
+    :goto_0
+    return-object v1
+.end method
+
+.method private static accountIdForEmailAndStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 4
+
+    .line 9552
+    const-string v0, ""
+
+    if-eqz p2, :cond_3
+
+    invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    .line 9555
+    :cond_0
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    .line 9556
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, ":"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    return-object v1
+
+    .line 9561
+    :cond_1
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "email_of_"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0, v1, v0}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 9562
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    invoke-static {p1, v0}, Lcom/gajae/teraboxhelper/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    return-object p2
+
+    .line 9565
+    :cond_2
+    invoke-static {p0, p2, p1}, Lcom/gajae/teraboxhelper/Automation;->isStorageSharedWithOtherEmail(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p0
+
+    .line 9566
+    invoke-static {p2, p1, p0}, Lcom/gajae/teraboxhelper/Automation;->sharedStorageAccountId(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_3
+    :goto_0
+    return-object v0
+.end method
+
+.method public static accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)",
+            "Ljava/lang/String;"
+        }
+    .end annotation
+
+    .line 6495
+    const-string v0, ""
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 6498
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 6499
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 6502
+    :cond_2
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 6503
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    const-string v2, "/"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    goto :goto_0
+
+    .line 6506
+    :cond_3
+    sget-object v2, Lcom/gajae/teraboxhelper/Automation;->STORAGE:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v2, v1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v1
+
+    .line 6507
+    invoke-virtual {v1}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    .line 6513
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const/4 v0, 0x3
+
+    invoke-virtual {v1, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/4 v0, 0x4
+
+    invoke-virtual {v1, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4
+    return-object v0
+.end method
+
+.method public static accountLabel(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    if-eqz p1, :cond_1
+
+    .line 11498
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 11501
+    :cond_0
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 11502
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->storedAccountName(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->shortName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 11501
+    invoke-static {v0, p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountLabel(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    .line 11499
+    :cond_1
+    :goto_0
+    const-string p0, ""
+
+    return-object p0
+.end method
+
+.method static accountLabel(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    if-eqz p0, :cond_0
+
+    .line 11510
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    .line 11511
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    if-eqz p1, :cond_1
+
+    .line 11513
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p0
+
+    if-nez p0, :cond_1
+
+    .line 11514
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    if-nez p2, :cond_2
+
+    .line 11516
+    const-string p2, ""
+
+    :cond_2
+    return-object p2
+.end method
+
+.method private static accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    .locals 3
+
+    .line 9855
+    const-string v0, ""
+
+    .line 0
+    const-string v1, "acct_of_"
+
+    .line 9855
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    return-object v0
+.end method
+
+.method public static accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+    .locals 5
+
+    const-string v0, "rounds_"
+
+    const-string v1, "rounds_day_"
+
+    const/4 v2, 0x0
+
+    if-eqz p0, :cond_3
+
+    if-eqz p1, :cond_3
+
+    .line 7070
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    goto :goto_0
+
+    .line 7074
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 7075
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v4, ""
+
+    invoke-interface {p0, v1, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v3, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    .line 7078
+    :cond_1
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result p0
+
+    if-gez p0, :cond_2
+
+    return v2
+
+    :cond_2
+    const/16 p1, 0xc8
+
+    .line 7082
+    invoke-static {p1, p0}, Ljava/lang/Math;->min(II)I
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    :cond_3
+    :goto_0
+    return v2
+.end method
+
+.method static accountRowChildCount(I)I
+    .locals 0
+
+    if-gtz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    mul-int/lit8 p0, p0, 0x2
+
+    :goto_0
+    return p0
+.end method
+
+.method static adFamilyChipText(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    .locals 2
+
+    .line 2690
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->adFamilyDisplayName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 2691
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->adTypeDisplayName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 2692
+    const-string v0, "\uc54c \uc218 \uc5c6\uc74c"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const-string v1, " \u00b7 "
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    :goto_0
+    if-ltz p2, :cond_1
+
+    .line 2694
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, "s"
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    :cond_1
+    return-object p0
+.end method
+
+.method static adFamilyColor(Ljava/lang/String;)I
+    .locals 1
+
+    .line 2701
+    const-string v0, "applovin"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const p0, -0xf2b85f
+
+    return p0
+
+    .line 2702
+    :cond_0
+    const-string v0, "vungle"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const p0, -0xb5eb74
+
+    return p0
+
+    .line 2703
+    :cond_1
+    const-string v0, "mbridge"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const p0, -0xff9596
+
+    return p0
+
+    .line 2704
+    :cond_2
+    const-string v0, "pangle"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const p0, -0x109400
+
+    return p0
+
+    .line 2705
+    :cond_3
+    const-string v0, "unity"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_4
+
+    const p0, -0xbdbdbe
+
+    return p0
+
+    :cond_4
+    const p0, -0xc8c8c9
+
+    return p0
+.end method
+
+.method static adFamilyDisplayName(Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    .line 2671
+    const-string v0, "applovin"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string p0, "AppLovin \uad11\uace0"
+
+    return-object p0
+
+    .line 2672
+    :cond_0
+    const-string v0, "vungle"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const-string p0, "Vungle \uad11\uace0"
+
+    return-object p0
+
+    .line 2673
+    :cond_1
+    const-string v0, "mbridge"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const-string p0, "MBridge \uad11\uace0"
+
+    return-object p0
+
+    .line 2674
+    :cond_2
+    const-string v0, "pangle"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const-string p0, "Pangle \uad11\uace0"
+
+    return-object p0
+
+    .line 2675
+    :cond_3
+    const-string v0, "unity"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_4
+
+    const-string p0, "Unity \uad11\uace0"
+
+    return-object p0
+
+    .line 2676
+    :cond_4
+    const-string p0, "\uae30\ud0c0 \uad11\uace0"
+
+    return-object p0
+.end method
+
+.method private static adLabelScreenOn(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+    .locals 7
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 2513
+    :cond_0
+    iget-object v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    if-eqz v1, :cond_8
+
+    .line 2514
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    goto/16 :goto_2
+
+    .line 2517
+    :cond_1
+    const-string v2, "com.gajae.teraboxhelper"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_8
+
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isHomeLauncherPackage(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    goto/16 :goto_2
+
+    .line 2520
+    :cond_2
+    const-string v2, "com.dubox.drive"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-nez v1, :cond_3
+
+    return v2
+
+    .line 2524
+    :cond_3
+    iget-object v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+
+    if-nez v1, :cond_4
+
+    const-string p0, ""
+
+    goto :goto_0
+
+    :cond_4
+    iget-object p0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 2525
+    :goto_0
+    const-string v1, "applovin"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "mbridge"
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "vungle"
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "ttfull"
+
+    .line 2526
+    invoke-virtual {p0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "pangle"
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "playable"
+
+    .line 2527
+    invoke-virtual {p0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "video"
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "dialog"
+
+    .line 2528
+    invoke-virtual {p0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "loading"
+
+    invoke-virtual {p0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_5
+
+    goto :goto_1
+
+    .line 2535
+    :cond_5
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v3
+
+    const-wide/16 v5, 0x0
+
+    cmp-long p0, v3, v5
+
+    if-ltz p0, :cond_6
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_6
+
+    move v0, v2
+
+    :cond_6
+    return v0
+
+    :cond_7
+    :goto_1
+    return v2
+
+    :cond_8
+    :goto_2
+    return v0
+.end method
+
+.method public static adLoadingWindowMs()J
+    .locals 6
+
+    .line 3194
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    .line 3195
+    sget-wide v2, Lcom/gajae/teraboxhelper/Automation;->slowStartUntilMs:J
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v4, v2, v4
+
+    if-eqz v4, :cond_0
+
+    cmp-long v0, v0, v2
+
+    if-gez v0, :cond_0
+
+    const-wide/16 v0, 0x2710
+
+    return-wide v0
+
+    :cond_0
+    const-wide/16 v0, 0x1770
+
+    return-wide v0
+.end method
+
+.method public static adStartForCloseGate()J
+    .locals 2
+
+    .line 3281
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    return-wide v0
+.end method
+
+.method public static adTooYoungToTimeOut(J)Z
+    .locals 2
+
+    .line 4817
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    invoke-static {p0, p1, v0, v1}, Lcom/gajae/teraboxhelper/AdTimingPolicy;->tooYoungForTimeout(JJ)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method static adTypeDisplayName(Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    .line 2681
+    const-string v0, "playable"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string p0, "\ud50c\ub808\uc774\uc5b4\ube14"
+
+    return-object p0
+
+    .line 2682
+    :cond_0
+    const-string v0, "endcard"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const-string p0, "\uc5d4\ub4dc\uce74\ub4dc"
+
+    return-object p0
+
+    .line 2683
+    :cond_1
+    const-string v0, "interstitial"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const-string p0, "\uc778\ud130\uc2a4\ud2f0\uc15c"
+
+    return-object p0
+
+    .line 2684
+    :cond_2
+    const-string v0, "video"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_3
+
+    const-string p0, "\uc601\uc0c1"
+
+    return-object p0
+
+    .line 2685
+    :cond_3
+    const-string p0, "\uc54c \uc218 \uc5c6\uc74c"
+
+    return-object p0
+.end method
+
+.method public static adVerdictFor(IZZ)I
+    .locals 0
+
+    if-nez p1, :cond_0
+
+    const/4 p0, 0x2
+
+    return p0
+
+    :cond_0
+    const/4 p1, 0x1
+
+    if-gt p0, p1, :cond_2
+
+    if-eqz p2, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_2
+    :goto_0
+    return p1
+.end method
+
+.method static adVerdictForWatch(IJZ)I
+    .locals 3
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v0, p1, v0
+
+    if-gez v0, :cond_0
+
+    const/4 p0, 0x2
+
+    return p0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-gt p0, v0, :cond_2
+
+    if-nez p3, :cond_2
+
+    const-wide/32 v1, 0xea60
+
+    cmp-long p0, p1, v1
+
+    if-ltz p0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_2
+    :goto_0
+    return v0
+.end method
+
+.method static adVerdictLabel(I)Ljava/lang/String;
+    .locals 1
+
+    if-eqz p0, :cond_1
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_0
+
+    .line 2496
+    const-string p0, "fail"
+
+    return-object p0
+
+    .line 2494
+    :cond_0
+    const-string p0, "miss"
+
+    return-object p0
+
+    .line 2492
+    :cond_1
+    const-string p0, "good"
+
+    return-object p0
+.end method
+
+.method public static adWatchCapMs(I)J
+    .locals 2
+
+    .line 4860
+    invoke-static {}, Lcom/gajae/teraboxhelper/AdTimingPolicy;->watchPollSliceMs()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method private static addAdFamilyLabelOnMain(Landroid/view/WindowManager;Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    .locals 15
+
+    move-object v0, p0
+
+    move-object/from16 v1, p1
+
+    move-object/from16 v2, p2
+
+    move-object/from16 v3, p3
+
+    const-string v4, "event ad_family_label_shown {\"family\":\""
+
+    .line 2712
+    sget-object v5, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    if-eqz v5, :cond_0
+
+    return-void
+
+    .line 2716
+    :cond_0
+    :try_start_0
+    new-instance v5, Landroid/widget/TextView;
+
+    invoke-direct {v5, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+
+    move-object/from16 v6, p4
+
+    .line 2717
+    invoke-virtual {v5, v6}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    const/4 v6, -0x1
+
+    .line 2718
+    invoke-virtual {v5, v6}, Landroid/widget/TextView;->setTextColor(I)V
+
+    const/4 v6, 0x2
+
+    const/high16 v7, 0x41300000    # 11.0f
+
+    .line 2719
+    invoke-virtual {v5, v6, v7}, Landroid/widget/TextView;->setTextSize(IF)V
+
+    .line 2720
+    invoke-virtual {v5}, Landroid/widget/TextView;->getTypeface()Landroid/graphics/Typeface;
+
+    move-result-object v6
+
+    const/4 v7, 0x1
+
+    invoke-virtual {v5, v6, v7}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
+
+    const/16 v6, 0x11
+
+    .line 2721
+    invoke-virtual {v5, v6}, Landroid/widget/TextView;->setGravity(I)V
+
+    .line 2726
+    invoke-virtual/range {p1 .. p1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v6
+
+    iget v6, v6, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v7, 0x41000000    # 8.0f
+
+    mul-float/2addr v7, v6
+
+    .line 2727
+    invoke-static {v7}, Ljava/lang/Math;->round(F)I
+
+    move-result v8
+
+    const/high16 v9, 0x40200000    # 2.5f
+
+    mul-float/2addr v9, v6
+
+    invoke-static {v9}, Ljava/lang/Math;->round(F)I
+
+    move-result v10
+
+    .line 2728
+    invoke-static {v7}, Ljava/lang/Math;->round(F)I
+
+    move-result v11
+
+    invoke-static {v9}, Ljava/lang/Math;->round(F)I
+
+    move-result v9
+
+    .line 2727
+    invoke-virtual {v5, v8, v10, v11, v9}, Landroid/widget/TextView;->setPadding(IIII)V
+
+    move/from16 v8, p5
+
+    .line 2729
+    invoke-virtual {v5, v8}, Landroid/widget/TextView;->setBackgroundColor(I)V
+
+    .line 2731
+    new-instance v14, Landroid/view/WindowManager$LayoutParams;
+
+    const/16 v12, 0x318
+
+    const/4 v13, -0x3
+
+    const/4 v9, -0x2
+
+    const/4 v10, -0x2
+
+    const/16 v11, 0x7f0
+
+    move-object v8, v14
+
+    invoke-direct/range {v8 .. v13}, Landroid/view/WindowManager$LayoutParams;-><init>(IIIII)V
+
+    const/16 v8, 0x33
+
+    .line 2745
+    iput v8, v14, Landroid/view/WindowManager$LayoutParams;->gravity:I
+
+    .line 2746
+    invoke-static {v7}, Ljava/lang/Math;->round(F)I
+
+    move-result v7
+
+    iput v7, v14, Landroid/view/WindowManager$LayoutParams;->x:I
+
+    const/high16 v7, 0x42dc0000    # 110.0f
+
+    mul-float/2addr v6, v7
+
+    .line 2750
+    invoke-static {v6}, Ljava/lang/Math;->round(F)I
+
+    move-result v6
+
+    iput v6, v14, Landroid/view/WindowManager$LayoutParams;->y:I
+
+    .line 2752
+    invoke-interface {p0, v5, v14}, Landroid/view/WindowManager;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 2753
+    sput-object v5, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    .line 2754
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelWindow:Landroid/view/WindowManager;
+
+    .line 2755
+    sput-object v2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2756
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    .line 2758
+    :try_start_1
+    const-string v6, "TBHelper"
+
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\",\"type\":\""
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\"}"
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v6, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    .line 2764
+    :catch_0
+    :try_start_2
+    invoke-static {p0, v5, v1}, Lcom/gajae/teraboxhelper/Automation;->startAdFamilyLabelLifetime(Landroid/view/WindowManager;Landroid/view/View;Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    :try_end_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
+
+    goto :goto_0
+
+    :catch_1
+    const/4 v0, 0x0
+
+    .line 2766
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelRequested:Z
+
+    .line 2767
+    const-string v0, ""
+
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2768
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    :goto_0
+    return-void
+.end method
+
+.method public static advancePageBudgetLeft()Z
+    .locals 2
+
+    .line 1110
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->advancePageTaps:I
+
+    const/4 v1, 0x6
+
+    if-ge v0, v1, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method private static aliDoneToday(Landroid/content/Context;)Z
+    .locals 3
+
+    .line 10193
+    :try_start_0
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v1, "ali_done_day"
+
+    const-string v2, ""
+
+    invoke-interface {p0, v1, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static allAccountsSpentToday(Landroid/content/Context;)Z
+    .locals 5
+
+    .line 6703
+    const-string v0, "all_accounts_spent_day"
+
+    const/4 v1, 0x0
+
+    :try_start_0
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v3
+
+    const-string v4, ""
+
+    invoke-interface {v3, v0, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    return v1
+
+    .line 6723
+    :cond_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 6724
+    const-string p0, "TBHelper"
+
+    const-string v0, "event all_accounts_spent_cleared {\"reason\":\"never trusted\"}"
+
+    invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return v1
+.end method
+
+.method private static allowanceDoneToday(Landroid/content/Context;)Z
+    .locals 3
+
+    .line 5688
+    :try_start_0
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v1, "allowance_done_day"
+
+    const-string v2, ""
+
+    invoke-interface {p0, v1, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static appendDayAudit(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 3
+
+    const-string v0, "\n\n=== day audit ===\n"
+
+    const-string v1, "audit_"
+
+    .line 7886
+    instance-of v2, p0, Landroid/content/Context;
+
+    if-eqz v2, :cond_2
+
+    instance-of v2, p1, Landroid/widget/TextView;
+
+    if-nez v2, :cond_0
+
+    goto :goto_0
+
+    .line 7890
+    :cond_0
+    :try_start_0
+    check-cast p0, Landroid/content/Context;
+
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, ""
+
+    invoke-interface {p0, v1, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    .line 7891
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    goto :goto_0
+
+    .line 7894
+    :cond_1
+    check-cast p1, Landroid/widget/TextView;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Landroid/widget/TextView;->append(Ljava/lang/CharSequence;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    nop
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method private static applyBottomNavigationInsets(Lcom/gajae/teraboxhelper/MainActivity;)V
+    .locals 5
+
+    .line 10961
+    const-string v0, "bottomNavigation"
+
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    .line 10965
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v0
+
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->NAV_INSET_TAG:Ljava/lang/Object;
+
+    if-ne v0, v1, :cond_1
+
+    return-void
+
+    .line 10968
+    :cond_1
+    invoke-virtual {p0, v1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 10969
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v0
+
+    .line 10970
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v1
+
+    .line 10971
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v2
+
+    .line 10972
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    move-result v3
+
+    .line 10973
+    new-instance v4, Lcom/gajae/teraboxhelper/Automation$14;
+
+    invoke-direct {v4, v0, v1, v2, v3}, Lcom/gajae/teraboxhelper/Automation$14;-><init>(IIII)V
+
+    invoke-virtual {p0, v4}, Landroid/view/View;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
+
+    .line 10990
+    invoke-virtual {p0}, Landroid/view/View;->requestApplyInsets()V
+
+    return-void
+.end method
+
+.method public static applyScheduledRounds(Landroid/content/Context;)I
+    .locals 0
+
+    .line 666
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->scheduledRounds(Landroid/content/Context;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static applyThemeMode(Landroid/content/Context;)V
+    .locals 2
+
+    if-eqz p0, :cond_4
+
+    .line 10522
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1f
+
+    if-ge v0, v1, :cond_0
+
+    goto :goto_1
+
+    .line 10526
+    :cond_0
+    :try_start_0
+    const-string v0, "uimode"
+
+    .line 10527
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/UiModeManager;
+
+    if-nez v0, :cond_1
+
+    return-void
+
+    .line 10531
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->themeMode(Landroid/content/Context;)I
+
+    move-result p0
+
+    const/4 v1, 0x1
+
+    if-ne p0, v1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v1, 0x2
+
+    if-ne p0, v1, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    const/4 v1, 0x0
+
+    .line 10540
+    :goto_0
+    invoke-virtual {v0, v1}, Landroid/app/UiModeManager;->setApplicationNightMode(I)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/NoSuchMethodError; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_4
+    :goto_1
+    return-void
+.end method
+
+.method private static asText(Landroid/view/View;)Landroid/widget/TextView;
+    .locals 1
+
+    .line 11286
+    instance-of v0, p0, Landroid/widget/TextView;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Landroid/widget/TextView;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return-object p0
+.end method
+
+.method private static auditAppend(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 6
+
+    const-string v0, "audit_"
+
+    .line 7849
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    .line 7853
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 7854
+    const-string v1, ""
+
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7855
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->hhmm(J)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, " "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 7856
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    .line 7857
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    return-void
+
+    .line 7860
+    :cond_1
+    const-string v2, "\n"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7861
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 7862
+    array-length v3, v1
+
+    add-int/lit8 v3, v3, -0x4f
+
+    const/4 v4, 0x0
+
+    invoke-static {v4, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v3
+
+    .line 7863
+    :goto_0
+    array-length v4, v1
+
+    const/16 v5, 0xa
+
+    if-ge v3, v4, :cond_3
+
+    .line 7864
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v4
+
+    if-lez v4, :cond_2
+
+    .line 7865
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 7867
+    :cond_2
+    aget-object v4, v1, v3
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    .line 7869
+    :cond_3
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 7870
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static awaitAccountLine(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 8300
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    add-long/2addr v0, p1
+
+    .line 8301
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p1
+
+    cmp-long p1, p1, v0
+
+    if-gez p1, :cond_1
+
+    .line 8302
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const-wide/16 p1, 0x320
+
+    .line 8305
+    invoke-static {p1, p2}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static awaitBenefitsTree(J)Z
+    .locals 4
+
+    .line 5908
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x0
+
+    invoke-static {v2, v3, p0, p1}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide p0
+
+    add-long/2addr v0, p0
+
+    .line 5909
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p0
+
+    cmp-long p0, p0, v0
+
+    const/4 p1, 0x0
+
+    const-string v2, "TBHelper"
+
+    if-gez p0, :cond_1
+
+    .line 5910
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentNodes()Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    .line 5911
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    .line 5912
+    const-string p0, "event benefits_tree_recovered {}"
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const-wide/16 v2, 0xfa
+
+    .line 5917
+    :try_start_0
+    invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    .line 5919
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return p1
+
+    .line 5923
+    :cond_1
+    const-string p0, "event benefits_tree_still_empty {}"
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return p1
+.end method
+
+.method private static awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 5212
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    add-long/2addr v0, p0
+
+    .line 5214
+    :goto_0
+    invoke-interface {p4}, Lcom/gajae/teraboxhelper/Automation$Condition;->holds()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    .line 5217
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p0
+
+    cmp-long p0, p0, v0
+
+    if-ltz p0, :cond_1
+
+    const/4 p0, 0x0
+
+    return p0
+
+    .line 5220
+    :cond_1
+    invoke-static {p2, p3}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_0
+.end method
+
+.method private static awaitForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 10373
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    add-long/2addr v0, p3
+
+    .line 10374
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p3
+
+    cmp-long p3, p3, v0
+
+    if-gez p3, :cond_1
+
+    .line 10375
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->hasForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const-wide/16 p3, 0x320
+
+    .line 10378
+    invoke-static {p3, p4}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_0
+
+    .line 10380
+    :cond_1
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->hasForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static awaitForeignLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 8587
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    add-long/2addr v0, p3
+
+    .line 8588
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p3
+
+    cmp-long p3, p3, v0
+
+    if-gez p3, :cond_1
+
+    .line 8589
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->hasForeignLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const-wide/16 p3, 0x320
+
+    .line 8592
+    invoke-static {p3, p4}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_0
+
+    .line 8594
+    :cond_1
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->hasForeignLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static awaitLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 8573
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    add-long/2addr v0, p2
+
+    .line 8574
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p2
+
+    cmp-long p2, p2, v0
+
+    const/4 p3, 0x1
+
+    if-gez p2, :cond_1
+
+    .line 8575
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->findLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_0
+
+    return p3
+
+    :cond_0
+    const-wide/16 p2, 0x320
+
+    .line 8578
+    invoke-static {p2, p3}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_0
+
+    .line 8580
+    :cond_1
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->findLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    const/4 p3, 0x0
+
+    :goto_1
+    return p3
+.end method
+
+.method private static awaitPackage(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 8701
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    add-long/2addr v0, p2
+
+    .line 8702
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p2
+
+    cmp-long p2, p2, v0
+
+    if-gez p2, :cond_1
+
+    .line 8703
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    .line 8704
+    iget-object p2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const-wide/16 p2, 0x3e8
+
+    .line 8707
+    invoke-static {p2, p3}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_0
+
+    .line 8709
+    :cond_1
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    .line 8710
+    iget-object p0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    invoke-virtual {p1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static awaitResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 8560
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    add-long/2addr v0, p2
+
+    .line 8561
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p2
+
+    cmp-long p2, p2, v0
+
+    const/4 p3, 0x1
+
+    if-gez p2, :cond_1
+
+    .line 8562
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->findResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_0
+
+    return p3
+
+    :cond_0
+    const-wide/16 p2, 0x320
+
+    .line 8565
+    invoke-static {p2, p3}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_0
+
+    .line 8567
+    :cond_1
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->findResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    const/4 p3, 0x0
+
+    :goto_1
+    return p3
+.end method
+
+.method private static awaitSettingsOpen(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 5192
+    new-instance v0, Lcom/gajae/teraboxhelper/Automation$13;
+
+    invoke-direct {v0, p0}, Lcom/gajae/teraboxhelper/Automation$13;-><init>(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v1, 0x96
+
+    invoke-static {p1, p2, v1, v2, v0}, Lcom/gajae/teraboxhelper/Automation;->awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static backfillAccountPairings(Landroid/content/Context;)V
+    .locals 12
+
+    .line 11540
+    const-string v0, "storage_of_"
+
+    const-string v1, ""
+
+    const-string v2, "email_at_"
+
+    const-string v3, "pairings_backfilled"
+
+    if-eqz p0, :cond_9
+
+    sget-boolean v4, Lcom/gajae/teraboxhelper/Automation;->pairingsBackfilled:Z
+
+    if-eqz v4, :cond_0
+
+    goto/16 :goto_1
+
+    :cond_0
+    const/4 v4, 0x1
+
+    .line 11543
+    sput-boolean v4, Lcom/gajae/teraboxhelper/Automation;->pairingsBackfilled:Z
+
+    .line 11545
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const/4 v5, 0x0
+
+    .line 11546
+    invoke-interface {p0, v3, v5}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v6
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const-string v7, "TBHelper"
+
+    if-eqz v6, :cond_1
+
+    .line 11547
+    :try_start_1
+    const-string p0, "event account_pairings_backfilled {\"count\":0,\"reason\":\"already_done\"}"
+
+    invoke-static {v7, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    .line 11551
+    :cond_1
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v6
+
+    .line 11552
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+
+    move-result-object v8
+
+    .line 11554
+    invoke-interface {v8}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object v8
+
+    invoke-interface {v8}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v8
+
+    :cond_2
+    :goto_0
+    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v9
+
+    if-eqz v9, :cond_8
+
+    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Ljava/util/Map$Entry;
+
+    .line 11555
+    invoke-interface {v9}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ljava/lang/String;
+
+    if-eqz v10, :cond_2
+
+    .line 11556
+    const-string v11, "email_of_"
+
+    invoke-virtual {v10, v11}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_3
+
+    goto :goto_0
+
+    .line 11559
+    :cond_3
+    invoke-interface {v9}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v9
+
+    .line 11560
+    instance-of v11, v9, Ljava/lang/String;
+
+    if-nez v11, :cond_4
+
+    goto :goto_0
+
+    .line 11563
+    :cond_4
+    check-cast v9, Ljava/lang/String;
+
+    invoke-virtual {v9}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v9
+
+    const/16 v11, 0x9
+
+    .line 11564
+    invoke-virtual {v10, v11}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 11565
+    invoke-virtual {v9}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    if-nez v11, :cond_2
+
+    invoke-virtual {v10}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_5
+
+    goto :goto_0
+
+    .line 11570
+    :cond_5
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-interface {p0, v11, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-virtual {v11}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_6
+
+    .line 11571
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-interface {v6, v11, v9}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 11573
+    :cond_6
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-interface {p0, v11, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-virtual {v11}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_7
+
+    .line 11574
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v11, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-interface {v6, v9, v10}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    :cond_7
+    add-int/lit8 v5, v5, 0x1
+
+    goto/16 :goto_0
+
+    .line 11578
+    :cond_8
+    invoke-interface {v6, v3, v4}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    if-lez v5, :cond_9
+
+    .line 11580
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v0, "event account_pairings_backfilled {\"count\":"
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v7, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    :catch_0
+    :cond_9
+    :goto_1
+    return-void
+.end method
+
+.method private static badgeElapsedMs()J
+    .locals 9
+
+    .line 2561
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->badgeAdStartMs:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    const-wide/16 v5, -0x1
+
+    if-gtz v4, :cond_0
+
+    return-wide v5
+
+    .line 2565
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v7
+
+    sub-long/2addr v7, v0
+
+    cmp-long v0, v7, v2
+
+    if-ltz v0, :cond_2
+
+    const-wide/32 v0, 0x2bf20
+
+    cmp-long v0, v7, v0
+
+    if-lez v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    return-wide v7
+
+    :cond_2
+    :goto_0
+    return-wide v5
+.end method
+
+.method public static benefitEntryFailures()I
+    .locals 1
+
+    .line 235
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->consecutiveEntryFailures:I
+
+    return v0
+.end method
+
+.method public static benefitsPanelVisible(Ljava/util/List;)Z
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 6273
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 6274
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 6277
+    :cond_2
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 6278
+    const-string v3, "\uc601\uc0c1 \uc2dc\uccad"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-nez v3, :cond_4
+
+    const-string v3, "\uc601\uc0c1\uc2dc\uccad"
+
+    .line 6279
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_4
+
+    const-string v3, "\uc77c\uc77c \ud61c\ud0dd"
+
+    .line 6280
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_4
+
+    const-string v3, "Claimed"
+
+    .line 6281
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3
+
+    goto :goto_1
+
+    .line 6284
+    :cond_3
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    if-eqz v2, :cond_1
+
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v3, "/watch"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_4
+
+    iget-object v1, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v2, "watch_process"
+
+    .line 6285
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    :cond_4
+    :goto_1
+    return v4
+
+    :cond_5
+    return v0
+.end method
+
+.method public static bg(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10903
+    const-string v0, "tj_bg"
+
+    const v1, -0xf2eee9
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method static bonusBagShape(Ljava/util/List;)Ljava/lang/String;
+    .locals 10
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)",
+            "Ljava/lang/String;"
+        }
+    .end annotation
+
+    if-nez p0, :cond_0
+
+    .line 1937
+    const-string p0, "null"
+
+    return-object p0
+
+    .line 1945
+    :cond_0
+    new-instance v0, Ljava/util/LinkedHashSet;
+
+    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
+
+    .line 1946
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const/4 v1, 0x0
+
+    move v2, v1
+
+    move v3, v2
+
+    move v4, v3
+
+    move v5, v4
+
+    move v6, v5
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_9
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, La/A;
+
+    if-eqz v7, :cond_1
+
+    .line 1947
+    iget-boolean v8, v7, La/A;->h:Z
+
+    if-nez v8, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
+
+    .line 1951
+    iget-object v8, v7, La/A;->c:Ljava/lang/String;
+
+    if-eqz v8, :cond_3
+
+    iget-object v8, v7, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_3
+
+    add-int/lit8 v2, v2, 0x1
+
+    .line 1954
+    :cond_3
+    iget-object v8, v7, La/A;->d:Ljava/lang/String;
+
+    if-eqz v8, :cond_4
+
+    iget-object v8, v7, La/A;->d:Ljava/lang/String;
+
+    invoke-virtual {v8}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_4
+
+    :goto_1
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_2
+
+    .line 1956
+    :cond_4
+    iget-object v8, v7, La/A;->e:Ljava/lang/String;
+
+    if-eqz v8, :cond_5
+
+    iget-object v8, v7, La/A;->e:Ljava/lang/String;
+
+    invoke-virtual {v8}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_5
+
+    goto :goto_1
+
+    .line 1959
+    :cond_5
+    :goto_2
+    iget-boolean v8, v7, La/A;->f:Z
+
+    if-eqz v8, :cond_6
+
+    add-int/lit8 v4, v4, 0x1
+
+    .line 1962
+    :cond_6
+    iget-object v8, v7, La/A;->b:Ljava/lang/String;
+
+    if-nez v8, :cond_7
+
+    const-string v8, ""
+
+    goto :goto_3
+
+    :cond_7
+    iget-object v8, v7, La/A;->b:Ljava/lang/String;
+
+    .line 1963
+    :goto_3
+    const-string v9, "WebView"
+
+    invoke-virtual {v8, v9}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_8
+
+    add-int/lit8 v5, v5, 0x1
+
+    .line 1966
+    :cond_8
+    iget-object v8, v7, La/A;->a:Ljava/lang/String;
+
+    if-eqz v8, :cond_1
+
+    const-string v8, "com.dubox.drive"
+
+    iget-object v9, v7, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v8, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_1
+
+    const-string v8, "com.gajae.teraboxhelper"
+
+    iget-object v9, v7, La/A;->a:Ljava/lang/String;
+
+    .line 1967
+    invoke-virtual {v8, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_1
+
+    add-int/lit8 v6, v6, 0x1
+
+    .line 1969
+    invoke-virtual {v0}, Ljava/util/LinkedHashSet;->size()I
+
+    move-result v8
+
+    const/4 v9, 0x3
+
+    if-ge v8, v9, :cond_1
+
+    .line 1970
+    iget-object v7, v7, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v7}, Ljava/util/LinkedHashSet;->add(Ljava/lang/Object;)Z
+
+    goto/16 :goto_0
+
+    .line 1974
+    :cond_9
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v7, "nodes="
+
+    invoke-direct {p0, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",ids="
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",labels="
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",clickable="
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",webviews="
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",foreign="
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",pkgs="
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static bookOwedRounds(Landroid/content/Context;I)Z
+    .locals 20
+
+    move-object/from16 v0, p0
+
+    move/from16 v1, p1
+
+    .line 813
+    const-string v2, "account_cycle_pending"
+
+    const-string v3, "owed_runs_day"
+
+    .line 0
+    const-string v4, "event owed_rounds_booked {\"owed\":"
+
+    const-string v5, "event owed_rounds_not_booked {\"owed\":"
+
+    const/4 v6, 0x0
+
+    .line 813
+    :try_start_0
+    invoke-static/range {p0 .. p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v7
+
+    if-nez v7, :cond_0
+
+    return v6
+
+    .line 831
+    :cond_0
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-static {v0, v8}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v8
+
+    const/16 v9, 0xc8
+
+    if-lt v8, v9, :cond_1
+
+    return v6
+
+    :cond_1
+    sub-int/2addr v9, v8
+
+    if-gtz v9, :cond_2
+
+    return v6
+
+    .line 839
+    :cond_2
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v8
+
+    .line 841
+    const-string v10, ""
+
+    invoke-interface {v7, v3, v10}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v8, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v10
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const-string v15, "owed_runs_today"
+
+    if-eqz v10, :cond_3
+
+    .line 842
+    :try_start_1
+    invoke-interface {v7, v15, v6}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v10
+
+    move/from16 v16, v10
+
+    goto :goto_0
+
+    :cond_3
+    move/from16 v16, v6
+
+    .line 859
+    :goto_0
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->allowanceDoneToday(Landroid/content/Context;)Z
+
+    move-result v17
+
+    .line 861
+    invoke-interface {v7, v2, v6}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v11
+
+    .line 862
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
+
+    move-result v14
+
+    .line 863
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-static {v0, v10}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v18
+
+    move v10, v9
+
+    move/from16 v12, v16
+
+    move/from16 v13, v17
+
+    move-object/from16 v19, v15
+
+    move/from16 v15, v18
+
+    .line 860
+    invoke-static/range {v10 .. v15}, Lcom/gajae/teraboxhelper/Automation;->owedBookingSkipReason(IZIZZZ)Ljava/lang/String;
+
+    move-result-object v10
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    .line 864
+    const-string v11, ",\"completed\":"
+
+    const-string v12, "TBHelper"
+
+    if-eqz v10, :cond_5
+
+    if-eqz v17, :cond_4
+
+    .line 868
+    :try_start_2
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v0, v2}, Lcom/gajae/teraboxhelper/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
+
+    .line 870
+    :cond_4
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"reason\":\""
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\"}"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v12, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v6
+
+    .line 875
+    :cond_5
+    const-string v5, "alarm"
+
+    invoke-virtual {v0, v5}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/app/AlarmManager;
+
+    .line 876
+    invoke-static {v0, v6}, La/g;->q(Landroid/content/Context;I)Landroid/app/PendingIntent;
+
+    move-result-object v0
+
+    if-eqz v5, :cond_7
+
+    if-nez v0, :cond_6
+
+    goto :goto_1
+
+    .line 882
+    :cond_6
+    invoke-interface {v7}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v7
+
+    const/4 v10, 0x1
+
+    invoke-interface {v7, v2, v10}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v2
+
+    const-string v7, "account_cycle_booked_at"
+
+    .line 883
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v13
+
+    invoke-interface {v2, v7, v13, v14}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v2
+
+    .line 884
+    invoke-interface {v2, v3, v8}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v2
+
+    add-int/lit8 v3, v16, 0x1
+
+    move-object/from16 v7, v19
+
+    .line 885
+    invoke-interface {v2, v7, v3}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v2
+
+    .line 886
+    invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 887
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v7
+
+    const-wide/32 v13, 0xafc8
+
+    add-long/2addr v7, v13
+
+    invoke-static {v5, v7, v8, v0}, Lcom/gajae/teraboxhelper/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
+
+    .line 888
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"followUp\":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, "}"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v12, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
+
+    return v10
+
+    :catch_0
+    :cond_7
+    :goto_1
+    return v6
+.end method
+
+.method public static bringHostToFront(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 3827
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 3830
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 3832
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v0
+
+    const-string v2, "com.dubox.drive"
+
+    .line 3833
+    invoke-virtual {v0, v2}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    return v1
+
+    :cond_1
+    const/high16 v2, 0x10000000
+
+    .line 3837
+    invoke-virtual {v0, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    const/high16 v2, 0x200000
+
+    .line 3838
+    invoke-virtual {v0, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 3839
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
+
+    const-wide/16 v2, 0x384
+
+    .line 3840
+    invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :catch_0
+    return v1
+
+    .line 3843
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v1
+.end method
+
+.method private static buildAccountRowChild(Lcom/gajae/teraboxhelper/MainActivity;Landroid/view/ViewGroup;I)Landroid/view/View;
+    .locals 4
+
+    .line 11298
+    rem-int/lit8 p1, p2, 0x2
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    if-nez p1, :cond_0
+
+    move p1, v0
+
+    goto :goto_0
+
+    :cond_0
+    move p1, v1
+
+    :goto_0
+    if-nez p2, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    move v0, v1
+
+    :goto_1
+    const/4 p2, -0x1
+
+    if-eqz p1, :cond_4
+
+    .line 11301
+    new-instance p1, Landroid/widget/TextView;
+
+    invoke-direct {p1, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+
+    .line 11302
+    new-instance v1, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v2, -0x2
+
+    invoke-direct {v1, p2, v2}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    if-nez v0, :cond_2
+
+    const/16 p2, 0x9
+
+    .line 11306
+    invoke-static {p0, p2}, Lcom/gajae/teraboxhelper/Automation;->dp(Lcom/gajae/teraboxhelper/MainActivity;I)I
+
+    move-result p2
+
+    iput p2, v1, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    .line 11308
+    :cond_2
+    invoke-virtual {p1, v1}, Landroid/widget/TextView;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    const/high16 p2, 0x41200000    # 10.0f
+
+    const/4 v1, 0x2
+
+    .line 11309
+    invoke-virtual {p1, v1, p2}, Landroid/widget/TextView;->setTextSize(IF)V
+
+    if-eqz v0, :cond_3
+
+    .line 11310
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->dim(Landroid/content/Context;)I
+
+    move-result p0
+
+    goto :goto_2
+
+    :cond_3
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->text(Landroid/content/Context;)I
+
+    move-result p0
+
+    :goto_2
+    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-object p1
+
+    .line 11313
+    :cond_4
+    new-instance p1, Landroid/widget/FrameLayout;
+
+    invoke-direct {p1, p0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+
+    .line 11314
+    new-instance v0, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v2, 0x5
+
+    .line 11315
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->dp(Lcom/gajae/teraboxhelper/MainActivity;I)I
+
+    move-result v3
+
+    invoke-direct {v0, p2, v3}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    .line 11316
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->dp(Lcom/gajae/teraboxhelper/MainActivity;I)I
+
+    move-result v2
+
+    iput v2, v0, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    .line 11317
+    invoke-virtual {p1, v0}, Landroid/widget/FrameLayout;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 11318
+    const-string v0, "tj_track"
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->colorOf(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Landroid/widget/FrameLayout;->setBackgroundColor(I)V
+
+    const/16 v0, 0x8
+
+    .line 11319
+    invoke-virtual {p1, v0}, Landroid/widget/FrameLayout;->setVisibility(I)V
+
+    .line 11320
+    new-instance v0, Landroid/view/View;
+
+    invoke-direct {v0, p0}, Landroid/view/View;-><init>(Landroid/content/Context;)V
+
+    .line 11321
+    new-instance v2, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-direct {v2, v1, p2}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    .line 11323
+    invoke-virtual {v0, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 11324
+    const-string p2, "tj_accent"
+
+    invoke-static {p0, p2}, Lcom/gajae/teraboxhelper/Automation;->colorOf(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)I
+
+    move-result p0
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->setBackgroundColor(I)V
+
+    .line 11325
+    invoke-virtual {p1, v0}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;)V
+
+    return-object p1
+.end method
+
+.method private static calibrateAllAccounts(Landroid/content/Context;)V
+    .locals 4
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    .line 7288
+    :cond_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v1, :cond_1
+
+    aget-object v3, v0, v2
+
+    .line 7289
+    invoke-static {p0, v3}, Lcom/gajae/teraboxhelper/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+.end method
+
+.method private static calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 11
+
+    .line 7229
+    const-string v0, ""
+
+    .line 0
+    const-string v1, "calib "
+
+    const-string v2, "event round_count_calibrated {\"account\":\""
+
+    const-string v3, "rounds_day_"
+
+    const-string v4, "rounds_"
+
+    if-eqz p1, :cond_a
+
+    .line 7229
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_0
+
+    goto/16 :goto_1
+
+    .line 7233
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v5
+
+    if-nez v5, :cond_1
+
+    return-void
+
+    .line 7237
+    :cond_1
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->stageImpliedTotal(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v6
+
+    .line 7238
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 7239
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 7240
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-interface {v5, v3, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v7, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    const/4 v8, 0x0
+
+    if-eqz v7, :cond_2
+
+    invoke-interface {v5, v4, v8}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v7
+
+    goto :goto_0
+
+    :cond_2
+    move v7, v8
+
+    :goto_0
+    const/16 v9, 0xc7
+
+    if-ne v6, v9, :cond_3
+
+    .line 7246
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->finalStageCredit(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_4
+
+    :cond_3
+    if-ne v7, v9, :cond_5
+
+    .line 7247
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_5
+
+    :cond_4
+    const/4 v8, 0x1
+
+    :cond_5
+    const/16 v9, 0xc8
+
+    if-gtz v6, :cond_6
+
+    if-nez v8, :cond_6
+
+    if-gt v7, v9, :cond_6
+
+    return-void
+
+    :cond_6
+    if-eqz v8, :cond_7
+
+    move v6, v9
+
+    .line 7251
+    :cond_7
+    invoke-static {v9, v6}, Ljava/lang/Math;->min(II)I
+
+    move-result v6
+
+    if-le v7, v9, :cond_8
+
+    .line 7253
+    invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, v3, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0, v4, v9}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    goto :goto_1
+
+    :cond_8
+    if-ge v7, v6, :cond_a
+
+    .line 7255
+    invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v5
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-interface {v5, v3, v9}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    invoke-interface {v3, v4, v6}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 7256
+    const-string v3, "TBHelper"
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\",\"from\":"
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"to\":"
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"final\":"
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v8}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v2, "}"
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v3, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7259
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, " "
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, "->"
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    if-eqz v8, :cond_9
+
+    .line 7260
+    const-string v0, " final"
+
+    :cond_9
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 7259
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_a
+    :goto_1
+    return-void
+.end method
+
+.method public static catchMissedSchedule(Landroid/content/Context;)Z
+    .locals 9
+
+    .line 10435
+    const-string v0, "account_cycle_pending"
+
+    const/4 v1, 0x0
+
+    if-nez p0, :cond_0
+
+    return v1
+
+    .line 10439
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_6
+
+    .line 10440
+    const-string v3, "schedule_enabled"
+
+    invoke-interface {v2, v3, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v3
+
+    if-nez v3, :cond_1
+
+    goto :goto_0
+
+    .line 10444
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_6
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->roundsToday(Landroid/content/Context;)I
+
+    move-result v3
+
+    if-lez v3, :cond_2
+
+    goto :goto_0
+
+    .line 10449
+    :cond_2
+    const-string v3, "run_requested"
+
+    invoke-interface {v2, v3, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v3
+
+    if-nez v3, :cond_6
+
+    .line 10450
+    invoke-interface {v2, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3
+
+    goto :goto_0
+
+    .line 10454
+    :cond_3
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
+
+    move-result-object v3
+
+    const/16 v4, 0xb
+
+    .line 10455
+    invoke-virtual {v3, v4}, Ljava/util/Calendar;->get(I)I
+
+    move-result v4
+
+    mul-int/lit8 v4, v4, 0x3c
+
+    const/16 v5, 0xc
+
+    .line 10456
+    invoke-virtual {v3, v5}, Ljava/util/Calendar;->get(I)I
+
+    move-result v3
+
+    add-int/2addr v4, v3
+
+    const/16 v3, 0x65
+
+    if-ge v4, v3, :cond_4
+
+    return v1
+
+    .line 10460
+    :cond_4
+    const-string v3, "alarm"
+
+    invoke-virtual {p0, v3}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/app/AlarmManager;
+
+    .line 10461
+    invoke-static {p0, v1}, La/g;->q(Landroid/content/Context;I)Landroid/app/PendingIntent;
+
+    move-result-object p0
+
+    if-eqz v3, :cond_6
+
+    if-nez p0, :cond_5
+
+    goto :goto_0
+
+    .line 10465
+    :cond_5
+    invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v2
+
+    const/4 v4, 0x1
+
+    invoke-interface {v2, v0, v4}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v2, "account_cycle_booked_at"
+
+    .line 10466
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v5
+
+    invoke-interface {v0, v2, v5, v6}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 10467
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v5
+
+    const-wide/32 v7, 0xea60
+
+    add-long/2addr v5, v7
+
+    invoke-static {v3, v5, v6, p0}, Lcom/gajae/teraboxhelper/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
+
+    .line 10468
+    const-string p0, "TBHelper"
+
+    const-string v0, "event schedule_missed_catchup_booked {}"
+
+    invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return v4
+
+    :catch_0
+    :cond_6
+    :goto_0
+    return v1
+.end method
+
+.method private static chipElapsedSeconds()I
+    .locals 5
+
+    .line 2544
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    if-gez v4, :cond_0
+
+    .line 2546
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->badgeElapsedMs()J
+
+    move-result-wide v0
+
+    :cond_0
+    cmp-long v2, v0, v2
+
+    if-gez v2, :cond_1
+
+    const/4 v0, -0x1
+
+    return v0
+
+    :cond_1
+    const-wide/16 v2, 0x3e8
+
+    .line 2551
+    div-long/2addr v0, v2
+
+    long-to-int v0, v0
+
+    return v0
+.end method
+
+.method public static clearAccountDone(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 6
+
+    .line 6626
+    const-string v0, "accounts_done_today"
+
+    .line 0
+    const-string v1, "event account_done_cleared {\"account\":\""
+
+    const-string v2, "|"
+
+    if-eqz p1, :cond_2
+
+    .line 6626
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    goto :goto_0
+
+    .line 6630
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 6631
+    const-string v3, ""
+
+    invoke-interface {p0, v0, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 6632
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 6633
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_1
+
+    return-void
+
+    .line 6636
+    :cond_1
+    invoke-virtual {v3, v4, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 6637
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0, v0, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 6638
+    const-string p0, "TBHelper"
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\"}"
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public static clearAdStart()V
+    .locals 2
+
+    .line 3960
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->hideAdFamilyLabel()V
+
+    const-wide/16 v0, 0x0
+
+    .line 3961
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    const/4 v0, 0x0
+
+    .line 3962
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->mbridgePlayableSkipSeenThisAd:Z
+
+    return-void
+.end method
+
+.method public static clearBenefitEntryFailures()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 217
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->consecutiveEntryFailures:I
+
+    return-void
+.end method
+
+.method public static clearHostAfterAdStartFailures(Ljava/lang/Object;)Z
+    .locals 5
+
+    .line 6944
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 6947
+    :cond_0
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->adStartFailures:I
+
+    const/4 v2, 0x1
+
+    add-int/2addr v0, v2
+
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->adStartFailures:I
+
+    const/4 v3, 0x2
+
+    if-ge v0, v3, :cond_1
+
+    return v1
+
+    .line 6951
+    :cond_1
+    sput v1, Lcom/gajae/teraboxhelper/Automation;->adStartFailures:I
+
+    .line 6952
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 6954
+    :try_start_0
+    const-string v0, "TBHelper"
+
+    const-string v3, "event ad_start_failures_reset_host {}"
+
+    invoke-static {v0, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 6955
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->forceStopHost(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    .line 6956
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->resetHostTask(Ljava/lang/Object;)Z
+
+    :cond_2
+    const-wide/16 v3, 0x9c4
+
+    .line 6958
+    invoke-static {v3, v4}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return v2
+
+    :catch_0
+    return v1
+
+    .line 6961
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v1
+.end method
+
+.method public static clearLoadCheckStart()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 3973
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->adStartForLoadCheck:J
+
+    return-void
+.end method
+
+.method public static clearNotResponding(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 7907
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-eqz v0, :cond_0
+
+    .line 7908
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->rememberService(Ljava/lang/Object;)V
+
+    .line 7909
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->dismissNotRespondingDialog(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static clearRetries(Landroid/content/Context;)V
+    .locals 2
+
+    .line 11878
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    .line 11880
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "schedule_retry_count"
+
+    const/4 v1, 0x0
+
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_0
+    return-void
+.end method
+
+.method public static clearStoreForceStopped()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 3666
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->storeKilledAtMs:J
+
+    return-void
+.end method
+
+.method public static clearWatchRequested()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 3265
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->watchRequestedAtMs:J
+
+    return-void
+.end method
+
+.method public static closeAdLandingPage(Ljava/lang/Object;)V
+    .locals 6
+
+    const-string v0, "event ad_landing_page_closed {\"foreground\":\""
+
+    .line 3531
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 3534
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 3538
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "event landing_page_check {\"foreground\":\""
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 3539
+    iget-object v2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    const-string v3, ""
+
+    if-nez v2, :cond_1
+
+    move-object v2, v3
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    :goto_0
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\",\"window\":\""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 3540
+    iget-object v2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+
+    if-nez v2, :cond_2
+
+    move-object v2, v3
+
+    goto :goto_1
+
+    :cond_2
+    iget-object v2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+
+    :goto_1
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\",\"storeKilledRecently\":"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 3541
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->storeWasJustKilled()Z
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v2, "}"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 3538
+    const-string v2, "TBHelper"
+
+    invoke-static {v2, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 3543
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->closeStoreIfForeground()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    .line 3549
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->escapeHostedStorePage(Ljava/lang/Object;)Z
+
+    return-void
+
+    .line 3552
+    :cond_3
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->storeSettleMs()J
+
+    move-result-wide v4
+
+    invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 3553
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 3555
+    iget-object v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    if-nez v0, :cond_4
+
+    goto :goto_2
+
+    :cond_4
+    iget-object v3, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    :goto_2
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\"}"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 3553
+    invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 3561
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->isHostedStorePage(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    .line 3562
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->escapeHostedStorePage(Ljava/lang/Object;)Z
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    goto :goto_3
+
+    .line 3565
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :cond_5
+    :goto_3
+    return-void
+.end method
+
+.method private static closeAliPoplayer(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+    .locals 5
+
+    .line 10330
+    const-string v0, "com.alibaba.aliexpresshd"
+
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 10334
+    :cond_0
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_1
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 10335
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-eqz v3, :cond_1
+
+    iget-object v3, v2, La/A;->c:Ljava/lang/String;
+
+    if-nez v3, :cond_2
+
+    goto :goto_0
+
+    .line 10338
+    :cond_2
+    iget-object v3, v2, La/A;->c:Ljava/lang/String;
+
+    const-string v4, "iv_close_poplayer_image"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    goto :goto_0
+
+    .line 10341
+    :cond_3
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result v3
+
+    .line 10342
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v4
+
+    if-lez v3, :cond_1
+
+    if-gtz v4, :cond_4
+
+    goto :goto_0
+
+    .line 10346
+    :cond_4
+    invoke-virtual {p0, v3, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    .line 10347
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v0, "event ali_poplayer_closed {\"resourceId\":\""
+
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v0, v2, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\"}"
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "TBHelper"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_5
+    return v1
+.end method
+
+.method public static closeGateMs()J
+    .locals 2
+
+    const-wide/32 v0, 0xafc8
+
+    return-wide v0
+.end method
+
+.method private static closeSitsNear(Ljava/util/List;III)Z
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;III)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    :cond_0
+    mul-int/lit8 p3, p3, 0x3
+
+    .line 6199
+    div-int/lit8 p3, p3, 0xa
+
+    .line 6200
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 6201
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 6204
+    :cond_2
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v3, "/close"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    goto :goto_0
+
+    .line 6207
+    :cond_3
+    invoke-virtual {v1}, La/A;->a()I
+
+    move-result v2
+
+    sub-int/2addr v2, p1
+
+    invoke-static {v2}, Ljava/lang/Math;->abs(I)I
+
+    move-result v2
+
+    .line 6208
+    invoke-virtual {v1}, La/A;->b()I
+
+    move-result v1
+
+    sub-int/2addr v1, p2
+
+    invoke-static {v1}, Ljava/lang/Math;->abs(I)I
+
+    move-result v1
+
+    if-gt v2, p3, :cond_1
+
+    if-gt v1, p3, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_4
+    return v0
+.end method
+
+.method public static color(Landroid/content/Context;Ljava/lang/String;I)I
+    .locals 3
+
+    if-eqz p0, :cond_2
+
+    if-nez p1, :cond_0
+
+    goto :goto_0
+
+    .line 10892
+    :cond_0
+    :try_start_0
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const-string v1, "color"
+
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, p1, v1, v2}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    return p2
+
+    .line 10896
+    :cond_1
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p1, p0}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return p2
+.end method
+
+.method private static colorOf(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)I
+    .locals 3
+
+    .line 11339
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/MainActivity;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    .line 11340
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/MainActivity;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const-string v2, "color"
+
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/MainActivity;->getPackageName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v1, p1, v2, p0}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result p0
+
+    .line 11339
+    invoke-virtual {v0, p0}, Landroid/content/res/Resources;->getColor(I)I
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method private static containsStoreLabel(Ljava/util/List;La/A;)Z
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;",
+            "La/A;",
+            ")Z"
+        }
+    .end annotation
+
+    .line 1264
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, La/A;
+
+    if-eqz v0, :cond_0
+
+    if-eq v0, p1, :cond_0
+
+    .line 1265
+    iget-boolean v1, v0, La/A;->h:Z
+
+    if-nez v1, :cond_1
+
+    goto :goto_0
+
+    .line 1268
+    :cond_1
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 1269
+    invoke-static {v1}, La/m;->ak(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    goto :goto_0
+
+    .line 1272
+    :cond_2
+    invoke-virtual {v0}, La/A;->a()I
+
+    move-result v1
+
+    .line 1273
+    invoke-virtual {v0}, La/A;->b()I
+
+    move-result v0
+
+    .line 1274
+    iget v2, p1, La/A;->i:I
+
+    if-lt v1, v2, :cond_0
+
+    iget v2, p1, La/A;->k:I
+
+    if-gt v1, v2, :cond_0
+
+    iget v1, p1, La/A;->j:I
+
+    if-lt v0, v1, :cond_0
+
+    iget v1, p1, La/A;->l:I
+
+    if-gt v0, v1, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_3
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method private static countClaimedTiersOnScreen(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)I
+    .locals 4
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    goto :goto_0
+
+    .line 495
+    :cond_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p0
+
+    :goto_0
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_4
+
+    .line 496
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    goto :goto_2
+
+    .line 500
+    :cond_1
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_2
+    :goto_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_2
+
+    .line 501
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-eqz v2, :cond_2
+
+    const-string v2, "com.dubox.drive"
+
+    iget-object v3, v1, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    iget-object v2, v1, La/A;->d:Ljava/lang/String;
+
+    .line 502
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->isClaimedLabel(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    iget-object v1, v1, La/A;->e:Ljava/lang/String;
+
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isClaimedLabel(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    :cond_3
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_1
+
+    :cond_4
+    :goto_2
+    return v0
+.end method
+
+.method private static countPickerEmails(Ljava/util/List;)I
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)I"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 9295
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 9296
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 9299
+    :cond_2
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0x40
+
+    .line 9300
+    invoke-virtual {v1, v2}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v2
+
+    if-ltz v2, :cond_1
+
+    const/16 v2, 0x20
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    if-gez v1, :cond_1
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    return v0
+.end method
+
+.method private static countRound(Landroid/content/Context;)V
+    .locals 6
+
+    .line 7049
+    const-string v0, ""
+
+    .line 0
+    const-string v1, "rounds_day_"
+
+    const-string v2, "rounds_"
+
+    .line 7049
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v3
+
+    .line 7050
+    const-string v4, "account_id"
+
+    invoke-interface {v3, v4, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 7051
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_0
+
+    return-void
+
+    .line 7054
+    :cond_0
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 7055
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7056
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-interface {v3, v1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v5, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const/4 v5, 0x0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v3, v2, v5}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v0
+
+    goto :goto_0
+
+    :cond_1
+    move v0, v5
+
+    .line 7057
+    :goto_0
+    invoke-static {v5, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    const/16 v5, 0xc8
+
+    invoke-static {v5, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    .line 7058
+    invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-interface {v3, v1, v5}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v1
+
+    invoke-interface {v1, v2, v0}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 7061
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p0, v4, v0}, Lcom/gajae/teraboxhelper/Automation;->recordStageProgress(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 7062
+    invoke-static {p0, v4}, Lcom/gajae/teraboxhelper/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static creditGoldEarnedWhileAway(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)V
+    .locals 11
+
+    .line 9661
+    sget-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCatchupDone:Z
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 9664
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCatchupDone:Z
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v2, p1, v0
+
+    if-gtz v2, :cond_1
+
+    return-void
+
+    .line 9668
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->storedGold(Landroid/content/Context;)J
+
+    move-result-wide v2
+
+    cmp-long v0, v2, v0
+
+    if-gtz v0, :cond_2
+
+    return-void
+
+    :cond_2
+    sub-long v0, p1, v2
+
+    const-wide/16 v4, 0x2
+
+    cmp-long v4, v0, v4
+
+    .line 9678
+    const-string v5, "}"
+
+    const-string v6, ",\"gain\":"
+
+    const-string v7, ",\"goldNow\":"
+
+    const-string v8, "TBHelper"
+
+    if-ltz v4, :cond_4
+
+    const-wide/16 v9, 0x14
+
+    cmp-long v4, v0, v9
+
+    if-lez v4, :cond_3
+
+    goto :goto_0
+
+    .line 9690
+    :cond_3
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->countRound(Landroid/content/Context;)V
+
+    .line 9691
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->storeGold(Landroid/content/Context;J)V
+
+    .line 9692
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v4, "event round_credited_after_restart {\"goldBefore\":"
+
+    invoke-direct {p0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v8, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    .line 9683
+    :cond_4
+    :goto_0
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->storeGold(Landroid/content/Context;J)V
+
+    .line 9684
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v4, "event round_credit_skipped {\"goldBefore\":"
+
+    invoke-direct {p0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v8, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method public static currentAdElapsedMs()J
+    .locals 6
+
+    .line 3918
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    if-gtz v4, :cond_0
+
+    const-wide/16 v0, -0x1
+
+    goto :goto_0
+
+    .line 3919
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v4
+
+    sub-long/2addr v4, v0
+
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v0
+
+    :goto_0
+    return-wide v0
+.end method
+
+.method static currentAttemptNumber()I
+    .locals 2
+
+    const/4 v0, 0x1
+
+    .line 3083
+    sget v1, Lcom/gajae/teraboxhelper/Automation;->adsThisRound:I
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method private static currentBadgeService()Ljava/lang/Object;
+    .locals 1
+
+    .line 3045
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->lastService:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method private static currentNodes()Ljava/util/List;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;"
+        }
+    .end annotation
+
+    .line 5891
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->activeService:Lcom/gajae/teraboxhelper/ServiceHandle;
+
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/ServiceHandle;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return-object v1
+
+    .line 5896
+    :cond_0
+    :try_start_0
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v0
+
+    :catch_0
+    return-object v1
+.end method
+
+.method private static cycleCount(Landroid/content/Context;)I
+    .locals 4
+
+    const/4 v0, 0x0
+
+    .line 10055
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 10058
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "account_cycle_day"
+
+    const-string v3, ""
+
+    invoke-interface {p0, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    return v0
+
+    .line 10061
+    :cond_0
+    const-string v1, "account_cycle_count"
+
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    return v0
+.end method
+
+.method private static cycleRunPending(Landroid/content/Context;)Z
+    .locals 10
+
+    .line 759
+    const-string v0, "account_cycle_booked_at"
+
+    const-string v1, "account_cycle_pending"
+
+    .line 0
+    const-string v2, "event cycle_pending_cleared {\"ageMs\":"
+
+    const/4 v3, 0x0
+
+    .line 759
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    .line 760
+    invoke-interface {p0, v1, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v4
+
+    if-nez v4, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const-wide/16 v4, 0x0
+
+    .line 763
+    invoke-interface {p0, v0, v4, v5}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v6
+
+    .line 764
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v8
+
+    sub-long/2addr v8, v6
+
+    cmp-long v6, v6, v4
+
+    if-lez v6, :cond_1
+
+    cmp-long v4, v8, v4
+
+    if-ltz v4, :cond_1
+
+    const-wide/32 v4, 0x927c0
+
+    cmp-long v4, v8, v4
+
+    if-lez v4, :cond_1
+
+    .line 767
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0, v1, v3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    .line 768
+    invoke-interface {p0, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 769
+    const-string p0, "TBHelper"
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, "}"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return v3
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return v3
+.end method
+
+.method public static cycleThemeMode(Landroid/content/Context;)I
+    .locals 1
+
+    .line 10559
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->themeMode(Landroid/content/Context;)I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    rem-int/lit8 v0, v0, 0x3
+
+    .line 10560
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->setThemeMode(Landroid/content/Context;I)V
+
+    return v0
+.end method
+
+.method public static dailyRewardUsedUp(Ljava/util/List;)Z
+    .locals 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_c
+
+    .line 441
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto/16 :goto_1
+
+    .line 447
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    move v2, v1
+
+    move v3, v2
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    const/4 v5, 0x1
+
+    if-eqz v4, :cond_9
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, La/A;
+
+    if-eqz v4, :cond_1
+
+    .line 448
+    iget-boolean v6, v4, La/A;->h:Z
+
+    if-nez v6, :cond_2
+
+    goto :goto_0
+
+    .line 451
+    :cond_2
+    iget-object v6, v4, La/A;->d:Ljava/lang/String;
+
+    invoke-static {v6}, Lcom/gajae/teraboxhelper/Automation;->isClaimedLabel(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_3
+
+    iget-object v6, v4, La/A;->e:Ljava/lang/String;
+
+    invoke-static {v6}, Lcom/gajae/teraboxhelper/Automation;->isClaimedLabel(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_4
+
+    :cond_3
+    add-int/lit8 v3, v3, 0x1
+
+    .line 454
+    :cond_4
+    iget-object v6, v4, La/A;->c:Ljava/lang/String;
+
+    if-eqz v6, :cond_6
+
+    iget-object v6, v4, La/A;->c:Ljava/lang/String;
+
+    const-string v7, "watch_process"
+
+    invoke-virtual {v6, v7}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_5
+
+    iget-object v6, v4, La/A;->c:Ljava/lang/String;
+
+    const-string v7, "/watch"
+
+    .line 455
+    invoke-virtual {v6, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_5
+
+    iget-object v6, v4, La/A;->c:Ljava/lang/String;
+
+    const-string v7, ":id/watch"
+
+    .line 456
+    invoke-virtual {v6, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_6
+
+    :cond_5
+    move v1, v5
+
+    .line 459
+    :cond_6
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 460
+    const-string v6, "\uc601\uc0c1 \uc2dc\uccad"
+
+    invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_7
+
+    const-string v6, "\uc601\uc0c1\uc2dc\uccad"
+
+    .line 461
+    invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_8
+
+    :cond_7
+    move v1, v5
+
+    :cond_8
+    if-nez v2, :cond_1
+
+    .line 464
+    sget-object v6, Lcom/gajae/teraboxhelper/Automation;->PROGRESS:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v6, v4}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    move v2, v5
+
+    goto :goto_0
+
+    :cond_9
+    if-eqz v1, :cond_a
+
+    return v0
+
+    :cond_a
+    if-nez v2, :cond_b
+
+    return v0
+
+    :cond_b
+    const/4 p0, 0x3
+
+    if-lt v3, p0, :cond_c
+
+    move v0, v5
+
+    :cond_c
+    :goto_1
+    return v0
+.end method
+
+.method private static dayKeyAt(J)Ljava/lang/String;
+    .locals 1
+
+    .line 6753
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
+
+    move-result-object v0
+
+    .line 6754
+    invoke-virtual {v0, p0, p1}, Ljava/util/Calendar;->setTimeInMillis(J)V
+
+    const/16 p0, 0xb
+
+    const/4 p1, -0x1
+
+    .line 6755
+    invoke-virtual {v0, p0, p1}, Ljava/util/Calendar;->add(II)V
+
+    .line 6756
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const/4 p1, 0x1
+
+    invoke-virtual {v0, p1}, Ljava/util/Calendar;->get(I)I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, "-"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/4 p1, 0x6
+
+    invoke-virtual {v0, p1}, Ljava/util/Calendar;->get(I)I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static deviceScreenHeight(Landroid/content/Context;)I
+    .locals 2
+
+    .line 4602
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->displaySize(Landroid/content/Context;)[I
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    .line 4603
+    aget v0, v0, v1
+
+    if-lez v0, :cond_0
+
+    return v0
+
+    .line 4607
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/d;->b(Landroid/content/Context;)La/d;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    .line 4608
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 4615
+    :catch_0
+    :cond_1
+    :try_start_1
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    .line 4616
+    iget v0, p0, Landroid/util/DisplayMetrics;->heightPixels:I
+
+    if-lez v0, :cond_2
+
+    .line 4617
+    iget p0, p0, Landroid/util/DisplayMetrics;->heightPixels:I
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+
+    return p0
+
+    :catch_1
+    :cond_2
+    return v1
+.end method
+
+.method private static deviceScreenWidth(Landroid/content/Context;)I
+    .locals 2
+
+    .line 4573
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->displaySize(Landroid/content/Context;)[I
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    .line 4574
+    aget v0, v0, v1
+
+    if-lez v0, :cond_0
+
+    return v0
+
+    .line 4578
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/d;->b(Landroid/content/Context;)La/d;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    .line 4579
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 4590
+    :catch_0
+    :cond_1
+    :try_start_1
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    .line 4591
+    iget v0, p0, Landroid/util/DisplayMetrics;->widthPixels:I
+
+    if-lez v0, :cond_2
+
+    .line 4592
+    iget p0, p0, Landroid/util/DisplayMetrics;->widthPixels:I
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+
+    return p0
+
+    :catch_1
+    :cond_2
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public static dim(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10909
+    const-string v0, "tj_dim"
+
+    const v1, -0x675d4c
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static dim2(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10911
+    const-string v0, "tj_dim2"
+
+    const v1, -0x837865
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static dismissAccountPicker(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    .locals 3
+
+    const/4 v0, 0x0
+
+    :goto_0
+    const/4 v1, 0x2
+
+    if-ge v0, v1, :cond_0
+
+    const/4 v1, 0x1
+
+    .line 9581
+    :try_start_0
+    invoke-virtual {p0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    const-wide/16 v1, 0x4b0
+
+    .line 9583
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    .line 9585
+    :cond_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    .line 9586
+    const-string v0, "picker_dismissed"
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    goto :goto_1
+
+    .line 9588
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :goto_1
+    return-void
+.end method
+
+.method private static dismissNotRespondingDialog(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    .locals 7
+
+    const-string v0, "event anr_dialog_host_relaunched {\"clear\":"
+
+    .line 8158
+    :try_start_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->notRespondingShowing(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 8161
+    :cond_0
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->WAIT_LABELS:[Ljava/lang/String;
+
+    const-string v2, "anr_dialog_waited"
+
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->tapDialogRow(Lcom/gajae/teraboxhelper/RewardAccessibilityService;[Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v1
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    const-wide/16 v2, 0xbb8
+
+    const-string v4, "TBHelper"
+
+    if-eqz v1, :cond_1
+
+    .line 8162
+    :try_start_1
+    invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 8163
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->notRespondingShowing(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    .line 8164
+    const-string p0, "event anr_dialog_cleared_by_wait {}"
+
+    invoke-static {v4, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    .line 8170
+    :cond_1
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->CLOSE_LABELS:[Ljava/lang/String;
+
+    const-string v5, "anr_dialog_closed_app"
+
+    invoke-static {p0, v1, v5}, Lcom/gajae/teraboxhelper/Automation;->tapDialogRow(Lcom/gajae/teraboxhelper/RewardAccessibilityService;[Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v1
+
+    const-wide/16 v5, 0x7d0
+
+    if-eqz v1, :cond_2
+
+    .line 8171
+    invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 8172
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    .line 8173
+    invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 8174
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 8175
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->notRespondingShowing(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    move-result p0
+
+    xor-int/lit8 p0, p0, 0x1
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p0, "}"
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 8174
+    invoke-static {v4, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    :cond_2
+    const/4 v0, 0x2
+
+    .line 8180
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    .line 8182
+    invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 8183
+    const-string p0, "event anr_dialog_home {}"
+
+    invoke-static {v4, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+
+    goto :goto_0
+
+    .line 8185
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :goto_0
+    return-void
+.end method
+
+.method public static dismissStartupPopup(Ljava/lang/Object;)Z
+    .locals 14
+
+    .line 8012
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 8015
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 8017
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_a
+
+    .line 8018
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    goto/16 :goto_1
+
+    .line 8023
+    :cond_1
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->isDailyBenefitPanel(Ljava/util/List;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    return v1
+
+    .line 8026
+    :cond_2
+    const-string v2, ""
+
+    .line 8027
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    :cond_3
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_4
+
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, La/A;
+
+    if-eqz v4, :cond_3
+
+    .line 8028
+    iget-object v5, v4, La/A;->a:Ljava/lang/String;
+
+    if-eqz v5, :cond_3
+
+    iget-object v5, v4, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-nez v5, :cond_3
+
+    .line 8029
+    iget-object v2, v4, La/A;->a:Ljava/lang/String;
+
+    .line 8033
+    :cond_4
+    const-string v3, "com.dubox.drive"
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    .line 8034
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    :cond_5
+    :goto_0
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 v5, 0x1
+
+    const-wide/16 v6, 0x5dc
+
+    const-string v8, "}"
+
+    const-string v9, "TBHelper"
+
+    if-eqz v4, :cond_9
+
+    :try_start_1
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, La/A;
+
+    if-eqz v4, :cond_5
+
+    .line 8035
+    iget-boolean v10, v4, La/A;->h:Z
+
+    if-eqz v10, :cond_5
+
+    iget-object v10, v4, La/A;->c:Ljava/lang/String;
+
+    if-nez v10, :cond_6
+
+    goto :goto_0
+
+    .line 8038
+    :cond_6
+    iget-object v10, v4, La/A;->c:Ljava/lang/String;
+
+    .line 8040
+    const-string v11, "/tv_back"
+
+    invoke-virtual {v10, v11}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_7
+
+    .line 8041
+    invoke-virtual {v4}, La/A;->a()I
+
+    move-result v11
+
+    invoke-virtual {v4}, La/A;->b()I
+
+    move-result v12
+
+    invoke-virtual {p0, v11, v12}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v11
+
+    .line 8042
+    new-instance v12, Ljava/lang/StringBuilder;
+
+    invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v13, "event startup_popup_dismissed {\"id\":\"tv_back\",\"accepted\":"
+
+    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12, v11}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-static {v9, v12}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v11, :cond_7
+
+    .line 8046
+    invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
+
+    return v5
+
+    .line 8056
+    :cond_7
+    const-string v11, "/ivClose"
+
+    invoke-virtual {v10, v11}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_8
+
+    .line 8057
+    invoke-virtual {v4}, La/A;->a()I
+
+    move-result v11
+
+    invoke-virtual {v4}, La/A;->b()I
+
+    move-result v12
+
+    invoke-virtual {p0, v11, v12}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v11
+
+    .line 8058
+    new-instance v12, Ljava/lang/StringBuilder;
+
+    invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v13, "event startup_popup_dismissed {\"id\":\"ivClose\",\"accepted\":"
+
+    invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12, v11}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-static {v9, v12}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v11, :cond_8
+
+    .line 8062
+    invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
+
+    return v5
+
+    :cond_8
+    if-eqz v2, :cond_5
+
+    .line 8066
+    const-string v11, "/left_button"
+
+    invoke-virtual {v10, v11}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v10
+
+    if-eqz v10, :cond_5
+
+    .line 8067
+    invoke-virtual {v4}, La/A;->a()I
+
+    move-result v10
+
+    invoke-virtual {v4}, La/A;->b()I
+
+    move-result v4
+
+    invoke-virtual {p0, v10, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v4
+
+    .line 8068
+    new-instance v10, Ljava/lang/StringBuilder;
+
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v11, "event startup_popup_dismissed {\"id\":\"left_button\",\"accepted\":"
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v10, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v10, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-static {v9, v8}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v4, :cond_5
+
+    .line 8072
+    invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
+
+    return v5
+
+    .line 8084
+    :cond_9
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->isPromoDialogShowing(Ljava/util/List;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_a
+
+    .line 8085
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v2
+
+    .line 8086
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v3
+
+    .line 8085
+    invoke-static {v0, v2, v3}, Lcom/gajae/teraboxhelper/Automation;->findPromoDialogClose(Ljava/util/List;II)La/A;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_a
+
+    .line 8088
+    invoke-virtual {v0}, La/A;->a()I
+
+    move-result v2
+
+    invoke-virtual {v0}, La/A;->b()I
+
+    move-result v3
+
+    invoke-virtual {p0, v2, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result p0
+
+    .line 8089
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "event startup_popup_dismissed {\"id\":\"promo_close\",\"accepted\":"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v3, ",\"x\":"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 8091
+    invoke-virtual {v0}, La/A;->a()I
+
+    move-result v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, ",\"y\":"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, La/A;->b()I
+
+    move-result v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 8089
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz p0, :cond_a
+
+    .line 8093
+    invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    return v5
+
+    :catch_0
+    :cond_a
+    :goto_1
+    return v1
+
+    .line 8100
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v1
+.end method
+
+.method private static displaySize(Landroid/content/Context;)[I
+    .locals 4
+
+    const/4 v0, 0x0
+
+    .line 4642
+    :try_start_0
+    const-string v1, "window"
+
+    .line 4643
+    invoke-virtual {p0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/view/WindowManager;
+
+    if-eqz p0, :cond_2
+
+    .line 4645
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v2, 0x1e
+
+    if-lt v1, v2, :cond_0
+
+    .line 4646
+    invoke-interface {p0}, Landroid/view/WindowManager;->getMaximumWindowMetrics()Landroid/view/WindowMetrics;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    .line 4648
+    invoke-virtual {v1}, Landroid/view/WindowMetrics;->getBounds()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    .line 4649
+    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
+
+    move-result v2
+
+    if-lez v2, :cond_0
+
+    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+
+    move-result v2
+
+    if-lez v2, :cond_0
+
+    .line 4650
+    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
+
+    move-result v2
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    .line 4651
+    :try_start_1
+    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+
+    move-result v0
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    move v1, v0
+
+    move v0, v2
+
+    goto :goto_0
+
+    :catch_0
+    move v1, v0
+
+    move v0, v2
+
+    goto :goto_1
+
+    :cond_0
+    move v1, v0
+
+    :goto_0
+    if-lez v0, :cond_1
+
+    if-gtz v1, :cond_3
+
+    .line 4656
+    :cond_1
+    :try_start_2
+    new-instance v2, Landroid/util/DisplayMetrics;
+
+    invoke-direct {v2}, Landroid/util/DisplayMetrics;-><init>()V
+
+    .line 4657
+    invoke-interface {p0}, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_3
+
+    .line 4659
+    invoke-virtual {p0, v2}, Landroid/view/Display;->getRealMetrics(Landroid/util/DisplayMetrics;)V
+
+    .line 4660
+    iget p0, v2, Landroid/util/DisplayMetrics;->widthPixels:I
+
+    if-lez p0, :cond_3
+
+    iget p0, v2, Landroid/util/DisplayMetrics;->heightPixels:I
+
+    if-lez p0, :cond_3
+
+    .line 4661
+    iget v0, v2, Landroid/util/DisplayMetrics;->widthPixels:I
+
+    .line 4662
+    iget p0, v2, Landroid/util/DisplayMetrics;->heightPixels:I
+    :try_end_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_2
+
+    goto :goto_2
+
+    :cond_2
+    move p0, v0
+
+    goto :goto_2
+
+    :catch_1
+    move v1, v0
+
+    :catch_2
+    :cond_3
+    :goto_1
+    move p0, v1
+
+    :goto_2
+    if-lez v0, :cond_4
+
+    if-lez p0, :cond_4
+
+    if-le v0, p0, :cond_4
+
+    goto :goto_3
+
+    :cond_4
+    move v3, v0
+
+    move v0, p0
+
+    move p0, v3
+
+    .line 4675
+    :goto_3
+    filled-new-array {p0, v0}, [I
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static dp(Lcom/gajae/teraboxhelper/MainActivity;I)I
+    .locals 1
+
+    int-to-float p1, p1
+
+    .line 11333
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/MainActivity;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p0
+
+    const/4 v0, 0x1
+
+    .line 11331
+    invoke-static {v0, p1, p0}, Landroid/util/TypedValue;->applyDimension(IFLandroid/util/DisplayMetrics;)F
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Math;->round(F)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static emailAccountSpent(Landroid/content/Context;Ljava/lang/String;)Z
+    .locals 4
+
+    .line 9473
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 9474
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_2
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/16 v1, 0x3a
+
+    .line 9480
+    invoke-virtual {v0, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    if-gez v1, :cond_1
+
+    invoke-static {p0, v0, p1}, Lcom/gajae/teraboxhelper/Automation;->isStorageSharedWithOtherEmail(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    .line 9481
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v3, "email_of_"
+
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, ""
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 9482
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-static {p1, p0}, Lcom/gajae/teraboxhelper/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_1
+
+    return v2
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
+    :goto_0
+    return v2
+.end method
+
+.method static emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 4
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_8
+
+    if-nez p1, :cond_0
+
+    goto/16 :goto_3
+
+    .line 9937
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 9938
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p1
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 9939
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    goto :goto_3
+
+    .line 9942
+    :cond_1
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_2
+
+    return v2
+
+    :cond_2
+    const/16 v1, 0x2a
+
+    .line 9945
+    invoke-virtual {p0, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v3
+
+    if-ltz v3, :cond_3
+
+    move v3, v2
+
+    goto :goto_0
+
+    :cond_3
+    move v3, v0
+
+    .line 9946
+    :goto_0
+    invoke-virtual {p1, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    if-ltz v1, :cond_4
+
+    move v1, v2
+
+    goto :goto_1
+
+    :cond_4
+    move v1, v0
+
+    :goto_1
+    if-nez v3, :cond_6
+
+    if-nez v1, :cond_6
+
+    .line 9950
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->localPart(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 9951
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->localPart(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 9952
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_5
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_5
+
+    move v0, v2
+
+    :cond_5
+    return v0
+
+    :cond_6
+    if-eqz v1, :cond_7
+
+    .line 9955
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->wildcardMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p0
+
+    goto :goto_2
+
+    :cond_7
+    invoke-static {p1, p0}, Lcom/gajae/teraboxhelper/Automation;->wildcardMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p0
+
+    :goto_2
+    return p0
+
+    :cond_8
+    :goto_3
+    return v0
+.end method
+
+.method private static emailTried(Landroid/content/Context;Ljava/lang/String;)Z
+    .locals 3
+
+    .line 9862
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->emailsTriedThisRun:Ljava/util/Set;
+
+    invoke-interface {v0, p1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_0
+
+    return v1
+
+    .line 9868
+    :cond_0
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 9869
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    return v1
+
+    .line 9886
+    :cond_1
+    const-string v0, "account_id"
+
+    const-string v1, ""
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p1, v0, p0}, Lcom/gajae/teraboxhelper/Automation;->sameAccountEmail(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static emptyTreeRetryMs()J
+    .locals 2
+
+    const-wide/16 v0, 0x9c4
+
+    return-wide v0
+.end method
+
+.method private static ensureAccountName(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+    .locals 11
+
+    const-string v0, "event account_name_read {\"account\":\""
+
+    const-string v1, "event account_name_not_found {\"account\":\""
+
+    const-string v2, "event account_identity_skipped {\"account\":\""
+
+    if-eqz p1, :cond_6
+
+    .line 11627
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    goto/16 :goto_6
+
+    .line 11630
+    :cond_0
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->storedAccountName(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    .line 11631
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v3, :cond_1
+
+    if-nez v4, :cond_1
+
+    return-void
+
+    :cond_1
+    const-wide/16 v5, 0x7d0
+
+    .line 11636
+    :try_start_0
+    const-string v7, "iv_avatar"
+
+    const-string v8, "switch_account"
+
+    const/4 v9, 0x3
+
+    invoke-static {p0, v7, v8, v9}, Lcom/gajae/teraboxhelper/Automation;->tapUntil(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;I)Z
+
+    move-result v7
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_3
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const-string v8, "TBHelper"
+
+    if-nez v7, :cond_2
+
+    .line 11637
+    :try_start_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\",\"reason\":\"switch_account_row_not_reached\",\"needName\":"
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"needEmail\":"
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p1, "}"
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v8, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_3
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 11664
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    .line 11666
+    :try_start_2
+    invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_2
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
+
+    goto :goto_0
+
+    .line 11668
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :goto_0
+    return-void
+
+    :cond_2
+    const-wide/16 v9, 0x320
+
+    .line 11642
+    :try_start_3
+    invoke-static {v9, v10}, Ljava/lang/Thread;->sleep(J)V
+
+    if-eqz v3, :cond_4
+
+    .line 11644
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->nameAboveSwitchAccount(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 11645
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+    :try_end_3
+    .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_3
+    .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_1
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    const-string v7, "\"}"
+
+    if-nez v3, :cond_3
+
+    .line 11646
+    :try_start_4
+    invoke-static {p0, p1, v2}, Lcom/gajae/teraboxhelper/Automation;->rememberAccountName(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 11647
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\",\"name\":\""
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    goto :goto_1
+
+    .line 11650
+    :cond_3
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_4
+    :goto_1
+    if-eqz v4, :cond_5
+
+    .line 11655
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->readAndRememberEmail(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+    :try_end_4
+    .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_3
+    .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_1
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+
+    .line 11664
+    :cond_5
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    goto :goto_2
+
+    :catchall_0
+    move-exception p1
+
+    goto :goto_4
+
+    :catch_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    .line 11666
+    :goto_2
+    :try_start_5
+    invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_5
+    .catch Ljava/lang/InterruptedException; {:try_start_5 .. :try_end_5} :catch_2
+
+    goto :goto_3
+
+    .line 11668
+    :catch_2
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    goto :goto_3
+
+    .line 11658
+    :catch_3
+    :try_start_6
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Thread;->interrupt()V
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_0
+
+    .line 11664
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    goto :goto_2
+
+    :goto_3
+    return-void
+
+    :goto_4
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    .line 11666
+    :try_start_7
+    invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_7
+    .catch Ljava/lang/InterruptedException; {:try_start_7 .. :try_end_7} :catch_4
+
+    goto :goto_5
+
+    .line 11668
+    :catch_4
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    .line 11670
+    :goto_5
+    throw p1
+
+    :cond_6
+    :goto_6
+    return-void
+.end method
+
+.method public static enterBenefitAttemptsExhausted()Z
+    .locals 2
+
+    .line 185
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->consecutiveEntryFailures:I
+
+    const/4 v1, 0x3
+
+    if-lt v0, v1, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method public static enterBenefitFromGoldCentre(Ljava/lang/Object;)Z
+    .locals 6
+
+    const-string v0, "event gold_centre_video_entry_tapped {\"dispatchAccepted\":"
+
+    .line 6352
+    sget-boolean v1, Lcom/gajae/teraboxhelper/Automation;->goldCentreTried:Z
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_4
+
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v1, :cond_0
+
+    goto :goto_0
+
+    .line 6355
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 6356
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isGoldCentreCheckIn(Ljava/util/List;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    const/4 v1, 0x1
+
+    .line 6359
+    sput-boolean v1, Lcom/gajae/teraboxhelper/Automation;->goldCentreTried:Z
+
+    .line 6360
+    const-string v1, "event gold_centre_recovery_start {}"
+
+    const-string v3, "TBHelper"
+
+    invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 6362
+    :try_start_0
+    const-string v1, "\uc218\ub839"
+
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->tapLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;I)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    .line 6363
+    const-string v1, "event gold_centre_checkin_claimed {}"
+
+    invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v4, 0x9c4
+
+    .line 6364
+    invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 6365
+    const-string v1, "\uc54c\uaca0\uc2b5\ub2c8\ub2e4"
+
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->tapLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;I)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    .line 6366
+    const-string v1, "event gold_centre_dialog_dismissed {}"
+
+    invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v4, 0x5dc
+
+    .line 6367
+    invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 6371
+    :cond_2
+    const-string v1, "\uc601\uc0c1 \uc2dc\uccad"
+
+    const/16 v4, -0x50
+
+    invoke-static {p0, v1, v4}, Lcom/gajae/teraboxhelper/Automation;->tapLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;I)Z
+
+    move-result p0
+
+    .line 6372
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz p0, :cond_3
+
+    const-wide/16 v0, 0xbb8
+
+    .line 6375
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_3
+    return p0
+
+    :catch_0
+    return v2
+
+    .line 6379
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :cond_4
+    :goto_0
+    return v2
+.end method
+
+.method public static escapeHostedStorePage(Ljava/lang/Object;)Z
+    .locals 9
+
+    const-string v0, "event hosted_store_page_escape {\"backDispatched\":"
+
+    .line 3683
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return v2
+
+    .line 3686
+    :cond_0
+    sget-wide v3, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->mayCloseNow(J)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    .line 3689
+    :cond_1
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    .line 3690
+    sget-wide v5, Lcom/gajae/teraboxhelper/Automation;->lastHostedStoreEscapeAt:J
+
+    sub-long v5, v3, v5
+
+    const-wide/16 v7, 0xfa0
+
+    cmp-long v1, v5, v7
+
+    if-gez v1, :cond_2
+
+    return v2
+
+    .line 3693
+    :cond_2
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 3695
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    .line 3700
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->isHostedStorePage(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_4
+
+    .line 3701
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isStorePageInsideHost(Ljava/util/List;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    return v2
+
+    .line 3705
+    :cond_4
+    :goto_0
+    sput-wide v3, Lcom/gajae/teraboxhelper/Automation;->lastHostedStoreEscapeAt:J
+
+    const/4 v3, 0x1
+
+    .line 3706
+    invoke-virtual {p0, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    move-result p0
+
+    .line 3708
+    const-string v3, "TBHelper"
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"nodes\":"
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    if-nez v1, :cond_5
+
+    move v0, v2
+
+    goto :goto_1
+
+    .line 3710
+    :cond_5
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    :goto_1
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 3708
+    invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz p0, :cond_6
+
+    const-wide/16 v0, 0x0
+
+    .line 3714
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->storeKilledAtMs:J
+
+    const-wide/16 v0, 0x4b0
+
+    .line 3715
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_6
+    return p0
+
+    :catch_0
+    return v2
+
+    .line 3719
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v2
+.end method
+
+.method public static escapeUntaggedAdSurface(Ljava/lang/Object;)Z
+    .locals 5
+
+    const-string v0, "event untagged_surface_back {\"dispatchAccepted\":"
+
+    .line 8744
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return v2
+
+    .line 8748
+    :cond_0
+    sget-wide v3, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->mayCloseNow(J)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    .line 8751
+    :cond_1
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 8753
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    .line 8754
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isUntaggedSurface(Ljava/util/List;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    const/4 v1, 0x1
+
+    .line 8757
+    invoke-virtual {p0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    move-result p0
+
+    .line 8759
+    const-string v1, "TBHelper"
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz p0, :cond_3
+
+    const-wide/16 v0, 0x4b0
+
+    .line 8762
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_3
+    return p0
+
+    :catch_0
+    return v2
+
+    .line 8766
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v2
+.end method
+
+.method public static escapeWebViewOnlySurface(Ljava/lang/Object;)Z
+    .locals 16
+
+    move-object/from16 v0, p0
+
+    .line 9093
+    instance-of v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return v2
+
+    .line 9096
+    :cond_0
+    sget-wide v3, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->mayCloseNow(J)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    .line 9102
+    :cond_1
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    .line 9103
+    sget-wide v5, Lcom/gajae/teraboxhelper/Automation;->lastInertEscapeAt:J
+
+    sub-long v5, v3, v5
+
+    const-wide/16 v7, 0x3a98
+
+    cmp-long v1, v5, v7
+
+    if-gez v1, :cond_2
+
+    return v2
+
+    .line 9106
+    :cond_2
+    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 9108
+    :try_start_0
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    .line 9109
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v5
+
+    .line 9110
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v6
+
+    .line 9111
+    invoke-static {v1, v5, v6}, Lcom/gajae/teraboxhelper/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
+
+    move-result-object v7
+
+    if-nez v7, :cond_3
+
+    return v2
+
+    .line 9115
+    :cond_3
+    sput-wide v3, Lcom/gajae/teraboxhelper/Automation;->lastInertEscapeAt:J
+
+    .line 9119
+    const-string v3, "corner_x"
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_7
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_6
+
+    const-string v4, "\",\"afterTapStillThere\":true}"
+
+    const-string v8, ",\"dispatchAccepted\":"
+
+    const-string v9, ",\"y\":"
+
+    const-string v10, "\",\"x\":"
+
+    const-string v2, "}"
+
+    const-string v11, "TBHelper"
+
+    const-string v13, "event webview_only_surface_home {\"kind\":\""
+
+    const-string v12, "event webview_only_surface_back {\"kind\":\""
+
+    if-eqz v3, :cond_5
+
+    mul-int/lit8 v1, v5, 0x47
+
+    .line 9124
+    :try_start_1
+    div-int/lit16 v1, v1, 0x3e8
+
+    mul-int/lit8 v3, v6, 0x49
+
+    .line 9125
+    div-int/lit16 v3, v3, 0x3e8
+
+    .line 9126
+    invoke-virtual {v0, v1, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v14
+
+    .line 9127
+    new-instance v15, Ljava/lang/StringBuilder;
+
+    invoke-direct {v15, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v15, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15, v14}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v15}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v11, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v1, 0x4b0
+
+    .line 9130
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 9131
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-static {v1, v5, v6}, Lcom/gajae/teraboxhelper/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-nez v1, :cond_4
+
+    const/4 v1, 0x1
+
+    return v1
+
+    :cond_4
+    const/4 v1, 0x2
+
+    .line 9134
+    invoke-virtual {v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    .line 9136
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v11, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v1, 0x320
+
+    .line 9138
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 9144
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->relaunchHostAfterHome(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    move-result v0
+
+    return v0
+
+    .line 9146
+    :cond_5
+    const-string v3, "top_right_x"
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_8
+
+    .line 9150
+    invoke-static {v1, v5, v6}, Lcom/gajae/teraboxhelper/Automation;->topRightCloseCentre(Ljava/util/List;II)[I
+
+    move-result-object v1
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_5
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_4
+
+    if-nez v1, :cond_6
+
+    const/4 v3, 0x0
+
+    return v3
+
+    :cond_6
+    const/4 v3, 0x0
+
+    .line 9154
+    :try_start_2
+    aget v14, v1, v3
+    :try_end_2
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_3
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_2
+
+    const/4 v3, 0x1
+
+    :try_start_3
+    aget v15, v1, v3
+
+    invoke-virtual {v0, v14, v15}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v3
+
+    .line 9155
+    new-instance v14, Ljava/lang/StringBuilder;
+
+    invoke-direct {v14, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v14, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v14, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :try_end_3
+    .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_5
+    .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_4
+
+    const/4 v10, 0x0
+
+    :try_start_4
+    aget v12, v1, v10
+    :try_end_4
+    .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_0
+
+    :try_start_5
+    invoke-virtual {v14, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v14, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/4 v9, 0x1
+
+    aget v1, v1, v9
+
+    invoke-virtual {v14, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v14, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v14, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v14, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v14}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v11, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v1, 0x4b0
+
+    .line 9159
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 9160
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-static {v1, v5, v6}, Lcom/gajae/teraboxhelper/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-nez v1, :cond_7
+
+    const/4 v1, 0x1
+
+    return v1
+
+    :cond_7
+    const/4 v1, 0x2
+
+    .line 9163
+    invoke-virtual {v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    .line 9165
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v11, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v1, 0x320
+
+    .line 9167
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 9168
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->relaunchHostAfterHome(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    move-result v0
+
+    return v0
+
+    :catch_0
+    move v0, v10
+
+    goto :goto_0
+
+    :catch_1
+    move v0, v10
+
+    goto :goto_1
+
+    :catch_2
+    move v0, v3
+
+    goto :goto_0
+
+    :catch_3
+    move v0, v3
+
+    goto :goto_1
+
+    :cond_8
+    const/4 v1, 0x1
+
+    .line 9170
+    invoke-virtual {v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    move-result v3
+
+    .line 9172
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, "\",\"dispatchAccepted\":"
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v11, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v1, 0x4b0
+
+    .line 9174
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 9180
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-static {v1, v5, v6}, Lcom/gajae/teraboxhelper/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-nez v1, :cond_9
+
+    const/4 v1, 0x1
+
+    return v1
+
+    :cond_9
+    const/4 v1, 0x2
+
+    .line 9183
+    invoke-virtual {v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    .line 9185
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\",\"afterBackStillThere\":true}"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v11, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v1, 0x320
+
+    .line 9187
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 9189
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->relaunchHostAfterHome(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    move-result v0
+    :try_end_5
+    .catch Ljava/lang/InterruptedException; {:try_start_5 .. :try_end_5} :catch_5
+    .catch Ljava/lang/RuntimeException; {:try_start_5 .. :try_end_5} :catch_4
+
+    return v0
+
+    :catch_4
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :catch_5
+    const/4 v0, 0x0
+
+    goto :goto_1
+
+    :catch_6
+    move v0, v2
+
+    :goto_0
+    return v0
+
+    :catch_7
+    move v0, v2
+
+    .line 9191
+    :goto_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Thread;->interrupt()V
+
+    return v0
+.end method
+
+.method public static escapeWrongTeraPage(Ljava/lang/Object;)Z
+    .locals 8
+
+    .line 1463
+    const-string v0, "SafeBox"
+
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return v2
+
+    .line 1468
+    :cond_0
+    sget-boolean v1, Lcom/gajae/teraboxhelper/Automation;->wrongPageEscaped:Z
+
+    if-eqz v1, :cond_1
+
+    return v2
+
+    .line 1471
+    :cond_1
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 1473
+    :try_start_0
+    iget-object v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+
+    if-nez v1, :cond_2
+
+    const-string v1, ""
+
+    goto :goto_0
+
+    :cond_2
+    iget-object v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+
+    .line 1474
+    :goto_0
+    invoke-virtual {v1, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-nez v3, :cond_4
+
+    const-string v3, "safebox"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3
+
+    goto :goto_1
+
+    :cond_3
+    move v3, v2
+
+    goto :goto_2
+
+    :cond_4
+    :goto_1
+    move v3, v4
+
+    :goto_2
+    if-nez v3, :cond_7
+
+    .line 1476
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v5
+
+    if-eqz v5, :cond_7
+
+    .line 1478
+    invoke-interface {v5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
+
+    :cond_5
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_7
+
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, La/A;
+
+    .line 1479
+    invoke-static {v6}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v6
+
+    .line 1480
+    const-string v7, "\ube44\ubc00\uacf5\uac04"
+
+    invoke-virtual {v6, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-nez v7, :cond_6
+
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-nez v7, :cond_6
+
+    const-string v7, "\ucf54\ud37c \uc5f4\uae30"
+
+    .line 1481
+    invoke-virtual {v6, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_5
+
+    :cond_6
+    move v3, v4
+
+    :cond_7
+    if-nez v3, :cond_8
+
+    return v2
+
+    .line 1491
+    :cond_8
+    sput-boolean v4, Lcom/gajae/teraboxhelper/Automation;->wrongPageEscaped:Z
+
+    .line 1492
+    const-string v0, "TBHelper"
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "event wrong_page_escaped {\"class\":\""
+
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\"}"
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 1496
+    invoke-virtual {p0, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    const-wide/16 v0, 0x4b0
+
+    .line 1498
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 1499
+    invoke-virtual {p0, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    .line 1501
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 1502
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    const-wide/16 v0, 0x7d0
+
+    .line 1503
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return v4
+
+    :catch_0
+    return v2
+
+    .line 1506
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v2
+.end method
+
+.method private static declared-synchronized eventSnapshot(Landroid/content/Context;)Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+    .locals 13
+
+    const-class v0, Lcom/gajae/teraboxhelper/Automation;
+
+    monitor-enter v0
+
+    const/4 v1, 0x0
+
+    .line 10621
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v2, "events"
+
+    const-string v3, "[]"
+
+    invoke-interface {p0, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 10622
+    sget-object v2, Lcom/gajae/teraboxhelper/Automation;->eventSnapshotCache:Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+
+    if-eqz v2, :cond_0
+
+    .line 10623
+    iget-object v3, v2, Lcom/gajae/teraboxhelper/Automation$EventSnapshot;->raw:Ljava/lang/String;
+
+    invoke-virtual {v3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-eqz v3, :cond_0
+
+    .line 10624
+    monitor-exit v0
+
+    return-object v2
+
+    .line 10626
+    :cond_0
+    :try_start_1
+    const-string v2, ""
+
+    .line 10627
+    const-string v3, ""
+
+    .line 10630
+    new-instance v4, Lorg/json/JSONArray;
+
+    invoke-direct {v4, p0}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
+
+    .line 10631
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+
+    move-result v5
+
+    const/4 v6, 0x1
+
+    sub-int/2addr v5, v6
+
+    move v7, v1
+
+    move v8, v7
+
+    :goto_0
+    if-ltz v5, :cond_8
+
+    .line 10632
+    invoke-virtual {v4, v5}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
+
+    move-result-object v9
+
+    if-nez v9, :cond_1
+
+    goto/16 :goto_1
+
+    .line 10636
+    :cond_1
+    const-string v10, "details"
+
+    invoke-virtual {v9, v10}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    move-result-object v9
+
+    if-nez v9, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    if-nez v7, :cond_3
+
+    .line 10640
+    const-string v10, "round"
+
+    invoke-virtual {v9, v10}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v10
+
+    if-eqz v10, :cond_3
+
+    .line 10641
+    const-string v7, "round"
+
+    invoke-virtual {v9, v7, v1}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
+
+    move-result v7
+
+    move v8, v7
+
+    move v7, v6
+
+    .line 10644
+    :cond_3
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v10
+
+    const/16 v11, 0x2f
+
+    if-eqz v10, :cond_4
+
+    .line 10645
+    const-string v10, "gold"
+
+    const-string v12, ""
+
+    invoke-virtual {v9, v10, v12}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 10646
+    invoke-virtual {v10}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v12
+
+    if-nez v12, :cond_4
+
+    invoke-virtual {v10, v11}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v12
+
+    if-gez v12, :cond_4
+
+    move-object v2, v10
+
+    .line 10650
+    :cond_4
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v10
+
+    if-eqz v10, :cond_6
+
+    .line 10651
+    const-string v10, "progress_after"
+
+    const-string v12, ""
+
+    invoke-virtual {v9, v10, v12}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 10652
+    invoke-virtual {v10}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v12
+
+    if-eqz v12, :cond_5
+
+    .line 10653
+    const-string v10, "progress"
+
+    const-string v12, ""
+
+    invoke-virtual {v9, v10, v12}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 10655
+    :cond_5
+    invoke-virtual {v10, v11}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v9
+
+    if-lez v9, :cond_6
+
+    move-object v3, v10
+
+    :cond_6
+    if-eqz v7, :cond_7
+
+    .line 10659
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v9
+
+    if-nez v9, :cond_7
+
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v9
+
+    if-nez v9, :cond_7
+
+    goto :goto_2
+
+    :cond_7
+    :goto_1
+    add-int/lit8 v5, v5, -0x1
+
+    goto :goto_0
+
+    .line 10663
+    :cond_8
+    :goto_2
+    new-instance v4, Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+
+    invoke-direct {v4, p0, v2, v3, v8}, Lcom/gajae/teraboxhelper/Automation$EventSnapshot;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 10664
+    sput-object v4, Lcom/gajae/teraboxhelper/Automation;->eventSnapshotCache:Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+    :try_end_1
+    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 10665
+    monitor-exit v0
+
+    return-object v4
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_3
+
+    .line 10667
+    :catch_0
+    :try_start_2
+    new-instance p0, Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+
+    const-string v2, ""
+
+    const-string v3, ""
+
+    const-string v4, ""
+
+    invoke-direct {p0, v2, v3, v4, v1}, Lcom/gajae/teraboxhelper/Automation$EventSnapshot;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    monitor-exit v0
+
+    return-object p0
+
+    :goto_3
+    monitor-exit v0
+
+    throw p0
+.end method
+
+.method private static fillAccountBarIn(Landroid/view/View;IIZLcom/gajae/teraboxhelper/MainActivity;)V
+    .locals 2
+
+    .line 11359
+    :try_start_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 11362
+    :cond_0
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 11363
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    return-void
+
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 11366
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v1
+
+    if-gtz p2, :cond_2
+
+    const/16 p1, 0x8
+
+    .line 11368
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->setVisibility(I)V
+
+    return-void
+
+    .line 11371
+    :cond_2
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->setVisibility(I)V
+
+    if-eqz p3, :cond_3
+
+    .line 11372
+    invoke-static {p4}, Lcom/gajae/teraboxhelper/Automation;->accent(Landroid/content/Context;)I
+
+    move-result p3
+
+    goto :goto_0
+
+    :cond_3
+    invoke-static {p4}, Lcom/gajae/teraboxhelper/Automation;->dim2(Landroid/content/Context;)I
+
+    move-result p3
+
+    :goto_0
+    invoke-virtual {v1, p3}, Landroid/view/View;->setBackgroundColor(I)V
+
+    int-to-float p1, p1
+
+    int-to-float p2, p2
+
+    div-float/2addr p1, p2
+
+    const/4 p2, 0x0
+
+    .line 11373
+    invoke-static {p2, p1}, Ljava/lang/Math;->max(FF)F
+
+    move-result p1
+
+    const/high16 p2, 0x3f800000    # 1.0f
+
+    invoke-static {p2, p1}, Ljava/lang/Math;->min(FF)F
+
+    move-result p1
+
+    .line 11374
+    new-instance p2, Lcom/gajae/teraboxhelper/Automation$15;
+
+    invoke-direct {p2, p0, v1, p1}, Lcom/gajae/teraboxhelper/Automation$15;-><init>(Landroid/view/ViewGroup;Landroid/view/View;F)V
+
+    invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->post(Ljava/lang/Runnable;)Z
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static fillAccounts(Lcom/gajae/teraboxhelper/MainActivity;)V
+    .locals 12
+
+    .line 11216
+    const-string v0, "accountsRows"
+
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
+
+    move-result-object v0
+
+    .line 11217
+    instance-of v1, v0, Landroid/view/ViewGroup;
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 11220
+    :cond_0
+    check-cast v0, Landroid/view/ViewGroup;
+
+    .line 11221
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 11223
+    array-length v2, v1
+
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->accountRowChildCount(I)I
+
+    move-result v2
+
+    .line 11224
+    :goto_0
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v3
+
+    if-le v3, v2, :cond_1
+
+    .line 11225
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v3
+
+    add-int/lit8 v3, v3, -0x1
+
+    invoke-virtual {v0, v3}, Landroid/view/ViewGroup;->removeViewAt(I)V
+
+    goto :goto_0
+
+    .line 11227
+    :cond_1
+    :goto_1
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v3
+
+    if-ge v3, v2, :cond_3
+
+    .line 11228
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v3
+
+    invoke-static {p0, v0, v3}, Lcom/gajae/teraboxhelper/Automation;->buildAccountRowChild(Lcom/gajae/teraboxhelper/MainActivity;Landroid/view/ViewGroup;I)Landroid/view/View;
+
+    move-result-object v3
+
+    if-nez v3, :cond_2
+
+    goto :goto_2
+
+    .line 11232
+    :cond_2
+    invoke-virtual {v0, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    goto :goto_1
+
+    .line 11234
+    :cond_3
+    :goto_2
+    array-length v2, v1
+
+    const/4 v3, 0x0
+
+    if-nez v2, :cond_5
+
+    .line 11235
+    invoke-virtual {v0, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->asText(Landroid/view/View;)Landroid/widget/TextView;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    .line 11237
+    const-string v1, "\uacc4\uc815 \uc815\ubcf4\ub97c \uc77d\ub294 \uc911"
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 11238
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->dim(Landroid/content/Context;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 11240
+    :cond_4
+    invoke-static {p0, v3, v3}, Lcom/gajae/teraboxhelper/Automation;->fillAccountsHeading(Lcom/gajae/teraboxhelper/MainActivity;II)V
+
+    return-void
+
+    .line 11243
+    :cond_5
+    const-string v2, "account_id"
+
+    const-string v4, ""
+
+    invoke-static {p0, v2, v4}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    move v4, v3
+
+    move v5, v4
+
+    move v6, v5
+
+    .line 11246
+    :goto_3
+    array-length v7, v1
+
+    if-ge v4, v7, :cond_a
+
+    .line 11247
+    aget-object v7, v1, v4
+
+    .line 11248
+    invoke-virtual {v7, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    .line 11249
+    invoke-static {p0, v7}, Lcom/gajae/teraboxhelper/Automation;->accountGold(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    .line 11250
+    invoke-static {p0, v7}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v10
+
+    .line 11251
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 11252
+    invoke-static {p0, v7}, Lcom/gajae/teraboxhelper/Automation;->accountLabel(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v11, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 11253
+    const-string v7, "  "
+
+    invoke-virtual {v11, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v7, " / 200"
+
+    invoke-virtual {v11, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/2addr v5, v10
+
+    add-int/lit16 v6, v6, 0xc8
+
+    .line 11256
+    invoke-virtual {v9}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v7
+
+    if-nez v7, :cond_6
+
+    .line 11257
+    const-string v7, "  \u00b7 Gold "
+
+    invoke-virtual {v11, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_6
+    if-eqz v8, :cond_7
+
+    .line 11260
+    const-string v7, "  \u00b7 \ud604\uc7ac"
+
+    invoke-virtual {v11, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    :cond_7
+    mul-int/lit8 v7, v4, 0x2
+
+    .line 11262
+    invoke-virtual {v0, v7}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v9
+
+    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->asText(Landroid/view/View;)Landroid/widget/TextView;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_9
+
+    .line 11264
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-virtual {v9, v11}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    if-eqz v8, :cond_8
+
+    .line 11265
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->text(Landroid/content/Context;)I
+
+    move-result v11
+
+    goto :goto_4
+
+    :cond_8
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->dim(Landroid/content/Context;)I
+
+    move-result v11
+
+    :goto_4
+    invoke-virtual {v9, v11}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 11266
+    invoke-virtual {v9, v3}, Landroid/widget/TextView;->setVisibility(I)V
+
+    :cond_9
+    add-int/lit8 v7, v7, 0x1
+
+    .line 11268
+    invoke-virtual {v0, v7}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v7
+
+    const/16 v9, 0xc8
+
+    invoke-static {v7, v10, v9, v8, p0}, Lcom/gajae/teraboxhelper/Automation;->fillAccountBarIn(Landroid/view/View;IIZLcom/gajae/teraboxhelper/MainActivity;)V
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_3
+
+    .line 11270
+    :cond_a
+    invoke-static {p0, v5, v6}, Lcom/gajae/teraboxhelper/Automation;->fillAccountsHeading(Lcom/gajae/teraboxhelper/MainActivity;II)V
+
+    return-void
+.end method
+
+.method private static fillAccountsHeading(Lcom/gajae/teraboxhelper/MainActivity;II)V
+    .locals 2
+
+    .line 11393
+    const-string v0, "accountsHeading"
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    if-lez p2, :cond_1
+
+    .line 11399
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "\uacc4\uc815\ubcc4 \uc9c4\ud589  \u00b7  \uc624\ub298 \uc804\uccb4 "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, " / "
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    goto :goto_0
+
+    .line 11400
+    :cond_1
+    const-string p1, "\uacc4\uc815\ubcc4 \uc9c4\ud589"
+
+    .line 11398
+    :goto_0
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method private static fillPill(Lcom/gajae/teraboxhelper/MainActivity;)V
+    .locals 4
+
+    .line 11075
+    const-string v0, "runStatePill"
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 11079
+    :cond_0
+    const-string v1, "last_status"
+
+    const-string v2, ""
+
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 11080
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->lastRound(Landroid/content/Context;)I
+
+    move-result v2
+
+    .line 11085
+    const-string v3, "WATCHING"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    .line 11086
+    const-string v3, "\uc2dc\uce6d \uc911"
+
+    goto :goto_0
+
+    .line 11087
+    :cond_1
+    const-string v3, "OPENING"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    .line 11088
+    const-string v3, "\uad11\uace0 \uc5ec\ub294 \uc911"
+
+    goto :goto_0
+
+    .line 11089
+    :cond_2
+    const-string v3, "READING"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3
+
+    .line 11090
+    const-string v3, "\uc9c4\ud589 \uc77d\ub294 \uc911"
+
+    goto :goto_0
+
+    .line 11091
+    :cond_3
+    const-string v3, "RETURNING"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    .line 11092
+    const-string v3, "\ub3cc\uc544\uc624\ub294 \uc911"
+
+    goto :goto_0
+
+    .line 11093
+    :cond_4
+    const-string v3, "STARTING"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_5
+
+    .line 11094
+    const-string v3, "\uc2dc\uc791 \uc911"
+
+    goto :goto_0
+
+    :cond_5
+    const/4 v3, 0x0
+
+    :goto_0
+    if-eqz v3, :cond_7
+
+    if-lez v2, :cond_6
+
+    .line 11097
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "  \u00b7  "
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, "\ud68c\ucc28"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    :cond_6
+    invoke-virtual {v0, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 11098
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->accent(Landroid/content/Context;)I
+
+    move-result p0
+
+    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+
+    .line 11101
+    :cond_7
+    const-string v2, "COMPLETED"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_8
+
+    .line 11102
+    const-string v1, "\uc624\ub298 \ubaa9\ud45c \uc644\ub8cc"
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 11103
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->ok(Landroid/content/Context;)I
+
+    move-result p0
+
+    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+
+    .line 11106
+    :cond_8
+    const-string v1, "\ub300\uae30 \uc911"
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 11107
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->dim(Landroid/content/Context;)I
+
+    move-result p0
+
+    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+.end method
+
+.method private static fillRing(Lcom/gajae/teraboxhelper/MainActivity;)V
+    .locals 11
+
+    .line 10994
+    const-string v0, "ringGauge"
+
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
+
+    move-result-object v0
+
+    .line 10995
+    instance-of v1, v0, Lcom/gajae/teraboxhelper/RingGaugeView;
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 10998
+    :cond_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 10999
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->isMultiAccountEnabled(Landroid/content/Context;)Z
+
+    move-result v2
+
+    const/16 v3, 0xc8
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x1
+
+    if-eqz v2, :cond_3
+
+    array-length v2, v1
+
+    if-le v2, v5, :cond_3
+
+    .line 11005
+    array-length v2, v1
+
+    mul-int/2addr v2, v3
+
+    .line 11007
+    array-length v6, v1
+
+    move v7, v4
+
+    move v8, v7
+
+    :goto_0
+    if-ge v7, v6, :cond_2
+
+    aget-object v9, v1, v7
+
+    .line 11008
+    invoke-static {p0, v9}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v10
+
+    add-int/2addr v8, v10
+
+    .line 11010
+    invoke-static {p0, v9}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-nez v9, :cond_1
+
+    if-ge v10, v3, :cond_1
+
+    move v5, v4
+
+    :cond_1
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    move v3, v2
+
+    goto :goto_2
+
+    .line 11019
+    :cond_3
+    const-string v1, "account_id"
+
+    const-string v2, ""
+
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-static {p0, v6}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v6
+
+    if-nez v6, :cond_4
+
+    .line 11026
+    sget-object v7, Lcom/gajae/teraboxhelper/Automation;->PROGRESS:Ljava/util/regex/Pattern;
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v7, v8}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v7
+
+    .line 11027
+    invoke-virtual {v7}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_4
+
+    .line 11029
+    :try_start_0
+    invoke-virtual {v7, v5}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {v5}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v4
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_1
+
+    :cond_4
+    move v4, v6
+
+    .line 11035
+    :catch_0
+    :goto_1
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v5
+
+    move v8, v4
+
+    :goto_2
+    if-le v8, v3, :cond_5
+
+    move v8, v3
+
+    .line 11040
+    :cond_5
+    check-cast v0, Lcom/gajae/teraboxhelper/RingGaugeView;
+
+    invoke-virtual {v0, v8, v3}, Lcom/gajae/teraboxhelper/RingGaugeView;->setProgress(II)V
+
+    .line 11041
+    invoke-static {p0, v8, v3, v5}, Lcom/gajae/teraboxhelper/Automation;->fillRingLabels(Lcom/gajae/teraboxhelper/MainActivity;IIZ)V
+
+    return-void
+.end method
+
+.method private static fillRingLabels(Lcom/gajae/teraboxhelper/MainActivity;IIZ)V
+    .locals 4
+
+    .line 11051
+    const-string v0, "rewardProgressCurrent"
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+
+    move-result-object v0
+
+    .line 11052
+    const-string v1, "rewardProgressTotal"
+
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+
+    move-result-object v1
+
+    .line 11053
+    const-string v2, "rewardProgressRemaining"
+
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+
+    move-result-object v2
+
+    if-eqz v0, :cond_0
+
+    .line 11055
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_0
+    if-eqz v1, :cond_1
+
+    .line 11058
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v3, "/ "
+
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_1
+    if-nez v2, :cond_2
+
+    return-void
+
+    :cond_2
+    sub-int/2addr p2, p1
+
+    if-nez p3, :cond_4
+
+    if-gtz p2, :cond_3
+
+    goto :goto_0
+
+    .line 11068
+    :cond_3
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string p3, "\uc624\ub298 \ubaa9\ud45c\uae4c\uc9c0 "
+
+    invoke-direct {p1, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p2, "\ud68c"
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 11069
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->dim(Landroid/content/Context;)I
+
+    move-result p0
+
+    invoke-virtual {v2, p0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    goto :goto_1
+
+    .line 11065
+    :cond_4
+    :goto_0
+    const-string p1, "\uc624\ub298 \ubcf4\uc0c1 \uc644\ub8cc"
+
+    invoke-virtual {v2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 11066
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->ok(Landroid/content/Context;)I
+
+    move-result p0
+
+    invoke-virtual {v2, p0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    :goto_1
+    return-void
+.end method
+
+.method private static fillTimeline(Lcom/gajae/teraboxhelper/MainActivity;)V
+    .locals 21
+
+    move-object/from16 v0, p0
+
+    .line 11118
+    const-string v1, "timeline1"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+
+    move-result-object v1
+
+    .line 11119
+    const-string v2, "timeline2"
+
+    invoke-static {v0, v2}, Lcom/gajae/teraboxhelper/Automation;->textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+
+    move-result-object v2
+
+    .line 11120
+    const-string v3, "timeline3"
+
+    invoke-static {v0, v3}, Lcom/gajae/teraboxhelper/Automation;->textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+
+    move-result-object v3
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 11126
+    :cond_0
+    invoke-virtual {v1}, Landroid/widget/TextView;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v4
+
+    instance-of v4, v4, Landroid/view/View;
+
+    if-eqz v4, :cond_1
+
+    .line 11127
+    invoke-virtual {v1}, Landroid/widget/TextView;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/view/View;
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v4, 0x0
+
+    :goto_0
+    if-eqz v4, :cond_f
+
+    .line 11128
+    invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    goto/16 :goto_9
+
+    :cond_2
+    const/4 v4, 0x3
+
+    .line 11136
+    new-array v5, v4, [I
+
+    .line 11137
+    new-array v6, v4, [Z
+
+    .line 11138
+    new-array v7, v4, [J
+
+    const/4 v8, 0x0
+
+    .line 11143
+    :try_start_0
+    new-instance v11, Lorg/json/JSONArray;
+
+    const-string v12, "events"
+
+    const-string v13, "[]"
+
+    invoke-static {v0, v12, v13}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-direct {v11, v12}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
+
+    .line 11144
+    invoke-virtual {v11}, Lorg/json/JSONArray;->length()I
+
+    move-result v12
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    add-int/lit8 v12, v12, -0x1
+
+    const v13, 0x7fffffff
+
+    move v14, v8
+
+    :goto_1
+    if-ltz v12, :cond_8
+
+    if-ge v14, v4, :cond_8
+
+    .line 11145
+    :try_start_1
+    invoke-virtual {v11, v12}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
+
+    move-result-object v15
+
+    if-nez v15, :cond_4
+
+    :cond_3
+    :goto_2
+    move-object/from16 v18, v11
+
+    goto :goto_3
+
+    .line 11149
+    :cond_4
+    const-string v4, "type"
+
+    const-string v9, ""
+
+    invoke-virtual {v15, v4, v9}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 11150
+    const-string v9, "round_complete"
+
+    invoke-virtual {v9, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v9
+
+    .line 11151
+    const-string v10, "round_failed"
+
+    invoke-virtual {v10, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v9, :cond_5
+
+    if-nez v4, :cond_5
+
+    goto :goto_2
+
+    .line 11155
+    :cond_5
+    const-string v4, "details"
+
+    invoke-virtual {v15, v4}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    move-result-object v4
+
+    if-nez v4, :cond_6
+
+    goto :goto_2
+
+    .line 11159
+    :cond_6
+    const-string v10, "round"
+
+    invoke-virtual {v4, v10, v8}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
+
+    move-result v4
+
+    if-lez v4, :cond_3
+
+    if-lt v4, v13, :cond_7
+
+    goto :goto_2
+
+    .line 11164
+    :cond_7
+    aput v4, v5, v14
+
+    .line 11165
+    aput-boolean v9, v6, v14
+
+    .line 11166
+    const-string v9, "timestampMs"
+
+    move-object/from16 v18, v11
+
+    const-wide/16 v10, 0x0
+
+    invoke-virtual {v15, v9, v10, v11}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;J)J
+
+    move-result-wide v19
+
+    aput-wide v19, v7, v14
+    :try_end_1
+    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+
+    add-int/lit8 v14, v14, 0x1
+
+    move v13, v4
+
+    :goto_3
+    add-int/lit8 v12, v12, -0x1
+
+    move-object/from16 v11, v18
+
+    const/4 v4, 0x3
+
+    goto :goto_1
+
+    :catch_0
+    move v14, v8
+
+    :catch_1
+    :cond_8
+    if-nez v14, :cond_9
+
+    .line 11173
+    const-string v4, "\uc544\uc9c1 \uc2e4\ud589 \uae30\ub85d\uc774 \uc5c6\uc2b5\ub2c8\ub2e4"
+
+    invoke-virtual {v1, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 11174
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->dim(Landroid/content/Context;)I
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 11175
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->hide(Landroid/widget/TextView;)V
+
+    .line 11176
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->hide(Landroid/widget/TextView;)V
+
+    return-void
+
+    .line 11181
+    :cond_9
+    filled-new-array {v1, v2, v3}, [Landroid/widget/TextView;
+
+    move-result-object v1
+
+    add-int/lit8 v2, v14, -0x1
+
+    :goto_4
+    if-ltz v2, :cond_e
+
+    .line 11184
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 11185
+    aget v4, v5, v2
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    aget-boolean v4, v6, v2
+
+    if-eqz v4, :cond_a
+
+    .line 11186
+    const-string v4, "\ud68c\ucc28 \uc644\ub8cc"
+
+    goto :goto_5
+
+    .line 11187
+    :cond_a
+    const-string v4, "\ud68c\ucc28 \uc2e4\ud328"
+
+    .line 11185
+    :goto_5
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v4, v2, 0x1
+
+    if-ge v4, v14, :cond_b
+
+    .line 11191
+    aget-wide v9, v7, v2
+
+    const-wide/16 v11, 0x0
+
+    cmp-long v13, v9, v11
+
+    if-lez v13, :cond_c
+
+    aget-wide v16, v7, v4
+
+    cmp-long v4, v16, v11
+
+    if-lez v4, :cond_c
+
+    sub-long v9, v9, v16
+
+    const-wide/16 v16, 0x3e8
+
+    .line 11192
+    div-long v9, v9, v16
+
+    cmp-long v4, v9, v11
+
+    if-lez v4, :cond_c
+
+    const-wide/16 v16, 0x258
+
+    cmp-long v4, v9, v16
+
+    if-gez v4, :cond_c
+
+    .line 11194
+    const-string v4, "  \u00b7  "
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v4, "\ucd08"
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_6
+
+    :cond_b
+    const-wide/16 v11, 0x0
+
+    .line 11197
+    :cond_c
+    :goto_6
+    aget-object v4, v1, v8
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    if-nez v2, :cond_d
+
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->text(Landroid/content/Context;)I
+
+    move-result v9
+
+    goto :goto_7
+
+    :cond_d
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->dim(Landroid/content/Context;)I
+
+    move-result v9
+
+    :goto_7
+    invoke-static {v4, v3, v9}, Lcom/gajae/teraboxhelper/Automation;->show(Landroid/widget/TextView;Ljava/lang/String;I)V
+
+    add-int/lit8 v8, v8, 0x1
+
+    add-int/lit8 v2, v2, -0x1
+
+    goto :goto_4
+
+    :cond_e
+    const/4 v0, 0x3
+
+    :goto_8
+    if-ge v8, v0, :cond_f
+
+    .line 11201
+    aget-object v2, v1, v8
+
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->hide(Landroid/widget/TextView;)V
+
+    add-int/lit8 v8, v8, 0x1
+
+    goto :goto_8
+
+    :cond_f
+    :goto_9
+    return-void
+.end method
+
+.method private static finalStageCredit(Landroid/content/Context;Ljava/lang/String;)Z
+    .locals 2
+
+    .line 7273
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 7277
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->stageLedgerKey(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, ""
+
+    invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->stageTopOneShort(Ljava/lang/String;)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    return v1
+.end method
+
+.method private static findAnonymousTopRightClose(Ljava/util/List;Landroid/content/Context;)La/A;
+    .locals 12
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;",
+            "Landroid/content/Context;",
+            ")",
+            "La/A;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_f
+
+    .line 3990
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto/16 :goto_4
+
+    .line 3993
+    :cond_0
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v1
+
+    .line 3994
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result p1
+
+    mul-int/lit8 v2, v1, 0x50
+
+    .line 3995
+    div-int/lit8 v2, v2, 0x64
+
+    mul-int/lit8 v3, p1, 0x14
+
+    .line 3996
+    div-int/lit8 v3, v3, 0x64
+
+    .line 4004
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :cond_1
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    const/4 v6, 0x1
+
+    const/4 v7, 0x0
+
+    if-eqz v5, :cond_2
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, La/A;
+
+    if-eqz v5, :cond_1
+
+    .line 4005
+    iget-boolean v8, v5, La/A;->h:Z
+
+    if-eqz v8, :cond_1
+
+    iget-object v8, v5, La/A;->c:Ljava/lang/String;
+
+    if-eqz v8, :cond_1
+
+    iget-object v5, v5, La/A;->c:Ljava/lang/String;
+
+    const-string v8, "interactive-html-stage"
+
+    .line 4006
+    invoke-virtual {v5, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_1
+
+    move v4, v6
+
+    goto :goto_0
+
+    :cond_2
+    move v4, v7
+
+    .line 4020
+    :goto_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
+
+    :cond_3
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_4
+
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, La/A;
+
+    if-eqz v8, :cond_3
+
+    .line 4021
+    iget-boolean v8, v8, La/A;->h:Z
+
+    if-eqz v8, :cond_3
+
+    goto :goto_1
+
+    :cond_4
+    move v6, v7
+
+    .line 4026
+    :goto_1
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const v5, 0x7fffffff
+
+    :cond_5
+    :goto_2
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_f
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, La/A;
+
+    if-nez v7, :cond_6
+
+    goto :goto_2
+
+    :cond_6
+    if-eqz v6, :cond_7
+
+    .line 4034
+    iget-boolean v8, v7, La/A;->h:Z
+
+    if-nez v8, :cond_7
+
+    goto :goto_2
+
+    :cond_7
+    if-nez v6, :cond_8
+
+    .line 4037
+    iget-boolean v8, v7, La/A;->g:Z
+
+    if-eqz v8, :cond_5
+
+    iget-boolean v8, v7, La/A;->f:Z
+
+    if-nez v8, :cond_8
+
+    goto :goto_2
+
+    .line 4040
+    :cond_8
+    iget-boolean v8, v7, La/A;->f:Z
+
+    if-nez v8, :cond_9
+
+    if-nez v4, :cond_9
+
+    goto :goto_2
+
+    .line 4043
+    :cond_9
+    iget-object v8, v7, La/A;->c:Ljava/lang/String;
+
+    if-nez v8, :cond_a
+
+    const-string v8, ""
+
+    goto :goto_3
+
+    :cond_a
+    iget-object v8, v7, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v8}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v8
+
+    .line 4048
+    :goto_3
+    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v9
+
+    if-nez v9, :cond_b
+
+    const-string v9, "close"
+
+    invoke-virtual {v8, v9}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_b
+
+    goto :goto_2
+
+    .line 4051
+    :cond_b
+    invoke-static {v7}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_c
+
+    goto :goto_2
+
+    .line 4054
+    :cond_c
+    iget v8, v7, La/A;->k:I
+
+    iget v9, v7, La/A;->i:I
+
+    sub-int/2addr v8, v9
+
+    .line 4055
+    iget v9, v7, La/A;->l:I
+
+    iget v10, v7, La/A;->j:I
+
+    sub-int/2addr v9, v10
+
+    const/16 v10, 0x14
+
+    if-lt v8, v10, :cond_5
+
+    if-lt v9, v10, :cond_5
+
+    .line 4056
+    div-int/lit8 v10, v1, 0x5
+
+    if-gt v8, v10, :cond_5
+
+    div-int/lit8 v10, p1, 0xa
+
+    if-le v9, v10, :cond_d
+
+    goto :goto_2
+
+    .line 4059
+    :cond_d
+    invoke-virtual {v7}, La/A;->a()I
+
+    move-result v10
+
+    .line 4060
+    invoke-virtual {v7}, La/A;->b()I
+
+    move-result v11
+
+    if-lt v10, v2, :cond_5
+
+    if-gt v11, v3, :cond_5
+
+    if-lez v10, :cond_5
+
+    if-gtz v11, :cond_e
+
+    goto :goto_2
+
+    :cond_e
+    mul-int/2addr v8, v9
+
+    if-ge v8, v5, :cond_5
+
+    move-object v0, v7
+
+    move v5, v8
+
+    goto/16 :goto_2
+
+    :cond_f
+    :goto_4
+    return-object v0
+.end method
+
+.method private static findForceStopButton(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+    .locals 5
+
+    .line 5325
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->settingsNodes(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/util/List;
+
+    move-result-object p0
+
+    .line 5326
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_0
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_0
+
+    .line 5327
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-eqz v2, :cond_0
+
+    invoke-virtual {v1}, La/A;->a()I
+
+    move-result v2
+
+    if-lez v2, :cond_0
+
+    invoke-virtual {v1}, La/A;->b()I
+
+    move-result v2
+
+    if-gtz v2, :cond_1
+
+    goto :goto_0
+
+    .line 5330
+    :cond_1
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v2, v3}, Lcom/gajae/teraboxhelper/Automation;->isForceStopButton(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    return-object v1
+
+    .line 5336
+    :cond_2
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_3
+    :goto_1
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_6
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_3
+
+    .line 5337
+    iget-boolean v3, v1, La/A;->h:Z
+
+    if-nez v3, :cond_4
+
+    goto :goto_1
+
+    .line 5340
+    :cond_4
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 5341
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->isForbiddenAppInfoLabel(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5
+
+    goto :goto_1
+
+    .line 5344
+    :cond_5
+    sget-object v4, Lcom/gajae/teraboxhelper/Automation;->FORCE_STOP_LABELS:[Ljava/lang/String;
+
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3
+
+    goto :goto_2
+
+    :cond_6
+    move-object v1, v2
+
+    :goto_2
+    if-nez v1, :cond_7
+
+    return-object v2
+
+    .line 5352
+    :cond_7
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->smallestClickableContainer(Ljava/util/List;La/A;)La/A;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_8
+
+    move-object v1, p0
+
+    :cond_8
+    return-object v1
+.end method
+
+.method private static findForceStopConfirm(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+    .locals 8
+
+    .line 5394
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->settingsNodes(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/util/List;
+
+    move-result-object p0
+
+    .line 5396
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_0
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    if-eqz v1, :cond_2
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_0
+
+    .line 5397
+    iget-object v4, v1, La/A;->c:Ljava/lang/String;
+
+    if-nez v4, :cond_1
+
+    goto :goto_0
+
+    .line 5400
+    :cond_1
+    iget-object v4, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v5, "/alertTitle"
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    .line 5401
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    sget-object v4, Lcom/gajae/teraboxhelper/Automation;->FORCE_STOP_LABELS:[Ljava/lang/String;
+
+    invoke-static {v1, v4}, Lcom/gajae/teraboxhelper/Automation;->matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    move v0, v2
+
+    goto :goto_1
+
+    :cond_2
+    move v0, v3
+
+    :goto_1
+    if-nez v0, :cond_a
+
+    .line 5411
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_3
+    :goto_2
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_a
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, La/A;
+
+    if-eqz v4, :cond_3
+
+    .line 5412
+    iget-boolean v5, v4, La/A;->h:Z
+
+    if-nez v5, :cond_4
+
+    goto :goto_2
+
+    .line 5415
+    :cond_4
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 5416
+    sget-object v5, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v5
+
+    .line 5417
+    const-string v6, "\uac15\uc81c"
+
+    invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    const-string v7, "?"
+
+    if-eqz v6, :cond_7
+
+    const-string v6, "\uc885\ub8cc"
+
+    .line 5418
+    invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_5
+
+    const-string v6, "\uc911\uc9c0"
+
+    invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_7
+
+    .line 5419
+    :cond_5
+    invoke-virtual {v4, v7}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_6
+
+    const-string v6, "\uae4c"
+
+    invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_6
+
+    const-string v6, "\uc624\ub958"
+
+    invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_7
+
+    :cond_6
+    move v4, v2
+
+    goto :goto_3
+
+    :cond_7
+    move v4, v3
+
+    .line 5420
+    :goto_3
+    const-string v6, "force stop"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_9
+
+    .line 5421
+    invoke-virtual {v5, v7}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_8
+
+    const-string v6, "misbehave"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_9
+
+    :cond_8
+    move v5, v2
+
+    goto :goto_4
+
+    :cond_9
+    move v5, v3
+
+    :goto_4
+    if-nez v4, :cond_b
+
+    if-eqz v5, :cond_3
+
+    goto :goto_5
+
+    :cond_a
+    move v2, v0
+
+    :cond_b
+    :goto_5
+    const/4 v0, 0x0
+
+    if-nez v2, :cond_c
+
+    return-object v0
+
+    .line 5431
+    :cond_c
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_d
+    :goto_6
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_11
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_d
+
+    .line 5432
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-eqz v3, :cond_d
+
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result v3
+
+    if-lez v3, :cond_d
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v3
+
+    if-gtz v3, :cond_e
+
+    goto :goto_6
+
+    .line 5435
+    :cond_e
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 5438
+    iget-object v4, v2, La/A;->c:Ljava/lang/String;
+
+    if-eqz v4, :cond_f
+
+    iget-object v4, v2, La/A;->c:Ljava/lang/String;
+
+    const-string v5, "/button1"
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_f
+
+    .line 5439
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->isForbiddenAppInfoLabel(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_f
+
+    sget-object v4, Lcom/gajae/teraboxhelper/Automation;->CONFIRM_LABELS:[Ljava/lang/String;
+
+    .line 5440
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_f
+
+    return-object v2
+
+    .line 5445
+    :cond_f
+    sget-object v4, Lcom/gajae/teraboxhelper/Automation;->CONFIRM_LABELS:[Ljava/lang/String;
+
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_d
+
+    .line 5446
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->isForbiddenAppInfoLabel(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_d
+
+    .line 5447
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->smallestClickableContainer(Ljava/util/List;La/A;)La/A;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_10
+
+    .line 5448
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->smallestClickableContainer(Ljava/util/List;La/A;)La/A;
+
+    move-result-object v2
+
+    :cond_10
+    return-object v2
+
+    :cond_11
+    return-object v0
+.end method
+
+.method private static findLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+    .locals 3
+
+    .line 8618
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 8622
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 8623
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 8626
+    :cond_2
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v2, p1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    invoke-virtual {v1}, La/A;->a()I
+
+    move-result v2
+
+    if-lez v2, :cond_1
+
+    invoke-virtual {v1}, La/A;->b()I
+
+    move-result v2
+
+    if-lez v2, :cond_1
+
+    return-object v1
+
+    :cond_3
+    return-object v0
+.end method
+
+.method public static findPangleCloseNode(Ljava/util/List;)La/A;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)",
+            "La/A;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 4537
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 4538
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-eqz v2, :cond_1
+
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 4541
+    :cond_2
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v3, "tt_video_ad_close_layout"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    goto :goto_0
+
+    .line 4546
+    :cond_3
+    iget-boolean v2, v1, La/A;->f:Z
+
+    if-eqz v2, :cond_4
+
+    return-object v1
+
+    :cond_4
+    if-nez v0, :cond_1
+
+    .line 4549
+    invoke-virtual {v1}, La/A;->a()I
+
+    move-result v2
+
+    if-lez v2, :cond_1
+
+    invoke-virtual {v1}, La/A;->b()I
+
+    move-result v2
+
+    if-lez v2, :cond_1
+
+    move-object v0, v1
+
+    goto :goto_0
+
+    :cond_5
+    return-object v0
+.end method
+
+.method static findPromoDialogClose(Ljava/util/List;II)La/A;
+    .locals 9
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)",
+            "La/A;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_8
+
+    if-lez p1, :cond_8
+
+    if-gtz p2, :cond_0
+
+    goto/16 :goto_2
+
+    :cond_0
+    mul-int/lit8 v1, p1, 0x6e
+
+    .line 7959
+    div-int/lit16 v1, v1, 0x3e8
+
+    const/16 v2, 0x28
+
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    .line 7962
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const v2, 0x7fffffff
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_8
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 7963
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-nez v4, :cond_2
+
+    goto :goto_0
+
+    .line 7966
+    :cond_2
+    iget-object v4, v3, La/A;->b:Ljava/lang/String;
+
+    if-nez v4, :cond_3
+
+    const-string v4, ""
+
+    goto :goto_1
+
+    :cond_3
+    iget-object v4, v3, La/A;->b:Ljava/lang/String;
+
+    .line 7967
+    :goto_1
+    const-string v5, "Image"
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_4
+
+    const-string v5, "View"
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_4
+
+    goto :goto_0
+
+    .line 7970
+    :cond_4
+    iget v4, v3, La/A;->k:I
+
+    iget v5, v3, La/A;->i:I
+
+    sub-int/2addr v4, v5
+
+    .line 7971
+    iget v5, v3, La/A;->l:I
+
+    iget v6, v3, La/A;->j:I
+
+    sub-int/2addr v5, v6
+
+    if-lez v4, :cond_1
+
+    if-lez v5, :cond_1
+
+    if-gt v4, v1, :cond_1
+
+    if-le v5, v1, :cond_5
+
+    goto :goto_0
+
+    .line 7975
+    :cond_5
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v6
+
+    .line 7976
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v7
+
+    .line 7978
+    div-int/lit8 v8, p1, 0x2
+
+    sub-int/2addr v6, v8
+
+    invoke-static {v6}, Ljava/lang/Math;->abs(I)I
+
+    move-result v6
+
+    mul-int/lit8 v8, p1, 0x8
+
+    div-int/lit8 v8, v8, 0x64
+
+    if-le v6, v8, :cond_6
+
+    goto :goto_0
+
+    :cond_6
+    mul-int/lit8 v6, p2, 0x37
+
+    .line 7981
+    div-int/lit8 v6, v6, 0x64
+
+    if-lt v7, v6, :cond_1
+
+    mul-int/lit8 v6, p2, 0x55
+
+    div-int/lit8 v6, v6, 0x64
+
+    if-le v7, v6, :cond_7
+
+    goto :goto_0
+
+    :cond_7
+    mul-int/2addr v4, v5
+
+    if-ge v4, v2, :cond_1
+
+    move-object v0, v3
+
+    move v2, v4
+
+    goto :goto_0
+
+    :cond_8
+    :goto_2
+    return-object v0
+.end method
+
+.method private static findResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+    .locals 5
+
+    .line 8635
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 8639
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 8640
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-eqz v2, :cond_1
+
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 8643
+    :cond_2
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "/"
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    invoke-virtual {v1}, La/A;->a()I
+
+    move-result v2
+
+    if-lez v2, :cond_1
+
+    invoke-virtual {v1}, La/A;->b()I
+
+    move-result v2
+
+    if-lez v2, :cond_1
+
+    return-object v1
+
+    :cond_3
+    return-object v0
+.end method
+
+.method public static findStalledTopLeftControl(Ljava/util/List;II)La/A;
+    .locals 13
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)",
+            "La/A;"
+        }
+    .end annotation
+
+    .line 2018
+    const-string v0, ""
+
+    const-wide/16 v1, 0x0
+
+    const/4 v3, 0x0
+
+    if-eqz p0, :cond_f
+
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_f
+
+    if-lez p1, :cond_f
+
+    if-gtz p2, :cond_0
+
+    goto/16 :goto_2
+
+    .line 2023
+    :cond_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->hasVerifiedMBridgePlayableSkip(Ljava/util/List;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    .line 2026
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->stallSignature:Ljava/lang/String;
+
+    .line 2027
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->stallSince:J
+
+    return-object v3
+
+    .line 2034
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->hasRewardCountdown(Ljava/util/List;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    return-object v3
+
+    .line 2037
+    :cond_2
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->layoutSignature(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 2038
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v4
+
+    .line 2039
+    sget-object v6, Lcom/gajae/teraboxhelper/Automation;->stallSignature:Ljava/lang/String;
+
+    invoke-virtual {v0, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_3
+
+    .line 2040
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->stallSignature:Ljava/lang/String;
+
+    .line 2041
+    sput-wide v4, Lcom/gajae/teraboxhelper/Automation;->stallSince:J
+
+    return-object v3
+
+    .line 2044
+    :cond_3
+    sget-wide v6, Lcom/gajae/teraboxhelper/Automation;->stallSince:J
+
+    cmp-long v0, v6, v1
+
+    if-nez v0, :cond_4
+
+    .line 2045
+    sput-wide v4, Lcom/gajae/teraboxhelper/Automation;->stallSince:J
+
+    return-object v3
+
+    :cond_4
+    sub-long v0, v4, v6
+
+    const-wide/16 v6, 0x2710
+
+    cmp-long v0, v0, v6
+
+    if-ltz v0, :cond_e
+
+    .line 2048
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->stallTaps:I
+
+    const/4 v1, 0x4
+
+    if-lt v0, v1, :cond_5
+
+    goto/16 :goto_1
+
+    :cond_5
+    mul-int/lit8 v0, p1, 0x1e
+
+    .line 2051
+    div-int/lit8 v0, v0, 0x64
+
+    mul-int/lit8 v2, p2, 0x14
+
+    .line 2052
+    div-int/lit8 v2, v2, 0x64
+
+    .line 2055
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v6
+
+    const/4 v7, 0x0
+
+    :cond_6
+    :goto_0
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_d
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, La/A;
+
+    if-eqz v8, :cond_6
+
+    .line 2056
+    iget-boolean v9, v8, La/A;->h:Z
+
+    if-eqz v9, :cond_6
+
+    iget-boolean v9, v8, La/A;->g:Z
+
+    if-nez v9, :cond_7
+
+    goto :goto_0
+
+    .line 2059
+    :cond_7
+    iget v9, v8, La/A;->k:I
+
+    iget v10, v8, La/A;->i:I
+
+    sub-int/2addr v9, v10
+
+    .line 2060
+    iget v10, v8, La/A;->l:I
+
+    iget v11, v8, La/A;->j:I
+
+    sub-int/2addr v10, v11
+
+    const/16 v11, 0x8
+
+    if-le v9, v11, :cond_6
+
+    if-gt v10, v11, :cond_8
+
+    goto :goto_0
+
+    .line 2065
+    :cond_8
+    div-int/lit8 v12, p1, 0x4
+
+    if-gt v9, v12, :cond_6
+
+    div-int/lit8 v9, p2, 0x8
+
+    if-le v10, v9, :cond_9
+
+    goto :goto_0
+
+    .line 2068
+    :cond_9
+    invoke-virtual {v8}, La/A;->a()I
+
+    move-result v9
+
+    if-lez v9, :cond_6
+
+    invoke-virtual {v8}, La/A;->b()I
+
+    move-result v9
+
+    if-lez v9, :cond_6
+
+    invoke-virtual {v8}, La/A;->a()I
+
+    move-result v9
+
+    if-gt v9, v0, :cond_6
+
+    invoke-virtual {v8}, La/A;->b()I
+
+    move-result v9
+
+    if-le v9, v2, :cond_a
+
+    goto :goto_0
+
+    .line 2074
+    :cond_a
+    invoke-virtual {v8}, La/A;->d()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static {v9}, La/m;->ak(Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-nez v9, :cond_6
+
+    invoke-static {p0, v8}, Lcom/gajae/teraboxhelper/Automation;->containsStoreLabel(Ljava/util/List;La/A;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_b
+
+    goto :goto_0
+
+    :cond_b
+    if-eqz v3, :cond_c
+
+    if-ge v10, v7, :cond_6
+
+    :cond_c
+    move-object v3, v8
+
+    move v7, v10
+
+    goto :goto_0
+
+    :cond_d
+    if-eqz v3, :cond_e
+
+    .line 2083
+    sget p0, Lcom/gajae/teraboxhelper/Automation;->stallTaps:I
+
+    add-int/lit8 p0, p0, 0x1
+
+    sput p0, Lcom/gajae/teraboxhelper/Automation;->stallTaps:I
+
+    .line 2084
+    sput-wide v4, Lcom/gajae/teraboxhelper/Automation;->stallSince:J
+
+    :cond_e
+    :goto_1
+    return-object v3
+
+    .line 2019
+    :cond_f
+    :goto_2
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->stallSignature:Ljava/lang/String;
+
+    .line 2020
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->stallSince:J
+
+    return-object v3
+.end method
+
+.method public static findTopLeftMediaAdvance(Ljava/util/List;II)La/A;
+    .locals 11
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)",
+            "La/A;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_d
+
+    .line 1189
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_d
+
+    if-lez p1, :cond_d
+
+    if-gtz p2, :cond_0
+
+    goto/16 :goto_2
+
+    .line 1192
+    :cond_0
+    sget v1, Lcom/gajae/teraboxhelper/Automation;->mediaAdvanceTaps:I
+
+    const/4 v2, 0x1
+
+    if-lt v1, v2, :cond_1
+
+    return-object v0
+
+    .line 1199
+    :cond_1
+    sget-wide v3, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->mayCloseNow(J)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return-object v0
+
+    :cond_2
+    mul-int/lit8 v1, p1, 0x5
+
+    .line 1208
+    div-int/lit8 v1, v1, 0x64
+
+    mul-int/lit8 p1, p1, 0xb
+
+    .line 1209
+    div-int/lit8 p1, p1, 0x64
+
+    mul-int/lit8 v3, p2, 0x4d
+
+    .line 1210
+    div-int/lit16 v3, v3, 0x3e8
+
+    mul-int/lit8 p2, p2, 0x9
+
+    .line 1211
+    div-int/lit8 p2, p2, 0x64
+
+    .line 1214
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    const/4 v5, 0x0
+
+    :cond_3
+    :goto_0
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_c
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, La/A;
+
+    if-eqz v6, :cond_3
+
+    .line 1221
+    iget-boolean v7, v6, La/A;->h:Z
+
+    if-eqz v7, :cond_3
+
+    iget-boolean v7, v6, La/A;->g:Z
+
+    if-nez v7, :cond_4
+
+    goto :goto_0
+
+    .line 1224
+    :cond_4
+    iget v7, v6, La/A;->k:I
+
+    iget v8, v6, La/A;->i:I
+
+    sub-int/2addr v7, v8
+
+    .line 1225
+    iget v8, v6, La/A;->l:I
+
+    iget v9, v6, La/A;->j:I
+
+    sub-int/2addr v8, v9
+
+    const/16 v9, 0x8
+
+    if-le v7, v9, :cond_3
+
+    if-gt v8, v9, :cond_5
+
+    goto :goto_0
+
+    :cond_5
+    const/16 v9, 0x3c
+
+    if-gt v7, v9, :cond_3
+
+    if-le v8, v9, :cond_6
+
+    goto :goto_0
+
+    .line 1233
+    :cond_6
+    invoke-virtual {v6}, La/A;->a()I
+
+    move-result v9
+
+    .line 1234
+    invoke-virtual {v6}, La/A;->b()I
+
+    move-result v10
+
+    if-lez v9, :cond_3
+
+    if-lez v10, :cond_3
+
+    if-lt v9, v1, :cond_3
+
+    if-gt v9, p1, :cond_3
+
+    if-lt v10, v3, :cond_3
+
+    if-le v10, p2, :cond_7
+
+    goto :goto_0
+
+    .line 1239
+    :cond_7
+    invoke-virtual {v6}, La/A;->e()Ljava/lang/String;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_8
+
+    invoke-virtual {v6}, La/A;->e()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v9}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v9
+
+    goto :goto_1
+
+    :cond_8
+    const-string v9, ""
+
+    .line 1240
+    :goto_1
+    const-string v10, "close"
+
+    invoke-virtual {v9, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_3
+
+    const-string v10, "skip"
+
+    invoke-virtual {v9, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_3
+
+    const-string v10, "dismiss"
+
+    invoke-virtual {v9, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_3
+
+    const-string v10, "exit"
+
+    .line 1241
+    invoke-virtual {v9, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_3
+
+    const-string v10, "left_button"
+
+    invoke-virtual {v9, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_9
+
+    goto :goto_0
+
+    .line 1247
+    :cond_9
+    invoke-virtual {v6}, La/A;->d()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static {v9}, La/m;->ak(Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-nez v9, :cond_3
+
+    invoke-static {p0, v6}, Lcom/gajae/teraboxhelper/Automation;->containsStoreLabel(Ljava/util/List;La/A;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_a
+
+    goto/16 :goto_0
+
+    :cond_a
+    mul-int/2addr v7, v8
+
+    if-eqz v0, :cond_b
+
+    if-ge v7, v5, :cond_3
+
+    :cond_b
+    move-object v0, v6
+
+    move v5, v7
+
+    goto/16 :goto_0
+
+    :cond_c
+    if-eqz v0, :cond_d
+
+    .line 1257
+    sget p0, Lcom/gajae/teraboxhelper/Automation;->mediaAdvanceTaps:I
+
+    add-int/2addr p0, v2
+
+    sput p0, Lcom/gajae/teraboxhelper/Automation;->mediaAdvanceTaps:I
+
+    :cond_d
+    :goto_2
+    return-object v0
+.end method
+
+.method public static findTopLeftStoreBadge(Ljava/util/List;II)La/A;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)",
+            "La/A;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_8
+
+    .line 940
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    if-lez p1, :cond_8
+
+    if-gtz p2, :cond_0
+
+    goto/16 :goto_1
+
+    :cond_0
+    mul-int/lit8 v1, p1, 0x2d
+
+    .line 943
+    div-int/lit8 v1, v1, 0x64
+
+    mul-int/lit8 v2, p2, 0x16
+
+    .line 944
+    div-int/lit8 v2, v2, 0x64
+
+    .line 946
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_8
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 947
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-eqz v4, :cond_1
+
+    iget-boolean v4, v3, La/A;->g:Z
+
+    if-nez v4, :cond_2
+
+    goto :goto_0
+
+    .line 950
+    :cond_2
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v4
+
+    .line 951
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v5
+
+    if-lez v4, :cond_1
+
+    if-lez v5, :cond_1
+
+    if-gt v4, v1, :cond_1
+
+    if-le v5, v2, :cond_3
+
+    goto :goto_0
+
+    .line 955
+    :cond_3
+    invoke-virtual {v3}, La/A;->f()I
+
+    move-result v4
+
+    if-lez v4, :cond_1
+
+    invoke-virtual {v3}, La/A;->c()I
+
+    move-result v4
+
+    if-gtz v4, :cond_4
+
+    goto :goto_0
+
+    .line 960
+    :cond_4
+    invoke-virtual {v3}, La/A;->f()I
+
+    move-result v4
+
+    div-int/lit8 v5, p1, 0x2
+
+    if-gt v4, v5, :cond_1
+
+    invoke-virtual {v3}, La/A;->c()I
+
+    move-result v4
+
+    div-int/lit8 v5, p2, 0x5
+
+    if-le v4, v5, :cond_5
+
+    goto :goto_0
+
+    .line 963
+    :cond_5
+    invoke-virtual {v3}, La/A;->d()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, La/m;->ak(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_6
+
+    goto :goto_0
+
+    :cond_6
+    if-eqz v0, :cond_7
+
+    .line 966
+    invoke-virtual {v3}, La/A;->c()I
+
+    move-result v4
+
+    invoke-virtual {v0}, La/A;->c()I
+
+    move-result v5
+
+    if-ge v4, v5, :cond_1
+
+    :cond_7
+    move-object v0, v3
+
+    goto :goto_0
+
+    :cond_8
+    :goto_1
+    return-object v0
+.end method
+
+.method public static findTopRightAdvance(Ljava/util/List;II)La/A;
+    .locals 11
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)",
+            "La/A;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_11
+
+    .line 1003
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_11
+
+    if-lez p1, :cond_11
+
+    if-gtz p2, :cond_0
+
+    goto/16 :goto_5
+
+    .line 1006
+    :cond_0
+    sget-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    invoke-static {v1, v2}, Lcom/gajae/teraboxhelper/Automation;->mayCloseNow(J)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    return-object v0
+
+    .line 1009
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->hasPangleContainer(Ljava/util/List;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return-object v0
+
+    :cond_2
+    mul-int/lit8 v1, p1, 0xc
+
+    .line 1012
+    div-int/lit8 v1, v1, 0x64
+
+    sub-int v1, p1, v1
+
+    mul-int/lit8 v2, p2, 0xf
+
+    .line 1013
+    div-int/lit8 v2, v2, 0x64
+
+    .line 1016
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    const/4 v4, -0x1
+
+    :cond_3
+    :goto_0
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    const-string v6, ""
+
+    if-eqz v5, :cond_a
+
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, La/A;
+
+    if-eqz v5, :cond_3
+
+    .line 1017
+    iget-boolean v7, v5, La/A;->h:Z
+
+    if-nez v7, :cond_4
+
+    goto :goto_0
+
+    .line 1020
+    :cond_4
+    iget-object v7, v5, La/A;->c:Ljava/lang/String;
+
+    if-nez v7, :cond_5
+
+    goto :goto_1
+
+    :cond_5
+    iget-object v6, v5, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v6}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v6
+
+    .line 1021
+    :goto_1
+    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v6
+
+    if-nez v6, :cond_6
+
+    goto :goto_0
+
+    .line 1024
+    :cond_6
+    invoke-static {v5}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v6
+
+    if-nez v6, :cond_7
+
+    goto :goto_0
+
+    .line 1027
+    :cond_7
+    iget v6, v5, La/A;->k:I
+
+    iget v7, v5, La/A;->i:I
+
+    sub-int/2addr v6, v7
+
+    .line 1028
+    iget v7, v5, La/A;->l:I
+
+    iget v8, v5, La/A;->j:I
+
+    sub-int/2addr v7, v8
+
+    mul-int/lit8 v8, p1, 0x32
+
+    .line 1033
+    div-int/lit16 v8, v8, 0x3e8
+
+    const/16 v9, 0xa
+
+    invoke-static {v9, v8}, Ljava/lang/Math;->max(II)I
+
+    move-result v8
+
+    if-lt v6, v8, :cond_3
+
+    if-lt v7, v8, :cond_3
+
+    .line 1034
+    div-int/lit8 v8, p1, 0x4
+
+    if-gt v6, v8, :cond_3
+
+    mul-int/lit8 v8, p2, 0x5a
+
+    div-int/lit16 v8, v8, 0x3e8
+
+    if-le v7, v8, :cond_8
+
+    goto :goto_0
+
+    .line 1038
+    :cond_8
+    invoke-virtual {v5}, La/A;->a()I
+
+    move-result v8
+
+    .line 1039
+    invoke-virtual {v5}, La/A;->b()I
+
+    move-result v9
+
+    if-lt v8, v1, :cond_3
+
+    if-gt v9, v2, :cond_3
+
+    if-lez v8, :cond_3
+
+    if-gtz v9, :cond_9
+
+    goto :goto_0
+
+    :cond_9
+    mul-int/2addr v6, v7
+
+    if-le v6, v4, :cond_3
+
+    move-object v0, v5
+
+    move v4, v6
+
+    goto :goto_0
+
+    :cond_a
+    if-nez v0, :cond_11
+
+    .line 1054
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->pangleDiagnosticDue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_11
+
+    .line 1056
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 1057
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const/4 p2, 0x0
+
+    :cond_b
+    :goto_2
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_10
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_b
+
+    .line 1058
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-nez v4, :cond_c
+
+    goto :goto_2
+
+    .line 1061
+    :cond_c
+    iget v4, v3, La/A;->k:I
+
+    iget v5, v3, La/A;->i:I
+
+    sub-int/2addr v4, v5
+
+    .line 1062
+    iget v5, v3, La/A;->l:I
+
+    iget v7, v3, La/A;->j:I
+
+    sub-int/2addr v5, v7
+
+    .line 1063
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v7
+
+    .line 1064
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v8
+
+    if-lt v7, v1, :cond_b
+
+    if-gt v8, v2, :cond_b
+
+    const/16 v9, 0x14
+
+    if-lt v4, v9, :cond_b
+
+    if-ge v5, v9, :cond_d
+
+    goto :goto_2
+
+    :cond_d
+    add-int/lit8 p2, p2, 0x1
+
+    .line 1069
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v9
+
+    const/16 v10, 0xdc
+
+    if-ge v9, v10, :cond_b
+
+    .line 1070
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v9
+
+    if-nez v9, :cond_e
+
+    move-object v9, v6
+
+    goto :goto_3
+
+    :cond_e
+    const-string v9, ";"
+
+    :goto_3
+    invoke-virtual {p1, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 1071
+    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v4, "x"
+
+    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v4, "@"
+
+    .line 1072
+    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v4, ","
+
+    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v4, " id="
+
+    .line 1073
+    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v4, v3, La/A;->c:Ljava/lang/String;
+
+    if-nez v4, :cond_f
+
+    move-object v3, v6
+
+    goto :goto_4
+
+    :cond_f
+    iget-object v3, v3, La/A;->c:Ljava/lang/String;
+
+    :goto_4
+    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_2
+
+    .line 1076
+    :cond_10
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event advance_scan_miss {\"topRight\":"
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p2, ",\"gate\":"
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    .line 1078
+    invoke-static {v1, v2}, Lcom/gajae/teraboxhelper/Automation;->mayCloseNow(J)Z
+
+    move-result p2
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p2, ",\"budget\":"
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 1079
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->advancePageBudgetLeft()Z
+
+    move-result p2
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p2, ",\"nodes\":\""
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\"}"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 1076
+    const-string p1, "TBHelper"
+
+    invoke-static {p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_11
+    :goto_5
+    return-object v0
+.end method
+
+.method public static findTopRightClose(Ljava/util/List;II)La/A;
+    .locals 11
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)",
+            "La/A;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_5
+
+    if-lez p1, :cond_5
+
+    if-gtz p2, :cond_0
+
+    goto :goto_1
+
+    .line 1397
+    :cond_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findPangleCloseNode(Ljava/util/List;)La/A;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    return-object v1
+
+    :cond_1
+    mul-int/lit8 v1, p1, 0x4b
+
+    .line 1403
+    div-int/lit8 v1, v1, 0x64
+
+    mul-int/lit8 v2, p2, 0x19
+
+    .line 1404
+    div-int/lit8 v2, v2, 0x64
+
+    .line 1405
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const v3, 0x7fffffff
+
+    :cond_2
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, La/A;
+
+    if-eqz v4, :cond_2
+
+    .line 1406
+    iget-boolean v5, v4, La/A;->h:Z
+
+    if-nez v5, :cond_3
+
+    goto :goto_0
+
+    .line 1409
+    :cond_3
+    iget v5, v4, La/A;->i:I
+
+    iget v6, v4, La/A;->k:I
+
+    add-int/2addr v5, v6
+
+    div-int/lit8 v5, v5, 0x2
+
+    .line 1410
+    iget v6, v4, La/A;->j:I
+
+    iget v7, v4, La/A;->l:I
+
+    add-int/2addr v6, v7
+
+    div-int/lit8 v6, v6, 0x2
+
+    .line 1411
+    iget v7, v4, La/A;->k:I
+
+    iget v8, v4, La/A;->i:I
+
+    sub-int/2addr v7, v8
+
+    .line 1412
+    iget v8, v4, La/A;->l:I
+
+    iget v9, v4, La/A;->j:I
+
+    sub-int/2addr v8, v9
+
+    mul-int/lit8 v9, p1, 0x23
+
+    .line 1416
+    div-int/lit16 v9, v9, 0x3e8
+
+    const/16 v10, 0xa
+
+    invoke-static {v10, v9}, Ljava/lang/Math;->max(II)I
+
+    move-result v9
+
+    if-lt v5, v1, :cond_2
+
+    if-gt v6, v2, :cond_2
+
+    if-lt v7, v9, :cond_2
+
+    if-lt v8, v9, :cond_2
+
+    .line 1417
+    div-int/lit8 v5, p1, 0x2
+
+    if-gt v7, v5, :cond_2
+
+    div-int/lit8 v5, p2, 0x5
+
+    if-le v8, v5, :cond_4
+
+    goto :goto_0
+
+    :cond_4
+    mul-int/2addr v7, v8
+
+    if-ge v7, v3, :cond_2
+
+    move-object v0, v4
+
+    move v3, v7
+
+    goto :goto_0
+
+    :cond_5
+    :goto_1
+    return-object v0
+.end method
+
+.method public static forceStopHost(Ljava/lang/Object;)Z
+    .locals 14
+
+    .line 5058
+    const-string v0, "}"
+
+    const-string v1, "host_force_stop_failed"
+
+    .line 0
+    const-string v2, "event host_force_stop_relaunched {\"ready\":"
+
+    const-string v3, "event host_force_stopped {\"stopped\":"
+
+    const-string v4, "event host_force_stop_tapped {\"x\":"
+
+    .line 5058
+    instance-of v5, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v6, 0x0
+
+    if-nez v5, :cond_0
+
+    return v6
+
+    .line 5061
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 5063
+    :try_start_0
+    new-instance v5, Landroid/content/Intent;
+
+    const-string v7, "android.settings.APPLICATION_DETAILS_SETTINGS"
+
+    const-string v8, "package:com.dubox.drive"
+
+    .line 5064
+    invoke-static {v8}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v8
+
+    invoke-direct {v5, v7, v8}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+
+    const/high16 v7, 0x10000000
+
+    .line 5065
+    invoke-virtual {v5, v7}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    const v7, 0x8000
+
+    .line 5066
+    invoke-virtual {v5, v7}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 5067
+    invoke-virtual {p0, v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
+
+    const-wide/16 v7, 0x3a98
+
+    .line 5068
+    invoke-static {p0, v7, v8}, Lcom/gajae/teraboxhelper/Automation;->awaitSettingsOpen(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+
+    move-result v5
+
+    if-nez v5, :cond_1
+
+    .line 5069
+    const-string p0, "app info did not open"
+
+    invoke-static {v1, p0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    return v6
+
+    .line 5076
+    :cond_1
+    new-instance v5, Lcom/gajae/teraboxhelper/Automation$9;
+
+    invoke-direct {v5, p0}, Lcom/gajae/teraboxhelper/Automation$9;-><init>(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v7, 0x96
+
+    const-wide/16 v9, 0x5dc
+
+    invoke-static {v9, v10, v7, v8, v5}, Lcom/gajae/teraboxhelper/Automation;->awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+
+    .line 5082
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findForceStopButton(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+
+    move-result-object v5
+
+    if-nez v5, :cond_2
+
+    .line 5084
+    const-string v0, "force stop button not found"
+
+    invoke-static {v1, v0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 5085
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveSettings(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    return v6
+
+    .line 5089
+    :cond_2
+    iget-boolean v9, v5, La/A;->g:Z
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 v10, 0x1
+
+    const-string v11, "TBHelper"
+
+    if-nez v9, :cond_3
+
+    .line 5090
+    :try_start_1
+    const-string v0, "event host_force_stop_not_needed {}"
+
+    invoke-static {v11, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 5091
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveSettings(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    return v10
+
+    .line 5094
+    :cond_3
+    invoke-static {p0, v5}, Lcom/gajae/teraboxhelper/Automation;->tapNodeOrBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;)Z
+
+    .line 5095
+    new-instance v9, Ljava/lang/StringBuilder;
+
+    invoke-direct {v9, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 5096
+    invoke-virtual {v5}, La/A;->a()I
+
+    move-result v4
+
+    invoke-virtual {v9, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v4, ",\"y\":"
+
+    invoke-virtual {v9, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, La/A;->b()I
+
+    move-result v4
+
+    invoke-virtual {v9, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 5095
+    invoke-static {v11, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 5100
+    new-instance v4, Lcom/gajae/teraboxhelper/Automation$10;
+
+    invoke-direct {v4, p0}, Lcom/gajae/teraboxhelper/Automation$10;-><init>(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v12, 0xfa0
+
+    invoke-static {v12, v13, v7, v8, v4}, Lcom/gajae/teraboxhelper/Automation;->awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+
+    .line 5106
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findForceStopConfirm(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+
+    move-result-object v4
+
+    if-nez v4, :cond_4
+
+    .line 5108
+    const-string v0, "confirm button not found"
+
+    invoke-static {v1, v0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 5109
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveSettings(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    return v6
+
+    .line 5112
+    :cond_4
+    invoke-static {p0, v4}, Lcom/gajae/teraboxhelper/Automation;->tapNodeOrBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;)Z
+
+    .line 5115
+    new-instance v4, Lcom/gajae/teraboxhelper/Automation$11;
+
+    invoke-direct {v4, p0}, Lcom/gajae/teraboxhelper/Automation$11;-><init>(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v12, 0x9c4
+
+    invoke-static {v12, v13, v7, v8, v4}, Lcom/gajae/teraboxhelper/Automation;->awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+
+    .line 5123
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findForceStopButton(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_5
+
+    .line 5124
+    iget-boolean v4, v4, La/A;->g:Z
+
+    if-nez v4, :cond_5
+
+    move v4, v10
+
+    goto :goto_0
+
+    :cond_5
+    move v4, v6
+
+    .line 5125
+    :goto_0
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v11, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 5127
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveSettings(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    .line 5128
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_6
+
+    .line 5129
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->s(Landroid/content/Context;)Z
+
+    .line 5134
+    :cond_6
+    new-instance v3, Lcom/gajae/teraboxhelper/Automation$12;
+
+    invoke-direct {v3, p0}, Lcom/gajae/teraboxhelper/Automation$12;-><init>(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v12, 0x4b0
+
+    invoke-static {v12, v13, v7, v8, v3}, Lcom/gajae/teraboxhelper/Automation;->awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+
+    const-wide/16 v7, 0x61a8
+
+    .line 5139
+    invoke-static {p0, v7, v8}, Lcom/gajae/teraboxhelper/Automation;->awaitAccountLine(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+
+    move-result p0
+
+    .line 5140
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v11, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    if-eqz v4, :cond_7
+
+    if-eqz p0, :cond_7
+
+    move v6, v10
+
+    :cond_7
+    return v6
+
+    .line 5147
+    :catch_0
+    const-string p0, "exception"
+
+    invoke-static {v1, p0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    return v6
+
+    .line 5144
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v6
+.end method
+
+.method public static forceStopPackage(Ljava/lang/Object;Ljava/lang/String;)Z
+    .locals 10
+
+    const-string v0, "event store_force_stopped {\"stopped\":"
+
+    const-string v1, "package:"
+
+    .line 4988
+    instance-of v2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_7
+
+    if-eqz p1, :cond_7
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    goto/16 :goto_1
+
+    .line 4991
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 4993
+    :try_start_0
+    new-instance v2, Landroid/content/Intent;
+
+    const-string v4, "android.settings.APPLICATION_DETAILS_SETTINGS"
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 4994
+    invoke-static {v1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    move-result-object v1
+
+    invoke-direct {v2, v4, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
+
+    const/high16 v1, 0x10000000
+
+    .line 4995
+    invoke-virtual {v2, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    const v1, 0x8000
+
+    .line 4996
+    invoke-virtual {v2, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 4997
+    invoke-virtual {p0, v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
+
+    const-wide/16 v1, 0x2ee0
+
+    .line 4998
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->awaitSettingsOpen(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+
+    move-result v1
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const-string v2, "store_force_stop_failed"
+
+    if-nez v1, :cond_1
+
+    .line 4999
+    :try_start_1
+    const-string p0, "app info did not open"
+
+    invoke-static {v2, p0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    return v3
+
+    .line 5005
+    :cond_1
+    new-instance v1, Lcom/gajae/teraboxhelper/Automation$6;
+
+    invoke-direct {v1, p0}, Lcom/gajae/teraboxhelper/Automation$6;-><init>(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v4, 0x4b0
+
+    const-wide/16 v6, 0x96
+
+    invoke-static {v4, v5, v6, v7, v1}, Lcom/gajae/teraboxhelper/Automation;->awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+
+    .line 5010
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findForceStopButton(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+
+    move-result-object v1
+
+    if-nez v1, :cond_2
+
+    .line 5012
+    const-string p1, "force stop button not found"
+
+    invoke-static {v2, p1}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 5013
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveSettings(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    return v3
+
+    .line 5016
+    :cond_2
+    iget-boolean v2, v1, La/A;->g:Z
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    const/4 v8, 0x1
+
+    const-string v9, "TBHelper"
+
+    if-nez v2, :cond_3
+
+    .line 5017
+    :try_start_2
+    const-string p1, "event store_force_stop_not_needed {}"
+
+    invoke-static {v9, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 5018
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveSettings(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    return v8
+
+    .line 5021
+    :cond_3
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->tapNodeOrBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;)Z
+
+    .line 5022
+    new-instance v1, Lcom/gajae/teraboxhelper/Automation$7;
+
+    invoke-direct {v1, p0}, Lcom/gajae/teraboxhelper/Automation$7;-><init>(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    invoke-static {v4, v5, v6, v7, v1}, Lcom/gajae/teraboxhelper/Automation;->awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+
+    .line 5027
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findForceStopConfirm(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_4
+
+    .line 5029
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->tapNodeOrBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;)Z
+
+    .line 5030
+    new-instance v1, Lcom/gajae/teraboxhelper/Automation$8;
+
+    invoke-direct {v1, p0}, Lcom/gajae/teraboxhelper/Automation$8;-><init>(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v4, 0x5dc
+
+    invoke-static {v4, v5, v6, v7, v1}, Lcom/gajae/teraboxhelper/Automation;->awaitCondition(JJLcom/gajae/teraboxhelper/Automation$Condition;)Z
+
+    .line 5037
+    :cond_4
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->findForceStopButton(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/A;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_5
+
+    .line 5038
+    iget-boolean v1, v1, La/A;->g:Z
+
+    if-nez v1, :cond_5
+
+    goto :goto_0
+
+    :cond_5
+    move v8, v3
+
+    .line 5039
+    :goto_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"package\":\""
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\"}"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v8, :cond_6
+
+    .line 5042
+    const-string v0, "com.android.vending"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_6
+
+    .line 5045
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->noteStoreForceStopped()V
+
+    .line 5047
+    :cond_6
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveSettings(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    :try_end_2
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
+
+    return v8
+
+    :catch_0
+    return v3
+
+    .line 5050
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :cond_7
+    :goto_1
+    return v3
+.end method
+
+.method public static forceStopPlayStore(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 4973
+    const-string v0, "com.android.vending"
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->forceStopPackage(Ljava/lang/Object;Ljava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static fullEmailFor(Landroid/content/SharedPreferences;Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    .line 7454
+    :try_start_0
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    .line 7455
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    if-eqz v0, :cond_0
+
+    .line 7456
+    const-string v1, "storage_of_"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/16 v1, 0xb
+
+    .line 7459
+    invoke-virtual {v0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 7460
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->maskEmail(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz v1, :cond_0
+
+    return-object v0
+
+    .line 7467
+    :catch_0
+    :cond_2
+    const-string p0, ""
+
+    return-object p0
+.end method
+
+.method private static goldFromNodes(Ljava/util/List;)J
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)J"
+        }
+    .end annotation
+
+    const-wide/16 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return-wide v0
+
+    .line 6983
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 6984
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-eqz v3, :cond_1
+
+    const-string v3, "com.dubox.drive"
+
+    iget-object v4, v2, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_2
+
+    goto :goto_0
+
+    .line 6987
+    :cond_2
+    const-string v3, "my_gold_num"
+
+    invoke-virtual {v2, v3}, La/A;->g(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    goto :goto_0
+
+    .line 6990
+    :cond_3
+    sget-object v3, Lcom/gajae/teraboxhelper/Automation;->GOLD_NUM:Ljava/util/regex/Pattern;
+
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v3, v2}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v2
+
+    .line 6991
+    invoke-virtual {v2}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    const/4 p0, 0x1
+
+    .line 6993
+    :try_start_0
+    invoke-virtual {v2, p0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v2, ","
+
+    const-string v3, ""
+
+    invoke-virtual {p0, v2, v3}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v0
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_4
+    return-wide v0
+.end method
+
+.method private static goldKey(Landroid/content/Context;)Ljava/lang/String;
+    .locals 2
+
+    .line 6804
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 6805
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string p0, "gold_seen"
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "gold_seen_"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    :goto_0
+    return-object p0
+.end method
+
+.method static hasCornerCloseIcon(Ljava/util/List;II)Z
+    .locals 10
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_8
+
+    .line 8999
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    if-lez p1, :cond_8
+
+    if-gtz p2, :cond_0
+
+    goto/16 :goto_2
+
+    .line 9004
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    move v2, v1
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-eqz v3, :cond_7
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 9005
+    iget-boolean v5, v3, La/A;->h:Z
+
+    if-nez v5, :cond_2
+
+    goto :goto_0
+
+    .line 9008
+    :cond_2
+    iget v5, v3, La/A;->k:I
+
+    iget v6, v3, La/A;->i:I
+
+    sub-int/2addr v5, v6
+
+    .line 9009
+    iget v6, v3, La/A;->l:I
+
+    iget v7, v3, La/A;->j:I
+
+    sub-int/2addr v6, v7
+
+    if-lez v5, :cond_1
+
+    if-gtz v6, :cond_3
+
+    goto :goto_0
+
+    .line 9013
+    :cond_3
+    iget v7, v3, La/A;->i:I
+
+    iget v8, v3, La/A;->k:I
+
+    add-int/2addr v7, v8
+
+    div-int/lit8 v7, v7, 0x2
+
+    .line 9014
+    iget v8, v3, La/A;->j:I
+
+    iget v9, v3, La/A;->l:I
+
+    add-int/2addr v8, v9
+
+    div-int/lit8 v8, v8, 0x2
+
+    mul-int/lit8 v9, p1, 0x13
+
+    .line 9016
+    div-int/lit8 v9, v9, 0x64
+
+    if-gt v7, v9, :cond_1
+
+    mul-int/lit8 v7, p2, 0xb
+
+    div-int/lit8 v7, v7, 0x64
+
+    if-le v8, v7, :cond_4
+
+    goto :goto_0
+
+    .line 9019
+    :cond_4
+    iget-object v7, v3, La/A;->b:Ljava/lang/String;
+
+    if-nez v7, :cond_5
+
+    const-string v3, ""
+
+    goto :goto_1
+
+    :cond_5
+    iget-object v3, v3, La/A;->b:Ljava/lang/String;
+
+    .line 9021
+    :goto_1
+    const-string v7, "Image"
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v7
+
+    const/16 v9, 0x3c
+
+    if-eqz v7, :cond_6
+
+    if-gt v5, v9, :cond_6
+
+    if-gt v6, v9, :cond_6
+
+    mul-int/lit8 v7, p2, 0x3a
+
+    div-int/lit16 v7, v7, 0x3e8
+
+    if-lt v8, v7, :cond_6
+
+    move v1, v4
+
+    goto :goto_0
+
+    .line 9025
+    :cond_6
+    const-string v7, "View"
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    if-lt v5, v9, :cond_1
+
+    const/16 v3, 0xa0
+
+    if-gt v5, v3, :cond_1
+
+    const/16 v3, 0x5a
+
+    if-lt v6, v3, :cond_1
+
+    const/16 v3, 0xc8
+
+    if-gt v6, v3, :cond_1
+
+    move v2, v4
+
+    goto :goto_0
+
+    :cond_7
+    if-eqz v1, :cond_8
+
+    if-eqz v2, :cond_8
+
+    move v0, v4
+
+    :cond_8
+    :goto_2
+    return v0
+.end method
+
+.method private static hasEmailMapping(Landroid/content/Context;Ljava/lang/String;)Z
+    .locals 4
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    .line 10858
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    .line 10862
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/Map$Entry;
+
+    .line 10863
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/String;
+
+    const-string v3, "acct_of_"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    .line 10864
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz v1, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return v0
+.end method
+
+.method private static hasForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 2
+
+    .line 10357
+    invoke-virtual {p0, p1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    if-nez p0, :cond_0
+
+    return p1
+
+    .line 10361
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, La/A;
+
+    if-eqz v0, :cond_1
+
+    .line 10362
+    iget-boolean v1, v0, La/A;->h:Z
+
+    if-eqz v1, :cond_1
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
+    return p1
+.end method
+
+.method private static hasForeignLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 2
+
+    .line 8604
+    invoke-virtual {p0, p1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    if-nez p0, :cond_0
+
+    return p1
+
+    .line 8608
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, La/A;
+
+    if-eqz v0, :cond_1
+
+    .line 8609
+    iget-boolean v1, v0, La/A;->h:Z
+
+    if-eqz v1, :cond_1
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
+    return p1
+.end method
+
+.method private static hasLiveProgressCounterOnScreen(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+    .locals 4
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    goto :goto_0
+
+    .line 516
+    :cond_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p0
+
+    :goto_0
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_5
+
+    .line 517
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    goto :goto_2
+
+    .line 520
+    :cond_1
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_2
+    :goto_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_2
+
+    .line 521
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-eqz v2, :cond_2
+
+    const-string v2, "com.dubox.drive"
+
+    iget-object v3, v1, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    goto :goto_1
+
+    .line 524
+    :cond_3
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 525
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    const/16 v2, 0x2f
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v2
+
+    if-gez v2, :cond_4
+
+    goto :goto_1
+
+    .line 528
+    :cond_4
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->parseProgress(Ljava/lang/String;)[I
+
+    move-result-object v1
+
+    if-eqz v1, :cond_2
+
+    const/4 v2, 0x1
+
+    .line 529
+    aget v1, v1, v2
+
+    if-lez v1, :cond_2
+
+    const/16 v3, 0xc8
+
+    if-ge v1, v3, :cond_2
+
+    return v2
+
+    :cond_5
+    :goto_2
+    return v0
+.end method
+
+.method public static hasPangleContainer(Ljava/util/List;)Z
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 1434
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 1435
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 1438
+    :cond_2
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v3, "tt_video_reward_container"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v3, "tt_full_reward_video_loading"
+
+    .line 1439
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    iget-object v1, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v2, "tt_video_ad_close_layout"
+
+    .line 1440
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    .line 1444
+    :cond_3
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->markPangleAdSeen()V
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_4
+    return v0
+.end method
+
+.method static hasRewardCountdown(Ljava/util/List;)Z
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 2094
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_7
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 2095
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 2098
+    :cond_2
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    .line 2099
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3
+
+    goto :goto_0
+
+    .line 2102
+    :cond_3
+    invoke-virtual {v1}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 2103
+    const-string v3, "left to be rewarded"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-nez v3, :cond_6
+
+    const-string v3, "watch the entire video"
+
+    .line 2104
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_6
+
+    const-string v3, "you will not be rewarded"
+
+    .line 2105
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_6
+
+    const-string v3, "have been rewarded"
+
+    .line 2106
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    goto :goto_1
+
+    .line 2129
+    :cond_4
+    invoke-virtual {v1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 2130
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->isNumericCountdown(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5
+
+    .line 2133
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->markRewardCountdownSeen()V
+
+    return v4
+
+    .line 2136
+    :cond_5
+    const-string v2, "\ucd08"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/4 v2, 0x6
+
+    if-gt v1, v2, :cond_1
+
+    .line 2137
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->markRewardCountdownSeen()V
+
+    return v4
+
+    .line 2112
+    :cond_6
+    :goto_1
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->markRewardCountdownSeen()V
+
+    return v4
+
+    :cond_7
+    return v0
+.end method
+
+.method private static hasSettingsNode(Ljava/util/List;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 5479
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, La/A;
+
+    if-eqz v0, :cond_0
+
+    .line 5480
+    iget-object v0, v0, La/A;->a:Ljava/lang/String;
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->isSettingsPackage(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method static hasTopRightCloseIcon(Ljava/util/List;II)Z
+    .locals 10
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_8
+
+    .line 8909
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    if-lez p1, :cond_8
+
+    if-gtz p2, :cond_0
+
+    goto/16 :goto_2
+
+    .line 8914
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    move v2, v1
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-eqz v3, :cond_7
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 8915
+    iget-boolean v5, v3, La/A;->h:Z
+
+    if-nez v5, :cond_2
+
+    goto :goto_0
+
+    .line 8918
+    :cond_2
+    iget v5, v3, La/A;->k:I
+
+    iget v6, v3, La/A;->i:I
+
+    sub-int/2addr v5, v6
+
+    .line 8919
+    iget v6, v3, La/A;->l:I
+
+    iget v7, v3, La/A;->j:I
+
+    sub-int/2addr v6, v7
+
+    if-lez v5, :cond_1
+
+    if-gtz v6, :cond_3
+
+    goto :goto_0
+
+    .line 8923
+    :cond_3
+    iget v7, v3, La/A;->i:I
+
+    iget v8, v3, La/A;->k:I
+
+    add-int/2addr v7, v8
+
+    div-int/lit8 v7, v7, 0x2
+
+    .line 8924
+    iget v8, v3, La/A;->j:I
+
+    iget v9, v3, La/A;->l:I
+
+    add-int/2addr v8, v9
+
+    div-int/lit8 v8, v8, 0x2
+
+    mul-int/lit8 v9, p1, 0x51
+
+    .line 8926
+    div-int/lit8 v9, v9, 0x64
+
+    if-lt v7, v9, :cond_1
+
+    if-gt v7, p1, :cond_1
+
+    mul-int/lit8 v7, p2, 0xd
+
+    div-int/lit8 v7, v7, 0x64
+
+    if-le v8, v7, :cond_4
+
+    goto :goto_0
+
+    .line 8929
+    :cond_4
+    iget-object v7, v3, La/A;->b:Ljava/lang/String;
+
+    if-nez v7, :cond_5
+
+    const-string v3, ""
+
+    goto :goto_1
+
+    :cond_5
+    iget-object v3, v3, La/A;->b:Ljava/lang/String;
+
+    .line 8930
+    :goto_1
+    const-string v7, "Image"
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v7
+
+    const/16 v8, 0x46
+
+    if-eqz v7, :cond_6
+
+    if-gt v5, v8, :cond_6
+
+    if-gt v6, v8, :cond_6
+
+    move v1, v4
+
+    goto :goto_0
+
+    .line 8932
+    :cond_6
+    const-string v7, "View"
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    if-lt v5, v8, :cond_1
+
+    const/16 v3, 0xc8
+
+    if-gt v5, v3, :cond_1
+
+    const/16 v3, 0x50
+
+    if-lt v6, v3, :cond_1
+
+    const/16 v3, 0xdc
+
+    if-gt v6, v3, :cond_1
+
+    move v2, v4
+
+    goto :goto_0
+
+    :cond_7
+    if-eqz v1, :cond_8
+
+    if-eqz v2, :cond_8
+
+    move v0, v4
+
+    :cond_8
+    :goto_2
+    return v0
+.end method
+
+.method public static hasVerifiedMBridgePlayableSkip(Ljava/util/List;)Z
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const-wide/16 v0, 0x0
+
+    const/4 v2, 0x1
+
+    if-eqz p0, :cond_2
+
+    .line 1996
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_0
+
+    .line 1997
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-eqz v4, :cond_0
+
+    const-string v4, "com.dubox.drive"
+
+    iget-object v5, v3, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    const-string v4, "m-playable-skip"
+
+    iget-object v3, v3, La/A;->c:Ljava/lang/String;
+
+    .line 1998
+    invoke-virtual {v4, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    .line 1999
+    sget-boolean p0, Lcom/gajae/teraboxhelper/Automation;->mbridgePlayableSkipSeenThisAd:Z
+
+    if-nez p0, :cond_1
+
+    .line 2000
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v3
+
+    cmp-long p0, v3, v0
+
+    if-ltz p0, :cond_1
+
+    .line 2002
+    :try_start_0
+    const-string p0, "TBHelper"
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "event mbridge_skip_per_ad_guard_armed {\"ageMs\":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 2004
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v3
+
+    invoke-virtual {v0, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, "}"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 2002
+    invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 2009
+    :catch_0
+    :cond_1
+    sput-boolean v2, Lcom/gajae/teraboxhelper/Automation;->mbridgePlayableSkipSeenThisAd:Z
+
+    return v2
+
+    .line 2014
+    :cond_2
+    sget-boolean p0, Lcom/gajae/teraboxhelper/Automation;->mbridgePlayableSkipSeenThisAd:Z
+
+    if-eqz p0, :cond_3
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v3
+
+    cmp-long p0, v3, v0
+
+    if-ltz p0, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    const/4 v2, 0x0
+
+    :goto_0
+    return v2
+.end method
+
+.method private static hhmm(J)Ljava/lang/String;
+    .locals 5
+
+    .line 7877
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
+
+    move-result-object v0
+
+    .line 7878
+    invoke-virtual {v0, p0, p1}, Ljava/util/Calendar;->setTimeInMillis(J)V
+
+    const/16 p0, 0xb
+
+    .line 7879
+    invoke-virtual {v0, p0}, Ljava/util/Calendar;->get(I)I
+
+    move-result p0
+
+    const/16 p1, 0xc
+
+    .line 7880
+    invoke-virtual {v0, p1}, Ljava/util/Calendar;->get(I)I
+
+    move-result p1
+
+    .line 7881
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "0"
+
+    const-string v2, ""
+
+    const/16 v3, 0xa
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    if-ge p0, v3, :cond_0
+
+    invoke-direct {v4, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    :goto_0
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, ":"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    if-ge p1, v3, :cond_1
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_1
+    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    :goto_1
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static hide(Landroid/widget/TextView;)V
+    .locals 1
+
+    if-eqz p0, :cond_0
+
+    const/16 v0, 0x8
+
+    .line 11836
+    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setVisibility(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static hideAdFamilyLabel()V
+    .locals 4
+
+    .line 2844
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    .line 2845
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelWindow:Landroid/view/WindowManager;
+
+    const/4 v2, 0x0
+
+    .line 2846
+    sput-object v2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    .line 2847
+    sput-object v2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelWindow:Landroid/view/WindowManager;
+
+    const/4 v2, 0x0
+
+    .line 2848
+    sput-boolean v2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelRequested:Z
+
+    .line 2849
+    const-string v2, ""
+
+    sput-object v2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2850
+    sput-object v2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    if-eqz v0, :cond_1
+
+    if-nez v1, :cond_0
+
+    goto :goto_0
+
+    .line 2855
+    :cond_0
+    :try_start_0
+    new-instance v2, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v3
+
+    invoke-direct {v2, v3}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance v3, Lcom/gajae/teraboxhelper/Automation$4;
+
+    invoke-direct {v3, v1, v0}, Lcom/gajae/teraboxhelper/Automation$4;-><init>(Landroid/view/WindowManager;Landroid/view/View;)V
+
+    invoke-virtual {v2, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public static hideTouchMarkerAfterDelay()V
+    .locals 4
+
+    .line 3058
+    :try_start_0
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance v1, Lcom/gajae/teraboxhelper/Automation$5;
+
+    invoke-direct {v1}, Lcom/gajae/teraboxhelper/Automation$5;-><init>()V
+
+    const-wide/16 v2, 0x1f4
+
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static homeMarkersVisible(Ljava/util/List;)Z
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 6303
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_6
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_1
+
+    .line 6304
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 6307
+    :cond_2
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    const/4 v3, 0x1
+
+    if-eqz v2, :cond_4
+
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v4, "/llTabHome"
+
+    invoke-virtual {v2, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    iget-object v2, v1, La/A;->c:Ljava/lang/String;
+
+    const-string v4, "/tv_search_bar"
+
+    .line 6308
+    invoke-virtual {v2, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    :cond_3
+    return v3
+
+    .line 6311
+    :cond_4
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 6312
+    const-string v2, "TeraBox \ub0b4"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_5
+
+    const-string v2, "\uc0ac\uc6a9\ub41c \uacf5\uac04"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    :cond_5
+    return v3
+
+    :cond_6
+    return v0
+.end method
+
+.method public static identifyAccount(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 7306
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 7309
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 7313
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->backfillAccountPairings(Landroid/content/Context;)V
+
+    const/4 v0, 0x4
+
+    .line 7314
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->readAccountId(Lcom/gajae/teraboxhelper/RewardAccessibilityService;I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    return-void
+
+    .line 7321
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    const/16 v0, 0x8
+
+    .line 7322
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->readAccountId(Lcom/gajae/teraboxhelper/RewardAccessibilityService;I)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    return-void
+
+    .line 7325
+    :cond_2
+    const-string p0, "TBHelper"
+
+    const-string v0, "event account_not_identified {}"
+
+    invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method static inertSurfaceKind(Ljava/util/List;)Ljava/lang/String;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)",
+            "Ljava/lang/String;"
+        }
+    .end annotation
+
+    const/16 v0, 0x438
+
+    const/16 v1, 0x960
+
+    .line 8815
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
+    .locals 11
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)",
+            "Ljava/lang/String;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_10
+
+    .line 8820
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto/16 :goto_6
+
+    .line 8828
+    :cond_0
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->hasCornerCloseIcon(Ljava/util/List;II)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    .line 8829
+    const-string p0, "corner_x"
+
+    return-object p0
+
+    .line 8834
+    :cond_1
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->hasTopRightCloseIcon(Ljava/util/List;II)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    .line 8835
+    const-string p0, "top_right_x"
+
+    return-object p0
+
+    .line 8839
+    :cond_2
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    move v1, p1
+
+    move-object p2, v0
+
+    :cond_3
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    const-string v3, "preloader"
+
+    if-eqz v2, :cond_e
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_3
+
+    .line 8840
+    iget-boolean v4, v2, La/A;->h:Z
+
+    if-nez v4, :cond_4
+
+    goto :goto_0
+
+    .line 8843
+    :cond_4
+    iget-object v4, v2, La/A;->b:Ljava/lang/String;
+
+    const-string v5, ""
+
+    if-nez v4, :cond_5
+
+    move-object v4, v5
+
+    goto :goto_1
+
+    :cond_5
+    iget-object v4, v2, La/A;->b:Ljava/lang/String;
+
+    .line 8844
+    :goto_1
+    iget-object v6, v2, La/A;->c:Ljava/lang/String;
+
+    if-nez v6, :cond_6
+
+    goto :goto_2
+
+    :cond_6
+    iget-object v5, v2, La/A;->c:Ljava/lang/String;
+
+    .line 8846
+    :goto_2
+    const-string v6, "WebView"
+
+    invoke-virtual {v4, v6}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    const/4 v7, 0x1
+
+    if-eqz v6, :cond_7
+
+    invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_7
+
+    move v6, v7
+
+    goto :goto_3
+
+    :cond_7
+    move v6, p1
+
+    .line 8851
+    :goto_3
+    const-string v8, "mbridge_vfpv"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v8
+
+    .line 8855
+    const-string v9, "tt_video_reward_container"
+
+    invoke-virtual {v5, v9}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v9
+
+    .line 8861
+    const-string v10, "mbridge_sound_switch"
+
+    invoke-virtual {v5, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_9
+
+    const-string v10, "mbridge_top_control"
+
+    .line 8862
+    invoke-virtual {v5, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_9
+
+    const-string v10, "TextView"
+
+    .line 8863
+    invoke-virtual {v4, v10}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_9
+
+    const-string v10, "ImageView"
+
+    .line 8864
+    invoke-virtual {v4, v10}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_9
+
+    const-string v10, "Image"
+
+    .line 8865
+    invoke-virtual {v4, v10}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_8
+
+    goto :goto_4
+
+    :cond_8
+    move v7, p1
+
+    .line 8870
+    :cond_9
+    :goto_4
+    const-string v4, "mlc_pre_loader"
+
+    invoke-virtual {v5, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v6, :cond_a
+
+    if-nez p2, :cond_a
+
+    .line 8872
+    const-string p2, "webview"
+
+    goto :goto_5
+
+    :cond_a
+    if-eqz v8, :cond_b
+
+    if-nez p2, :cond_b
+
+    .line 8874
+    const-string p2, "mbridge"
+
+    goto :goto_5
+
+    :cond_b
+    if-eqz v9, :cond_c
+
+    if-nez p2, :cond_c
+
+    .line 8876
+    const-string p2, "pangle"
+
+    goto :goto_5
+
+    :cond_c
+    if-eqz v4, :cond_d
+
+    if-nez p2, :cond_d
+
+    move-object p2, v3
+
+    .line 8880
+    :cond_d
+    :goto_5
+    iget-boolean v2, v2, La/A;->f:Z
+
+    if-eqz v2, :cond_3
+
+    add-int/lit8 v1, v1, 0x1
+
+    if-nez v6, :cond_3
+
+    if-nez v8, :cond_3
+
+    if-nez v9, :cond_3
+
+    if-nez v7, :cond_3
+
+    return-object v0
+
+    .line 8890
+    :cond_e
+    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_f
+
+    return-object p2
+
+    :cond_f
+    if-lez v1, :cond_10
+
+    move-object v0, p2
+
+    :cond_10
+    :goto_6
+    return-object v0
+.end method
+
+.method static isAccountSwitchChanged(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_2
+
+    .line 9496
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    .line 9499
+    :cond_0
+    invoke-virtual {p1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    const/4 p1, 0x1
+
+    if-nez p0, :cond_1
+
+    return p1
+
+    :cond_1
+    if-eqz p2, :cond_2
+
+    .line 9502
+    invoke-virtual {p2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p0
+
+    if-nez p0, :cond_2
+
+    if-nez p3, :cond_2
+
+    move v0, p1
+
+    :cond_2
+    :goto_0
+    return v0
+.end method
+
+.method static isAdEndCard(Ljava/util/List;)Z
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_7
+
+    .line 4100
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_1
+
+    .line 4104
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    const/4 v3, 0x1
+
+    if-eqz v2, :cond_6
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 4105
+    iget-object v4, v2, La/A;->c:Ljava/lang/String;
+
+    if-nez v4, :cond_2
+
+    goto :goto_0
+
+    .line 4108
+    :cond_2
+    iget-object v2, v2, La/A;->c:Ljava/lang/String;
+
+    .line 4109
+    const-string v4, "adxBox"
+
+    invoke-virtual {v2, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_3
+
+    const-string v4, "adxImage"
+
+    invoke-virtual {v2, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_3
+
+    const-string v4, "adxButton"
+
+    .line 4110
+    invoke-virtual {v2, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_4
+
+    :cond_3
+    add-int/lit8 v1, v1, 0x1
+
+    :cond_4
+    const/16 v4, 0x2f
+
+    .line 4114
+    invoke-virtual {v2, v4}, Ljava/lang/String;->lastIndexOf(I)I
+
+    move-result v4
+
+    add-int/2addr v4, v3
+
+    invoke-virtual {v2, v4}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    sget-object v3, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 4115
+    const-string v3, "close"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_5
+
+    const-string v3, "close_button"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_5
+
+    const-string v3, "skip"
+
+    .line 4116
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_5
+
+    const-string v3, "dismiss"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    :cond_5
+    return v0
+
+    :cond_6
+    const/4 p0, 0x2
+
+    if-lt v1, p0, :cond_7
+
+    move v0, v3
+
+    :cond_7
+    :goto_1
+    return v0
+.end method
+
+.method public static isAdTooYoungToReturn()Z
+    .locals 8
+
+    .line 2240
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v0, v0, v2
+
+    const-string v1, "TBHelper"
+
+    if-gtz v0, :cond_0
+
+    .line 2241
+    const-string v0, "event ad_return_guard {\"verdict\":\"no_start_time\"}"
+
+    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 v0, 0x0
+
+    return v0
+
+    .line 2245
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    .line 2246
+    sget-wide v4, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    sub-long v6, v2, v4
+
+    .line 2247
+    invoke-static {v4, v5, v2, v3}, Lcom/gajae/teraboxhelper/AdTimingPolicy;->tooYoungToReturn(JJ)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    .line 2249
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "event ad_return_guard {\"verdict\":\"young\",\"watchedMs\":"
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v3, "}"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_1
+    return v0
+.end method
+
+.method public static isAliCheckinEnabled(Landroid/content/Context;)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    .line 10177
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v1, "ali_checkin"
+
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    return v0
+.end method
+
+.method static isBlankWebView(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 3978
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/ScreenClassifier;->blankWebView(Ljava/util/List;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static isClaimedLabel(Ljava/lang/String;)Z
+    .locals 3
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 603
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 604
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/16 v2, 0x18
+
+    if-le v1, v2, :cond_1
+
+    goto :goto_0
+
+    .line 607
+    :cond_1
+    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 608
+    const-string v2, "claimed"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    const-string v2, "received"
+
+    .line 609
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    const-string v1, "\uc218\ub839\uc644\ub8cc"
+
+    .line 610
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    const-string v1, "\uc218\ub839 \uc644\ub8cc"
+
+    .line 611
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    const-string v1, "\ubc1b\uae30 \uc644\ub8cc"
+
+    .line 612
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    const-string v1, "\uc644\ub8cc"
+
+    .line 613
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_3
+
+    :cond_2
+    const/4 v0, 0x1
+
+    :cond_3
+    :goto_0
+    return v0
+.end method
+
+.method static isCompletedByClaimedTiers(IIZI)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x3
+
+    if-lt p3, v1, :cond_2
+
+    if-eqz p2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p2, 0x5
+
+    if-ge p1, p2, :cond_1
+
+    const/16 p2, 0xc7
+
+    if-lt p0, p2, :cond_2
+
+    if-lt p1, v1, :cond_2
+
+    :cond_1
+    const/4 v0, 0x1
+
+    :cond_2
+    :goto_0
+    return v0
+.end method
+
+.method static isDailyBenefitPanel(Ljava/util/List;)Z
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 8121
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    move v2, v1
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-eqz v3, :cond_7
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-nez v3, :cond_2
+
+    goto :goto_0
+
+    .line 8125
+    :cond_2
+    iget-object v5, v3, La/A;->c:Ljava/lang/String;
+
+    if-nez v5, :cond_3
+
+    const-string v5, ""
+
+    goto :goto_1
+
+    :cond_3
+    iget-object v5, v3, La/A;->c:Ljava/lang/String;
+
+    .line 8126
+    :goto_1
+    const-string v6, "/watch"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_4
+
+    const-string v6, "/watch_process"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_5
+
+    :cond_4
+    move v1, v4
+
+    .line 8129
+    :cond_5
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 8130
+    const-string v5, "\uc77c\uc77c \ud61c\ud0dd \uc81c\uacf5"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    const-string v5, "\uc601\uc0c1 \uc2dc\uccad ("
+
+    .line 8131
+    invoke-virtual {v3, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    :cond_6
+    move v2, v4
+
+    goto :goto_0
+
+    :cond_7
+    if-nez v1, :cond_8
+
+    if-eqz v2, :cond_9
+
+    if-eqz v1, :cond_9
+
+    :cond_8
+    move v0, v4
+
+    :cond_9
+    return v0
+.end method
+
+.method public static isDeadHtmlStage(Ljava/util/List;)Z
+    .locals 9
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_8
+
+    .line 3747
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto/16 :goto_3
+
+    .line 3752
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    move v2, v1
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-eqz v3, :cond_7
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 3753
+    iget-boolean v5, v3, La/A;->h:Z
+
+    if-nez v5, :cond_2
+
+    goto :goto_0
+
+    .line 3756
+    :cond_2
+    iget-object v5, v3, La/A;->c:Ljava/lang/String;
+
+    if-nez v5, :cond_3
+
+    const-string v5, ""
+
+    goto :goto_1
+
+    :cond_3
+    iget-object v5, v3, La/A;->c:Ljava/lang/String;
+
+    .line 3757
+    :goto_1
+    const-string v6, "interactive-html-stage"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_4
+
+    move v1, v4
+
+    .line 3760
+    :cond_4
+    iget-boolean v5, v3, La/A;->f:Z
+
+    if-nez v5, :cond_6
+
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-nez v5, :cond_5
+
+    goto :goto_2
+
+    .line 3764
+    :cond_5
+    iget v5, v3, La/A;->k:I
+
+    iget v6, v3, La/A;->i:I
+
+    sub-int/2addr v5, v6
+
+    .line 3765
+    iget v6, v3, La/A;->l:I
+
+    iget v7, v3, La/A;->j:I
+
+    sub-int/2addr v6, v7
+
+    const/16 v7, 0x28
+
+    if-lt v5, v7, :cond_1
+
+    const/16 v8, 0xc8
+
+    if-gt v5, v8, :cond_1
+
+    if-lt v6, v7, :cond_1
+
+    if-gt v6, v8, :cond_1
+
+    .line 3767
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v5
+
+    const/16 v6, 0x320
+
+    if-le v5, v6, :cond_1
+
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v3
+
+    const/16 v5, 0x190
+
+    if-ge v3, v5, :cond_1
+
+    move v2, v4
+
+    goto :goto_0
+
+    :cond_6
+    :goto_2
+    return v0
+
+    :cond_7
+    if-eqz v1, :cond_8
+
+    if-nez v2, :cond_8
+
+    move v0, v4
+
+    :cond_8
+    :goto_3
+    return v0
+.end method
+
+.method static isForbiddenAppInfoLabel(Ljava/lang/String;)Z
+    .locals 5
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 5271
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 5272
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->FORBIDDEN_LABELS:[Ljava/lang/String;
+
+    array-length v2, v1
+
+    move v3, v0
+
+    :goto_0
+    if-ge v3, v2, :cond_2
+
+    aget-object v4, v1, v3
+
+    .line 5273
+    invoke-virtual {v4}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {p0, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_1
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    return v0
+.end method
+
+.method static isForceStopButton(Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_2
+
+    .line 5289
+    const-string v1, "/button4"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    goto :goto_0
+
+    .line 5292
+    :cond_0
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->isForbiddenAppInfoLabel(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    return v0
+
+    .line 5295
+    :cond_1
+    sget-object p0, Lcom/gajae/teraboxhelper/Automation;->FORCE_STOP_LABELS:[Ljava/lang/String;
+
+    invoke-static {p1, p0}, Lcom/gajae/teraboxhelper/Automation;->matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_2
+    :goto_0
+    return v0
+.end method
+
+.method public static isGoldCentreCheckIn(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 6329
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/ScreenClassifier;->goldCentreCheckIn(Ljava/util/List;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static isGoldExchangeCatalogue(Ljava/util/List;)Z
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_6
+
+    .line 555
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_1
+
+    .line 560
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    move v2, v1
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-eqz v3, :cond_5
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 561
+    iget-boolean v5, v3, La/A;->h:Z
+
+    if-nez v5, :cond_2
+
+    goto :goto_0
+
+    .line 564
+    :cond_2
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 565
+    const-string v5, "\uc0c1\ud488 \uad50\ud658"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    move v1, v4
+
+    .line 568
+    :cond_3
+    const-string v5, "\ub098\uc758 Gold"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_4
+
+    const-string v5, "Gold \uc218\ub839"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    :cond_4
+    move v2, v4
+
+    goto :goto_0
+
+    :cond_5
+    if-eqz v1, :cond_6
+
+    if-eqz v2, :cond_6
+
+    move v0, v4
+
+    :cond_6
+    :goto_1
+    return v0
+.end method
+
+.method public static isHomeLauncherPackage(Ljava/lang/String;)Z
+    .locals 4
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 3800
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 3801
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    return v0
+
+    .line 3804
+    :cond_1
+    const-string v1, "launcher"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-nez v1, :cond_d
+
+    const-string v1, ".launcher3"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_d
+
+    const-string v1, "launcher3"
+
+    .line 3805
+    invoke-virtual {p0, v1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    goto/16 :goto_1
+
+    .line 3809
+    :cond_2
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    const/4 v3, -0x1
+
+    sparse-switch v1, :sswitch_data_0
+
+    goto/16 :goto_0
+
+    :sswitch_0
+    const-string v1, "com.miui.home"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_3
+
+    goto/16 :goto_0
+
+    :cond_3
+    const/16 v3, 0x9
+
+    goto/16 :goto_0
+
+    :sswitch_1
+    const-string v1, "com.sec.android.app.launcher"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_4
+
+    goto/16 :goto_0
+
+    :cond_4
+    const/16 v3, 0x8
+
+    goto/16 :goto_0
+
+    :sswitch_2
+    const-string v1, "com.google.android.apps.nexuslauncher"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_5
+
+    goto :goto_0
+
+    :cond_5
+    const/4 v3, 0x7
+
+    goto :goto_0
+
+    :sswitch_3
+    const-string v1, "com.bbk.launcher2"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_6
+
+    goto :goto_0
+
+    :cond_6
+    const/4 v3, 0x6
+
+    goto :goto_0
+
+    :sswitch_4
+    const-string v1, "com.oppo.launcher"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_7
+
+    goto :goto_0
+
+    :cond_7
+    const/4 v3, 0x5
+
+    goto :goto_0
+
+    :sswitch_5
+    const-string v1, "com.transsion.XOSLauncher"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_8
+
+    goto :goto_0
+
+    :cond_8
+    const/4 v3, 0x4
+
+    goto :goto_0
+
+    :sswitch_6
+    const-string v1, "com.android.launcher3"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_9
+
+    goto :goto_0
+
+    :cond_9
+    const/4 v3, 0x3
+
+    goto :goto_0
+
+    :sswitch_7
+    const-string v1, "com.android.launcher2"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_a
+
+    goto :goto_0
+
+    :cond_a
+    const/4 v3, 0x2
+
+    goto :goto_0
+
+    :sswitch_8
+    const-string v1, "com.android.launcher"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_b
+
+    goto :goto_0
+
+    :cond_b
+    move v3, v2
+
+    goto :goto_0
+
+    :sswitch_9
+    const-string v1, "com.huawei.android.launcher"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_c
+
+    goto :goto_0
+
+    :cond_c
+    move v3, v0
+
+    :goto_0
+    packed-switch v3, :pswitch_data_0
+
+    return v0
+
+    :cond_d
+    :goto_1
+    :pswitch_0
+    return v2
+
+    nop
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x79130007 -> :sswitch_9
+        -0x646ef2f4 -> :sswitch_8
+        -0x296f6b5a -> :sswitch_7
+        -0x296f6b59 -> :sswitch_6
+        -0xd38dfc2 -> :sswitch_5
+        0x10ff481 -> :sswitch_4
+        0x10ec40e2 -> :sswitch_3
+        0x185e7faa -> :sswitch_2
+        0x1f29c336 -> :sswitch_1
+        0x7ce26eb0 -> :sswitch_0
+    .end sparse-switch
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public static isHostHomeDashboard(Ljava/util/List;)Z
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_c
+
+    .line 3480
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto/16 :goto_3
+
+    :cond_0
+    move v1, v0
+
+    move v2, v1
+
+    .line 3489
+    :goto_0
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    if-ge v1, v3, :cond_a
+
+    .line 3490
+    invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_9
+
+    .line 3491
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-nez v4, :cond_1
+
+    goto :goto_2
+
+    .line 3494
+    :cond_1
+    iget-object v3, v3, La/A;->c:Ljava/lang/String;
+
+    if-eqz v3, :cond_9
+
+    .line 3495
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    goto :goto_2
+
+    .line 3498
+    :cond_2
+    const-string v4, "bg_statusbar"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_3
+
+    :goto_1
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_2
+
+    .line 3500
+    :cond_3
+    const-string v4, "search_text_foreground"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_4
+
+    goto :goto_1
+
+    .line 3502
+    :cond_4
+    const-string v4, "photoDecorate"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5
+
+    goto :goto_1
+
+    .line 3504
+    :cond_5
+    const-string v4, "rb_trans_btn"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_6
+
+    goto :goto_1
+
+    .line 3506
+    :cond_6
+    const-string v4, "ivPremiumDiscount"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_7
+
+    goto :goto_1
+
+    .line 3508
+    :cond_7
+    const-string v4, "layout_search"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_8
+
+    goto :goto_1
+
+    .line 3510
+    :cond_8
+    const-string v4, "search_background_id"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_9
+
+    goto :goto_1
+
+    :cond_9
+    :goto_2
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_a
+    const/4 v1, 0x2
+
+    if-lt v2, v1, :cond_b
+
+    const/4 v0, 0x1
+
+    .line 3517
+    :cond_b
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v3, "event home_probe {\"markers\":"
+
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"nodes\":"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 3518
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result p0
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, ",\"home\":"
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p0, "}"
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 3517
+    const-string v1, "TBHelper"
+
+    invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_c
+    :goto_3
+    return v0
+.end method
+
+.method public static isHostLoadingDialog(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 4679
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/ScreenClassifier;->hostLoadingDialog(Ljava/util/List;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static isHostedStorePage(Ljava/lang/Object;)Z
+    .locals 5
+
+    .line 3627
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 3630
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 3632
+    const-string v0, "com.android.vending"
+
+    iget-object v2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    return v1
+
+    .line 3635
+    :cond_1
+    iget-object v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+
+    const-string v2, ""
+
+    if-nez v0, :cond_2
+
+    move-object v0, v2
+
+    goto :goto_0
+
+    :cond_2
+    iget-object v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+
+    .line 3636
+    :goto_0
+    const-string v3, "com.dubox.drive."
+
+    invoke-virtual {v0, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    return v1
+
+    .line 3639
+    :cond_3
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->storeWasJustKilled()Z
+
+    move-result v1
+
+    .line 3647
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "event hosted_store_probe {\"foreground\":\""
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 3648
+    iget-object v4, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    if-nez v4, :cond_4
+
+    goto :goto_1
+
+    :cond_4
+    iget-object v2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    :goto_1
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "\",\"window\":\""
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "\",\"storeKilledRecently\":"
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p0, "}"
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 3647
+    const-string v0, "TBHelper"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+.end method
+
+.method public static isManualCheckPromoLabel(Ljava/lang/String;)Z
+    .locals 1
+
+    .line 2473
+    const-string v0, "\ucde8\uc18c"
+
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static isMultiAccountEnabled(Landroid/content/Context;)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    .line 6465
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v1, "multi_account"
+
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    return v0
+.end method
+
+.method static isNotRespondingText(Ljava/lang/String;)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 8232
+    :cond_0
+    const-string v1, "\uc751\ub2f5\ud558\uc9c0 \uc54a\uc74c"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    const-string v1, "isn\'t responding"
+
+    .line 8233
+    invoke-virtual {p0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    const-string v1, "keeps stopping"
+
+    .line 8234
+    invoke-virtual {p0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    :cond_1
+    const/4 v0, 0x1
+
+    :cond_2
+    return v0
+.end method
+
+.method static isNumericCountdown(Ljava/lang/String;)Z
+    .locals 4
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 2149
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 2150
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/4 v2, 0x6
+
+    if-gt v1, v2, :cond_7
+
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    goto :goto_1
+
+    .line 2153
+    :cond_1
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    add-int/lit8 v2, v1, -0x1
+
+    .line 2154
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    const/16 v3, 0x73
+
+    if-eq v2, v3, :cond_2
+
+    const/16 v3, 0x53
+
+    if-eq v2, v3, :cond_2
+
+    const v3, 0xcd08
+
+    if-ne v2, v3, :cond_3
+
+    :cond_2
+    add-int/lit8 v1, v1, -0x1
+
+    :cond_3
+    if-lez v1, :cond_7
+
+    const/4 v2, 0x4
+
+    if-le v1, v2, :cond_4
+
+    goto :goto_1
+
+    :cond_4
+    move v2, v0
+
+    :goto_0
+    if-ge v2, v1, :cond_6
+
+    .line 2162
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    invoke-static {v3}, Ljava/lang/Character;->isDigit(C)Z
+
+    move-result v3
+
+    if-nez v3, :cond_5
+
+    return v0
+
+    :cond_5
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_6
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_7
+    :goto_1
+    return v0
+.end method
+
+.method public static isOwnWindowOnly(Ljava/util/List;)Z
+    .locals 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_7
+
+    .line 5815
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_1
+
+    .line 5819
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 5820
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-eqz v3, :cond_1
+
+    iget-object v3, v2, La/A;->a:Ljava/lang/String;
+
+    if-nez v3, :cond_2
+
+    goto :goto_0
+
+    .line 5823
+    :cond_2
+    const-string v1, "com.gajae.teraboxhelper"
+
+    iget-object v2, v2, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    return v0
+
+    :cond_4
+    if-eqz v1, :cond_6
+
+    .line 5834
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    .line 5835
+    sget-wide v4, Lcom/gajae/teraboxhelper/Automation;->lastOwnWindowLogAt:J
+
+    sub-long v4, v2, v4
+
+    const-wide/16 v6, 0xbb8
+
+    cmp-long p0, v4, v6
+
+    if-ltz p0, :cond_5
+
+    .line 5836
+    sput-wide v2, Lcom/gajae/teraboxhelper/Automation;->lastOwnWindowLogAt:J
+
+    .line 5838
+    :try_start_0
+    const-string p0, "TBHelper"
+
+    const-string v0, "event own_window_ignored {}"
+
+    invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_5
+    const-wide/16 v2, 0x1770
+
+    .line 5854
+    invoke-static {v2, v3}, Lcom/gajae/teraboxhelper/Automation;->waitForForeignWindow(J)V
+
+    :cond_6
+    return v1
+
+    :cond_7
+    :goto_1
+    return v0
+.end method
+
+.method public static isPangleAdRecent()Z
+    .locals 4
+
+    .line 1384
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->pangleAdSeenAt:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v0, v0, v2
+
+    if-eqz v0, :cond_0
+
+    .line 1385
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sget-wide v2, Lcom/gajae/teraboxhelper/Automation;->pangleAdSeenAt:J
+
+    sub-long/2addr v0, v2
+
+    const-wide/32 v2, 0x493e0
+
+    cmp-long v0, v0, v2
+
+    if-gez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method public static isPangleLoadingScreen(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 3442
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/ScreenClassifier;->pangleLoading(Ljava/util/List;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method static isPromoDialogShowing(Ljava/util/List;)Z
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_5
+
+    .line 7922
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_1
+
+    .line 7925
+    :cond_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->homeMarkersVisible(Ljava/util/List;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    return v0
+
+    .line 7929
+    :cond_1
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_2
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-eqz v1, :cond_2
+
+    .line 7930
+    iget-boolean v2, v1, La/A;->h:Z
+
+    if-nez v2, :cond_3
+
+    goto :goto_0
+
+    .line 7933
+    :cond_3
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7934
+    const-string v2, "\uc9c0\uae08 \ubcf4\uae30"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_4
+
+    const-string v2, "\ud655\uc778"
+
+    .line 7935
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_4
+
+    const-string v2, "\uc9c0\uae08 \uc5f4\uae30"
+
+    .line 7936
+    invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    :cond_4
+    const/4 v0, 0x1
+
+    :cond_5
+    :goto_1
+    return v0
+.end method
+
+.method public static isRewardConfirmedScreen(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 8727
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/ScreenClassifier;->rewardConfirmed(Ljava/util/List;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method static isSettingsPackage(Ljava/lang/String;)Z
+    .locals 5
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_2
+
+    .line 5165
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_1
+
+    .line 5168
+    :cond_0
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->SETTINGS_PACKAGES:[Ljava/lang/String;
+
+    array-length v2, v1
+
+    move v3, v0
+
+    :goto_0
+    if-ge v3, v2, :cond_2
+
+    aget-object v4, v1, v3
+
+    .line 5169
+    invoke-virtual {v4, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_1
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    :goto_1
+    return v0
+.end method
+
+.method private static isSideMenuChrome(Ljava/lang/String;)Z
+    .locals 6
+
+    .line 11803
+    const-string v4, "\uc0c1\uc704 \uacc4\uc815"
+
+    const-string v5, "switch account"
+
+    const-string v0, "\uacc4\uc815 \ubc14\uafb8\uae30"
+
+    const-string v1, "\uc800\uc7a5 \uacf5\uac04 \uad00\ub9ac"
+
+    const-string v2, "TeraBox"
+
+    const-string v3, "Premium"
+
+    filled-new-array/range {v0 .. v5}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    move v2, v1
+
+    :goto_0
+    const/4 v3, 0x1
+
+    const/4 v4, 0x6
+
+    if-ge v2, v4, :cond_2
+
+    .line 11807
+    aget-object v4, v0, v2
+
+    .line 11808
+    invoke-virtual {p0, v4}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_1
+
+    invoke-virtual {p0, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    :goto_1
+    return v3
+
+    .line 11813
+    :cond_2
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->STORAGE:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v0, p0}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    const-string v0, ".*\\d+\\s*(MB|GB|TB).*"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->matches(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_4
+
+    :cond_3
+    move v1, v3
+
+    :cond_4
+    return v1
+.end method
+
+.method private static isStorageSharedWithOtherEmail(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 6
+
+    .line 9522
+    const-string v0, ""
+
+    .line 0
+    const-string v1, "email_at_"
+
+    const-string v2, "email_of_"
+
+    const/4 v3, 0x0
+
+    if-eqz p0, :cond_4
+
+    if-eqz p1, :cond_4
+
+    .line 9522
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    goto/16 :goto_0
+
+    .line 9526
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 9527
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-interface {p0, v2, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v4, 0x1
+
+    if-eqz v2, :cond_1
+
+    .line 9528
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-nez v5, :cond_1
+
+    invoke-static {p2, v2}, Lcom/gajae/teraboxhelper/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    return v4
+
+    .line 9531
+    :cond_1
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    .line 9532
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    invoke-static {p2, v0}, Lcom/gajae/teraboxhelper/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    return v4
+
+    .line 9535
+    :cond_2
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_3
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    .line 9536
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    if-eqz v1, :cond_3
+
+    .line 9537
+    const-string v2, "acct_of_"
+
+    invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const/16 v0, 0x8
+
+    .line 9538
+    invoke-virtual {v1, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 9539
+    invoke-static {p2, v0}, Lcom/gajae/teraboxhelper/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-nez v0, :cond_3
+
+    return v4
+
+    :catch_0
+    :cond_4
+    :goto_0
+    return v3
+.end method
+
+.method public static isStorePageInsideHost(Ljava/util/List;)Z
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_5
+
+    .line 3598
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_1
+
+    .line 3603
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move v1, v0
+
+    move v2, v1
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-eqz v3, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 3604
+    iget-boolean v5, v3, La/A;->h:Z
+
+    if-eqz v5, :cond_1
+
+    iget-object v5, v3, La/A;->a:Ljava/lang/String;
+
+    if-nez v5, :cond_2
+
+    goto :goto_0
+
+    .line 3607
+    :cond_2
+    const-string v5, "com.android.vending"
+
+    iget-object v6, v3, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    move v1, v4
+
+    goto :goto_0
+
+    .line 3609
+    :cond_3
+    const-string v5, "com.dubox.drive"
+
+    iget-object v3, v3, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    move v2, v4
+
+    goto :goto_0
+
+    :cond_4
+    if-eqz v1, :cond_5
+
+    if-eqz v2, :cond_5
+
+    move v0, v4
+
+    :cond_5
+    :goto_1
+    return v0
+.end method
+
+.method public static isStuckOnSameScreen(Ljava/lang/Object;)Z
+    .locals 5
+
+    .line 6893
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 6896
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 6898
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p0
+
+    .line 6899
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    if-eqz p0, :cond_3
+
+    .line 6901
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-nez v2, :cond_1
+
+    goto :goto_0
+
+    .line 6905
+    :cond_1
+    iget v3, v2, La/A;->i:I
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v3, 0x2c
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget v4, v2, La/A;->j:I
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget v4, v2, La/A;->k:I
+
+    .line 6906
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget v3, v2, La/A;->l:I
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 6907
+    iget-object v3, v2, La/A;->c:Ljava/lang/String;
+
+    if-nez v3, :cond_2
+
+    const-string v2, ""
+
+    goto :goto_1
+
+    :cond_2
+    iget-object v2, v2, La/A;->c:Ljava/lang/String;
+
+    :goto_1
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v2, 0x3b
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_0
+
+    .line 6910
+    :cond_3
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 6911
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    return v1
+
+    .line 6914
+    :cond_4
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->lastStuckSignature:Ljava/lang/String;
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_5
+
+    .line 6915
+    sget p0, Lcom/gajae/teraboxhelper/Automation;->stuckRepeats:I
+
+    add-int/2addr p0, v2
+
+    sput p0, Lcom/gajae/teraboxhelper/Automation;->stuckRepeats:I
+
+    goto :goto_2
+
+    .line 6917
+    :cond_5
+    sput-object p0, Lcom/gajae/teraboxhelper/Automation;->lastStuckSignature:Ljava/lang/String;
+
+    .line 6918
+    sput v2, Lcom/gajae/teraboxhelper/Automation;->stuckRepeats:I
+
+    .line 6920
+    :goto_2
+    sget p0, Lcom/gajae/teraboxhelper/Automation;->stuckRepeats:I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 v0, 0x3
+
+    if-lt p0, v0, :cond_6
+
+    move v1, v2
+
+    :catch_0
+    :cond_6
+    return v1
+.end method
+
+.method static isUntaggedSurface(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 8781
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/ScreenClassifier;->untaggedSurface(Ljava/util/List;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static isVungleAdRecent()Z
+    .locals 4
+
+    .line 1365
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->vungleAdSeenAt:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v2, v0, v2
+
+    if-eqz v2, :cond_0
+
+    .line 1366
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    sub-long/2addr v2, v0
+
+    const-wide/32 v0, 0x2bf20
+
+    cmp-long v0, v2, v0
+
+    if-gez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method public static isVungleCloseRecent()Z
+    .locals 4
+
+    .line 1375
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->vungleCloseSeenAt:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v2, v0, v2
+
+    if-eqz v2, :cond_0
+
+    .line 1376
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    sub-long/2addr v2, v0
+
+    const-wide/32 v0, 0x2bf20
+
+    cmp-long v0, v2, v0
+
+    if-gez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method static isWebViewOnlySurface(Ljava/util/List;)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    const/16 v0, 0x438
+
+    const/16 v1, 0x960
+
+    .line 8797
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+.method static isWebViewOnlySurface(Ljava/util/List;II)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)Z"
+        }
+    .end annotation
+
+    .line 8802
+    invoke-static {p0, p1, p2}, Lcom/gajae/teraboxhelper/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+.method public static isZeroProgress(Ljava/lang/String;)Z
+    .locals 1
+
+    .line 73
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->parseProgress(Ljava/lang/String;)[I
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_0
+
+    .line 74
+    aget p0, p0, v0
+
+    if-nez p0, :cond_0
+
+    const/4 v0, 0x1
+
+    :cond_0
+    return v0
+.end method
+
+.method public static knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
+    .locals 14
+
+    .line 10755
+    const-string v0, "account_id"
+
+    const-string v1, ""
+
+    const-string v2, "account_order"
+
+    const/4 v3, 0x0
+
+    if-nez p0, :cond_0
+
+    .line 10756
+    new-array p0, v3, [Ljava/lang/String;
+
+    return-object p0
+
+    .line 10759
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v4
+
+    invoke-interface {v4, v2, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 10760
+    invoke-virtual {v4}, Ljava/lang/String;->length()I
+
+    move-result v5
+
+    const/4 v6, 0x3
+
+    if-ge v5, v6, :cond_1
+
+    .line 10761
+    new-array p0, v3, [Ljava/lang/String;
+
+    return-object p0
+
+    .line 10767
+    :cond_1
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 10768
+    new-instance v5, Ljava/util/ArrayList;
+
+    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
+
+    .line 10770
+    const-string v6, "\\|"
+
+    invoke-virtual {v4, v6}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v4
+
+    array-length v6, v4
+
+    move v7, v3
+
+    move v8, v7
+
+    :goto_0
+    const/4 v9, 0x1
+
+    if-ge v7, v6, :cond_6
+
+    aget-object v10, v4, v7
+
+    .line 10771
+    invoke-virtual {v10}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_2
+
+    goto :goto_2
+
+    :cond_2
+    const/16 v11, 0x2f
+
+    .line 10774
+    invoke-virtual {v10, v11}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v11
+
+    if-gez v11, :cond_5
+
+    invoke-virtual {v5, v10}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_3
+
+    goto :goto_1
+
+    .line 10790
+    :cond_3
+    invoke-virtual {v10, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_4
+
+    .line 10791
+    invoke-static {p0, v10}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v11
+
+    if-nez v11, :cond_4
+
+    .line 10792
+    invoke-static {p0, v10}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_4
+
+    .line 10793
+    invoke-static {p0, v10}, Lcom/gajae/teraboxhelper/Automation;->stageImpliedTotal(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v11
+
+    if-nez v11, :cond_4
+
+    goto :goto_1
+
+    .line 10797
+    :cond_4
+    invoke-virtual {v5, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_2
+
+    :cond_5
+    :goto_1
+    move v8, v9
+
+    :goto_2
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_0
+
+    .line 10802
+    :cond_6
+    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
+
+    move-result v4
+
+    sub-int/2addr v4, v9
+
+    :goto_3
+    if-ltz v4, :cond_d
+
+    .line 10803
+    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ljava/lang/String;
+
+    const/16 v7, 0x3a
+
+    .line 10804
+    invoke-virtual {v6, v7}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v7
+
+    if-gtz v7, :cond_7
+
+    goto :goto_4
+
+    .line 10808
+    :cond_7
+    invoke-virtual {v6, v3, v7}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v10
+
+    add-int/lit8 v7, v7, 0x1
+
+    .line 10809
+    invoke-virtual {v6, v7}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    .line 10810
+    invoke-virtual {v5, v10}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
+
+    move-result v11
+
+    if-gez v11, :cond_8
+
+    goto :goto_4
+
+    .line 10814
+    :cond_8
+    invoke-static {p0, v10}, Lcom/gajae/teraboxhelper/Automation;->storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v12
+
+    .line 10815
+    invoke-virtual {v12}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v13
+
+    if-nez v13, :cond_c
+
+    invoke-static {v7, v12}, Lcom/gajae/teraboxhelper/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_c
+
+    .line 10816
+    invoke-static {p0, v10}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v7
+
+    .line 10817
+    invoke-static {p0, v6}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v8
+
+    .line 10816
+    invoke-static {v7, v8}, Ljava/lang/Math;->max(II)I
+
+    move-result v7
+
+    .line 10818
+    invoke-static {p0, v6}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v8
+
+    if-le v7, v8, :cond_9
+
+    .line 10819
+    invoke-static {p0, v6, v7}, Lcom/gajae/teraboxhelper/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
+
+    .line 10821
+    :cond_9
+    invoke-static {p0, v10}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_a
+
+    .line 10822
+    invoke-static {p0, v6}, Lcom/gajae/teraboxhelper/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
+
+    .line 10824
+    :cond_a
+    invoke-virtual {v10, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_b
+
+    .line 10825
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v1
+
+    invoke-interface {v1, v0, v6}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    move-object v1, v6
+
+    .line 10828
+    :cond_b
+    invoke-virtual {v5, v11}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+
+    move v8, v9
+
+    :cond_c
+    :goto_4
+    add-int/lit8 v4, v4, -0x1
+
+    goto :goto_3
+
+    :cond_d
+    if-eqz v8, :cond_10
+
+    .line 10833
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 10834
+    invoke-virtual {v5}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :goto_5
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    const/16 v6, 0x7c
+
+    if-eqz v4, :cond_e
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/String;
+
+    .line 10835
+    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_5
+
+    .line 10837
+    :cond_e
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v1
+
+    if-lez v1, :cond_f
+
+    .line 10838
+    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 10840
+    :cond_f
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    .line 10841
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p0, v2, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 10843
+    :cond_10
+    new-array p0, v3, [Ljava/lang/String;
+
+    invoke-virtual {v5, p0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, [Ljava/lang/String;
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    .line 10845
+    :catch_0
+    new-array p0, v3, [Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public static lastBenefitsTreeWasEmpty()Z
+    .locals 1
+
+    .line 5886
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentNodes()Ljava/util/List;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    .line 5887
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 v0, 0x1
+
+    :goto_1
+    return v0
+.end method
+
+.method private static lastRound(Landroid/content/Context;)I
+    .locals 0
+
+    .line 11850
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->eventSnapshot(Landroid/content/Context;)Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+
+    move-result-object p0
+
+    iget p0, p0, Lcom/gajae/teraboxhelper/Automation$EventSnapshot;->round:I
+
+    return p0
+.end method
+
+.method public static lastWatchDurationMs()J
+    .locals 4
+
+    .line 2276
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->adStartForLoadCheck:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v2, v0, v2
+
+    if-gtz v2, :cond_0
+
+    const-wide/16 v0, -0x1
+
+    return-wide v0
+
+    .line 2280
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    sub-long/2addr v2, v0
+
+    return-wide v2
+.end method
+
+.method private static latestGold(Landroid/content/Context;)Ljava/lang/String;
+    .locals 0
+
+    .line 10673
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->eventSnapshot(Landroid/content/Context;)Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lcom/gajae/teraboxhelper/Automation$EventSnapshot;->gold:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method private static latestProgress(Landroid/content/Context;)Ljava/lang/String;
+    .locals 0
+
+    .line 10732
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->eventSnapshot(Landroid/content/Context;)Lcom/gajae/teraboxhelper/Automation$EventSnapshot;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lcom/gajae/teraboxhelper/Automation$EventSnapshot;->progress:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method private static launchHostCleanTask(Landroid/content/Context;)Z
+    .locals 4
+
+    .line 5630
+    const-string v0, "TBHelper"
+
+    const/4 v1, 0x0
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v2
+
+    const-string v3, "com.dubox.drive"
+
+    .line 5631
+    invoke-virtual {v2, v3}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object v2
+
+    if-nez v2, :cond_0
+
+    .line 5633
+    const-string p0, "event host_clean_task_failed {\"detail\":\"no launch intent\"}"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+
+    :cond_0
+    const/high16 v3, 0x14200000
+
+    .line 5638
+    invoke-virtual {v2, v3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    const v3, 0x8000
+
+    .line 5639
+    invoke-virtual {v2, v3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 5640
+    invoke-virtual {p0, v2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+
+    .line 5641
+    const-string p0, "event host_relaunched_clean_task {}"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    .line 5644
+    :catch_0
+    const-string p0, "event host_clean_task_failed {\"detail\":\"rejected\"}"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+.end method
+
+.method private static launchHostForeground(Landroid/content/Context;)Z
+    .locals 4
+
+    .line 9075
+    const-string v0, "TBHelper"
+
+    const/4 v1, 0x0
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v2
+
+    const-string v3, "com.dubox.drive"
+
+    .line 9076
+    invoke-virtual {v2, v3}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object v2
+
+    if-nez v2, :cond_0
+
+    .line 9078
+    const-string p0, "event host_foreground_launch_failed {\"detail\":\"no launch intent\"}"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+
+    :cond_0
+    const/high16 v3, 0x10000000
+
+    .line 9082
+    invoke-virtual {v2, v3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 9083
+    invoke-virtual {p0, v2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    .line 9086
+    :catch_0
+    const-string p0, "event host_foreground_launch_failed {\"detail\":\"rejected\"}"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+.end method
+
+.method private static layoutSignature(Ljava/util/List;)Ljava/lang/String;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)",
+            "Ljava/lang/String;"
+        }
+    .end annotation
+
+    .line 2171
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 2172
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x7c
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 2173
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-nez v1, :cond_0
+
+    goto :goto_0
+
+    .line 2177
+    :cond_0
+    iget v2, v1, La/A;->i:I
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v2, 0x2c
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget v3, v1, La/A;->j:I
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget v3, v1, La/A;->k:I
+
+    .line 2178
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    iget v1, v1, La/A;->l:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x3b
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    goto :goto_0
+
+    .line 2180
+    :cond_1
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static learnPickerNames(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/util/List;)V
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/gajae/teraboxhelper/RewardAccessibilityService;",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)V"
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    .line 11444
+    :cond_0
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    const-string v0, ""
+
+    :cond_1
+    :goto_0
+    move-object v1, v0
+
+    :cond_2
+    :goto_1
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_6
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_2
+
+    .line 11445
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-nez v3, :cond_3
+
+    goto :goto_1
+
+    .line 11448
+    :cond_3
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 11449
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    goto :goto_1
+
+    .line 11452
+    :cond_4
+    const-string v3, "@"
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_5
+
+    const-string v3, " "
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_5
+
+    .line 11453
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 11454
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-nez v3, :cond_1
+
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-nez v3, :cond_1
+
+    .line 11455
+    invoke-static {p0, v2, v1}, Lcom/gajae/teraboxhelper/Automation;->rememberAccountName(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    .line 11458
+    :cond_5
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    const/16 v4, 0x1e
+
+    if-gt v3, v4, :cond_2
+
+    move-object v1, v2
+
+    goto :goto_1
+
+    :cond_6
+    return-void
+.end method
+
+.method private static leaveAli(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    .locals 3
+
+    const/4 v0, 0x0
+
+    :goto_0
+    const/4 v1, 0x2
+
+    if-ge v0, v1, :cond_0
+
+    const/4 v1, 0x1
+
+    .line 10311
+    :try_start_0
+    invoke-virtual {p0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    const-wide/16 v1, 0x4b0
+
+    .line 10313
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    .line 10316
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :cond_0
+    return-void
+.end method
+
+.method private static leaveSettings(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    const/4 v0, 0x1
+
+    .line 5490
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    const-wide/16 v0, 0x4b0
+
+    .line 5492
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+
+    return-void
+.end method
+
+.method public static line(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10905
+    const-string v0, "tj_line"
+
+    const v1, -0xcfc6b5
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static loadFailureThresholdMs()J
+    .locals 2
+
+    const-wide/16 v0, 0x1388
+
+    return-wide v0
+.end method
+
+.method public static loadRetryAllowedThisRound()Z
+    .locals 3
+
+    .line 2335
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->loadRetryCountThisRound:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+
+    move-result v1
+
+    const/4 v2, 0x3
+
+    if-lt v1, v2, :cond_0
+
+    const/4 v0, 0x0
+
+    return v0
+
+    .line 2338
+    :cond_0
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public static loadRetryCount()I
+    .locals 1
+
+    .line 2364
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->loadRetries:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method private static localPart(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    const/16 v0, 0x40
+
+    .line 9960
+    invoke-virtual {p0, v0}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    const/4 v1, 0x0
+
+    .line 9961
+    invoke-virtual {p0, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    :cond_0
+    return-object p0
+.end method
+
+.method private static log(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
+
+    .line 8686
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, " {\"detail\":\""
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "\"}"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "TBHelper"
+
+    invoke-static {p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method public static logAdLoadFailedRetry(J)V
+    .locals 3
+
+    const-string v0, "event ad_load_failed_retrying {\"watchedMs\":"
+
+    .line 3121
+    :try_start_0
+    const-string v1, "TBHelper"
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p0, p1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p0, "}"
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static logEarlyCloseProbe(JZ)V
+    .locals 2
+
+    .line 5971
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event ad_early_close_probe {\"elapsedMs\":"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0, p1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p0, ",\"closeFound\":"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p0, "}"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "TBHelper"
+
+    invoke-static {p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method private static logSpentSnapshot(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+    .locals 7
+
+    .line 7801
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    .line 7802
+    const-string v1, ""
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_5
+
+    .line 7806
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v3
+
+    .line 7807
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_0
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_6
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, La/A;
+
+    if-eqz v4, :cond_0
+
+    .line 7808
+    iget-boolean v5, v4, La/A;->h:Z
+
+    if-eqz v5, :cond_0
+
+    const-string v5, "com.dubox.drive"
+
+    iget-object v6, v4, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_1
+
+    goto :goto_0
+
+    .line 7811
+    :cond_1
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v5
+
+    .line 7812
+    invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_2
+
+    goto :goto_0
+
+    .line 7815
+    :cond_2
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_3
+
+    .line 7816
+    sget-object v6, Lcom/gajae/teraboxhelper/Automation;->PROGRESS:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v6, v5}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v5
+
+    .line 7817
+    invoke-virtual {v5}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_3
+
+    .line 7818
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const/4 v6, 0x1
+
+    invoke-virtual {v5, v6}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, "/"
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/4 v6, 0x2
+
+    invoke-virtual {v5, v6}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7821
+    :cond_3
+    iget-object v5, v4, La/A;->d:Ljava/lang/String;
+
+    invoke-static {v5}, Lcom/gajae/teraboxhelper/Automation;->isClaimedLabel(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_4
+
+    iget-object v4, v4, La/A;->e:Ljava/lang/String;
+
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->isClaimedLabel(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    :cond_4
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_5
+    move v3, v2
+
+    .line 7826
+    :cond_6
+    const-string v0, "TBHelper"
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "event account_spent_snapshot {\"account\":\""
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v5, "\",\"progress\":\""
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v5, "\",\"claimed\":"
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v5, ",\"nodes\":"
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, ",\"counted\":"
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 7829
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v3
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, "}"
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 7826
+    invoke-static {v0, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7830
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "spent "
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, " prog "
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 7831
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_7
+
+    const-string v1, "?"
+
+    :cond_7
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, " claimed "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, " counted "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 7832
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 7830
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+    .locals 6
+
+    .line 8658
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 8660
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_4
+
+    .line 8663
+    invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    :cond_0
+    :goto_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_0
+
+    .line 8664
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-eqz v4, :cond_0
+
+    const/4 v4, 0x6
+
+    if-lt v2, v4, :cond_1
+
+    goto :goto_0
+
+    .line 8667
+    :cond_1
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 8668
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_0
+
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    const/16 v5, 0x28
+
+    if-le v4, v5, :cond_2
+
+    goto :goto_0
+
+    .line 8671
+    :cond_2
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v4
+
+    if-lez v4, :cond_3
+
+    .line 8672
+    const-string v4, " | "
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 8674
+    :cond_3
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    .line 8681
+    :catch_0
+    :cond_4
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "event account_switch_step {\"detail\":\""
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\",\"pkg\":\""
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "\",\"labels\":\""
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, "\"}"
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "TBHelper"
+
+    invoke-static {p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method public static markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
+    .locals 8
+
+    .line 6560
+    const-string v0, "accounts_done_day"
+
+    const-string v1, ""
+
+    .line 0
+    const-string v2, "|"
+
+    const/4 v3, 0x0
+
+    if-eqz p1, :cond_5
+
+    .line 6560
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    goto :goto_0
+
+    .line 6564
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v4
+
+    .line 6565
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v5
+
+    .line 6566
+    invoke-interface {v4, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const-string v7, "accounts_done_today"
+
+    if-nez v6, :cond_1
+
+    .line 6567
+    :try_start_1
+    invoke-interface {v4}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v6
+
+    invoke-interface {v6, v0, v5}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    .line 6568
+    invoke-interface {v0, v7, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 6570
+    :cond_1
+    invoke-interface {v4, v7, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 6571
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    return v3
+
+    .line 6574
+    :cond_2
+    invoke-interface {v4}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v1
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 6575
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    move-object v0, v2
+
+    :cond_3
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 6574
+    invoke-interface {v1, v7, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    .line 6575
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 6579
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v0
+
+    const/16 v1, 0xc7
+
+    if-ne v0, v1, :cond_4
+
+    const/16 v0, 0xc8
+
+    .line 6580
+    invoke-static {p0, p1, v0}, Lcom/gajae/teraboxhelper/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    :cond_4
+    const/4 p0, 0x1
+
+    return p0
+
+    :catch_0
+    :cond_5
+    :goto_0
+    return v3
+.end method
+
+.method public static markAdStarted()V
+    .locals 6
+
+    .line 3927
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->watchRequestedAtMs:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v4, v0, v2
+
+    if-eqz v4, :cond_0
+
+    .line 3929
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v4
+
+    sub-long/2addr v4, v0
+
+    invoke-static {v4, v5}, Lcom/gajae/teraboxhelper/Automation;->noteAdStartLatency(J)V
+
+    .line 3930
+    sput-wide v2, Lcom/gajae/teraboxhelper/Automation;->watchRequestedAtMs:J
+
+    .line 3932
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    .line 3933
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->adStartForLoadCheck:J
+
+    .line 3939
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->badgeAdStartMs:J
+
+    const/4 v0, 0x0
+
+    .line 3940
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->mbridgePlayableSkipSeenThisAd:Z
+
+    return-void
+.end method
+
+.method private static markAliDone(Landroid/content/Context;)V
+    .locals 2
+
+    .line 10201
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "ali_done_day"
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static markAllAccountsSpent(Landroid/content/Context;)V
+    .locals 5
+
+    const-string v0, "event all_accounts_spent {\"roundsToday\":"
+
+    .line 6660
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->roundsToday(Landroid/content/Context;)I
+
+    move-result v1
+
+    .line 6661
+    const-string v2, "TBHelper"
+
+    if-gtz v1, :cond_0
+
+    .line 6662
+    const-string p0, "event all_accounts_spent_not_recorded {\"reason\":\"no rounds yet today\"}"
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    .line 6667
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v3, "all_accounts_spent_day"
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-interface {p0, v3, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 6668
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static markDailyRewardComplete(Ljava/lang/Object;)V
+    .locals 3
+
+    .line 5658
+    instance-of v0, p0, Landroid/content/Context;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 5662
+    :cond_0
+    :try_start_0
+    check-cast p0, Landroid/content/Context;
+
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 5663
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "reward_progress"
+
+    const-string v1, "200/200"
+
+    .line 5664
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "reward_progress_at"
+
+    .line 5665
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    invoke-interface {p0, v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "allowance_done_day"
+
+    .line 5666
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    .line 5667
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static markEmailTried(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 0
+
+    .line 10050
+    sget-object p0, Lcom/gajae/teraboxhelper/Automation;->emailsTriedThisRun:Ljava/util/Set;
+
+    invoke-interface {p0, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public static markPangleAdSeen()V
+    .locals 2
+
+    .line 1380
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->pangleAdSeenAt:J
+
+    return-void
+.end method
+
+.method public static markRewardCountdownSeen()V
+    .locals 2
+
+    .line 4718
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->countdownSeenAt:J
+
+    return-void
+.end method
+
+.method public static markVungleAdSeen()V
+    .locals 2
+
+    .line 1360
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->vungleAdSeenAt:J
+
+    return-void
+.end method
+
+.method public static markVungleCloseSeen()V
+    .locals 2
+
+    .line 1371
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->vungleCloseSeenAt:J
+
+    return-void
+.end method
+
+.method static maskEmail(Ljava/lang/String;)Ljava/lang/String;
+    .locals 7
+
+    .line 7558
+    const-string v0, ""
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 7561
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/16 v1, 0x40
+
+    .line 7562
+    invoke-virtual {p0, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v1
+
+    if-lez v1, :cond_7
+
+    const/16 v2, 0x2a
+
+    .line 7563
+    invoke-virtual {p0, v2}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v2
+
+    if-ltz v2, :cond_1
+
+    goto/16 :goto_0
+
+    :cond_1
+    const/4 v2, 0x0
+
+    .line 7566
+    invoke-virtual {p0, v2, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 7567
+    invoke-virtual {p0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 7568
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/4 v4, 0x1
+
+    if-ge v1, v4, :cond_2
+
+    return-object v0
+
+    :cond_2
+    const/16 v0, 0x8
+
+    if-lt v1, v0, :cond_3
+
+    .line 7573
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    add-int/lit8 v4, v1, -0x7
+
+    invoke-virtual {v3, v2, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "****"
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v1, v1, -0x3
+
+    invoke-virtual {v3, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_3
+    const/4 v0, 0x5
+
+    .line 7575
+    const-string v5, "***"
+
+    if-lt v1, v0, :cond_4
+
+    .line 7576
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const/4 v6, 0x2
+
+    invoke-virtual {v3, v2, v6}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sub-int/2addr v1, v4
+
+    invoke-virtual {v3, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4
+    const/4 v0, 0x4
+
+    if-ne v1, v0, :cond_5
+
+    .line 7579
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, v2, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sub-int/2addr v1, v4
+
+    invoke-virtual {v3, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_5
+    if-ne v1, v4, :cond_6
+
+    .line 7584
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    .line 7586
+    :cond_6
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, v2, v4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_7
+    :goto_0
+    return-object v0
+.end method
+
+.method static matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
+    .locals 4
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 8247
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 8248
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/16 v2, 0x14
+
+    if-le v1, v2, :cond_1
+
+    goto :goto_1
+
+    .line 8251
+    :cond_1
+    array-length v1, p1
+
+    move v2, v0
+
+    :goto_0
+    if-ge v2, v1, :cond_3
+
+    aget-object v3, p1, v2
+
+    .line 8252
+    invoke-virtual {p0, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    :goto_1
+    return v0
+.end method
+
+.method public static mayCloseNow(J)Z
+    .locals 2
+
+    .line 3141
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    invoke-static {p0, p1, v0, v1}, Lcom/gajae/teraboxhelper/AdTimingPolicy;->closeAllowed(JJ)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static mayStartScheduledRun(Landroid/content/Context;)Z
+    .locals 4
+
+    .line 10115
+    const-string v0, "account_cycle_pending"
+
+    const/4 v1, 0x0
+
+    if-nez p0, :cond_0
+
+    return v1
+
+    .line 10119
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    if-nez p0, :cond_1
+
+    return v1
+
+    .line 10127
+    :cond_1
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    .line 10129
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    invoke-interface {v3, v0, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 10131
+    :cond_2
+    const-string v0, "schedule_enabled"
+
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result p0
+
+    const/4 v0, 0x1
+
+    if-eqz p0, :cond_3
+
+    return v0
+
+    :cond_3
+    if-eqz v2, :cond_4
+
+    .line 10135
+    const-string p0, "TBHelper"
+
+    const-string v2, "event account_cycle_run_allowed {}"
+
+    invoke-static {p0, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return v0
+
+    :catch_0
+    :cond_4
+    return v1
+.end method
+
+.method private static maybeRestartHostForMemory(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    .locals 6
+
+    .line 5516
+    const-string v0, "rounds_since_host_restart"
+
+    .line 0
+    const-string v1, "event host_periodic_reset {\"rounds\":"
+
+    .line 5516
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v2
+
+    if-nez v2, :cond_0
+
+    return-void
+
+    :cond_0
+    const/4 v3, 0x0
+
+    .line 5520
+    invoke-interface {v2, v0, v3}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v4
+
+    add-int/lit8 v4, v4, 0x1
+
+    const/16 v5, 0x32
+
+    if-ge v4, v5, :cond_1
+
+    .line 5522
+    invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0, v0, v4}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    return-void
+
+    .line 5525
+    :cond_1
+    invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v2
+
+    invoke-interface {v2, v0, v3}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 5526
+    const-string v0, "TBHelper"
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"reason\":\"round_count_threshold\",\"memoryMeasured\":false}"
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 5532
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->forceStopHost(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    .line 5533
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->resetHostTask(Ljava/lang/Object;)Z
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_2
+    return-void
+.end method
+
+.method private static mergeStageLedgers(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+
+    .line 9849
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/StageLedger;->merge(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static migrateAccount(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 23
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    move-object/from16 v2, p2
+
+    .line 9734
+    const-string v3, "account_order"
+
+    const-string v4, "accounts_done_today"
+
+    const-string v5, "_"
+
+    const-string v6, ""
+
+    const-string v7, "|"
+
+    .line 0
+    const-string v8, "stages_"
+
+    const-string v9, "email_of_"
+
+    const-string v10, "name_of_"
+
+    const-string v11, "prog_"
+
+    const-string v12, "gold_"
+
+    const-string v13, "gold_seen_"
+
+    const-string v14, "rounds_day_"
+
+    if-eqz v0, :cond_e
+
+    if-eqz v1, :cond_e
+
+    if-eqz v2, :cond_e
+
+    .line 9735
+    invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v15
+
+    if-nez v15, :cond_e
+
+    invoke-virtual/range {p2 .. p2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v15
+
+    if-nez v15, :cond_e
+
+    invoke-virtual/range {p1 .. p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v15
+
+    if-eqz v15, :cond_0
+
+    goto/16 :goto_5
+
+    .line 9739
+    :cond_0
+    :try_start_0
+    invoke-static/range {p0 .. p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v15
+
+    if-nez v15, :cond_1
+
+    return-void
+
+    .line 9743
+    :cond_1
+    invoke-interface {v15}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    move-object/from16 v16, v3
+
+    .line 9744
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v3
+
+    move-object/from16 v17, v7
+
+    .line 9747
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-interface {v15, v7, v6}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    move-object/from16 v18, v4
+
+    const-string v4, "rounds_"
+
+    if-eqz v7, :cond_2
+
+    .line 9748
+    :try_start_1
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    move-object/from16 v20, v5
+
+    const/4 v5, 0x0
+
+    invoke-interface {v15, v7, v5}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v7
+
+    move v5, v7
+
+    goto :goto_0
+
+    :cond_2
+    move-object/from16 v20, v5
+
+    const/4 v5, 0x0
+
+    .line 9749
+    :goto_0
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-interface {v15, v7, v6}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_3
+
+    .line 9750
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    move-object/from16 v21, v6
+
+    const/4 v6, 0x0
+
+    invoke-interface {v15, v7, v6}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v6
+
+    goto :goto_1
+
+    :cond_3
+    move-object/from16 v21, v6
+
+    const/4 v6, 0x0
+
+    :goto_1
+    if-lez v5, :cond_4
+
+    .line 9752
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-interface {v0, v7, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v7
+
+    move-object/from16 v19, v3
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    move-object/from16 v22, v8
+
+    const/16 v8, 0xc8
+
+    add-int/2addr v5, v6
+
+    .line 9754
+    invoke-static {v8, v5}, Ljava/lang/Math;->min(II)I
+
+    move-result v5
+
+    .line 9753
+    invoke-interface {v7, v3, v5}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    goto :goto_2
+
+    :cond_4
+    move-object/from16 v19, v3
+
+    move-object/from16 v22, v8
+
+    .line 9756
+    :goto_2
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v0, v3}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-interface {v3, v4}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 9758
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const-wide/16 v4, 0x0
+
+    invoke-interface {v15, v3, v4, v5}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v6
+
+    .line 9759
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v15, v3, v4, v5}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v3
+
+    cmp-long v3, v6, v3
+
+    if-lez v3, :cond_5
+
+    .line 9761
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v0, v3, v6, v7}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    .line 9763
+    :cond_5
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v0, v3}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 9764
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v0, v15, v3, v4}, Lcom/gajae/teraboxhelper/Automation;->moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 9765
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v0, v15, v3, v4}, Lcom/gajae/teraboxhelper/Automation;->moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 9766
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v0, v15, v3, v4}, Lcom/gajae/teraboxhelper/Automation;->moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 9767
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v0, v15, v3, v4}, Lcom/gajae/teraboxhelper/Automation;->moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 9769
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    move-object/from16 v4, v22
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-object/from16 v5, v20
+
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-object/from16 v6, v19
+
+    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    move-object/from16 v7, v21
+
+    .line 9770
+    invoke-interface {v15, v3, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    .line 9771
+    invoke-interface {v15, v8, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    .line 9769
+    invoke-static {v3, v8}, Lcom/gajae/teraboxhelper/Automation;->mergeStageLedgers(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 9772
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-nez v8, :cond_6
+
+    .line 9773
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-interface {v0, v6, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 9777
+    :cond_6
+    invoke-interface {v15}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+
+    move-result-object v3
+
+    .line 9778
+    invoke-interface {v3}, Ljava/util/Map;->keySet()Ljava/util/Set;
+
+    move-result-object v6
+
+    invoke-interface {v6}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v6
+
+    :cond_7
+    :goto_3
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_8
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Ljava/lang/String;
+
+    .line 9779
+    new-instance v9, Ljava/lang/StringBuilder;
+
+    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v9, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v8, v9}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_7
+
+    .line 9780
+    invoke-interface {v0, v8}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    goto :goto_3
+
+    .line 9785
+    :cond_8
+    invoke-interface {v3}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    :cond_9
+    :goto_4
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_a
+
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/util/Map$Entry;
+
+    .line 9786
+    invoke-interface {v4}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ljava/lang/String;
+
+    if-eqz v5, :cond_9
+
+    .line 9787
+    const-string v6, "acct_of_"
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_9
+
+    .line 9788
+    invoke-interface {v4}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_9
+
+    .line 9789
+    invoke-interface {v0, v5, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    goto :goto_4
+
+    :cond_a
+    move-object/from16 v3, v18
+
+    .line 9792
+    invoke-interface {v15, v3, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 9793
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    move-object/from16 v6, v17
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_b
+
+    .line 9794
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    .line 9795
+    invoke-virtual {v4, v5, v8}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->pipeList(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 9794
+    invoke-interface {v0, v3, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    :cond_b
+    move-object/from16 v3, v16
+
+    .line 9797
+    invoke-interface {v15, v3, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 9798
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_c
+
+    .line 9799
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v4, v5, v7}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 9803
+    :cond_c
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_d
+
+    .line 9804
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 9806
+    :cond_d
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->pipeList(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-interface {v0, v3, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 9807
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 9808
+    const-string v0, "TBHelper"
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v4, "event account_id_migrated {\"from\":\""
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, "\",\"to\":\""
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, "\"}"
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v0, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 9810
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "migrate "
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "->"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    move-object/from16 v1, p0
+
+    invoke-static {v1, v0}, Lcom/gajae/teraboxhelper/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    :catch_0
+    :cond_e
+    :goto_5
+    return-void
+.end method
+
+.method private static moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
+
+    .line 9818
+    const-string v0, ""
+
+    invoke-interface {p1, p3, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 9819
+    invoke-interface {p1, p2, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    if-eqz v1, :cond_0
+
+    .line 9820
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
+    if-eqz p1, :cond_1
+
+    .line 9821
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    .line 9822
+    invoke-interface {p0, p3, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 9824
+    :cond_1
+    invoke-interface {p0, p2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    return-void
+.end method
+
+.method private static nameAboveSwitchAccount(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/lang/String;
+    .locals 7
+
+    .line 11760
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p0
+
+    .line 11762
+    const-string v0, ""
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 11765
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_1
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 11766
+    iget-object v3, v2, La/A;->c:Ljava/lang/String;
+
+    if-eqz v3, :cond_1
+
+    iget-object v3, v2, La/A;->c:Ljava/lang/String;
+
+    const-string v4, "/switch_account"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v2, 0x0
+
+    :goto_0
+    if-nez v2, :cond_3
+
+    return-object v0
+
+    .line 11774
+    :cond_3
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v1
+
+    .line 11777
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const/4 v2, -0x1
+
+    :cond_4
+    :goto_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_9
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_4
+
+    .line 11778
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-nez v4, :cond_5
+
+    goto :goto_1
+
+    .line 11781
+    :cond_5
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v4
+
+    if-lez v4, :cond_4
+
+    if-ge v4, v1, :cond_4
+
+    sub-int v5, v1, v4
+
+    const/16 v6, 0xdc
+
+    if-le v5, v6, :cond_6
+
+    goto :goto_1
+
+    .line 11786
+    :cond_6
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 11787
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-nez v5, :cond_4
+
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v5
+
+    const/16 v6, 0x14
+
+    if-gt v5, v6, :cond_4
+
+    const/16 v5, 0x2f
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v5
+
+    if-ltz v5, :cond_7
+
+    goto :goto_1
+
+    .line 11790
+    :cond_7
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->isSideMenuChrome(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_8
+
+    goto :goto_1
+
+    :cond_8
+    if-le v4, v2, :cond_4
+
+    move-object v0, v3
+
+    move v2, v4
+
+    goto :goto_1
+
+    :cond_9
+    return-object v0
+.end method
+
+.method private static notRespondingShowing(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+    .locals 2
+
+    .line 8207
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 8211
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, La/A;
+
+    if-nez v1, :cond_2
+
+    goto :goto_0
+
+    .line 8215
+    :cond_2
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isNotRespondingText(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_3
+    return v0
+.end method
+
+.method public static noteAdCloseDispatched()V
+    .locals 1
+
+    .line 2917
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentBadgeService()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    .line 2919
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->noteAdCloseDispatched(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static noteAdCloseDispatched(Ljava/lang/Object;)V
+    .locals 7
+
+    const-string v0, "event ad_verdict_decided {\"round\":"
+
+    .line 2881
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 2884
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 2885
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->rememberService(Ljava/lang/Object;)V
+
+    .line 2886
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v1
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v5, v1, v3
+
+    if-gez v5, :cond_1
+
+    .line 2890
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->badgeElapsedMs()J
+
+    move-result-wide v1
+
+    :cond_1
+    cmp-long v3, v1, v3
+
+    if-gez v3, :cond_2
+
+    return-void
+
+    .line 2895
+    :cond_2
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAttemptNumber()I
+
+    move-result v3
+
+    .line 2896
+    sget-boolean v4, Lcom/gajae/teraboxhelper/Automation;->usedFallbackCloseLastAd:Z
+
+    invoke-static {v3, v1, v2, v4}, Lcom/gajae/teraboxhelper/Automation;->adVerdictForWatch(IJZ)I
+
+    move-result v4
+
+    .line 2898
+    :try_start_0
+    const-string v5, "TBHelper"
+
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    invoke-direct {v6, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 2899
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->lastRound(Landroid/content/Context;)I
+
+    move-result p0
+
+    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, ",\"attempt\":"
+
+    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, ",\"watchedMs\":"
+
+    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p0, ",\"verdict\":\""
+
+    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 2902
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->adVerdictLabel(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "\"}"
+
+    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 2898
+    invoke-static {v5, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static noteAdStartLatency(J)V
+    .locals 2
+
+    const-wide/16 v0, 0x1770
+
+    cmp-long p0, p0, v0
+
+    if-lez p0, :cond_0
+
+    .line 3240
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p0
+
+    const-wide/32 v0, 0x927c0
+
+    add-long/2addr p0, v0
+
+    sput-wide p0, Lcom/gajae/teraboxhelper/Automation;->slowStartUntilMs:J
+
+    :cond_0
+    return-void
+.end method
+
+.method public static noteAdStarting()V
+    .locals 1
+
+    .line 3006
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->adsThisRound:I
+
+    add-int/lit8 v0, v0, 0x1
+
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->adsThisRound:I
+
+    const/4 v0, 0x0
+
+    .line 3010
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->consecutiveEntryFailures:I
+
+    .line 3011
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->usedFallbackCloseLastAd:Z
+
+    .line 3013
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->hideAdFamilyLabel()V
+
+    return-void
+.end method
+
+.method public static noteAdWatchFailed(Ljava/lang/Object;)V
+    .locals 3
+
+    const-string v0, "event ad_verdict_decided {\"round\":"
+
+    .line 2929
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 2932
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 2933
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->rememberService(Ljava/lang/Object;)V
+
+    .line 2935
+    :try_start_0
+    const-string v1, "TBHelper"
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 2936
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->lastRound(Landroid/content/Context;)I
+
+    move-result p0
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, ",\"attempt\":"
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget p0, Lcom/gajae/teraboxhelper/Automation;->adsThisRound:I
+
+    const/4 v0, 0x1
+
+    .line 2937
+    invoke-static {v0, p0}, Ljava/lang/Math;->max(II)I
+
+    move-result p0
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, ",\"verdict\":\"fail\"}"
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 2935
+    invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static noteAdvancePageTap()V
+    .locals 2
+
+    .line 1104
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->advancePageTaps:I
+
+    const/16 v1, 0x3e8
+
+    if-ge v0, v1, :cond_0
+
+    add-int/lit8 v0, v0, 0x1
+
+    .line 1105
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->advancePageTaps:I
+
+    :cond_0
+    return-void
+.end method
+
+.method public static noteBenefitEntryFailure()V
+    .locals 1
+
+    .line 209
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->adsThisRound:I
+
+    if-lez v0, :cond_0
+
+    return-void
+
+    .line 212
+    :cond_0
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->consecutiveEntryFailures:I
+
+    add-int/lit8 v0, v0, 0x1
+
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->consecutiveEntryFailures:I
+
+    return-void
+.end method
+
+.method public static noteFallbackCloseUsed()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    .line 3079
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->usedFallbackCloseLastAd:Z
+
+    return-void
+.end method
+
+.method public static noteGoldExchangeCatalogueSeen()Z
+    .locals 3
+
+    .line 591
+    sget-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCatalogueSeenThisRound:Z
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 594
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCatalogueSeenThisRound:Z
+
+    .line 595
+    const-string v1, "TBHelper"
+
+    const-string v2, "event benefits_page_absent_gold_catalogue {}"
+
+    invoke-static {v1, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+.end method
+
+.method public static notePromoBannerOnly()V
+    .locals 2
+
+    .line 2985
+    :try_start_0
+    const-string v0, "TBHelper"
+
+    const-string v1, "event promo_second_popup {}"
+
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static notePromoDismissedThisAttempt()V
+    .locals 1
+
+    .line 2413
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->promoCountThisAttempt:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+
+    return-void
+.end method
+
+.method public static noteStoreForceStopped()V
+    .locals 2
+
+    .line 3661
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->storeKilledAtMs:J
+
+    return-void
+.end method
+
+.method public static noteWatchRequested()V
+    .locals 2
+
+    .line 3249
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->watchRequestedAtMs:J
+
+    return-void
+.end method
+
+.method public static ok(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10917
+    const-string v0, "tj_ok"
+
+    const v1, -0x821c3d
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static onAccent(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10915
+    const-string v0, "tj_on_accent"
+
+    const v1, -0xe8ede1
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static onDailyRewardDone(Ljava/lang/Object;)Z
+    .locals 6
+
+    .line 7618
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 7621
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 7622
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->isMultiAccountEnabled(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    return v1
+
+    .line 7625
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->cycleCount(Landroid/content/Context;)I
+
+    move-result v0
+
+    const/16 v2, 0xc
+
+    .line 7626
+    const-string v3, "TBHelper"
+
+    if-lt v0, v2, :cond_3
+
+    .line 7630
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->roundsToday(Landroid/content/Context;)I
+
+    move-result v2
+
+    .line 7631
+    const-string v4, "}"
+
+    if-gtz v2, :cond_2
+
+    .line 7632
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->resetCycleCount(Landroid/content/Context;)V
+
+    .line 7634
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v5, "event account_cycle_limit_recovered {\"roundsToday\":"
+
+    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    move v0, v1
+
+    goto :goto_0
+
+    .line 7638
+    :cond_2
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v2, "event account_cycle_limit {\"cycles\":"
+
+    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v3, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+
+    .line 7646
+    :cond_3
+    :goto_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    .line 7647
+    const-string p0, "event account_cycle_all_spent {}"
+
+    invoke-static {v3, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+
+    .line 7653
+    :cond_4
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7654
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5
+
+    .line 7655
+    const-string v1, "account_id"
+
+    const-string v2, ""
+
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    goto :goto_1
+
+    .line 7656
+    :cond_5
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7659
+    :goto_1
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
+
+    .line 7662
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {p0, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->recordStageProgress(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 7663
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 7665
+    invoke-static {p0, v1}, Lcom/gajae/teraboxhelper/Automation;->logSpentSnapshot(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    .line 7666
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v4, "event account_cycle_begin {\"cycles\":"
+
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v4, ",\"account\":\""
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v4, "\"}"
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v3, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7670
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->performAccountSwitch(Lcom/gajae/teraboxhelper/RewardAccessibilityService;ILjava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static onRunEndedWithoutRewards(Ljava/lang/Object;Ljava/lang/String;I)Z
+    .locals 21
+
+    move-object/from16 v0, p0
+
+    move/from16 v7, p2
+
+    .line 255
+    const-string v8, "\"}"
+
+    const-string v9, "TBHelper"
+
+    .line 0
+    const-string v10, "event account_not_written_off {\"reason\":\""
+
+    const-string v11, "event account_handover_skipped {\"reason\":\""
+
+    const-string v12, "event account_handover {\"reason\":\""
+
+    const-string v1, "event account_progress_unavailable {\"account\":\""
+
+    const-string v2, "event account_completed_from_claimed_tiers {\"account\":\""
+
+    const-string v3, "event account_cycle_limit_recovered {\"roundsToday\":"
+
+    const-string v4, "event account_cycle_limit {\"cycles\":"
+
+    .line 255
+    instance-of v5, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v13, 0x0
+
+    if-nez v5, :cond_0
+
+    return v13
+
+    .line 258
+    :cond_0
+    move-object v14, v0
+
+    check-cast v14, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 260
+    :try_start_0
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->isMultiAccountEnabled(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    return v13
+
+    .line 263
+    :cond_1
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->cycleCount(Landroid/content/Context;)I
+
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/16 v5, 0xc
+
+    .line 264
+    const-string v15, "}"
+
+    if-lt v0, v5, :cond_3
+
+    .line 269
+    :try_start_1
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->roundsToday(Landroid/content/Context;)I
+
+    move-result v5
+
+    if-gtz v5, :cond_2
+
+    .line 271
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->resetCycleCount(Landroid/content/Context;)V
+
+    .line 273
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    move v6, v13
+
+    goto :goto_0
+
+    .line 277
+    :cond_2
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v13
+
+    :cond_3
+    move v6, v0
+
+    .line 282
+    :goto_0
+    invoke-virtual {v14}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 283
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    .line 284
+    const-string v0, "account_id"
+
+    const-string v3, ""
+
+    invoke-static {v14, v0, v3}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_1
+
+    .line 285
+    :cond_4
+    invoke-static {v14, v0}, Lcom/gajae/teraboxhelper/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_1
+    move-object v5, v0
+
+    if-eqz p1, :cond_6
+
+    .line 289
+    invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    goto :goto_2
+
+    :cond_5
+    move-object/from16 v0, p1
+
+    goto :goto_3
+
+    .line 290
+    :cond_6
+    :goto_2
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 292
+    :goto_3
+    invoke-static {v13, v0, v13}, Lcom/gajae/teraboxhelper/Automation;->spentReason(ZLjava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 302
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+
+    move-result v3
+
+    const/4 v4, 0x3
+
+    const/16 v16, 0x1
+
+    if-lt v3, v4, :cond_7
+
+    move/from16 v3, v16
+
+    goto :goto_4
+
+    :cond_7
+    move v3, v13
+
+    .line 303
+    :goto_4
+    invoke-static {v14, v5}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v4
+
+    .line 304
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->countClaimedTiersOnScreen(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)I
+
+    move-result v13
+
+    move-object/from16 p0, v0
+
+    .line 305
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->hasLiveProgressCounterOnScreen(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    move-result v0
+
+    move-object/from16 v17, v10
+
+    .line 307
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+
+    move-result v10
+
+    .line 306
+    invoke-static {v4, v13, v0, v10}, Lcom/gajae/teraboxhelper/Automation;->isCompletedByClaimedTiers(IIZI)Z
+
+    move-result v10
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    move-object/from16 v18, v8
+
+    const-string v8, "claimed_tiers"
+
+    move-object/from16 p1, v8
+
+    const/16 v8, 0xc8
+
+    if-eqz v10, :cond_8
+
+    .line 314
+    :try_start_2
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\",\"counted\":"
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"claimed\":"
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    move-object/from16 v10, p1
+
+    goto :goto_5
+
+    :cond_8
+    if-eqz v3, :cond_9
+
+    if-lt v4, v8, :cond_9
+
+    if-nez v0, :cond_9
+
+    .line 321
+    const-string v0, "daily_reward_done"
+
+    move-object v10, v0
+
+    :goto_5
+    const/4 v13, 0x0
+
+    goto :goto_6
+
+    :cond_9
+    move-object/from16 v10, p0
+
+    move v13, v3
+
+    :goto_6
+    if-eqz v13, :cond_a
+
+    .line 329
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\",\"entryFailures\":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 331
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"reason\":\"benefits page withheld\"}"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 329
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 335
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->showProgressUnavailable(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    .line 338
+    :cond_a
+    invoke-static {v14}, Lcom/gajae/teraboxhelper/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
+
+    move-result v4
+
+    .line 339
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+
+    move-result v19
+
+    const/4 v1, 0x1
+
+    const/16 v3, 0xc
+
+    move-object v0, v10
+
+    move v2, v6
+
+    move-object v8, v5
+
+    move/from16 v5, p2
+
+    move-object/from16 v20, v14
+
+    move v14, v6
+
+    move/from16 v6, v19
+
+    .line 337
+    invoke-static/range {v0 .. v6}, Lcom/gajae/teraboxhelper/Automation;->shouldSwitchAccountOnEnd(Ljava/lang/String;ZIIZII)Z
+
+    move-result v0
+    :try_end_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
+
+    const-string v1, ",\"cycles\":"
+
+    const-string v2, ",\"entryFailures\":"
+
+    const-string v3, "\",\"failures\":"
+
+    if-nez v0, :cond_b
+
+    .line 340
+    :try_start_3
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 343
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+
+    move-result v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 340
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 v0, 0x0
+
+    return v0
+
+    .line 347
+    :cond_b
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 350
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+
+    move-result v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"account\":\""
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-object/from16 v1, v18
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 347
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-nez v13, :cond_c
+
+    .line 384
+    const-string v0, "not_spent"
+
+    invoke-virtual {v0, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_c
+
+    goto :goto_7
+
+    :cond_c
+    const/16 v16, 0x0
+
+    :goto_7
+    if-eqz v16, :cond_d
+
+    move-object/from16 v0, v20
+
+    .line 386
+    invoke-static {v0, v8}, Lcom/gajae/teraboxhelper/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
+
+    goto :goto_8
+
+    :cond_d
+    move-object/from16 v0, v20
+
+    .line 388
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    move-object/from16 v3, v17
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "\",\"account\":\""
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v9, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 392
+    :goto_8
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v8, v1}, Lcom/gajae/teraboxhelper/Automation;->recordStageProgress(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 393
+    invoke-static {v0, v8}, Lcom/gajae/teraboxhelper/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
+
+    if-eqz v16, :cond_e
+
+    move-object/from16 v1, p1
+
+    .line 394
+    invoke-virtual {v1, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_e
+
+    .line 395
+    invoke-static {v0, v8}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v1
+
+    const/16 v2, 0xc8
+
+    if-ge v1, v2, :cond_e
+
+    .line 396
+    invoke-static {v0, v8, v2}, Lcom/gajae/teraboxhelper/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
+
+    .line 398
+    :cond_e
+    invoke-static {v0, v8}, Lcom/gajae/teraboxhelper/Automation;->logSpentSnapshot(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    .line 399
+    invoke-static {v0, v14, v8}, Lcom/gajae/teraboxhelper/Automation;->performAccountSwitch(Lcom/gajae/teraboxhelper/RewardAccessibilityService;ILjava/lang/String;)Z
+
+    move-result v0
+    :try_end_3
+    .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_0
+
+    return v0
+
+    .line 401
+    :catch_0
+    const-string v0, "event account_handover_failed {}"
+
+    invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public static onRunFinished(Landroid/content/Context;I)Z
+    .locals 4
+
+    if-lez p1, :cond_0
+
+    .line 689
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->clearRetries(Landroid/content/Context;)V
+
+    .line 694
+    :cond_0
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->bookOwedRounds(Landroid/content/Context;I)Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1
+
+    return v1
+
+    .line 707
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->cycleRunPending(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    .line 708
+    const-string p0, "TBHelper"
+
+    const-string p1, "event retry_skipped_for_cycle_run {}"
+
+    invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+
+    .line 723
+    :cond_2
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v0
+
+    const/16 v2, 0xc8
+
+    const/4 v3, 0x0
+
+    if-lt v0, v2, :cond_3
+
+    return v3
+
+    .line 727
+    :cond_3
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    .line 728
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->allowanceDoneToday(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    .line 729
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->bookOwedRounds(Landroid/content/Context;I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    return v1
+
+    :cond_4
+    if-lez p1, :cond_5
+
+    return v3
+
+    .line 736
+    :cond_5
+    invoke-static {p0, v3}, Lcom/gajae/teraboxhelper/Automation;->scheduleRetry(Landroid/content/Context;I)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static openBenefitFromGiftCard(Ljava/lang/Object;)Z
+    .locals 30
+
+    move-object/from16 v0, p0
+
+    .line 1701
+    instance-of v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return v2
+
+    .line 1704
+    :cond_0
+    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 1705
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->rememberService(Ljava/lang/Object;)V
+
+    .line 1706
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    const-wide/16 v5, 0x2710
+
+    add-long/2addr v5, v3
+
+    .line 1713
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v1
+
+    .line 1714
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v7
+
+    const-wide/16 v8, 0x0
+
+    move v10, v2
+
+    .line 1715
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v11
+
+    cmp-long v11, v11, v5
+
+    const-string v12, "}"
+
+    const-string v13, "TBHelper"
+
+    if-gez v11, :cond_28
+
+    .line 1716
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v11
+
+    if-eqz v11, :cond_27
+
+    .line 1717
+    invoke-interface {v11}, Ljava/util/List;->isEmpty()Z
+
+    move-result v16
+
+    if-eqz v16, :cond_1
+
+    goto/16 :goto_16
+
+    .line 1721
+    :cond_1
+    const-string v14, "watch_process"
+
+    const-string v15, ":id/watch"
+
+    const-string v2, "/watch"
+
+    move-wide/from16 v17, v5
+
+    const-string v5, ",\"dispatchAccepted\":"
+
+    const-string v6, "com.dubox.drive"
+
+    const-string v19, ""
+
+    move-wide/from16 v20, v3
+
+    const-string v3, "\uc601\uc0c1 \uc2dc\uccad"
+
+    const-string v4, ",\"centerY\":"
+
+    move-wide/from16 v22, v8
+
+    if-nez v10, :cond_13
+
+    .line 1723
+    invoke-interface {v11}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v9
+
+    :cond_2
+    :goto_1
+    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v24
+
+    if-eqz v24, :cond_7
+
+    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v24
+
+    move-object/from16 v8, v24
+
+    check-cast v8, La/A;
+
+    if-eqz v8, :cond_2
+
+    move-object/from16 v24, v9
+
+    .line 1724
+    iget-boolean v9, v8, La/A;->h:Z
+
+    if-eqz v9, :cond_6
+
+    iget-object v9, v8, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v6, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-nez v9, :cond_3
+
+    goto :goto_2
+
+    .line 1727
+    :cond_3
+    invoke-static {v8}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v9}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v9
+
+    move/from16 v25, v10
+
+    .line 1728
+    const-string v10, "\uae30\ud504\ud2b8\uce74\ub4dc"
+
+    invoke-virtual {v9, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_4
+
+    const-string v10, "gift card"
+
+    invoke-virtual {v9, v10}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_5
+
+    .line 1729
+    :cond_4
+    invoke-virtual {v8}, La/A;->a()I
+
+    move-result v9
+
+    .line 1730
+    invoke-virtual {v8}, La/A;->b()I
+
+    move-result v10
+
+    if-lez v9, :cond_5
+
+    mul-int/lit8 v26, v1, 0x28
+
+    move-object/from16 v27, v8
+
+    .line 1736
+    div-int/lit8 v8, v26, 0x64
+
+    if-ge v9, v8, :cond_5
+
+    mul-int/lit8 v8, v7, 0x41
+
+    div-int/lit8 v8, v8, 0x64
+
+    if-le v10, v8, :cond_5
+
+    move-object/from16 v8, v27
+
+    goto :goto_3
+
+    :cond_5
+    move-object/from16 v9, v24
+
+    move/from16 v10, v25
+
+    goto :goto_1
+
+    :cond_6
+    :goto_2
+    move-object/from16 v9, v24
+
+    goto :goto_1
+
+    :cond_7
+    move/from16 v25, v10
+
+    const/4 v8, 0x0
+
+    :goto_3
+    if-nez v8, :cond_8
+
+    const/4 v9, 0x0
+
+    goto :goto_4
+
+    .line 1743
+    :cond_8
+    invoke-virtual {v8}, La/A;->a()I
+
+    move-result v9
+
+    :goto_4
+    if-nez v8, :cond_9
+
+    const/4 v10, 0x0
+
+    goto :goto_5
+
+    .line 1744
+    :cond_9
+    invoke-virtual {v8}, La/A;->b()I
+
+    move-result v10
+
+    :goto_5
+    if-lez v9, :cond_12
+
+    if-gtz v10, :cond_a
+
+    goto/16 :goto_9
+
+    .line 1756
+    :cond_a
+    invoke-static {v0, v8}, Lcom/gajae/teraboxhelper/Automation;->tapNodeOrBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;)Z
+
+    move-result v8
+
+    .line 1757
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    move/from16 v24, v1
+
+    const-string v1, "event gift_card_entry_tapped {\"centerX\":"
+
+    invoke-direct {v11, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v11, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v8}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v13, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-nez v8, :cond_b
+
+    const/4 v1, 0x0
+
+    return v1
+
+    .line 1765
+    :cond_b
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v8
+
+    .line 1769
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v4
+
+    const-wide/16 v10, 0xbb8
+
+    add-long/2addr v4, v10
+
+    .line 1770
+    :cond_c
+    :goto_6
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v10
+
+    cmp-long v1, v10, v4
+
+    if-gez v1, :cond_11
+
+    const-wide/16 v10, 0xfa
+
+    .line 1771
+    invoke-static {v10, v11}, Lcom/gajae/teraboxhelper/Automation;->sleepBriefly(J)V
+
+    .line 1772
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    if-nez v1, :cond_d
+
+    goto :goto_6
+
+    .line 1777
+    :cond_d
+    invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_e
+    :goto_7
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v10
+
+    if-eqz v10, :cond_c
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, La/A;
+
+    if-eqz v10, :cond_e
+
+    .line 1778
+    iget-boolean v11, v10, La/A;->h:Z
+
+    if-eqz v11, :cond_e
+
+    iget-object v11, v10, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v6, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_f
+
+    goto :goto_7
+
+    .line 1781
+    :cond_f
+    iget-object v11, v10, La/A;->c:Ljava/lang/String;
+
+    if-nez v11, :cond_10
+
+    move-object/from16 v11, v19
+
+    goto :goto_8
+
+    :cond_10
+    iget-object v11, v10, La/A;->c:Ljava/lang/String;
+
+    .line 1782
+    :goto_8
+    invoke-static {v10}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 1783
+    invoke-virtual {v11, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_11
+
+    invoke-virtual {v11, v15}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_11
+
+    .line 1784
+    invoke-virtual {v11, v14}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_11
+
+    .line 1785
+    invoke-virtual {v10, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_11
+
+    .line 1786
+    invoke-virtual {v10, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v10
+
+    if-eqz v10, :cond_e
+
+    :cond_11
+    move-wide/from16 v5, v17
+
+    move-wide/from16 v3, v20
+
+    move/from16 v1, v24
+
+    const/4 v2, 0x0
+
+    const/4 v10, 0x1
+
+    goto/16 :goto_0
+
+    :cond_12
+    :goto_9
+    move/from16 v24, v1
+
+    goto :goto_a
+
+    :cond_13
+    move/from16 v24, v1
+
+    move/from16 v25, v10
+
+    .line 1815
+    :goto_a
+    invoke-interface {v11}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    :goto_b
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_20
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, La/A;
+
+    move-object/from16 p0, v1
+
+    if-eqz v11, :cond_1e
+
+    .line 1816
+    iget-boolean v1, v11, La/A;->h:Z
+
+    if-eqz v1, :cond_1e
+
+    iget-object v1, v11, La/A;->a:Ljava/lang/String;
+
+    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_14
+
+    goto/16 :goto_13
+
+    .line 1819
+    :cond_14
+    iget-object v1, v11, La/A;->c:Ljava/lang/String;
+
+    if-nez v1, :cond_15
+
+    move-object/from16 v1, v19
+
+    goto :goto_c
+
+    :cond_15
+    iget-object v1, v11, La/A;->c:Ljava/lang/String;
+
+    .line 1820
+    :goto_c
+    invoke-static {v11}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v26
+
+    move-object/from16 v27, v6
+
+    invoke-virtual/range {v26 .. v26}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v6
+
+    move-object/from16 v26, v5
+
+    .line 1821
+    sget-object v5, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {v6, v5}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object v5
+
+    .line 1822
+    invoke-virtual {v6, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v28
+
+    move-object/from16 v29, v13
+
+    const-string v13, "watch video"
+
+    if-nez v28, :cond_17
+
+    .line 1823
+    invoke-virtual {v5, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v28
+
+    if-eqz v28, :cond_16
+
+    goto :goto_d
+
+    :cond_16
+    const/16 v28, 0x0
+
+    goto :goto_e
+
+    :cond_17
+    :goto_d
+    const/16 v28, 0x1
+
+    :goto_e
+    if-nez v28, :cond_19
+
+    .line 1824
+    invoke-virtual {v6, v3}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_19
+
+    .line 1825
+    invoke-virtual {v5, v13}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_18
+
+    goto :goto_f
+
+    :cond_18
+    const/4 v5, 0x0
+
+    goto :goto_10
+
+    :cond_19
+    :goto_f
+    const/4 v5, 0x1
+
+    .line 1826
+    :goto_10
+    invoke-virtual {v1, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_1b
+
+    invoke-virtual {v1, v15}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_1b
+
+    .line 1827
+    invoke-virtual {v1, v14}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1a
+
+    goto :goto_11
+
+    :cond_1a
+    if-eqz v5, :cond_1c
+
+    if-nez v10, :cond_1c
+
+    move-object v10, v11
+
+    goto :goto_12
+
+    :cond_1b
+    :goto_11
+    if-nez v8, :cond_1c
+
+    move-object v8, v11
+
+    :cond_1c
+    :goto_12
+    if-eqz v28, :cond_1f
+
+    .line 1834
+    invoke-virtual {v11}, La/A;->b()I
+
+    move-result v1
+
+    mul-int/lit8 v5, v7, 0x14
+
+    div-int/lit8 v5, v5, 0x64
+
+    if-lt v1, v5, :cond_1f
+
+    .line 1835
+    invoke-virtual {v11}, La/A;->b()I
+
+    move-result v1
+
+    mul-int/lit8 v5, v7, 0x46
+
+    div-int/lit8 v5, v5, 0x64
+
+    if-gt v1, v5, :cond_1f
+
+    if-eqz v9, :cond_1d
+
+    .line 1836
+    invoke-virtual {v11}, La/A;->b()I
+
+    move-result v1
+
+    invoke-virtual {v9}, La/A;->b()I
+
+    move-result v5
+
+    if-ge v1, v5, :cond_1f
+
+    :cond_1d
+    move-object v9, v11
+
+    goto :goto_14
+
+    :cond_1e
+    :goto_13
+    move-object/from16 v26, v5
+
+    move-object/from16 v27, v6
+
+    move-object/from16 v29, v13
+
+    :cond_1f
+    :goto_14
+    move-object/from16 v1, p0
+
+    move-object/from16 v5, v26
+
+    move-object/from16 v6, v27
+
+    move-object/from16 v13, v29
+
+    goto/16 :goto_b
+
+    :cond_20
+    move-object/from16 v26, v5
+
+    move-object/from16 v29, v13
+
+    if-eqz v8, :cond_22
+
+    .line 1847
+    invoke-virtual {v8}, La/A;->a()I
+
+    move-result v1
+
+    .line 1848
+    invoke-virtual {v8}, La/A;->b()I
+
+    move-result v2
+
+    .line 1849
+    invoke-static {v0, v8}, Lcom/gajae/teraboxhelper/Automation;->tapNodeOrBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;)Z
+
+    move-result v0
+
+    .line 1850
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v5, "event gift_card_watch_tapped {\"centerX\":"
+
+    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"resourceId\":\""
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 1854
+    iget-object v1, v8, La/A;->c:Ljava/lang/String;
+
+    if-nez v1, :cond_21
+
+    move-object/from16 v1, v19
+
+    goto :goto_15
+
+    :cond_21
+    iget-object v1, v8, La/A;->c:Ljava/lang/String;
+
+    :goto_15
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\",\"dispatchAccepted\":"
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    move-object/from16 v2, v29
+
+    .line 1850
+    invoke-static {v2, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+
+    :cond_22
+    move-object/from16 v2, v29
+
+    const-wide/16 v5, 0x5dc
+
+    .line 1858
+    const-string v1, "event gift_card_leftmost_coin_tapped {\"centerX\":"
+
+    if-eqz v9, :cond_23
+
+    if-eqz v25, :cond_23
+
+    .line 1863
+    invoke-virtual {v9}, La/A;->a()I
+
+    move-result v3
+
+    .line 1864
+    invoke-virtual {v9}, La/A;->b()I
+
+    move-result v8
+
+    mul-int/lit8 v9, v24, 0x3f
+
+    div-int/lit16 v9, v9, 0x3e8
+
+    sub-int/2addr v8, v9
+
+    const/4 v9, 0x1
+
+    invoke-static {v9, v8}, Ljava/lang/Math;->max(II)I
+
+    move-result v8
+
+    .line 1865
+    invoke-virtual {v0, v3, v8}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v9
+
+    .line 1866
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v11, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, ",\"anchoredToCaption\":true,\"dispatchAccepted\":"
+
+    invoke-virtual {v11, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v2, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v9, :cond_23
+
+    .line 1873
+    invoke-static {v5, v6}, Lcom/gajae/teraboxhelper/Automation;->sleepBriefly(J)V
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_23
+    if-eqz v10, :cond_24
+
+    if-eqz v25, :cond_24
+
+    .line 1879
+    invoke-virtual {v10}, La/A;->a()I
+
+    move-result v1
+
+    .line 1880
+    invoke-virtual {v10}, La/A;->b()I
+
+    move-result v3
+
+    .line 1881
+    invoke-static {v0, v10}, Lcom/gajae/teraboxhelper/Automation;->tapNodeOrBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;)Z
+
+    move-result v0
+
+    .line 1882
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string v6, "event gift_card_watch_label_tapped {\"centerX\":"
+
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-object/from16 v1, v26
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v2, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+
+    :cond_24
+    if-eqz v25, :cond_25
+
+    .line 1889
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v8
+
+    sub-long v8, v8, v22
+
+    const-wide/16 v10, 0x1770
+
+    cmp-long v3, v8, v10
+
+    if-ltz v3, :cond_25
+
+    move/from16 v3, v24
+
+    mul-int/lit16 v8, v3, 0x8f
+
+    .line 1894
+    div-int/lit16 v8, v8, 0x3e8
+
+    mul-int/lit16 v9, v3, 0x37f
+
+    .line 1895
+    div-int/lit16 v9, v9, 0x3e8
+
+    .line 1896
+    invoke-virtual {v0, v8, v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v10
+
+    .line 1897
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v11, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"anchoredToCaption\":false,\"dispatchAccepted\":"
+
+    invoke-virtual {v11, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v10}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v2, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v10, :cond_26
+
+    .line 1903
+    invoke-static {v5, v6}, Lcom/gajae/teraboxhelper/Automation;->sleepBriefly(J)V
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_25
+    move/from16 v3, v24
+
+    :cond_26
+    const-wide/16 v1, 0x1f4
+
+    .line 1907
+    invoke-static {v1, v2}, Lcom/gajae/teraboxhelper/Automation;->sleepBriefly(J)V
+
+    goto :goto_17
+
+    :cond_27
+    :goto_16
+    move-wide/from16 v20, v3
+
+    move-wide/from16 v17, v5
+
+    move-wide/from16 v22, v8
+
+    move/from16 v25, v10
+
+    move v3, v1
+
+    const-wide/16 v1, 0x1f4
+
+    .line 1718
+    invoke-static {v1, v2}, Lcom/gajae/teraboxhelper/Automation;->sleepBriefly(J)V
+
+    :goto_17
+    move v1, v3
+
+    move-wide/from16 v5, v17
+
+    move-wide/from16 v3, v20
+
+    move-wide/from16 v8, v22
+
+    move/from16 v10, v25
+
+    const/4 v2, 0x0
+
+    goto/16 :goto_0
+
+    :cond_28
+    move-wide/from16 v20, v3
+
+    move/from16 v25, v10
+
+    move-object v2, v13
+
+    .line 1909
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event gift_card_entry_timeout {\"elapsedMs\":"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 1911
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    sub-long v3, v3, v20
+
+    invoke-virtual {v0, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"giftTapped\":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move/from16 v1, v25
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 1909
+    invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public static openDailyBenefitPanelFromHome(Ljava/lang/Object;)Z
+    .locals 8
+
+    .line 6094
+    sget-boolean v0, Lcom/gajae/teraboxhelper/Automation;->chestTappedThisRound:Z
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_f
+
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v0, :cond_0
+
+    goto/16 :goto_6
+
+    .line 6097
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 6099
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_e
+
+    .line 6100
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    goto/16 :goto_5
+
+    .line 6103
+    :cond_1
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->isDailyBenefitPanel(Ljava/util/List;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_e
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->benefitsPanelVisible(Ljava/util/List;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    goto/16 :goto_5
+
+    .line 6106
+    :cond_2
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->homeMarkersVisible(Ljava/util/List;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    return v1
+
+    :cond_3
+    const/4 v2, 0x1
+
+    .line 6109
+    sput-boolean v2, Lcom/gajae/teraboxhelper/Automation;->chestTappedThisRound:Z
+
+    .line 6117
+    const-string v3, "none"
+
+    .line 6118
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :cond_4
+    :goto_0
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_b
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, La/A;
+
+    if-eqz v5, :cond_4
+
+    .line 6119
+    iget-object v6, v5, La/A;->c:Ljava/lang/String;
+
+    if-nez v6, :cond_5
+
+    goto :goto_0
+
+    .line 6122
+    :cond_5
+    iget-object v6, v5, La/A;->c:Ljava/lang/String;
+
+    .line 6123
+    const-string v7, "/bonus_bag"
+
+    invoke-virtual {v6, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v7
+
+    if-nez v7, :cond_6
+
+    const-string v7, "/treasure_chest"
+
+    invoke-virtual {v6, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_4
+
+    .line 6129
+    :cond_6
+    invoke-virtual {v5}, La/A;->a()I
+
+    move-result v4
+
+    .line 6130
+    invoke-virtual {v5}, La/A;->b()I
+
+    move-result v6
+
+    if-lez v4, :cond_b
+
+    if-gtz v6, :cond_7
+
+    goto :goto_3
+
+    .line 6142
+    :cond_7
+    iget v3, v5, La/A;->k:I
+
+    iget v7, v5, La/A;->i:I
+
+    sub-int/2addr v3, v7
+
+    iget v7, v5, La/A;->l:I
+
+    iget v5, v5, La/A;->j:I
+
+    sub-int/2addr v7, v5
+
+    invoke-static {v3, v7}, Ljava/lang/Math;->min(II)I
+
+    move-result v3
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    .line 6145
+    invoke-static {v0, v4, v6, v2}, Lcom/gajae/teraboxhelper/Automation;->closeSitsNear(Ljava/util/List;III)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    .line 6147
+    div-int/lit8 v0, v2, 0x4
+
+    sub-int v0, v4, v0
+
+    .line 6148
+    div-int/lit8 v2, v2, 0x6
+
+    add-int/2addr v2, v6
+
+    goto :goto_1
+
+    :cond_8
+    move v0, v4
+
+    move v2, v6
+
+    :goto_1
+    if-lez v0, :cond_a
+
+    if-gtz v2, :cond_9
+
+    goto :goto_2
+
+    :cond_9
+    move v4, v0
+
+    move v6, v2
+
+    .line 6154
+    :cond_a
+    :goto_2
+    invoke-virtual {p0, v4, v6}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v0
+
+    .line 6155
+    const-string v3, "resource_id"
+
+    goto :goto_4
+
+    :cond_b
+    :goto_3
+    move v0, v1
+
+    :goto_4
+    if-nez v0, :cond_c
+
+    .line 6161
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v0
+
+    .line 6162
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v2
+
+    mul-int/lit16 v0, v0, 0x35d
+
+    .line 6163
+    div-int/lit16 v0, v0, 0x3e8
+
+    mul-int/lit16 v2, v2, 0x294
+
+    div-int/lit16 v2, v2, 0x3e8
+
+    invoke-virtual {p0, v0, v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v0
+
+    .line 6165
+    const-string v3, "permille"
+
+    .line 6167
+    :cond_c
+    const-string v2, "TBHelper"
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "event daily_benefit_chest_tapped {\"accepted\":"
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v5, ",\"how\":\""
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "\",\"screen\":\""
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 6170
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v3
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, "x"
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result p0
+
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, "\"}"
+
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 6167
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v0, :cond_d
+
+    const-wide/16 v2, 0x9c4
+
+    .line 6172
+    invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_d
+    return v0
+
+    :catch_0
+    :cond_e
+    :goto_5
+    return v1
+
+    .line 6176
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :cond_f
+    :goto_6
+    return v1
+.end method
+
+.method public static openGoldCentreFromHome(Ljava/lang/Object;)Z
+    .locals 8
+
+    .line 6013
+    const-string v0, "TBHelper"
+
+    .line 0
+    const-string v1, "event gold_centre_menu_opened {\"dispatchAccepted\":"
+
+    const-string v2, "event gold_centre_avatar_tapped {\"dispatchAccepted\":"
+
+    .line 6013
+    sget-boolean v3, Lcom/gajae/teraboxhelper/Automation;->goldMenuOpenedThisRound:Z
+
+    const/4 v4, 0x0
+
+    if-nez v3, :cond_8
+
+    instance-of v3, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v3, :cond_0
+
+    goto/16 :goto_1
+
+    .line 6016
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 6018
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_7
+
+    .line 6019
+    invoke-interface {v3}, Ljava/util/List;->isEmpty()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_1
+
+    goto/16 :goto_0
+
+    .line 6022
+    :cond_1
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->benefitsPanelVisible(Ljava/util/List;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_2
+
+    return v4
+
+    .line 6025
+    :cond_2
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->homeMarkersVisible(Ljava/util/List;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    return v4
+
+    :cond_3
+    const/4 v3, 0x1
+
+    .line 6028
+    sput-boolean v3, Lcom/gajae/teraboxhelper/Automation;->goldMenuOpenedThisRound:Z
+
+    .line 6034
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v3
+
+    .line 6035
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v5
+
+    mul-int/lit8 v6, v3, 0x4f
+
+    .line 6036
+    div-int/lit16 v6, v6, 0x3e8
+
+    mul-int/lit8 v7, v5, 0x3e
+
+    div-int/lit16 v7, v7, 0x3e8
+
+    invoke-virtual {p0, v6, v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v6
+
+    .line 6038
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"screen\":\""
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, "x"
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, "\"}"
+
+    invoke-virtual {v7, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v0, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-nez v6, :cond_4
+
+    return v4
+
+    :cond_4
+    const-wide/16 v6, 0x708
+
+    .line 6044
+    invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 6048
+    const-string v2, "Gold \uc13c\ud130"
+
+    invoke-static {p0, v2, v4}, Lcom/gajae/teraboxhelper/Automation;->tapLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;I)Z
+
+    move-result v2
+
+    if-nez v2, :cond_5
+
+    mul-int/lit16 v3, v3, 0x11a
+
+    .line 6053
+    div-int/lit16 v3, v3, 0x3e8
+
+    mul-int/lit16 v5, v5, 0x2cc
+
+    div-int/lit16 v5, v5, 0x3e8
+
+    invoke-virtual {p0, v3, v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v2
+
+    .line 6056
+    :cond_5
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "}"
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v2, :cond_6
+
+    const-wide/16 v0, 0xbb8
+
+    .line 6059
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_6
+    return v2
+
+    :catch_0
+    :cond_7
+    :goto_0
+    return v4
+
+    .line 6063
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :cond_8
+    :goto_1
+    return v4
+.end method
+
+.method static owedBookingSkipReason(IZIZZZ)Ljava/lang/String;
+    .locals 0
+
+    if-gtz p0, :cond_0
+
+    .line 915
+    const-string p0, "nothing owed"
+
+    return-object p0
+
+    :cond_0
+    if-eqz p1, :cond_1
+
+    .line 918
+    const-string p0, "account cycle pending"
+
+    return-object p0
+
+    :cond_1
+    if-nez p3, :cond_4
+
+    if-nez p4, :cond_4
+
+    if-eqz p5, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    const/16 p0, 0x28
+
+    if-lt p2, p0, :cond_3
+
+    .line 924
+    const-string p0, "daily follow-up limit"
+
+    return-object p0
+
+    :cond_3
+    const/4 p0, 0x0
+
+    return-object p0
+
+    .line 921
+    :cond_4
+    :goto_0
+    const-string p0, "allowance spent"
+
+    return-object p0
+.end method
+
+.method private static pangleDiagnosticDue()Z
+    .locals 6
+
+    .line 1089
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    .line 1090
+    sget-wide v2, Lcom/gajae/teraboxhelper/Automation;->lastAdvanceDiagnosticAt:J
+
+    sub-long v2, v0, v2
+
+    const-wide/16 v4, 0x1388
+
+    cmp-long v2, v2, v4
+
+    if-gez v2, :cond_0
+
+    const/4 v0, 0x0
+
+    return v0
+
+    .line 1093
+    :cond_0
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastAdvanceDiagnosticAt:J
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method private static parseGold(Ljava/lang/String;)J
+    .locals 4
+
+    const-wide/16 v0, 0x0
+
+    if-eqz p0, :cond_1
+
+    .line 10587
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    goto :goto_0
+
+    .line 10591
+    :cond_0
+    :try_start_0
+    const-string v2, ","
+
+    const-string v3, ""
+
+    invoke-virtual {p0, v2, v3}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v0
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_1
+    :goto_0
+    return-wide v0
+.end method
+
+.method static parseProgress(Ljava/lang/String;)[I
+    .locals 3
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 44
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 45
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    return-object v0
+
+    .line 48
+    :cond_1
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->PROGRESS:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v1, p0}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object p0
+
+    .line 49
+    invoke-virtual {p0}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return-object v0
+
+    :cond_2
+    const/4 v1, 0x1
+
+    .line 53
+    :try_start_0
+    invoke-virtual {p0, v1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v1
+
+    const/4 v2, 0x2
+
+    .line 54
+    invoke-virtual {p0, v2}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result p0
+
+    if-ltz v1, :cond_4
+
+    if-lez p0, :cond_4
+
+    if-le v1, p0, :cond_3
+
+    goto :goto_0
+
+    .line 58
+    :cond_3
+    filled-new-array {v1, p0}, [I
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    :cond_4
+    :goto_0
+    return-object v0
+.end method
+
+.method public static pauseBeforeBenefitsRetry()V
+    .locals 2
+
+    const-wide/16 v0, 0x4b0
+
+    .line 5778
+    :try_start_0
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    .line 5780
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
+
+    :goto_0
+    return-void
+.end method
+
+.method private static performAccountSwitch(Lcom/gajae/teraboxhelper/RewardAccessibilityService;ILjava/lang/String;)Z
+    .locals 6
+
+    .line 7728
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->resetHostTask(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    .line 7729
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->forceStopHost(Ljava/lang/Object;)Z
+
+    .line 7732
+    :cond_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->switchToNextAccount(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    const/4 v0, 0x0
+
+    move v1, v0
+
+    .line 7738
+    :goto_0
+    const-string v2, "}"
+
+    const-string v3, "TBHelper"
+
+    if-nez p2, :cond_2
+
+    const/4 v4, 0x2
+
+    if-ge v1, v4, :cond_2
+
+    .line 7742
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    .line 7743
+    const-string v1, "event account_cycle_retry_skipped {}"
+
+    invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    goto :goto_1
+
+    :cond_1
+    const-wide/16 v4, 0x2ee0
+
+    .line 7750
+    :try_start_0
+    invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 7755
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->dismissNotRespondingDialog(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    .line 7756
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    const-string v4, "event account_cycle_retry {\"attempt\":"
+
+    invoke-direct {p2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    add-int/lit8 v1, v1, 0x1
+
+    invoke-virtual {p2, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {v3, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7758
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->switchToNextAccount(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    goto :goto_0
+
+    .line 7752
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v0
+
+    :cond_2
+    :goto_1
+    if-nez p2, :cond_3
+
+    .line 7761
+    const-string p0, "event account_cycle_no_switch {}"
+
+    invoke-static {v3, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+
+    .line 7769
+    :cond_3
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+
+    move-result p2
+
+    const/4 v1, 0x3
+
+    const/4 v4, 0x1
+
+    if-lt p2, v1, :cond_4
+
+    move v0, v4
+
+    .line 7770
+    :cond_4
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetBenefitEntryFailures()V
+
+    .line 7771
+    const-string p2, "event benefit_entry_failures_reset {}"
+
+    invoke-static {v3, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7772
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->scheduleCycleRun(Landroid/content/Context;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_5
+
+    if-nez v0, :cond_5
+
+    add-int/2addr p1, v4
+
+    .line 7785
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->setCycleCount(Landroid/content/Context;I)V
+
+    .line 7787
+    :cond_5
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string p1, "event account_cycle_run_booked {\"booked\":"
+
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"entryDriven\":"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v3, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return p2
+.end method
+
+.method private static pipeList(Ljava/lang/String;)Ljava/lang/String;
+    .locals 5
+
+    .line 9829
+    new-instance v0, Ljava/util/LinkedHashSet;
+
+    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
+
+    if-eqz p0, :cond_1
+
+    .line 9831
+    const-string v1, "\\|"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object p0
+
+    array-length v1, p0
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v1, :cond_1
+
+    aget-object v3, p0, v2
+
+    .line 9832
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_0
+
+    .line 9833
+    invoke-virtual {v0, v3}, Ljava/util/LinkedHashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    .line 9837
+    :cond_1
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 9838
+    invoke-virtual {v0}, Ljava/util/LinkedHashSet;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_1
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    const/16 v2, 0x7c
+
+    if-eqz v1, :cond_2
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/String;
+
+    .line 9839
+    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_1
+
+    .line 9841
+    :cond_2
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v0
+
+    if-lez v0, :cond_3
+
+    .line 9842
+    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 9844
+    :cond_3
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+
+    .line 11842
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    return-object p2
+.end method
+
+.method static progressForToday(Landroid/content/Context;)Ljava/lang/String;
+    .locals 7
+
+    .line 6773
+    const-string v0, ""
+
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    .line 6777
+    :cond_0
+    const-string v1, "reward_progress"
+
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_3
+
+    .line 6778
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    goto :goto_0
+
+    .line 6781
+    :cond_1
+    const-string v2, "reward_progress_at"
+
+    const-wide/16 v3, 0x0
+
+    invoke-interface {p0, v2, v3, v4}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v5
+
+    cmp-long p0, v5, v3
+
+    if-lez p0, :cond_3
+
+    .line 6782
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v5, v6}, Lcom/gajae/teraboxhelper/Automation;->dayKeyAt(J)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-nez p0, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    return-object v1
+
+    :catch_0
+    :cond_3
+    :goto_0
+    return-object v0
+.end method
+
+.method public static progressUnavailableDetail()Ljava/lang/String;
+    .locals 1
+
+    .line 190
+    const-string v0, "\uc9c4\ud589 \ubd88\uac00: \ud61c\ud0dd \ud398\uc774\uc9c0 \uc5c6\uc74c (\ub2e4\ub978 \uacc4\uc815\uc73c\ub85c \uc804\ud658)"
+
+    return-object v0
+.end method
+
+.method public static promoDismissedThisAttempt(II)Z
+    .locals 2
+
+    .line 2403
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->promoRoundSeen:I
+
+    const/4 v1, 0x0
+
+    if-ne p0, v0, :cond_0
+
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->promoAttemptSeen:I
+
+    if-eq p1, v0, :cond_1
+
+    .line 2404
+    :cond_0
+    sput p0, Lcom/gajae/teraboxhelper/Automation;->promoRoundSeen:I
+
+    .line 2405
+    sput p1, Lcom/gajae/teraboxhelper/Automation;->promoAttemptSeen:I
+
+    .line 2406
+    sget-object p0, Lcom/gajae/teraboxhelper/Automation;->promoCountThisAttempt:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-virtual {p0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
+
+    .line 2408
+    :cond_1
+    sget-object p0, Lcom/gajae/teraboxhelper/Automation;->promoCountThisAttempt:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+
+    move-result p0
+
+    const/4 p1, 0x1
+
+    if-lt p0, p1, :cond_2
+
+    move v1, p1
+
+    :cond_2
+    return v1
+.end method
+
+.method public static promoLooksLikeRewardUi(Ljava/lang/Object;)Z
+    .locals 5
+
+    .line 2437
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 2440
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 2442
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_8
+
+    .line 2443
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    goto :goto_3
+
+    .line 2447
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
+
+    move-result v0
+
+    const/4 v2, 0x1
+
+    if-ltz v0, :cond_2
+
+    return v2
+
+    .line 2450
+    :cond_2
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_3
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, La/A;
+
+    if-nez v0, :cond_4
+
+    goto :goto_0
+
+    .line 2454
+    :cond_4
+    iget-object v3, v0, La/A;->c:Ljava/lang/String;
+
+    if-nez v3, :cond_5
+
+    const-string v3, ""
+
+    goto :goto_1
+
+    :cond_5
+    iget-object v3, v0, La/A;->c:Ljava/lang/String;
+
+    .line 2455
+    :goto_1
+    const-string v4, "/tv_get_success"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_7
+
+    const-string v4, "/tv_continue"
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_7
+
+    const-string v4, "mbridge_reward"
+
+    .line 2456
+    invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_6
+
+    goto :goto_2
+
+    .line 2459
+    :cond_6
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 2460
+    const-string v3, "\uc218\ub839 \uc131\uacf5"
+
+    invoke-virtual {v0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "\uc601\uc0c1 \uacc4\uc18d \ubcf4\uae30"
+
+    .line 2461
+    invoke-virtual {v0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_7
+
+    const-string v3, "\ubcf4\uc0c1 \uc9c0\uae09"
+
+    .line 2462
+    invoke-virtual {v0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz v0, :cond_3
+
+    :cond_7
+    :goto_2
+    return v2
+
+    :catch_0
+    :cond_8
+    :goto_3
+    return v1
+.end method
+
+.method private static readAccountId(Lcom/gajae/teraboxhelper/RewardAccessibilityService;I)Z
+    .locals 9
+
+    .line 7336
+    const-string v0, "account_id"
+
+    const-string v1, ""
+
+    const-string v2, "account_order"
+
+    const-string v3, "|"
+
+    const/4 v4, 0x0
+
+    move v5, v4
+
+    :goto_0
+    if-ge v5, p1, :cond_4
+
+    .line 7337
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v6
+
+    invoke-static {v6}, Lcom/gajae/teraboxhelper/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v6
+
+    .line 7338
+    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v7
+
+    if-nez v7, :cond_3
+
+    .line 7347
+    invoke-static {p0, v6}, Lcom/gajae/teraboxhelper/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 7348
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v5
+
+    .line 7349
+    invoke-interface {v5, v2, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    .line 7350
+    invoke-interface {v5, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7351
+    invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v5
+
+    invoke-interface {v5, v0, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    .line 7352
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v7, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_1
+
+    .line 7353
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v7}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_0
+
+    move-object v7, v3
+
+    :cond_0
+    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 7355
+    :cond_1
+    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    .line 7358
+    const-string v1, "reward_progress"
+
+    invoke-interface {v0, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v1
+
+    const-string v2, "reward_progress_at"
+
+    invoke-interface {v1, v2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 7360
+    :cond_2
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 7361
+    const-string v0, "TBHelper"
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "event account_identified {\"id\":\""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\",\"storage\":\""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "\",\"relinked\":"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 7364
+    invoke-virtual {p1, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    const/4 v3, 0x1
+
+    xor-int/2addr v2, v3
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v2, "}"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7361
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 7368
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->ensureAccountName(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v3
+
+    :cond_3
+    const-wide/16 v6, 0x384
+
+    .line 7371
+    invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto/16 :goto_0
+
+    .line 7374
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :cond_4
+    return v4
+.end method
+
+.method private static readAndRememberEmail(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 11681
+    const-string v0, "nickname"
+
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->tapResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+
+    move-result v0
+
+    const-string v1, "event account_email_not_found {\"account\":\""
+
+    const-string v2, "TBHelper"
+
+    if-nez v0, :cond_0
+
+    .line 11682
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\",\"reason\":\"nickname_not_tapped\"}"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    .line 11686
+    :cond_0
+    const-string v0, "tv_email"
+
+    const-wide/16 v3, 0x2710
+
+    invoke-static {p0, v0, v3, v4}, Lcom/gajae/teraboxhelper/Automation;->awaitResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    .line 11687
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\",\"reason\":\"email_not_visible\"}"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    .line 11691
+    :cond_1
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->accountEmailFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 11692
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    .line 11693
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\",\"reason\":\"email_empty\"}"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    .line 11697
+    :cond_2
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 11698
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    .line 11699
+    invoke-static {p0, v1, p1}, Lcom/gajae/teraboxhelper/Automation;->migrateAccount(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 11701
+    :cond_3
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v5, "acct_of_"
+
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 11702
+    invoke-interface {v3, v4, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v5, "email_of_"
+
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 11703
+    invoke-interface {v3, v4, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v5, "email_shown_"
+
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 11708
+    invoke-interface {v3, v4, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    .line 11709
+    invoke-interface {v3}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 11713
+    invoke-static {p0, p1, v0}, Lcom/gajae/teraboxhelper/Automation;->rememberEmailAtStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 11721
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v3, "event account_email_read {\"account\":\""
+
+    invoke-direct {p0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "\",\"email\":\""
+
+    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\",\"migratedFrom\":\""
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 11723
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_5
+
+    :cond_4
+    const-string v1, ""
+
+    :cond_5
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\"}"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 11721
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method private static readPickerFully(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/util/List;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/gajae/teraboxhelper/RewardAccessibilityService;",
+            ")",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;"
+        }
+    .end annotation
+
+    .line 9262
+    const-string v0, "com.google.android.gms"
+
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v1
+
+    .line 9263
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->countPickerEmails(Ljava/util/List;)I
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    :goto_0
+    const/4 v4, 0x4
+
+    if-ge v3, v4, :cond_2
+
+    if-lt v2, v4, :cond_0
+
+    goto :goto_2
+
+    :cond_0
+    const-wide/16 v4, 0x258
+
+    .line 9269
+    :try_start_0
+    invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 9274
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v4
+
+    .line 9275
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->countPickerEmails(Ljava/util/List;)I
+
+    move-result v5
+
+    if-gt v5, v2, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    move-object v1, v4
+
+    move v2, v5
+
+    :goto_1
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    .line 9271
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :cond_2
+    :goto_2
+    if-lez v2, :cond_3
+
+    .line 9283
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v0, "event account_picker_read {\"emails\":"
+
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "TBHelper"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_3
+    return-object v1
+.end method
+
+.method private static recordStageProgress(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 13
+
+    if-eqz p1, :cond_a
+
+    .line 7119
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_a
+
+    if-nez p2, :cond_0
+
+    goto/16 :goto_2
+
+    .line 7122
+    :cond_0
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->PROGRESS:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v0, p2}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object p2
+
+    .line 7123
+    invoke-virtual {p2}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    return-void
+
+    :cond_1
+    const/4 v0, 0x1
+
+    .line 7129
+    :try_start_0
+    invoke-virtual {p2, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v1
+
+    const/4 v2, 0x2
+
+    .line 7130
+    invoke-virtual {p2, v2}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {p2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result p2
+    :try_end_0
+    .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_1
+
+    if-lez p2, :cond_a
+
+    const/16 v3, 0xc8
+
+    if-ge p2, v3, :cond_a
+
+    if-ltz v1, :cond_a
+
+    if-le v1, p2, :cond_2
+
+    goto/16 :goto_2
+
+    .line 7141
+    :cond_2
+    :try_start_1
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    if-nez p0, :cond_3
+
+    return-void
+
+    .line 7145
+    :cond_3
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->stageLedgerKey(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 7146
+    const-string v3, ""
+
+    invoke-interface {p0, p1, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 7148
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 7149
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    const/16 v6, 0x3a
+
+    const/16 v7, 0x7c
+
+    if-nez v5, :cond_8
+
+    .line 7150
+    const-string v5, "\\|"
+
+    invoke-virtual {v3, v5}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v3
+
+    array-length v5, v3
+
+    const/4 v8, 0x0
+
+    move v9, v8
+
+    :goto_0
+    if-ge v9, v5, :cond_8
+
+    aget-object v10, v3, v9
+
+    .line 7151
+    const-string v11, ":"
+
+    invoke-virtual {v10, v11}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 7152
+    array-length v11, v10
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+
+    if-eq v11, v2, :cond_4
+
+    goto :goto_1
+
+    .line 7158
+    :cond_4
+    :try_start_2
+    aget-object v11, v10, v8
+
+    invoke-static {v11}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v11
+
+    .line 7159
+    aget-object v10, v10, v0
+
+    invoke-static {v10}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v10
+    :try_end_2
+    .catch Ljava/lang/NumberFormatException; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
+
+    if-ne v11, p2, :cond_5
+
+    if-le v10, v1, :cond_7
+
+    move v1, v10
+
+    goto :goto_1
+
+    .line 7169
+    :cond_5
+    :try_start_3
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v12
+
+    if-lez v12, :cond_6
+
+    .line 7170
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 7172
+    :cond_6
+    invoke-virtual {v4, v11}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    :catch_0
+    :cond_7
+    :goto_1
+    add-int/lit8 v9, v9, 0x1
+
+    goto :goto_0
+
+    .line 7175
+    :cond_8
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->length()I
+
+    move-result v0
+
+    if-lez v0, :cond_9
+
+    .line 7176
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 7178
+    :cond_9
+    invoke-virtual {v4, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 7179
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_3
+    .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_1
+
+    :catch_1
+    :cond_a
+    :goto_2
+    return-void
+.end method
+
+.method public static recoverTimedOutAd(Ljava/lang/Object;)Z
+    .locals 3
+
+    .line 5593
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->resetHostTask(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    .line 5601
+    invoke-static {v1, v0, v2}, Lcom/gajae/teraboxhelper/TimeoutRecoveryPolicy;->shouldEscalateAfterCleanHome(ZZZ)Z
+
+    move-result v1
+
+    const-string v2, "TBHelper"
+
+    if-eqz v1, :cond_0
+
+    .line 5602
+    const-string v0, "event timeout_recovery_force_stop_started {\"reason\":\"home_not_confirmed\",\"expiredAd\":true}"
+
+    invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 5605
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->forceStopHost(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    .line 5607
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event timeout_recovery_force_stop_result {\"homeReady\":"
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"alreadyEscalated\":true}"
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 5611
+    :cond_0
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event timeout_clean_task_recovery {\"homeReady\":"
+
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "}"
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+.end method
+
+.method public static registerService(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 3419
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-eqz v0, :cond_0
+
+    .line 3420
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->activeService:Lcom/gajae/teraboxhelper/ServiceHandle;
+
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    invoke-virtual {v0, p0}, Lcom/gajae/teraboxhelper/ServiceHandle;->register(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method private static relaunchHostAfterHome(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+    .locals 5
+
+    const-string v0, "event host_relaunched_after_home {\"ready\":"
+
+    const/4 v1, 0x0
+
+    .line 9056
+    :try_start_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostForeground(Landroid/content/Context;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    return v1
+
+    .line 9060
+    :cond_0
+    const-string v2, "com.dubox.drive"
+
+    const-wide/16 v3, 0x2ee0
+
+    invoke-static {p0, v2, v3, v4}, Lcom/gajae/teraboxhelper/Automation;->awaitPackage(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result p0
+
+    .line 9061
+    const-string v2, "TBHelper"
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    return v1
+
+    .line 9065
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v1
+.end method
+
+.method public static rememberAccount(Landroid/content/Context;Ljava/lang/String;)V
+    .locals 2
+
+    .line 6525
+    const-string v0, "account_id"
+
+    if-eqz p1, :cond_2
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    .line 6529
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 6530
+    const-string v1, ""
+
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 6531
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    .line 6532
+    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    .line 6535
+    const-string p1, "reward_progress"
+
+    invoke-interface {p0, p1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p1
+
+    const-string v0, "reward_progress_at"
+
+    invoke-interface {p1, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 6537
+    :cond_1
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method private static rememberAccountName(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
+
+    const-string v0, "name_of_"
+
+    if-eqz p1, :cond_1
+
+    .line 11475
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    if-eqz p2, :cond_1
+
+    invoke-virtual {p2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    .line 11479
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 11480
+    invoke-virtual {p2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    .line 11481
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public static rememberAccountSnapshot(Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 8
+
+    .line 10689
+    const-string v0, "account_order"
+
+    .line 0
+    const-string v1, "|"
+
+    const-string v2, "prog_"
+
+    const-string v3, "gold_"
+
+    .line 10689
+    instance-of v4, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v4, :cond_0
+
+    return-void
+
+    .line 10692
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 10693
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 10694
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_1
+
+    return-void
+
+    .line 10697
+    :cond_1
+    invoke-static {p0, v4}, Lcom/gajae/teraboxhelper/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 10699
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v5
+
+    .line 10700
+    invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v6
+
+    .line 10701
+    const-string v7, "account_id"
+
+    invoke-interface {v6, v7, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    if-eqz p1, :cond_2
+
+    .line 10702
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v7
+
+    if-nez v7, :cond_2
+
+    .line 10703
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v6, v3, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 10708
+    :cond_2
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->latestProgress(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 10709
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p1
+
+    if-nez p1, :cond_3
+
+    .line 10710
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {v6, p1, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 10713
+    :cond_3
+    const-string p0, ""
+
+    invoke-interface {v5, v0, p0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 10714
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_5
+
+    .line 10715
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    move-object p0, v1
+
+    :cond_4
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-interface {v6, v0, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 10717
+    :cond_5
+    invoke-interface {v6}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static rememberAccountSnapshotSafe(Ljava/lang/Object;)V
+    .locals 2
+
+    .line 10573
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 10576
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 10577
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->registerService(Ljava/lang/Object;)V
+
+    .line 10578
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->latestGold(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 10579
+    invoke-static {p0, v0}, Lcom/gajae/teraboxhelper/Automation;->rememberAccountSnapshot(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 10582
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->parseGold(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->creditGoldEarnedWhileAway(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)V
+
+    return-void
+.end method
+
+.method private static rememberEmailAccount(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 4
+
+    const-string v0, "acct_of_"
+
+    if-eqz p1, :cond_2
+
+    .line 9704
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    if-eqz p2, :cond_2
+
+    invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    .line 9711
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v1
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, ""
+
+    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    .line 9712
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    invoke-virtual {v1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    .line 9715
+    invoke-static {p0, v1, p1}, Lcom/gajae/teraboxhelper/Automation;->isStorageSharedWithOtherEmail(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    .line 9716
+    invoke-static {p0, v1, p2}, Lcom/gajae/teraboxhelper/Automation;->migrateAccount(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 9719
+    :cond_1
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method private static rememberEmailAtStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 3
+
+    const-string v0, "storage_of_"
+
+    const-string v1, "email_at_"
+
+    if-eqz p0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    .line 7519
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    if-eqz p2, :cond_2
+
+    .line 7520
+    invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    goto :goto_0
+
+    .line 7524
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7525
+    invoke-interface {p0, v1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7526
+    invoke-interface {p0, v1, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    .line 7527
+    invoke-static {p2}, Lcom/gajae/teraboxhelper/Automation;->maskEmail(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7528
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    invoke-virtual {v1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_1
+
+    .line 7529
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-interface {p0, p2, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 7531
+    :cond_1
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public static rememberService(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 3039
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-eqz v0, :cond_0
+
+    .line 3040
+    sput-object p0, Lcom/gajae/teraboxhelper/Automation;->lastService:Ljava/lang/Object;
+
+    :cond_0
+    return-void
+.end method
+
+.method public static rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
+    .locals 2
+
+    .line 6545
+    const-string v0, ""
+
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v1, "account_id"
+
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    return-object v0
+.end method
+
+.method private static removeAdFamilyLabel(Landroid/view/WindowManager;Landroid/view/View;ZJ)V
+    .locals 1
+
+    const-string v0, "event ad_family_label_hidden {\"adGone\":"
+
+    .line 2822
+    :try_start_0
+    invoke-interface {p0, p1}, Landroid/view/WindowManager;->removeViewImmediate(Landroid/view/View;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 2826
+    :catch_0
+    sget-object p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    if-ne p0, p1, :cond_0
+
+    const/4 p0, 0x0
+
+    .line 2827
+    sput-object p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    .line 2828
+    sput-object p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelWindow:Landroid/view/WindowManager;
+
+    const/4 p0, 0x0
+
+    .line 2829
+    sput-boolean p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelRequested:Z
+
+    .line 2830
+    const-string p0, ""
+
+    sput-object p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2831
+    sput-object p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    .line 2834
+    :cond_0
+    :try_start_1
+    const-string p0, "TBHelper"
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p2, ",\"ageMs\":"
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, p3, p4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p2, "}"
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+
+    :catch_1
+    return-void
+.end method
+
+.method public static reportProgressUnavailable(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 7700
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-eqz v0, :cond_0
+
+    .line 7701
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->showProgressUnavailable(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static resetAdPatternTracking()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 1318
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->pangleAdSeenAt:J
+
+    .line 1319
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->vungleAdSeenAt:J
+
+    .line 1320
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->vungleCloseSeenAt:J
+
+    .line 1321
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->countdownSeenAt:J
+
+    const/4 v0, 0x0
+
+    .line 1322
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->mbridgePlayableSkipSeenThisAd:Z
+
+    .line 1326
+    invoke-static {}, Lcom/gajae/teraboxhelper/AdPatternTrace;->resetForNewAd()V
+
+    .line 1327
+    invoke-static {}, Lcom/gajae/teraboxhelper/AdCloseController;->resetVungleCloseAttempts()V
+
+    return-void
+.end method
+
+.method public static resetAdStartFailures()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 6970
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->adStartFailures:I
+
+    return-void
+.end method
+
+.method public static resetAdStartLatency()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 3270
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->slowStartUntilMs:J
+
+    return-void
+.end method
+
+.method public static resetAdsThisRound()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 3027
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->adsThisRound:I
+
+    .line 3028
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->usedFallbackCloseLastAd:Z
+
+    return-void
+.end method
+
+.method public static resetAdvancePageTracking()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1115
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->advancePageTaps:I
+
+    return-void
+.end method
+
+.method public static resetBenefitEntryFailures()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 240
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->consecutiveEntryFailures:I
+
+    return-void
+.end method
+
+.method public static resetChestTap()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 6218
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->chestTappedThisRound:Z
+
+    return-void
+.end method
+
+.method public static resetCloseTapDedupe()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 2215
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapAt:J
+
+    const/4 v0, 0x0
+
+    .line 2216
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapX:I
+
+    .line 2217
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapY:I
+
+    return-void
+.end method
+
+.method static resetCycleCount(Landroid/content/Context;)V
+    .locals 2
+
+    .line 10091
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "account_cycle_day"
+
+    .line 10092
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "account_cycle_count"
+
+    const/4 v1, 0x0
+
+    .line 10093
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 10094
+    const-string p0, "TBHelper"
+
+    const-string v0, "event account_cycle_count_reset {}"
+
+    invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static resetEarlyCloseProbe()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 5940
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastProbeAt:J
+
+    return-void
+.end method
+
+.method public static resetEmailsTried()V
+    .locals 1
+
+    .line 9612
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->emailsTriedThisRun:Ljava/util/Set;
+
+    invoke-interface {v0}, Ljava/util/Set;->clear()V
+
+    return-void
+.end method
+
+.method public static resetGoldCatalogueVerdict()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 577
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCatalogueSeenThisRound:Z
+
+    return-void
+.end method
+
+.method public static resetGoldCentreRecovery()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 5981
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCentreTried:Z
+
+    .line 5982
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldMenuOpenedThisRound:Z
+
+    .line 5983
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->goldCatalogueSeenThisRound:Z
+
+    .line 5984
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->chestTappedThisRound:Z
+
+    return-void
+.end method
+
+.method public static resetHostIfStuck(Ljava/lang/Object;)V
+    .locals 2
+
+    .line 1521
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 1524
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 1526
+    :try_start_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->isStuckOnSameScreen(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    return-void
+
+    .line 1529
+    :cond_1
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetStuckScreen()V
+
+    const/4 v0, 0x1
+
+    .line 1532
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->giftCardFallbackCooldown:Z
+
+    .line 1533
+    const-string v0, "TBHelper"
+
+    const-string v1, "event stuck_screen_reset_host {}"
+
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 1536
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->resetHostTask(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    .line 1537
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->forceStopHost(Ljava/lang/Object;)Z
+
+    :cond_2
+    const-wide/16 v0, 0x9c4
+
+    .line 1539
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    goto :goto_0
+
+    .line 1541
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :goto_0
+    return-void
+.end method
+
+.method public static resetHostTask(Ljava/lang/Object;)Z
+    .locals 6
+
+    .line 5556
+    const-string v0, "TBHelper"
+
+    .line 0
+    const-string v1, "event host_task_reset {\"ready\":"
+
+    .line 5556
+    instance-of v2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v3, 0x0
+
+    if-nez v2, :cond_0
+
+    return v3
+
+    .line 5559
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x2
+
+    .line 5561
+    :try_start_0
+    invoke-virtual {p0, v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+
+    const-wide/16 v4, 0x4b0
+
+    .line 5562
+    invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 5563
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    .line 5564
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->s(Landroid/content/Context;)Z
+
+    :cond_1
+    const-wide/16 v4, 0x258
+
+    .line 5568
+    invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
+
+    const-wide/16 v4, 0x4e20
+
+    .line 5571
+    invoke-static {p0, v4, v5}, Lcom/gajae/teraboxhelper/Automation;->awaitAccountLine(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+
+    move-result p0
+
+    .line 5572
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "}"
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    .line 5579
+    :catch_0
+    const-string p0, "event host_task_reset_failed {}"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v3
+
+    .line 5576
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v3
+.end method
+
+.method static resetLoadCheckForTest()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 2266
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->adStartForLoadCheck:J
+
+    return-void
+.end method
+
+.method public static resetLoadRetryBudget()V
+    .locals 2
+
+    .line 2344
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->loadRetryCountThisRound:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
+
+    return-void
+.end method
+
+.method public static resetMediaAdvanceTracking()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1170
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->mediaAdvanceTaps:I
+
+    return-void
+.end method
+
+.method public static resetPromoCount()V
+    .locals 2
+
+    .line 2384
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->promoCount:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
+
+    return-void
+.end method
+
+.method public static resetRewardCountdown()V
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    .line 4723
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->countdownSeenAt:J
+
+    .line 4725
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastRewardCountdownSampleAt:J
+
+    return-void
+.end method
+
+.method public static resetStallTracking()V
+    .locals 2
+
+    .line 1307
+    const-string v0, ""
+
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->stallSignature:Ljava/lang/String;
+
+    const-wide/16 v0, 0x0
+
+    .line 1308
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->stallSince:J
+
+    const/4 v0, 0x0
+
+    .line 1309
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->stallTaps:I
+
+    return-void
+.end method
+
+.method public static resetStuckScreen()V
+    .locals 1
+
+    .line 6928
+    const-string v0, ""
+
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->lastStuckSignature:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    .line 6929
+    sput v0, Lcom/gajae/teraboxhelper/Automation;->stuckRepeats:I
+
+    return-void
+.end method
+
+.method public static resetWrongPageGuard()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1553
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->wrongPageEscaped:Z
+
+    .line 1554
+    sput-boolean v0, Lcom/gajae/teraboxhelper/Automation;->giftCardFallbackCooldown:Z
+
+    return-void
+.end method
+
+.method private static resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    .locals 8
+
+    const-string v0, "event account_key_relinked {\"storage\":\""
+
+    const-string v1, "storage_of_"
+
+    const-string v2, "email_at_"
+
+    .line 7401
+    const-string v3, ""
+
+    if-eqz p0, :cond_a
+
+    if-eqz p1, :cond_a
+
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    goto/16 :goto_3
+
+    .line 7405
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 7406
+    const-string v4, "account_id"
+
+    invoke-interface {p0, v4, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_1
+
+    .line 7407
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, ":"
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_1
+
+    return-object v4
+
+    .line 7410
+    :cond_1
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-interface {p0, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-nez v2, :cond_2
+
+    move-object v2, v3
+
+    goto :goto_0
+
+    .line 7411
+    :cond_2
+    invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 7412
+    :goto_0
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    return-object p1
+
+    .line 7415
+    :cond_3
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-interface {p0, v5, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    if-eqz v5, :cond_4
+
+    .line 7416
+    invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_6
+
+    .line 7420
+    :cond_4
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->maskEmail(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    .line 7421
+    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_5
+
+    .line 7422
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->fullEmailFor(Landroid/content/SharedPreferences;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    .line 7424
+    :cond_5
+    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v7
+
+    if-nez v7, :cond_6
+
+    .line 7425
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p0, v1, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_6
+
+    .line 7426
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_6
+
+    move-object v5, p0
+
+    :cond_6
+    if-nez v5, :cond_7
+
+    move-object p0, v3
+
+    goto :goto_1
+
+    .line 7432
+    :cond_7
+    invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    :goto_1
+    if-nez v4, :cond_8
+
+    goto :goto_2
+
+    .line 7433
+    :cond_8
+    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 7431
+    :goto_2
+    invoke-static {p1, v2, p0, v3}, Lcom/gajae/teraboxhelper/Automation;->resolveAccountKey(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 7434
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_9
+
+    .line 7435
+    const-string v1, "TBHelper"
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\",\"key\":\""
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "\"}"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_9
+    return-object p0
+
+    :catch_0
+    return-object p1
+
+    :cond_a
+    :goto_3
+    if-nez p1, :cond_b
+
+    move-object p1, v3
+
+    :cond_b
+    return-object p1
+.end method
+
+.method static resolveAccountKey(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    if-eqz p0, :cond_4
+
+    .line 7482
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    if-eqz p1, :cond_3
+
+    .line 7485
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    if-eqz p2, :cond_3
+
+    .line 7488
+    invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p1
+
+    if-nez p1, :cond_3
+
+    .line 7489
+    invoke-virtual {p2, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    if-eqz p3, :cond_3
+
+    .line 7495
+    invoke-virtual {p2, p3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3
+
+    return-object p2
+
+    :cond_3
+    :goto_0
+    return-object p0
+
+    .line 7483
+    :cond_4
+    :goto_1
+    const-string p0, ""
+
+    return-object p0
+.end method
+
+.method private static restMatches(Ljava/lang/String;Ljava/lang/String;II)Z
+    .locals 4
+
+    .line 10023
+    :cond_0
+    :goto_0
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    if-ge p2, v0, :cond_6
+
+    .line 10024
+    invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v0
+
+    const/16 v3, 0x2a
+
+    if-ne v0, v3, :cond_3
+
+    .line 10026
+    :goto_1
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-ge p2, v0, :cond_1
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v0
+
+    if-ne v0, v3, :cond_1
+
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_1
+
+    .line 10029
+    :cond_1
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    if-lt p2, v0, :cond_2
+
+    return v2
+
+    .line 10032
+    :cond_2
+    invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v0
+
+    .line 10033
+    invoke-virtual {p0, v0, p3}, Ljava/lang/String;->indexOf(II)I
+
+    move-result p3
+
+    if-gez p3, :cond_0
+
+    return v1
+
+    .line 10039
+    :cond_3
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    if-ge p3, v2, :cond_5
+
+    invoke-virtual {p0, p3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v2
+
+    if-eq v2, v0, :cond_4
+
+    goto :goto_2
+
+    :cond_4
+    add-int/lit8 p3, p3, 0x1
+
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_0
+
+    :cond_5
+    :goto_2
+    return v1
+
+    .line 10046
+    :cond_6
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    if-eq p3, p0, :cond_7
+
+    const/16 p0, 0x40
+
+    invoke-virtual {p1, p0}, Ljava/lang/String;->indexOf(I)I
+
+    move-result p0
+
+    if-gez p0, :cond_8
+
+    :cond_7
+    move v1, v2
+
+    :cond_8
+    return v1
+.end method
+
+.method public static restartHost(Ljava/lang/Object;)V
+    .locals 2
+
+    .line 4899
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 4902
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 4903
+    const-string v0, "TBHelper"
+
+    const-string v1, "event benefit_entry_host_restarting {}"
+
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 v0, 0x2
+
+    .line 4905
+    :try_start_0
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+
+    const-wide/16 v0, 0x320
+
+    .line 4906
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 4907
+    const-string v0, "activity"
+
+    .line 4908
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/ActivityManager;
+
+    if-eqz v0, :cond_1
+
+    .line 4910
+    const-string v1, "com.dubox.drive"
+
+    invoke-virtual {v0, v1}, Landroid/app/ActivityManager;->killBackgroundProcesses(Ljava/lang/String;)V
+
+    :cond_1
+    const-wide/16 v0, 0x1f4
+
+    .line 4912
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 4913
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    .line 4914
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->s(Landroid/content/Context;)Z
+
+    :cond_2
+    const-wide/16 v0, 0x9c4
+
+    .line 4916
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    goto :goto_0
+
+    .line 4918
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :goto_0
+    return-void
+.end method
+
+.method public static restartIfBlankWebView(Ljava/lang/Object;)V
+    .locals 7
+
+    const-string v0, "event blank_webview_restarting {\"noClose\":"
+
+    .line 3869
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 3872
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 3874
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    .line 3875
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isBlankWebView(Ljava/util/List;)Z
+
+    move-result v2
+
+    .line 3878
+    sget-wide v3, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    const-wide/16 v5, 0x0
+
+    cmp-long v3, v3, v5
+
+    if-lez v3, :cond_1
+
+    .line 3879
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    sget-wide v5, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    sub-long/2addr v3, v5
+
+    const-wide/32 v5, 0xafc8
+
+    cmp-long v3, v3, v5
+
+    if-lez v3, :cond_1
+
+    .line 3880
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v3
+
+    .line 3881
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v4
+
+    .line 3880
+    invoke-static {v1, v3, v4}, Lcom/gajae/teraboxhelper/ScreenClassifier;->noCloseAdSurface(Ljava/util/List;II)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v1, 0x0
+
+    :goto_0
+    if-nez v2, :cond_2
+
+    if-nez v1, :cond_2
+
+    return-void
+
+    .line 3885
+    :cond_2
+    const-string v2, "TBHelper"
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 3887
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    const-wide/16 v0, 0x9c4
+
+    .line 3888
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    goto :goto_1
+
+    .line 3890
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :goto_1
+    return-void
+.end method
+
+.method public static rewardCountdownActive()Z
+    .locals 4
+
+    .line 4798
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->countdownSeenAt:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v0, v0, v2
+
+    if-eqz v0, :cond_0
+
+    .line 4799
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    sget-wide v2, Lcom/gajae/teraboxhelper/Automation;->countdownSeenAt:J
+
+    sub-long/2addr v0, v2
+
+    const-wide/32 v2, 0x2bf20
+
+    cmp-long v0, v0, v2
+
+    if-gez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method public static rewardCountdownInSnapshot(Ljava/util/List;)I
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)I"
+        }
+    .end annotation
+
+    .line 4755
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
+
+    move-result p0
+
+    if-ltz p0, :cond_0
+
+    .line 4757
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->markRewardCountdownSeen()V
+
+    :cond_0
+    return p0
+.end method
+
+.method public static rewardCountdownOnScreen(Ljava/util/List;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;)Z"
+        }
+    .end annotation
+
+    .line 4788
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
+
+    move-result p0
+
+    if-gez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    .line 4792
+    :cond_0
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->markRewardCountdownSeen()V
+
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public static rewardEarned(Ljava/lang/Object;Z)Z
+    .locals 11
+
+    const-string v0, "event ad_verdict_final {\"earned\":"
+
+    .line 6824
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v1, :cond_0
+
+    return p1
+
+    .line 6827
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 6828
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->registerService(Ljava/lang/Object;)V
+
+    .line 6831
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->hideAdFamilyLabel()V
+
+    .line 6832
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    .line 6833
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->goldFromNodes(Ljava/util/List;)J
+
+    move-result-wide v2
+
+    .line 6834
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->storedGold(Landroid/content/Context;)J
+
+    move-result-wide v4
+
+    const-wide/16 v6, 0x0
+
+    cmp-long v8, v2, v6
+
+    const/4 v9, 0x1
+
+    const/4 v10, 0x0
+
+    if-lez v8, :cond_1
+
+    cmp-long v6, v4, v6
+
+    if-lez v6, :cond_1
+
+    cmp-long v6, v2, v4
+
+    if-lez v6, :cond_1
+
+    move v6, v9
+
+    goto :goto_0
+
+    :cond_1
+    move v6, v10
+
+    :goto_0
+    if-lez v8, :cond_2
+
+    .line 6837
+    invoke-static {p0, v2, v3}, Lcom/gajae/teraboxhelper/Automation;->storeGold(Landroid/content/Context;J)V
+
+    :cond_2
+    if-nez p1, :cond_4
+
+    if-eqz v6, :cond_3
+
+    goto :goto_1
+
+    :cond_3
+    move v9, v10
+
+    .line 6840
+    :cond_4
+    :goto_1
+    invoke-static {v9}, Lcom/gajae/teraboxhelper/AdCloseController;->onRewardVerdict(Z)V
+
+    .line 6846
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isRewardConfirmedScreen(Ljava/util/List;)Z
+
+    move-result v1
+
+    .line 6847
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    const-string v8, "event reward_judged {\"byProgress\":"
+
+    invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"byGold\":"
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"goldBefore\":"
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"goldNow\":"
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"earned\":"
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"confirmedPanel\":"
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string p1, "}"
+
+    invoke-virtual {v7, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v1, "TBHelper"
+
+    invoke-static {v1, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 6856
+    :try_start_0
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAttemptNumber()I
+
+    move-result p1
+
+    .line 6857
+    sget-boolean v2, Lcom/gajae/teraboxhelper/Automation;->usedFallbackCloseLastAd:Z
+
+    invoke-static {p1, v9, v2}, Lcom/gajae/teraboxhelper/Automation;->adVerdictFor(IZZ)I
+
+    move-result v2
+
+    .line 6858
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"attempts\":"
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"verdict\":\""
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 6861
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->adVerdictLabel(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\"}"
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 6858
+    invoke-static {v1, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    if-eqz v9, :cond_5
+
+    .line 6866
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->countRound(Landroid/content/Context;)V
+
+    .line 6870
+    :cond_5
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->maybeRestartHostForMemory(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    .line 6871
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->rememberService(Ljava/lang/Object;)V
+
+    return v9
+.end method
+
+.method public static roundDeadlineMs(I)J
+    .locals 2
+
+    .line 4841
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->rewardCountdownActive()Z
+
+    move-result p0
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->isPangleAdRecent()Z
+
+    move-result v0
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->isVungleCloseRecent()Z
+
+    move-result v1
+
+    .line 4840
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/AdTimingPolicy;->roundDeadlineMs(ZZZ)J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public static roundsToday(Landroid/content/Context;)I
+    .locals 5
+
+    .line 6678
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
+
+    move-result-object v0
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    move v3, v2
+
+    :goto_0
+    if-ge v2, v1, :cond_0
+
+    aget-object v4, v0, v2
+
+    .line 6679
+    invoke-static {p0, v4}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v4
+
+    add-int/2addr v3, v4
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    return v3
+.end method
+
+.method public static runAliCheckin(Ljava/lang/Object;)V
+    .locals 12
+
+    .line 10221
+    const-string v0, "\ubc1b\uae30"
+
+    const-string v1, "\ucf54\uc778 \ub354 \ubc1b\uae30"
+
+    const-string v2, "com.alibaba.aliexpresshd"
+
+    instance-of v3, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v3, :cond_0
+
+    return-void
+
+    .line 10224
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 10225
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->isAliCheckinEnabled(Landroid/content/Context;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_1
+
+    return-void
+
+    .line 10228
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->aliDoneToday(Landroid/content/Context;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    return-void
+
+    .line 10231
+    :cond_2
+    const-string v3, "event ali_checkin_begin {}"
+
+    const-string v4, "TBHelper"
+
+    invoke-static {v4, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 10235
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v2}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object v3
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_2
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception v0
+
+    goto/16 :goto_4
+
+    :catch_0
+    const/4 v3, 0x0
+
+    .line 10239
+    :goto_0
+    const-string v5, "ali_checkin_failed"
+
+    if-nez v3, :cond_3
+
+    .line 10243
+    :try_start_1
+    new-instance v3, Landroid/content/Intent;
+
+    const-string v6, "android.intent.action.MAIN"
+
+    invoke-direct {v3, v6}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    .line 10244
+    const-string v6, "android.intent.category.LAUNCHER"
+
+    invoke-virtual {v3, v6}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
+
+    .line 10245
+    const-string v6, "com.aliexpress.app.FirstActivity"
+
+    invoke-virtual {v3, v2, v6}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    :cond_3
+    const v6, 0x10008000
+
+    .line 10247
+    invoke-virtual {v3, v6}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 10248
+    invoke-virtual {p0, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
+
+    const-wide/16 v6, 0x5dc
+
+    .line 10249
+    invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 10253
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->closeAliPoplayer(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    .line 10254
+    const-string v3, "\uacc4\uc815"
+
+    const-wide/16 v8, 0x4e20
+
+    invoke-static {p0, v2, v3, v8, v9}, Lcom/gajae/teraboxhelper/Automation;->tapForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+
+    move-result v3
+
+    if-nez v3, :cond_4
+
+    .line 10255
+    const-string v0, "account tab not found"
+
+    invoke-static {v5, v0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 10256
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveAli(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 10303
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    return-void
+
+    .line 10259
+    :cond_4
+    :try_start_2
+    invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 10260
+    const-string v3, "\ucf54\uc778\ubc1b\uae30"
+
+    const-wide/16 v6, 0x3a98
+
+    invoke-static {p0, v2, v3, v6, v7}, Lcom/gajae/teraboxhelper/Automation;->tapForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+
+    move-result v3
+
+    if-nez v3, :cond_5
+
+    .line 10261
+    const-string v0, "coin entry not found"
+
+    invoke-static {v5, v0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 10262
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveAli(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    :try_end_2
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 10303
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    return-void
+
+    :cond_5
+    const-wide/16 v10, 0x4b0
+
+    .line 10265
+    :try_start_3
+    invoke-static {v10, v11}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 10267
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->closeAliPoplayer(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+
+    const-wide/16 v10, 0xbb8
+
+    .line 10268
+    invoke-static {p0, v2, v1, v10, v11}, Lcom/gajae/teraboxhelper/Automation;->awaitForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+
+    move-result v3
+    :try_end_3
+    .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_1
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    const-string v10, "event ali_checkin_already_done {}"
+
+    if-eqz v3, :cond_6
+
+    .line 10269
+    :try_start_4
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->markAliDone(Landroid/content/Context;)V
+
+    .line 10270
+    invoke-static {v4, v10}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 10271
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveAli(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    :try_end_4
+    .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_1
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+
+    .line 10303
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    return-void
+
+    .line 10274
+    :cond_6
+    :try_start_5
+    invoke-static {p0, v2, v0, v8, v9}, Lcom/gajae/teraboxhelper/Automation;->awaitForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+
+    move-result v3
+
+    if-nez v3, :cond_8
+
+    .line 10275
+    invoke-static {p0, v2, v1}, Lcom/gajae/teraboxhelper/Automation;->hasForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    .line 10276
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->markAliDone(Landroid/content/Context;)V
+
+    .line 10277
+    invoke-static {v4, v10}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    goto :goto_1
+
+    .line 10279
+    :cond_7
+    const-string v0, "claim button not found"
+
+    invoke-static {v5, v0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 10281
+    :goto_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveAli(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    :try_end_5
+    .catch Ljava/lang/InterruptedException; {:try_start_5 .. :try_end_5} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_5 .. :try_end_5} :catch_1
+    .catchall {:try_start_5 .. :try_end_5} :catchall_0
+
+    .line 10303
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    return-void
+
+    :cond_8
+    const-wide/16 v8, 0x1388
+
+    .line 10284
+    :try_start_6
+    invoke-static {p0, v2, v0, v8, v9}, Lcom/gajae/teraboxhelper/Automation;->tapForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+
+    move-result v0
+
+    if-nez v0, :cond_9
+
+    .line 10285
+    const-string v0, "claim tap failed"
+
+    invoke-static {v5, v0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 10286
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveAli(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    :try_end_6
+    .catch Ljava/lang/InterruptedException; {:try_start_6 .. :try_end_6} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_6 .. :try_end_6} :catch_1
+    .catchall {:try_start_6 .. :try_end_6} :catchall_0
+
+    .line 10303
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    return-void
+
+    :cond_9
+    const-wide/16 v8, 0x9c4
+
+    .line 10289
+    :try_start_7
+    invoke-static {v8, v9}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 10290
+    invoke-static {p0, v2, v1, v6, v7}, Lcom/gajae/teraboxhelper/Automation;->awaitForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_a
+
+    .line 10291
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->markAliDone(Landroid/content/Context;)V
+
+    .line 10292
+    const-string v0, "event ali_checkin_done {}"
+
+    invoke-static {v4, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    goto :goto_2
+
+    .line 10294
+    :cond_a
+    const-string v0, "done state not confirmed"
+
+    invoke-static {v5, v0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 10296
+    :goto_2
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveAli(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    :try_end_7
+    .catch Ljava/lang/InterruptedException; {:try_start_7 .. :try_end_7} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_7 .. :try_end_7} :catch_1
+    .catchall {:try_start_7 .. :try_end_7} :catchall_0
+
+    goto :goto_3
+
+    .line 10300
+    :catch_1
+    :try_start_8
+    const-string v0, "exception"
+
+    invoke-static {v5, v0}, Lcom/gajae/teraboxhelper/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 10301
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->leaveAli(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    goto :goto_3
+
+    .line 10298
+    :catch_2
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_0
+
+    .line 10303
+    :goto_3
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    return-void
+
+    :goto_4
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    .line 10304
+    throw v0
+.end method
+
+.method static sameAccountEmail(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Z
+    .locals 5
+
+    .line 9898
+    const-string v0, ""
+
+    .line 0
+    const-string v1, "email_shown_"
+
+    const-string v2, "email_of_"
+
+    const/4 v3, 0x0
+
+    if-eqz p0, :cond_4
+
+    if-nez p1, :cond_0
+
+    goto :goto_0
+
+    .line 9901
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object v4, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p0, v4}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 9902
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_4
+
+    const/16 v4, 0x40
+
+    invoke-virtual {p0, v4}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v4
+
+    if-gez v4, :cond_1
+
+    goto :goto_0
+
+    .line 9905
+    :cond_1
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 9906
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    return v3
+
+    .line 9910
+    :cond_2
+    :try_start_0
+    invoke-static {p2}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p2
+
+    .line 9911
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-interface {p2, v2, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    .line 9912
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p2, p1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 9913
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_3
+
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz p0, :cond_4
+
+    :cond_3
+    const/4 p0, 0x1
+
+    return p0
+
+    :catch_0
+    :cond_4
+    :goto_0
+    return v3
+.end method
+
+.method public static sampleRewardCountdownFromService()V
+    .locals 6
+
+    .line 3379
+    :try_start_0
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->activeService:Lcom/gajae/teraboxhelper/ServiceHandle;
+
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/ServiceHandle;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 3388
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    .line 3389
+    const-class v3, Lcom/gajae/teraboxhelper/Automation;
+
+    monitor-enter v3
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 3390
+    :try_start_1
+    sget-wide v4, Lcom/gajae/teraboxhelper/Automation;->lastRewardCountdownSampleAt:J
+
+    invoke-static {v1, v2, v4, v5}, Lcom/gajae/teraboxhelper/Automation;->shouldSampleRewardCountdown(JJ)Z
+
+    move-result v4
+
+    if-nez v4, :cond_1
+
+    .line 3391
+    monitor-exit v3
+
+    return-void
+
+    .line 3393
+    :cond_1
+    sput-wide v1, Lcom/gajae/teraboxhelper/Automation;->lastRewardCountdownSampleAt:J
+
+    .line 3394
+    monitor-exit v3
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 3395
+    :try_start_2
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_3
+
+    .line 3396
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    goto :goto_0
+
+    .line 3399
+    :cond_2
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->hasRewardCountdown(Ljava/util/List;)Z
+    :try_end_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
+
+    goto :goto_1
+
+    :cond_3
+    :goto_0
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    .line 3394
+    :try_start_3
+    monitor-exit v3
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    :try_start_4
+    throw v0
+    :try_end_4
+    .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_0
+
+    :catch_0
+    :goto_1
+    return-void
+.end method
+
+.method private static scheduleCycleRun(Landroid/content/Context;)Z
+    .locals 9
+
+    const/4 v0, 0x0
+
+    .line 10154
+    :try_start_0
+    const-string v1, "alarm"
+
+    invoke-virtual {p0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/app/AlarmManager;
+
+    .line 10155
+    invoke-static {p0, v0}, La/g;->q(Landroid/content/Context;I)Landroid/app/PendingIntent;
+
+    move-result-object v2
+
+    if-eqz v1, :cond_1
+
+    if-nez v2, :cond_0
+
+    goto :goto_0
+
+    .line 10159
+    :cond_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v3, "account_cycle_pending"
+
+    const/4 v4, 0x1
+
+    invoke-interface {p0, v3, v4}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v3, "account_cycle_booked_at"
+
+    .line 10160
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v5
+
+    invoke-interface {p0, v3, v5, v6}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 10161
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v5
+
+    const-wide/16 v7, 0x3a98
+
+    add-long/2addr v5, v7
+
+    invoke-static {v1, v5, v6, v2}, Lcom/gajae/teraboxhelper/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return v4
+
+    :catch_0
+    :cond_1
+    :goto_0
+    return v0
+.end method
+
+.method public static scheduleRetry(Landroid/content/Context;I)Z
+    .locals 9
+
+    .line 11895
+    const-string v0, "schedule_retry_day"
+
+    const/4 v1, 0x0
+
+    if-eqz p0, :cond_7
+
+    if-lez p1, :cond_0
+
+    goto :goto_2
+
+    .line 11900
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_6
+
+    .line 11901
+    const-string v2, "schedule_enabled"
+
+    invoke-interface {p1, v2, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    goto :goto_1
+
+    .line 11907
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    .line 11908
+    const-string p0, "TBHelper"
+
+    const-string p1, "event schedule_retry_skipped_all_spent {}"
+
+    invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v1
+
+    .line 11911
+    :cond_2
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, ""
+
+    invoke-interface {p1, v0, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const-string v3, "schedule_retry_count"
+
+    if-eqz v2, :cond_3
+
+    .line 11912
+    :try_start_1
+    invoke-interface {p1, v3, v1}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v2
+
+    goto :goto_0
+
+    :cond_3
+    move v2, v1
+
+    :goto_0
+    const/4 v4, 0x3
+
+    if-lt v2, v4, :cond_4
+
+    return v1
+
+    .line 11916
+    :cond_4
+    const-string v4, "alarm"
+
+    invoke-virtual {p0, v4}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/app/AlarmManager;
+
+    .line 11917
+    invoke-static {p0, v1}, La/g;->q(Landroid/content/Context;I)Landroid/app/PendingIntent;
+
+    move-result-object p0
+
+    if-eqz v4, :cond_6
+
+    if-nez p0, :cond_5
+
+    goto :goto_1
+
+    .line 11921
+    :cond_5
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v5
+
+    const-wide/32 v7, 0x36ee80
+
+    add-long/2addr v5, v7
+
+    .line 11922
+    invoke-static {v4, v5, v6, p0}, Lcom/gajae/teraboxhelper/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
+
+    .line 11923
+    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const/4 p1, 0x1
+
+    add-int/2addr v2, p1
+
+    .line 11924
+    invoke-interface {p0, v3, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    return p1
+
+    :catch_0
+    :cond_6
+    :goto_1
+    return v1
+
+    .line 11896
+    :cond_7
+    :goto_2
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->clearRetries(Landroid/content/Context;)V
+
+    return v1
+.end method
+
+.method public static scheduledRounds(Landroid/content/Context;)I
+    .locals 4
+
+    const/4 v0, 0x0
+
+    .line 635
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v1
+
+    if-nez v1, :cond_0
+
+    return v0
+
+    .line 639
+    :cond_0
+    const-string v2, "rounds"
+
+    const/4 v3, 0x1
+
+    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result v1
+
+    const/16 v2, 0x12c
+
+    invoke-static {v2, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v1
+
+    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    .line 640
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {p0, v2}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result p0
+
+    rsub-int p0, p0, 0xc8
+
+    if-gtz p0, :cond_1
+
+    return v0
+
+    .line 646
+    :cond_1
+    invoke-static {v1, p0}, Ljava/lang/Math;->min(II)I
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    return v0
+.end method
+
+.method private static setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
+    .locals 3
+
+    const-string v0, "rounds_"
+
+    const-string v1, "rounds_day_"
+
+    if-eqz p0, :cond_1
+
+    if-eqz p1, :cond_1
+
+    .line 7089
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/16 v2, 0xc8
+
+    .line 7093
+    :try_start_0
+    invoke-static {v2, p2}, Ljava/lang/Math;->min(II)I
+
+    move-result p2
+
+    const/4 v2, 0x0
+
+    invoke-static {v2, p2}, Ljava/lang/Math;->max(II)I
+
+    move-result p2
+
+    .line 7094
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 7095
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-interface {p0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 7096
+    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    .line 7097
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public static setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
+    .locals 3
+
+    if-eqz p0, :cond_2
+
+    if-nez p3, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11940
+    :try_start_0
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v2, 0x1f
+
+    if-lt v1, v2, :cond_1
+
+    invoke-virtual {p0}, Landroid/app/AlarmManager;->canScheduleExactAlarms()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    .line 11941
+    invoke-virtual {p0, v0, p1, p2, p3}, Landroid/app/AlarmManager;->setExactAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    .line 11947
+    :catch_0
+    :cond_1
+    invoke-virtual {p0, v0, p1, p2, p3}, Landroid/app/AlarmManager;->setAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V
+
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public static setAliCheckinEnabled(Landroid/content/Context;Z)V
+    .locals 1
+
+    .line 10185
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "ali_checkin"
+
+    invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static setCycleCount(Landroid/content/Context;I)V
+    .locals 2
+
+    .line 10069
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "account_cycle_day"
+
+    .line 10070
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "account_cycle_count"
+
+    .line 10071
+    invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static setMultiAccountEnabled(Landroid/content/Context;Z)V
+    .locals 1
+
+    .line 6473
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v0, "multi_account"
+
+    invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static setThemeMode(Landroid/content/Context;I)V
+    .locals 2
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    .line 10503
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v1, "theme_mode"
+
+    invoke-interface {v0, v1, p1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 10507
+    :catch_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->applyThemeMode(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method private static settingsNodes(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/util/List;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/gajae/teraboxhelper/RewardAccessibilityService;",
+            ")",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;"
+        }
+    .end annotation
+
+    .line 5456
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    .line 5457
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->hasSettingsNode(Ljava/util/List;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    return-object v0
+
+    .line 5460
+    :cond_0
+    iget-object v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    if-eqz v1, :cond_1
+
+    .line 5461
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    const-string v2, "com.dubox.drive"
+
+    .line 5462
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    const-string v2, "com.gajae.teraboxhelper"
+
+    .line 5463
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    .line 5464
+    invoke-virtual {p0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    .line 5465
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    return-object v1
+
+    .line 5469
+    :cond_1
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->SETTINGS_PACKAGES:[Ljava/lang/String;
+
+    array-length v2, v1
+
+    const/4 v3, 0x0
+
+    :goto_0
+    if-ge v3, v2, :cond_3
+
+    aget-object v4, v1, v3
+
+    .line 5470
+    invoke-virtual {p0, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_2
+
+    .line 5471
+    invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
+
+    move-result v5
+
+    if-nez v5, :cond_2
+
+    return-object v4
+
+    :cond_2
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    if-eqz v0, :cond_4
+
+    goto :goto_1
+
+    .line 5475
+    :cond_4
+    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+
+    move-result-object v0
+
+    :goto_1
+    return-object v0
+.end method
+
+.method static sharedStorageAccountId(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+    .locals 1
+
+    if-eqz p0, :cond_3
+
+    .line 9511
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    if-eqz p2, :cond_2
+
+    if-eqz p1, :cond_2
+
+    .line 9514
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_1
+
+    goto :goto_0
+
+    .line 9517
+    :cond_1
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, ":"
+
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object p1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
+
+    invoke-virtual {p0, p1}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    :cond_2
+    :goto_0
+    return-object p0
+
+    .line 9512
+    :cond_3
+    :goto_1
+    const-string p0, ""
+
+    return-object p0
+.end method
+
+.method private static shortName(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    const/16 v0, 0x2f
+
+    .line 11411
+    invoke-virtual {p0, v0}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    const/4 v1, 0x0
+
+    .line 11412
+    invoke-virtual {p0, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    :cond_0
+    return-object p0
+.end method
+
+.method public static shouldProbeEarlyClose(J)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static shouldReportProgressUnavailable(I)Z
+    .locals 1
+
+    const/4 v0, 0x3
+
+    if-lt p0, v0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+.method public static shouldRestartHostForBenefits(I)Z
+    .locals 1
+
+    const/16 v0, 0xc
+
+    if-eq p0, v0, :cond_1
+
+    const/16 v0, 0x14
+
+    if-ne p0, v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    :goto_1
+    return p0
+.end method
+
+.method public static shouldRetryAsLoadFailure()Z
+    .locals 5
+
+    .line 2310
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->lastWatchDurationMs()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v2, v0, v2
+
+    const/4 v3, 0x1
+
+    const/4 v4, 0x0
+
+    if-ltz v2, :cond_0
+
+    .line 2311
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->wasAdLoadFailure(J)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    move v2, v3
+
+    goto :goto_0
+
+    :cond_0
+    move v2, v4
+
+    .line 2313
+    :goto_0
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->clearLoadCheckStart()V
+
+    if-nez v2, :cond_1
+
+    return v4
+
+    .line 2317
+    :cond_1
+    sget-object v2, Lcom/gajae/teraboxhelper/Automation;->loadRetries:Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+
+    .line 2318
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logAdLoadFailedRetry(J)V
+
+    return v3
+.end method
+
+.method static shouldSampleRewardCountdown(JJ)Z
+    .locals 0
+
+    .line 3409
+    invoke-static {p0, p1, p2, p3}, Lcom/gajae/teraboxhelper/AdTimingPolicy;->shouldSampleCountdown(JJ)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static shouldSendCloseTap(II)Z
+    .locals 6
+
+    .line 2198
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    .line 2199
+    sget-wide v2, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapAt:J
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v4, v2, v4
+
+    if-eqz v4, :cond_0
+
+    sub-long v2, v0, v2
+
+    const-wide/16 v4, 0xbb8
+
+    cmp-long v2, v2, v4
+
+    if-gez v2, :cond_0
+
+    sget v2, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapX:I
+
+    if-ne v2, p0, :cond_0
+
+    sget v2, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapY:I
+
+    if-ne v2, p1, :cond_0
+
+    .line 2203
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event close_tap_suppressed {\"centerX\":"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, ",\"centerY\":"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, "}"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "TBHelper"
+
+    invoke-static {p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 p0, 0x0
+
+    return p0
+
+    .line 2207
+    :cond_0
+    sput-wide v0, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapAt:J
+
+    .line 2208
+    sput p0, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapX:I
+
+    .line 2209
+    sput p1, Lcom/gajae/teraboxhelper/Automation;->lastCloseTapY:I
+
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method static shouldSwitchAccountOnEnd(Ljava/lang/String;ZIIZI)Z
+    .locals 7
+
+    const/4 v6, 0x0
+
+    move-object v0, p0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    .line 116
+    invoke-static/range {v0 .. v6}, Lcom/gajae/teraboxhelper/Automation;->shouldSwitchAccountOnEnd(Ljava/lang/String;ZIIZII)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method static shouldSwitchAccountOnEnd(Ljava/lang/String;ZIIZII)Z
+    .locals 0
+
+    const/4 p5, 0x0
+
+    if-nez p1, :cond_0
+
+    return p5
+
+    .line 127
+    :cond_0
+    const-string p1, "not_spent"
+
+    invoke-virtual {p1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    const/4 p0, 0x3
+
+    if-ge p6, p0, :cond_1
+
+    return p5
+
+    :cond_1
+    if-nez p4, :cond_3
+
+    if-lt p2, p3, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_3
+    :goto_0
+    return p5
+.end method
+
+.method private static show(Landroid/widget/TextView;Ljava/lang/String;I)V
+    .locals 1
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    if-eqz p1, :cond_2
+
+    .line 11825
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    goto :goto_0
+
+    .line 11829
+    :cond_1
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 11830
+    invoke-virtual {p0, p2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    const/4 p1, 0x0
+
+    .line 11831
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    return-void
+
+    :cond_2
+    :goto_0
+    const/16 p1, 0x8
+
+    .line 11826
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    return-void
+.end method
+
+.method public static showAdFamilyLabel(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 9
+
+    .line 2587
+    const-string v0, ""
+
+    if-nez p2, :cond_0
+
+    move-object v5, v0
+
+    goto :goto_0
+
+    :cond_0
+    move-object v5, p2
+
+    :goto_0
+    if-eqz p1, :cond_a
+
+    .line 2588
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_1
+
+    goto/16 :goto_2
+
+    .line 2592
+    :cond_1
+    sget-object p2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_3
+
+    sget-object p2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    .line 2593
+    invoke-virtual {v5, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_3
+
+    sget-object p2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    if-nez p2, :cond_2
+
+    sget-boolean p2, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelRequested:Z
+
+    if-eqz p2, :cond_3
+
+    :cond_2
+    return-void
+
+    .line 2597
+    :cond_3
+    instance-of p2, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez p2, :cond_4
+
+    return-void
+
+    .line 2600
+    :cond_4
+    move-object v3, p0
+
+    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 2601
+    invoke-static {v3, p1}, Lcom/gajae/teraboxhelper/Automation;->adLabelScreenOn(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_5
+
+    return-void
+
+    .line 2604
+    :cond_5
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->chipElapsedSeconds()I
+
+    move-result p0
+
+    invoke-static {p1, v5, p0}, Lcom/gajae/teraboxhelper/Automation;->adFamilyChipText(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v6
+
+    .line 2605
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->adFamilyColor(Ljava/lang/String;)I
+
+    move-result v7
+
+    .line 2610
+    sget-object p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    instance-of p0, p0, Landroid/widget/TextView;
+
+    if-eqz p0, :cond_6
+
+    .line 2611
+    sget-object p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    check-cast p0, Landroid/widget/TextView;
+
+    .line 2613
+    sput-object p1, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2614
+    sput-object v5, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    .line 2616
+    :try_start_0
+    new-instance p2, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v0
+
+    invoke-direct {p2, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance v0, Lcom/gajae/teraboxhelper/Automation$1;
+
+    invoke-direct {v0, p0, p1, v5, v7}, Lcom/gajae/teraboxhelper/Automation$1;-><init>(Landroid/widget/TextView;Ljava/lang/String;Ljava/lang/String;I)V
+
+    invoke-virtual {p2, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+
+    .line 2637
+    :cond_6
+    sget-object p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelView:Landroid/view/View;
+
+    if-eqz p0, :cond_7
+
+    .line 2638
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->hideAdFamilyLabel()V
+
+    .line 2640
+    :cond_7
+    sget-boolean p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelRequested:Z
+
+    if-eqz p0, :cond_8
+
+    return-void
+
+    :cond_8
+    const/4 p0, 0x1
+
+    .line 2643
+    sput-boolean p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelRequested:Z
+
+    .line 2644
+    sput-object p1, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2645
+    sput-object v5, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    const/4 p0, 0x0
+
+    .line 2647
+    :try_start_1
+    const-string p2, "window"
+
+    .line 2648
+    invoke-virtual {v3, p2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    move-object v2, p2
+
+    check-cast v2, Landroid/view/WindowManager;
+
+    if-nez v2, :cond_9
+
+    .line 2650
+    sput-boolean p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelRequested:Z
+
+    .line 2651
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2652
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    return-void
+
+    .line 2655
+    :cond_9
+    new-instance p2, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {p2, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance v8, Lcom/gajae/teraboxhelper/Automation$2;
+
+    move-object v1, v8
+
+    move-object v4, p1
+
+    invoke-direct/range {v1 .. v7}, Lcom/gajae/teraboxhelper/Automation$2;-><init>(Landroid/view/WindowManager;Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+
+    invoke-virtual {p2, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
+
+    goto :goto_1
+
+    .line 2663
+    :catch_1
+    sput-boolean p0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelRequested:Z
+
+    .line 2664
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelFamily:Ljava/lang/String;
+
+    .line 2665
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->adFamilyLabelType:Ljava/lang/String;
+
+    :goto_1
+    return-void
+
+    .line 2589
+    :cond_a
+    :goto_2
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->hideAdFamilyLabel()V
+
+    return-void
+.end method
+
+.method private static showProgressUnavailable(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    .locals 4
+
+    .line 7707
+    :try_start_0
+    new-instance v0, Lorg/json/JSONObject;
+
+    invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
+
+    .line 7708
+    const-string v1, "state"
+
+    const-string v2, "CANCELLED"
+
+    invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    .line 7709
+    const-string v1, "detail"
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->progressUnavailableDetail()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    .line 7710
+    const-string v1, "progressUnavailable"
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    .line 7711
+    const-string v1, "dryRun"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
+
+    .line 7712
+    const-string v1, "round"
+
+    invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
+
+    .line 7713
+    const-string v1, "completedRounds"
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->roundsToday(Landroid/content/Context;)I
+
+    move-result v2
+
+    invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
+
+    .line 7714
+    const-string v1, "updatedAtMs"
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    invoke-virtual {v0, v1, v2, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
+
+    .line 7715
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    const-string v1, "status"
+
+    invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static sleepBriefly(J)V
+    .locals 0
+
+    .line 1919
+    :try_start_0
+    invoke-static {p0, p1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    .line 1921
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :goto_0
+    return-void
+.end method
+
+.method static smallestClickableContainer(Ljava/util/List;La/A;)La/A;
+    .locals 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;",
+            "La/A;",
+            ")",
+            "La/A;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_4
+
+    if-nez p1, :cond_0
+
+    goto :goto_1
+
+    .line 5370
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    const-wide v1, 0x7fffffffffffffffL
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 5371
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-eqz v4, :cond_1
+
+    iget-boolean v4, v3, La/A;->f:Z
+
+    if-nez v4, :cond_2
+
+    goto :goto_0
+
+    .line 5374
+    :cond_2
+    iget v4, v3, La/A;->i:I
+
+    iget v5, p1, La/A;->i:I
+
+    if-gt v4, v5, :cond_1
+
+    iget v4, v3, La/A;->j:I
+
+    iget v5, p1, La/A;->j:I
+
+    if-gt v4, v5, :cond_1
+
+    iget v4, v3, La/A;->k:I
+
+    iget v5, p1, La/A;->k:I
+
+    if-lt v4, v5, :cond_1
+
+    iget v4, v3, La/A;->l:I
+
+    iget v5, p1, La/A;->l:I
+
+    if-ge v4, v5, :cond_3
+
+    goto :goto_0
+
+    .line 5377
+    :cond_3
+    iget v4, v3, La/A;->k:I
+
+    iget v5, v3, La/A;->i:I
+
+    sub-int/2addr v4, v5
+
+    int-to-long v4, v4
+
+    iget v6, v3, La/A;->l:I
+
+    iget v7, v3, La/A;->j:I
+
+    sub-int/2addr v6, v7
+
+    int-to-long v6, v6
+
+    mul-long/2addr v4, v6
+
+    const-wide/16 v6, 0x0
+
+    cmp-long v6, v4, v6
+
+    if-lez v6, :cond_1
+
+    cmp-long v6, v4, v1
+
+    if-gez v6, :cond_1
+
+    move-object v0, v3
+
+    move-wide v1, v4
+
+    goto :goto_0
+
+    :cond_4
+    :goto_1
+    return-object v0
+.end method
+
+.method public static spentReason(ZLjava/lang/String;I)Ljava/lang/String;
+    .locals 0
+
+    if-eqz p0, :cond_0
+
+    .line 86
+    const-string p0, "daily_reward_done"
+
+    return-object p0
+
+    :cond_0
+    const/4 p0, 0x3
+
+    if-lt p2, p0, :cond_1
+
+    .line 89
+    const-string p0, "claimed_tiers"
+
+    return-object p0
+
+    .line 91
+    :cond_1
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->isZeroProgress(Ljava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    .line 92
+    const-string p0, "zero_progress"
+
+    return-object p0
+
+    .line 94
+    :cond_2
+    const-string p0, "not_spent"
+
+    return-object p0
+.end method
+
+.method static stageFloorFromLedger(Ljava/lang/String;)I
+    .locals 0
+
+    .line 7215
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/StageLedger;->floor(Ljava/lang/String;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static stageImpliedTotal(Landroid/content/Context;Ljava/lang/String;)I
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_2
+
+    .line 7192
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    .line 7196
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    if-nez p0, :cond_1
+
+    return v0
+
+    .line 7200
+    :cond_1
+    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->stageLedgerKey(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v1, ""
+
+    invoke-interface {p0, p1, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->stageFloorFromLedger(Ljava/lang/String;)I
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    :cond_2
+    :goto_0
+    return v0
+.end method
+
+.method private static stageLedgerKey(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    .line 7114
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "stages_"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "_"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static stageTopOneShort(Ljava/lang/String;)Z
+    .locals 0
+
+    .line 7220
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/StageLedger;->topOneShort(Ljava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static startAdFamilyLabelLifetime(Landroid/view/WindowManager;Landroid/view/View;Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+    .locals 10
+
+    .line 2777
+    new-instance v8, Landroid/os/Handler;
+
+    .line 2778
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v0
+
+    invoke-direct {v8, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 2779
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v3
+
+    const/4 v0, -0x1
+
+    .line 2780
+    filled-new-array {v0}, [I
+
+    move-result-object v6
+
+    .line 2781
+    new-instance v9, Lcom/gajae/teraboxhelper/Automation$3;
+
+    move-object v0, v9
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v5, p0
+
+    move-object v7, v8
+
+    invoke-direct/range {v0 .. v7}, Lcom/gajae/teraboxhelper/Automation$3;-><init>(Landroid/view/View;Lcom/gajae/teraboxhelper/RewardAccessibilityService;JLandroid/view/WindowManager;[ILandroid/os/Handler;)V
+
+    const-wide/16 p0, 0x12c
+
+    invoke-virtual {v8, v9, p0, p1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    return-void
+.end method
+
+.method public static stopBg(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10921
+    const-string v0, "tj_stop_bg"
+
+    const v1, -0xc5e0d8
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static storeGold(Landroid/content/Context;J)V
+    .locals 3
+
+    .line 7031
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    const-string v1, "gold_seen_day"
+
+    .line 7032
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->today()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v0
+
+    .line 7033
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->goldKey(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-interface {v0, p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    .line 7034
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method public static storeSettleMs()J
+    .locals 2
+
+    const-wide/16 v0, 0xbb8
+
+    return-wide v0
+.end method
+
+.method public static storeWasJustKilled()Z
+    .locals 4
+
+    .line 3671
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->storeKilledAtMs:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v2, v0, v2
+
+    if-eqz v2, :cond_0
+
+    .line 3672
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    sub-long/2addr v2, v0
+
+    const-wide/16 v0, 0x4e20
+
+    cmp-long v0, v2, v0
+
+    if-gez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method private static storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    .locals 5
+
+    .line 11593
+    const-string v0, ""
+
+    .line 0
+    const-string v1, "email_at_"
+
+    const-string v2, "email_of_"
+
+    .line 11593
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    .line 11594
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-interface {p0, v2, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_0
+
+    .line 11595
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    :cond_0
+    const/16 v3, 0x3a
+
+    invoke-virtual {p1, v3}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v4
+
+    if-lez v4, :cond_1
+
+    .line 11596
+    invoke-virtual {p1, v3}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v3
+
+    add-int/lit8 v3, v3, 0x1
+
+    invoke-virtual {p1, v3}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/16 v4, 0x40
+
+    .line 11597
+    invoke-virtual {v3, v4}, Ljava/lang/String;->indexOf(I)I
+
+    move-result v4
+
+    if-lez v4, :cond_1
+
+    move-object v2, v3
+
+    :cond_1
+    if-eqz v2, :cond_2
+
+    .line 11601
+    invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-nez v3, :cond_2
+
+    .line 11602
+    invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    .line 11607
+    :cond_2
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    if-nez p0, :cond_3
+
+    goto :goto_0
+
+    .line 11608
+    :cond_3
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :goto_0
+    return-object v0
+.end method
+
+.method private static storedAccountName(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    .locals 3
+
+    .line 11521
+    const-string v0, ""
+
+    .line 0
+    const-string v1, "name_of_"
+
+    .line 11521
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-nez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    move-object v0, p0
+
+    :catch_0
+    :goto_0
+    return-object v0
+.end method
+
+.method private static storedGold(Landroid/content/Context;)J
+    .locals 3
+
+    const-wide/16 v0, 0x0
+
+    .line 7019
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v2
+
+    if-nez v2, :cond_0
+
+    return-wide v0
+
+    .line 7023
+    :cond_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->goldKey(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-interface {v2, p0, v0, v1}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    move-result-wide v0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-wide v0
+.end method
+
+.method public static switchToNextAccount(Ljava/lang/Object;)Z
+    .locals 17
+
+    move-object/from16 v0, p0
+
+    .line 8323
+    const-string v1, "account_order"
+
+    const-string v2, "TBHelper"
+
+    const-string v3, "com.google.android.gms"
+
+    const-string v4, "tv_name"
+
+    const-string v5, "switch_account"
+
+    const-string v6, "\uacc4\uc18d\ud558\uae30"
+
+    const-string v7, "iv_avatar"
+
+    const-string v8, "|"
+
+    instance-of v9, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v10, 0x0
+
+    if-nez v9, :cond_0
+
+    return v10
+
+    .line 8326
+    :cond_0
+    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 8332
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v9
+
+    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v9
+
+    .line 8333
+    invoke-virtual {v9}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    const-string v12, ""
+
+    if-eqz v11, :cond_1
+
+    .line 8334
+    const-string v9, "account_id"
+
+    invoke-static {v0, v9, v12}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    goto :goto_0
+
+    .line 8335
+    :cond_1
+    invoke-static {v0, v9}, Lcom/gajae/teraboxhelper/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    .line 8337
+    :goto_0
+    :try_start_0
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_2
+
+    return v10
+
+    :cond_2
+    const-wide/16 v13, 0x7530
+
+    .line 8343
+    invoke-static {v0, v7, v13, v14}, Lcom/gajae/teraboxhelper/Automation;->awaitResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result v11
+
+    const-wide/16 v13, 0x61a8
+
+    if-nez v11, :cond_3
+
+    .line 8348
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->dismissNotRespondingDialog(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    .line 8349
+    invoke-static {v0, v7, v13, v14}, Lcom/gajae/teraboxhelper/Automation;->awaitResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result v11
+
+    if-nez v11, :cond_3
+
+    .line 8350
+    const-string v1, "host_main_not_reached"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    :cond_3
+    const-wide/16 v13, 0x3a98
+
+    .line 8359
+    invoke-static {v0, v13, v14}, Lcom/gajae/teraboxhelper/Automation;->awaitAccountLine(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+
+    const-wide/16 v15, 0x9c4
+
+    .line 8360
+    invoke-static/range {v15 .. v16}, Ljava/lang/Thread;->sleep(J)V
+
+    const/4 v11, 0x5
+
+    .line 8367
+    invoke-static {v0, v7, v5, v11}, Lcom/gajae/teraboxhelper/Automation;->tapUntil(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;I)Z
+
+    move-result v7
+
+    if-nez v7, :cond_4
+
+    .line 8368
+    const-string v1, "side_menu_not_opened"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    .line 8371
+    :cond_4
+    const-string v7, "ok_side_menu"
+
+    invoke-static {v0, v7}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    .line 8373
+    invoke-static {v0, v5}, Lcom/gajae/teraboxhelper/Automation;->tapResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_5
+
+    .line 8374
+    const-string v1, "switch_entry_not_found"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    :cond_5
+    const-wide/16 v13, 0x4e20
+
+    .line 8378
+    invoke-static {v0, v4, v13, v14}, Lcom/gajae/teraboxhelper/Automation;->awaitResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    .line 8379
+    const-string v1, "login_history_not_opened"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    .line 8382
+    :cond_6
+    const-string v5, "ok_login_history"
+
+    invoke-static {v0, v5}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    const-wide/16 v13, 0x5dc
+
+    .line 8383
+    invoke-static {v13, v14}, Ljava/lang/Thread;->sleep(J)V
+
+    const-wide/16 v13, 0x3e8
+
+    .line 8389
+    invoke-static {v0, v6, v13, v14}, Lcom/gajae/teraboxhelper/Automation;->awaitLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result v5
+
+    move v7, v10
+
+    :goto_1
+    const/4 v11, 0x3
+
+    if-ge v7, v11, :cond_8
+
+    if-nez v5, :cond_8
+
+    .line 8391
+    invoke-static {v0, v4}, Lcom/gajae/teraboxhelper/Automation;->tapLastResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_7
+
+    .line 8392
+    const-string v1, "history_row_not_found"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    :cond_7
+    const-wide/16 v13, 0x3a98
+
+    .line 8399
+    invoke-static {v0, v6, v13, v14}, Lcom/gajae/teraboxhelper/Automation;->awaitLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result v5
+
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_1
+
+    :cond_8
+    if-nez v5, :cond_9
+
+    .line 8402
+    const-string v1, "login_page_not_opened"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    .line 8405
+    :cond_9
+    const-string v4, "ok_login_page"
+
+    invoke-static {v0, v4}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    const-wide/16 v4, 0x5dc
+
+    .line 8406
+    invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 8408
+    const-string v4, "Google"
+
+    invoke-static {v0, v4, v6}, Lcom/gajae/teraboxhelper/Automation;->tapLabelBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_a
+
+    .line 8409
+    const-string v1, "google_button_not_found"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    :cond_a
+    const-wide/16 v4, 0x61a8
+
+    .line 8412
+    invoke-static {v0, v3, v4, v5}, Lcom/gajae/teraboxhelper/Automation;->awaitPackage(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result v6
+
+    if-nez v6, :cond_b
+
+    .line 8413
+    const-string v1, "google_picker_not_opened"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    .line 8418
+    :cond_b
+    const-string v4, "@"
+
+    const-wide/16 v5, 0x61a8
+
+    invoke-static {v0, v3, v4, v5, v6}, Lcom/gajae/teraboxhelper/Automation;->awaitForeignLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+
+    move-result v3
+
+    if-nez v3, :cond_c
+
+    .line 8419
+    const-string v1, "google_picker_empty"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    .line 8422
+    :cond_c
+    const-string v3, "ok_picker_readable"
+
+    invoke-static {v0, v3}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    const-wide/16 v3, 0x4b0
+
+    .line 8423
+    invoke-static {v3, v4}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 8425
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->tapUntriedEmail(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/lang/String;
+
+    move-result-object v3
+
+    if-nez v3, :cond_d
+
+    .line 8427
+    const-string v1, "no_untried_email"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    .line 8431
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->dismissAccountPicker(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    return v10
+
+    .line 8434
+    :cond_d
+    invoke-static {v0, v3}, Lcom/gajae/teraboxhelper/Automation;->markEmailTried(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 8435
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v5, "event account_switch_email {\"email\":\""
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v5, "\"}"
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v2, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 8438
+    const-string v4, "com.dubox.drive"
+
+    const-wide/32 v5, 0xea60
+
+    invoke-static {v0, v4, v5, v6}, Lcom/gajae/teraboxhelper/Automation;->awaitPackage(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;J)Z
+
+    move-result v4
+
+    if-nez v4, :cond_e
+
+    .line 8439
+    const-string v1, "host_did_not_return"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    .line 8459
+    :cond_e
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->dismissNotRespondingDialog(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v4, 0x4650
+
+    .line 8460
+    invoke-static {v0, v4, v5}, Lcom/gajae/teraboxhelper/Automation;->awaitAccountLine(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+
+    move-result v6
+
+    if-nez v6, :cond_f
+
+    .line 8461
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->dismissNotRespondingDialog(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    .line 8462
+    invoke-static {v0, v4, v5}, Lcom/gajae/teraboxhelper/Automation;->awaitAccountLine(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+
+    .line 8465
+    :cond_f
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 8466
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_10
+
+    .line 8472
+    const-string v4, "after_unreadable_relaunch"
+
+    invoke-static {v0, v4}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    .line 8473
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
+
+    .line 8474
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->dismissNotRespondingDialog(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+
+    const-wide/16 v4, 0x61a8
+
+    .line 8475
+    invoke-static {v0, v4, v5}, Lcom/gajae/teraboxhelper/Automation;->awaitAccountLine(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+
+    .line 8476
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 8478
+    :cond_10
+    invoke-static {v3, v9, v0}, Lcom/gajae/teraboxhelper/Automation;->sameAccountEmail(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Z
+
+    move-result v5
+
+    .line 8479
+    invoke-static {v9, v4, v3, v5}, Lcom/gajae/teraboxhelper/Automation;->isAccountSwitchChanged(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_14
+
+    .line 8483
+    invoke-static {v0, v3, v4}, Lcom/gajae/teraboxhelper/Automation;->accountIdForEmailAndStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    .line 8484
+    invoke-static {v0, v3, v6}, Lcom/gajae/teraboxhelper/Automation;->rememberEmailAccount(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 8485
+    invoke-virtual {v6, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_11
+
+    .line 8486
+    invoke-static {v0, v4, v3}, Lcom/gajae/teraboxhelper/Automation;->rememberEmailAtStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    .line 8489
+    :cond_11
+    :try_start_1
+    invoke-static {v0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object v4
+
+    .line 8490
+    invoke-interface {v4, v1, v12}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    .line 8491
+    invoke-interface {v4}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v4
+
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v12, "email_of_"
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    .line 8492
+    invoke-interface {v4, v11, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v4
+
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v12, "email_shown_"
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    .line 8493
+    invoke-interface {v4, v11, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v3
+
+    .line 8494
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v4, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v7, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_13
+
+    .line 8495
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 8496
+    invoke-virtual {v7}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_12
+
+    move-object v7, v8
+
+    :cond_12
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 8495
+    invoke-interface {v3, v1, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 8498
+    :cond_13
+    invoke-interface {v3}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :try_end_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_2
+
+    .line 8502
+    :catch_0
+    :try_start_2
+    invoke-static {v0, v6}, Lcom/gajae/teraboxhelper/Automation;->rememberAccount(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 8503
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->pickedDisplayName:Ljava/lang/String;
+
+    invoke-static {v0, v6, v1}, Lcom/gajae/teraboxhelper/Automation;->rememberAccountName(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    move-object v4, v6
+
+    .line 8505
+    :cond_14
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "event account_switch_result {\"before\":\""
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "\",\"after\":\""
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "\",\"changed\":"
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v3, "}"
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v2, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_2
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
+
+    return v5
+
+    .line 8512
+    :catch_1
+    const-string v1, "exception"
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->logStep(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)V
+
+    return v10
+
+    .line 8509
+    :catch_2
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
+
+    return v10
+.end method
+
+.method public static tapBonusBag(Ljava/lang/Object;)Z
+    .locals 16
+
+    move-object/from16 v0, p0
+
+    .line 1566
+    instance-of v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return v2
+
+    .line 1569
+    :cond_0
+    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 1570
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    const-wide/16 v5, 0x2ee0
+
+    add-long/2addr v5, v3
+
+    move v1, v2
+
+    .line 1573
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v7
+
+    cmp-long v7, v7, v5
+
+    const-string v8, "TBHelper"
+
+    if-gez v7, :cond_f
+
+    .line 1574
+    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v7
+
+    .line 1575
+    sput-object v7, Lcom/gajae/teraboxhelper/Automation;->lastBonusBagNodes:Ljava/util/List;
+
+    .line 1580
+    invoke-static {v7}, Lcom/gajae/teraboxhelper/ScreenClassifier;->skipHomeBonusBagSearch(Ljava/util/List;)Z
+
+    move-result v9
+
+    const-string v10, "}"
+
+    if-eqz v9, :cond_1
+
+    .line 1581
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event bonus_bag_search_shortcut {\"reason\":\"known_non_home_panel\",\"elapsedMs\":"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 1582
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v5
+
+    sub-long/2addr v5, v3
+
+    invoke-virtual {v0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 1581
+    invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v2
+
+    .line 1591
+    :cond_1
+    invoke-static {v7}, Lcom/gajae/teraboxhelper/Automation;->isHostLoadingDialog(Ljava/util/List;)Z
+
+    move-result v9
+
+    .line 1590
+    invoke-static {v7, v9}, Lcom/gajae/teraboxhelper/ScreenClassifier;->bonusBagStopReason(Ljava/util/List;Z)Ljava/lang/String;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_2
+
+    .line 1593
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event bonus_bag_search_shortcut {\"reason\":\""
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\",\"elapsedMs\":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 1595
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v5
+
+    sub-long/2addr v5, v3
+
+    invoke-virtual {v0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 1593
+    invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v2
+
+    :cond_2
+    if-eqz v7, :cond_b
+
+    .line 1599
+    invoke-interface {v7}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v11
+
+    :cond_3
+    :goto_1
+    invoke-interface {v11}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v12
+
+    if-eqz v12, :cond_b
+
+    invoke-interface {v11}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, La/A;
+
+    if-eqz v12, :cond_3
+
+    .line 1600
+    iget-boolean v13, v12, La/A;->h:Z
+
+    if-eqz v13, :cond_3
+
+    iget-object v13, v12, La/A;->c:Ljava/lang/String;
+
+    if-nez v13, :cond_4
+
+    goto :goto_1
+
+    .line 1603
+    :cond_4
+    iget-object v13, v12, La/A;->c:Ljava/lang/String;
+
+    const-string v14, "bonus_bag"
+
+    invoke-virtual {v13, v14}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_5
+
+    iget-object v13, v12, La/A;->c:Ljava/lang/String;
+
+    const-string v14, "treasure_chest"
+
+    .line 1604
+    invoke-virtual {v13, v14}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_5
+
+    goto :goto_1
+
+    .line 1607
+    :cond_5
+    invoke-virtual {v12}, La/A;->a()I
+
+    move-result v13
+
+    .line 1608
+    invoke-virtual {v12}, La/A;->b()I
+
+    move-result v14
+
+    if-lez v13, :cond_3
+
+    if-gtz v14, :cond_6
+
+    goto :goto_1
+
+    .line 1620
+    :cond_6
+    iget v15, v12, La/A;->k:I
+
+    iget v2, v12, La/A;->i:I
+
+    sub-int/2addr v15, v2
+
+    iget v2, v12, La/A;->l:I
+
+    iget v9, v12, La/A;->j:I
+
+    sub-int/2addr v2, v9
+
+    invoke-static {v15, v2}, Ljava/lang/Math;->min(II)I
+
+    move-result v2
+
+    const/4 v9, 0x1
+
+    invoke-static {v9, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    .line 1623
+    invoke-static {v7, v13, v14, v2}, Lcom/gajae/teraboxhelper/Automation;->closeSitsNear(Ljava/util/List;III)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_7
+
+    .line 1624
+    div-int/lit8 v9, v2, 0x4
+
+    sub-int v9, v13, v9
+
+    .line 1625
+    div-int/lit8 v2, v2, 0x6
+
+    add-int/2addr v2, v14
+
+    goto :goto_2
+
+    :cond_7
+    move v9, v13
+
+    move v2, v14
+
+    :goto_2
+    if-lez v9, :cond_9
+
+    if-gtz v2, :cond_8
+
+    goto :goto_3
+
+    :cond_8
+    move v14, v2
+
+    move v13, v9
+
+    .line 1631
+    :cond_9
+    :goto_3
+    const-string v2, "com.dubox.drive"
+
+    invoke-virtual {v0, v13, v14, v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_a
+
+    .line 1632
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event bonus_bag_tapped {\"resourceId\":\""
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, v12, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\",\"x\":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"y\":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-wide/16 v0, 0x9c4
+
+    .line 1636
+    :try_start_0
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :goto_4
+    const/4 v0, 0x1
+
+    goto :goto_5
+
+    .line 1638
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
+
+    goto :goto_4
+
+    :goto_5
+    return v0
+
+    :cond_a
+    const/4 v2, 0x0
+
+    goto/16 :goto_1
+
+    .line 1651
+    :cond_b
+    sget-boolean v2, Lcom/gajae/teraboxhelper/Automation;->giftCardFallbackCooldown:Z
+
+    if-nez v2, :cond_c
+
+    .line 1652
+    invoke-static {v7}, Lcom/gajae/teraboxhelper/ScreenClassifier;->safeGiftCardFallbackVisible(Ljava/util/List;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_c
+
+    const/4 v2, 0x1
+
+    goto :goto_6
+
+    :cond_c
+    const/4 v2, 0x0
+
+    :goto_6
+    if-eqz v2, :cond_e
+
+    const/4 v7, 0x1
+
+    add-int/2addr v1, v7
+
+    .line 1656
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v11
+
+    sub-long/2addr v11, v3
+
+    sget-boolean v7, Lcom/gajae/teraboxhelper/Automation;->giftCardFallbackCooldown:Z
+
+    .line 1655
+    invoke-static {v11, v12, v1, v2, v7}, Lcom/gajae/teraboxhelper/ScreenClassifier;->giftCardFallbackReady(JIZZ)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_d
+
+    .line 1658
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event bonus_bag_alternative_ready {\"elapsedMs\":"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 1660
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    sub-long/2addr v1, v3
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 1658
+    invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 v2, 0x0
+
+    return v2
+
+    :cond_d
+    const/4 v2, 0x0
+
+    goto :goto_7
+
+    :cond_e
+    const/4 v2, 0x0
+
+    move v1, v2
+
+    :goto_7
+    const-wide/16 v7, 0x1f4
+
+    .line 1667
+    :try_start_1
+    invoke-static {v7, v8}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_1
+
+    goto/16 :goto_0
+
+    .line 1669
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->interrupt()V
+
+    return v2
+
+    .line 1676
+    :cond_f
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->lastBonusBagNodes:Ljava/util/List;
+
+    const-string v1, "event bonus_bag_search_timeout {\"elapsedMs\":"
+
+    if-eqz v0, :cond_10
+
+    .line 1677
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 1678
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    sub-long/2addr v1, v3
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"shape\":\""
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v1, Lcom/gajae/teraboxhelper/Automation;->lastBonusBagNodes:Ljava/util/List;
+
+    .line 1679
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->bonusBagShape(Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\"}"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 1677
+    invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    goto :goto_8
+
+    .line 1681
+    :cond_10
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 1682
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    sub-long/2addr v1, v3
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"shape\":\"no_nodes\"}"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 1681
+    invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    :goto_8
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method private static tapDialogRow(Lcom/gajae/teraboxhelper/RewardAccessibilityService;[Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 5
+
+    .line 8270
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 8274
+    :cond_0
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_1
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-nez v2, :cond_2
+
+    goto :goto_0
+
+    .line 8278
+    :cond_2
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 8279
+    invoke-static {v3, p1}, Lcom/gajae/teraboxhelper/Automation;->matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_3
+
+    goto :goto_0
+
+    .line 8282
+    :cond_3
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result v4
+
+    if-lez v4, :cond_1
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v4
+
+    if-gtz v4, :cond_4
+
+    goto :goto_0
+
+    .line 8285
+    :cond_4
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result p1
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v0
+
+    invoke-virtual {p0, p1, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    .line 8286
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string p1, "event "
+
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, " {\"label\":\""
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\",\"x\":"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 8287
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, ",\"y\":"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, "}"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 8286
+    const-string p1, "TBHelper"
+
+    invoke-static {p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_5
+    return v1
+.end method
+
+.method private static tapForeignExact(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    .line 10392
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    add-long/2addr v0, p3
+
+    .line 10393
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p3
+
+    cmp-long p3, p3, v0
+
+    if-gez p3, :cond_5
+
+    .line 10394
+    invoke-virtual {p0, p1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p3
+
+    if-eqz p3, :cond_4
+
+    .line 10396
+    invoke-interface {p3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p3
+
+    :cond_0
+    :goto_1
+    invoke-interface {p3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p4
+
+    if-eqz p4, :cond_4
+
+    invoke-interface {p3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p4
+
+    check-cast p4, La/A;
+
+    if-eqz p4, :cond_0
+
+    .line 10397
+    iget-boolean v2, p4, La/A;->h:Z
+
+    if-nez v2, :cond_1
+
+    goto :goto_1
+
+    .line 10400
+    :cond_1
+    invoke-static {p4}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p2, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    goto :goto_1
+
+    .line 10403
+    :cond_2
+    invoke-virtual {p4}, La/A;->a()I
+
+    move-result v2
+
+    if-lez v2, :cond_0
+
+    invoke-virtual {p4}, La/A;->b()I
+
+    move-result v2
+
+    if-gtz v2, :cond_3
+
+    goto :goto_1
+
+    .line 10406
+    :cond_3
+    invoke-virtual {p4}, La/A;->a()I
+
+    move-result v2
+
+    invoke-virtual {p4}, La/A;->b()I
+
+    move-result p4
+
+    invoke-virtual {p0, v2, p4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result p4
+
+    if-eqz p4, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_4
+    const-wide/16 p3, 0x320
+
+    .line 10411
+    invoke-static {p3, p4}, Ljava/lang/Thread;->sleep(J)V
+
+    goto :goto_0
+
+    :cond_5
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static tapKnownCloseControl(Ljava/lang/Object;)Z
+    .locals 20
+
+    move-object/from16 v0, p0
+
+    .line 4148
+    const-string v1, "close"
+
+    .line 0
+    const-string v2, "event ad_end_card_closed {\"x\":"
+
+    const-string v3, "event ad_end_card_waiting {\"watchedMs\":"
+
+    const-string v4, "event close_refused_countdown {\"remainingSeconds\":"
+
+    .line 4148
+    instance-of v5, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v6, 0x0
+
+    if-nez v5, :cond_0
+
+    return v6
+
+    .line 4151
+    :cond_0
+    move-object v5, v0
+
+    check-cast v5, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 4152
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->rememberService(Ljava/lang/Object;)V
+
+    .line 4158
+    :try_start_0
+    invoke-virtual {v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    const-wide/16 v7, 0x12c
+
+    .line 4159
+    invoke-static {v7, v8}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 4160
+    invoke-virtual {v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_4
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_2
+
+    .line 4161
+    const-string v7, "TBHelper"
+
+    if-eqz v0, :cond_34
+
+    :try_start_1
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_1
+
+    goto/16 :goto_19
+
+    .line 4177
+    :cond_1
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
+
+    move-result v8
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_4
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_2
+
+    .line 4178
+    const-string v9, "}"
+
+    if-ltz v8, :cond_2
+
+    .line 4179
+    :try_start_2
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v7, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v6
+
+    .line 4197
+    :cond_2
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->isAdEndCard(Ljava/util/List;)Z
+
+    move-result v4
+
+    const-wide/16 v10, 0x4b0
+
+    if-eqz v4, :cond_5
+
+    .line 4201
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v12
+
+    const-wide/16 v14, 0x7530
+
+    cmp-long v4, v12, v14
+
+    if-gez v4, :cond_3
+
+    .line 4203
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v12, v13}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v7, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v6
+
+    .line 4207
+    :cond_3
+    invoke-static {v5}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v3
+
+    .line 4208
+    invoke-static {v5}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v4
+
+    mul-int/lit16 v14, v3, 0x38a
+
+    .line 4209
+    div-int/lit16 v14, v14, 0x3e8
+
+    mul-int/lit8 v15, v4, 0x68
+
+    .line 4210
+    div-int/lit16 v15, v15, 0x3e8
+    :try_end_2
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_4
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 4211
+    :try_start_3
+    invoke-virtual {v5, v14, v15}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_4
+
+    .line 4215
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->noteFallbackCloseUsed()V
+
+    .line 4216
+    invoke-static {v5}, Lcom/gajae/teraboxhelper/Automation;->noteAdCloseDispatched(Ljava/lang/Object;)V
+
+    .line 4218
+    :cond_4
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    invoke-direct {v8, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v8, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"y\":"
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v15}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"accepted\":"
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"watchedMs\":"
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v12, v13}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"screen\":\""
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, "x"
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, "\"}"
+
+    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v7, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v6, :cond_5
+
+    .line 4224
+    invoke-static {v10, v11}, Ljava/lang/Thread;->sleep(J)V
+
+    const/4 v0, 0x1
+
+    return v0
+
+    .line 4284
+    :cond_5
+    invoke-static {v0}, Lcom/gajae/teraboxhelper/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
+
+    move-result v2
+
+    if-gez v2, :cond_6
+
+    const/4 v2, 0x1
+
+    goto :goto_0
+
+    :cond_6
+    const/4 v2, 0x0
+
+    .line 4286
+    :goto_0
+    sget-wide v3, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    invoke-static {v3, v4}, Lcom/gajae/teraboxhelper/Automation;->mayCloseNow(J)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_7
+
+    if-eqz v2, :cond_7
+
+    const/4 v2, 0x1
+
+    goto :goto_1
+
+    :cond_7
+    const/4 v2, 0x0
+
+    .line 4289
+    :goto_1
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    :cond_8
+    :goto_2
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+    :try_end_3
+    .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_0
+
+    const-string v6, "alertview"
+
+    const-string v8, ""
+
+    if-eqz v4, :cond_c
+
+    :try_start_4
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, La/A;
+
+    if-eqz v4, :cond_8
+
+    .line 4290
+    iget-boolean v12, v4, La/A;->h:Z
+
+    if-nez v12, :cond_9
+
+    goto :goto_2
+
+    .line 4293
+    :cond_9
+    iget-object v12, v4, La/A;->c:Ljava/lang/String;
+
+    if-nez v12, :cond_a
+
+    move-object v12, v8
+
+    goto :goto_3
+
+    :cond_a
+    iget-object v12, v4, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v12}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v12
+
+    .line 4294
+    :goto_3
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 4295
+    invoke-virtual {v12, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_b
+
+    const-string v13, "video_common_alert"
+
+    invoke-virtual {v12, v13}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_b
+
+    const-string v12, "confirm to close"
+
+    .line 4296
+    invoke-virtual {v4, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_b
+
+    const-string v12, "\ud655\uc778 \ud6c4 \ub2eb"
+
+    .line 4297
+    invoke-virtual {v4, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_b
+
+    const-string v12, "\ubcf4\uc0c1\uc744 \ud3ec\uae30"
+
+    .line 4298
+    invoke-virtual {v4, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_8
+
+    :cond_b
+    const/4 v3, 0x1
+
+    goto :goto_4
+
+    :cond_c
+    const/4 v3, 0x0
+
+    .line 4303
+    :goto_4
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :cond_d
+    :goto_5
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v12
+    :try_end_4
+    .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_0
+
+    const-string v13, ",\"dispatchAccepted\":"
+
+    const-string v14, ",\"centerY\":"
+
+    const-string v15, "\",\"centerX\":"
+
+    if-eqz v12, :cond_22
+
+    :try_start_5
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, La/A;
+
+    if-eqz v12, :cond_d
+
+    .line 4304
+    iget-boolean v10, v12, La/A;->h:Z
+
+    if-eqz v10, :cond_21
+
+    iget-boolean v10, v12, La/A;->f:Z
+
+    if-nez v10, :cond_e
+
+    goto/16 :goto_f
+
+    .line 4307
+    :cond_e
+    iget-object v10, v12, La/A;->c:Ljava/lang/String;
+
+    if-nez v10, :cond_f
+
+    move-object v10, v8
+
+    goto :goto_6
+
+    :cond_f
+    iget-object v10, v12, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v10}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 4308
+    :goto_6
+    invoke-static {v12}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v11
+
+    invoke-virtual {v11}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v11
+
+    move-object/from16 v16, v4
+
+    .line 4310
+    const-string v4, "alertview_confirm"
+
+    invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_11
+
+    const-string v4, "alertview_ok"
+
+    .line 4311
+    invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_11
+
+    const-string v4, "close it"
+
+    .line 4312
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_11
+
+    const-string v4, "\uad11\uace0 \ub2eb\uae30"
+
+    .line 4313
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_10
+
+    goto :goto_7
+
+    :cond_10
+    const/4 v4, 0x0
+
+    goto :goto_8
+
+    :cond_11
+    :goto_7
+    const/4 v4, 0x1
+
+    :goto_8
+    if-eqz v2, :cond_13
+
+    if-eqz v3, :cond_13
+
+    if-eqz v4, :cond_13
+
+    .line 4315
+    invoke-virtual {v12}, La/A;->a()I
+
+    move-result v4
+
+    if-lez v4, :cond_13
+
+    invoke-virtual {v12}, La/A;->b()I
+
+    move-result v4
+
+    if-lez v4, :cond_13
+
+    .line 4316
+    invoke-virtual {v12}, La/A;->a()I
+
+    move-result v0
+
+    invoke-virtual {v12}, La/A;->b()I
+
+    move-result v1
+
+    invoke-virtual {v5, v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v0
+
+    .line 4317
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "event close_confirmation_accepted {\"id\":\""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 4319
+    iget-object v2, v12, La/A;->c:Ljava/lang/String;
+
+    if-nez v2, :cond_12
+
+    goto :goto_9
+
+    :cond_12
+    iget-object v8, v12, La/A;->c:Ljava/lang/String;
+
+    :goto_9
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 4320
+    invoke-virtual {v12}, La/A;->a()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12}, La/A;->b()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, ",\"ageMs\":"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 4321
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v2
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 4317
+    invoke-static {v7, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+
+    .line 4326
+    :cond_13
+    const-string v4, "alertview_cancel"
+
+    invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_14
+
+    const-string v4, "continue"
+
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_14
+
+    const-string v4, "resume"
+
+    .line 4327
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_14
+
+    const-string v4, "\uacc4\uc18d"
+
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_14
+
+    const-string v4, "\uc774\uc5b4 \ubcf4\uae30"
+
+    .line 4328
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_14
+
+    const-string v4, "\ub2e4\uc2dc \uc2dc\uc791"
+
+    invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_20
+
+    .line 4329
+    :cond_14
+    invoke-virtual {v12}, La/A;->a()I
+
+    move-result v4
+
+    if-lez v4, :cond_20
+
+    invoke-virtual {v12}, La/A;->b()I
+
+    move-result v4
+
+    if-lez v4, :cond_20
+
+    .line 4330
+    invoke-virtual {v12}, La/A;->a()I
+
+    move-result v0
+
+    invoke-virtual {v12}, La/A;->b()I
+
+    move-result v1
+
+    invoke-virtual {v5, v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v0
+
+    .line 4331
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "event close_confirmation_declined {\"id\":\""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 4333
+    iget-object v2, v12, La/A;->c:Ljava/lang/String;
+
+    if-nez v2, :cond_15
+
+    move-object v2, v8
+
+    goto :goto_a
+
+    :cond_15
+    iget-object v2, v12, La/A;->c:Ljava/lang/String;
+
+    :goto_a
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 4334
+    invoke-virtual {v12}, La/A;->a()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v12}, La/A;->b()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 4331
+    invoke-static {v7, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v0, :cond_1f
+
+    .line 4341
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    const-wide/32 v2, 0xafc8
+
+    add-long/2addr v0, v2
+
+    .line 4342
+    :goto_b
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    cmp-long v2, v2, v0
+
+    if-gez v2, :cond_1f
+
+    const-wide/16 v2, 0x5dc
+
+    .line 4343
+    invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 4344
+    invoke-virtual {v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1e
+
+    .line 4345
+    invoke-interface {v2}, Ljava/util/List;->isEmpty()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_16
+
+    goto :goto_e
+
+    .line 4350
+    :cond_16
+    invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    :cond_17
+    :goto_c
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_1c
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, La/A;
+
+    if-eqz v7, :cond_17
+
+    .line 4351
+    iget-boolean v9, v7, La/A;->h:Z
+
+    if-nez v9, :cond_18
+
+    goto :goto_c
+
+    .line 4354
+    :cond_18
+    iget-object v9, v7, La/A;->c:Ljava/lang/String;
+
+    if-nez v9, :cond_19
+
+    move-object v7, v8
+
+    goto :goto_d
+
+    :cond_19
+    iget-object v7, v7, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v7}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v7
+
+    .line 4355
+    :goto_d
+    invoke-virtual {v7, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_1a
+
+    const/4 v3, 0x1
+
+    .line 4358
+    :cond_1a
+    const-string v9, "mbridge_vfpv"
+
+    invoke-virtual {v7, v9}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v9
+
+    if-nez v9, :cond_1b
+
+    const-string v9, "tt_video_reward_container"
+
+    .line 4359
+    invoke-virtual {v7, v9}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_17
+
+    :cond_1b
+    const/4 v4, 0x1
+
+    goto :goto_c
+
+    :cond_1c
+    if-nez v3, :cond_1d
+
+    if-nez v4, :cond_1d
+
+    const/4 v4, 0x1
+
+    return v4
+
+    :cond_1d
+    const/4 v4, 0x1
+
+    goto :goto_b
+
+    :cond_1e
+    :goto_e
+    const/4 v4, 0x1
+
+    return v4
+
+    :cond_1f
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_20
+    const/4 v4, 0x1
+
+    move-object/from16 v4, v16
+
+    :cond_21
+    :goto_f
+    const-wide/16 v10, 0x4b0
+
+    goto/16 :goto_5
+
+    :cond_22
+    const/4 v4, 0x1
+
+    .line 4375
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_23
+    :goto_10
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2e
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_23
+
+    .line 4376
+    iget-boolean v6, v3, La/A;->h:Z
+
+    if-eqz v6, :cond_23
+
+    iget-boolean v6, v3, La/A;->f:Z
+
+    if-nez v6, :cond_24
+
+    goto :goto_10
+
+    .line 4379
+    :cond_24
+    iget-object v6, v3, La/A;->c:Ljava/lang/String;
+
+    if-nez v6, :cond_25
+
+    move-object v6, v8
+
+    goto :goto_11
+
+    :cond_25
+    iget-object v6, v3, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v6}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v6
+
+    .line 4380
+    :goto_11
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v10
+
+    .line 4391
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->rewardCountdownActive()Z
+
+    move-result v11
+
+    if-nez v11, :cond_27
+
+    const-string v11, "m-playable-skip"
+
+    .line 4392
+    invoke-virtual {v6, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_26
+
+    const-string v11, "com.dubox.drive:id/m-playable-skip"
+
+    .line 4393
+    invoke-virtual {v6, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_27
+
+    :cond_26
+    move v11, v4
+
+    goto :goto_12
+
+    :cond_27
+    const/4 v11, 0x0
+
+    .line 4394
+    :goto_12
+    const-string v12, "close-or-skip"
+
+    invoke-virtual {v6, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_29
+
+    const-string v12, "close_or_skip"
+
+    .line 4395
+    invoke-virtual {v6, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_29
+
+    if-nez v11, :cond_29
+
+    const-string v12, ":id/close"
+
+    .line 4397
+    invoke-virtual {v6, v12}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_29
+
+    .line 4405
+    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_29
+
+    const-string v12, "closebutton"
+
+    .line 4406
+    invoke-virtual {v6, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v12
+
+    if-nez v12, :cond_29
+
+    const-string v12, "tt_video_ad_close_layout"
+
+    .line 4407
+    invoke-virtual {v6, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_29
+
+    const-string v6, "close button"
+
+    .line 4408
+    invoke-virtual {v10, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_29
+
+    .line 4409
+    invoke-virtual {v10, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_28
+
+    goto :goto_13
+
+    :cond_28
+    const/4 v6, 0x0
+
+    goto :goto_14
+
+    :cond_29
+    :goto_13
+    move v6, v4
+
+    .line 4432
+    :goto_14
+    sget-wide v16, Lcom/gajae/teraboxhelper/Automation;->lastAdStartMs:J
+
+    const-wide/16 v18, 0x0
+
+    cmp-long v12, v16, v18
+
+    if-eqz v12, :cond_2a
+
+    if-eqz v11, :cond_2b
+
+    :cond_2a
+    const-string v11, "skip"
+
+    .line 4433
+    invoke-virtual {v10, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_2c
+
+    const-string v11, "skip ad"
+
+    .line 4434
+    invoke-virtual {v10, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_2c
+
+    const-string v11, "\uac74\ub108\ub6f0\uae30"
+
+    .line 4435
+    invoke-virtual {v10, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_2c
+
+    const-string v11, "\uad11\uace0 \uac74\ub108\ub6f0\uae30"
+
+    .line 4436
+    invoke-virtual {v10, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v10
+
+    if-eqz v10, :cond_2b
+
+    goto :goto_15
+
+    :cond_2b
+    const/4 v10, 0x0
+
+    goto :goto_16
+
+    :cond_2c
+    :goto_15
+    move v10, v4
+
+    :goto_16
+    if-nez v6, :cond_2d
+
+    if-eqz v10, :cond_23
+
+    .line 4438
+    :cond_2d
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v6
+
+    if-lez v6, :cond_23
+
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v6
+
+    if-lez v6, :cond_23
+
+    goto :goto_17
+
+    :cond_2e
+    const/4 v3, 0x0
+
+    :goto_17
+    if-nez v3, :cond_2f
+
+    .line 4451
+    invoke-static {v0, v5}, Lcom/gajae/teraboxhelper/Automation;->findAnonymousTopRightClose(Ljava/util/List;Landroid/content/Context;)La/A;
+
+    move-result-object v3
+    :try_end_5
+    .catch Ljava/lang/InterruptedException; {:try_start_5 .. :try_end_5} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_5 .. :try_end_5} :catch_0
+
+    :cond_2f
+    if-nez v3, :cond_30
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_30
+    const/4 v0, 0x0
+
+    .line 4463
+    :try_start_6
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v1
+
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v2
+
+    invoke-static {v1, v2}, Lcom/gajae/teraboxhelper/Automation;->shouldSendCloseTap(II)Z
+
+    move-result v1
+    :try_end_6
+    .catch Ljava/lang/InterruptedException; {:try_start_6 .. :try_end_6} :catch_5
+    .catch Ljava/lang/RuntimeException; {:try_start_6 .. :try_end_6} :catch_3
+
+    if-nez v1, :cond_31
+
+    return v0
+
+    .line 4466
+    :cond_31
+    :try_start_7
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v0
+
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v1
+
+    invoke-virtual {v5, v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v0
+
+    .line 4467
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "event known_close_tapped {\"id\":\""
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 4468
+    iget-object v2, v3, La/A;->c:Ljava/lang/String;
+
+    if-nez v2, :cond_32
+
+    goto :goto_18
+
+    :cond_32
+    iget-object v8, v3, La/A;->c:Ljava/lang/String;
+
+    :goto_18
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 4469
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 4467
+    invoke-static {v7, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v0, :cond_33
+
+    .line 4472
+    invoke-static {v5}, Lcom/gajae/teraboxhelper/Automation;->noteAdCloseDispatched(Ljava/lang/Object;)V
+
+    const-wide/16 v1, 0x4b0
+
+    .line 4473
+    invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
+
+    :cond_33
+    return v0
+
+    .line 4162
+    :cond_34
+    :goto_19
+    const-string v0, "event known_close_scan {\"nodes\":0}"
+
+    invoke-static {v7, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_7
+    .catch Ljava/lang/InterruptedException; {:try_start_7 .. :try_end_7} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_7 .. :try_end_7} :catch_0
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :catch_0
+    const/4 v0, 0x0
+
+    goto :goto_1a
+
+    :catch_1
+    const/4 v0, 0x0
+
+    goto :goto_1b
+
+    :catch_2
+    move v0, v6
+
+    :catch_3
+    :goto_1a
+    return v0
+
+    :catch_4
+    move v0, v6
+
+    .line 4477
+    :catch_5
+    :goto_1b
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Thread;->interrupt()V
+
+    return v0
+.end method
+
+.method private static tapLabel(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;I)Z
+    .locals 4
+
+    .line 6392
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 6396
+    :cond_0
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_1
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 6397
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-nez v3, :cond_2
+
+    goto :goto_0
+
+    .line 6400
+    :cond_2
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v3, p1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    goto :goto_0
+
+    .line 6403
+    :cond_3
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result v3
+
+    .line 6404
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v2
+
+    add-int/2addr v2, p2
+
+    if-lez v3, :cond_1
+
+    if-gtz v2, :cond_4
+
+    goto :goto_0
+
+    .line 6408
+    :cond_4
+    const-string p1, "com.dubox.drive"
+
+    invoke-virtual {p0, v3, v2, p1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_5
+    return v1
+.end method
+
+.method private static tapLabelBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 5
+
+    .line 6421
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 6425
+    :cond_0
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_1
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_6
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 6426
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-nez v3, :cond_2
+
+    goto :goto_0
+
+    .line 6429
+    :cond_2
+    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 6430
+    invoke-virtual {v3, p1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    if-eqz p2, :cond_4
+
+    .line 6433
+    invoke-virtual {v3, p2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_4
+
+    goto :goto_0
+
+    .line 6436
+    :cond_4
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result v3
+
+    if-lez v3, :cond_1
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v3
+
+    if-gtz v3, :cond_5
+
+    goto :goto_0
+
+    .line 6439
+    :cond_5
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result p1
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result p2
+
+    invoke-virtual {p0, p1, p2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_6
+    return v1
+.end method
+
+.method private static tapLastResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+    .locals 7
+
+    .line 9219
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 9224
+    :cond_0
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    const/4 v2, 0x0
+
+    :cond_1
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_5
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_1
+
+    .line 9225
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-eqz v4, :cond_1
+
+    iget-object v4, v3, La/A;->c:Ljava/lang/String;
+
+    if-nez v4, :cond_2
+
+    goto :goto_0
+
+    .line 9228
+    :cond_2
+    iget-object v4, v3, La/A;->c:Ljava/lang/String;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string v6, "/"
+
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    invoke-virtual {v3}, La/A;->a()I
+
+    move-result v4
+
+    if-lez v4, :cond_1
+
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v4
+
+    if-gtz v4, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    if-eqz v2, :cond_4
+
+    .line 9231
+    invoke-virtual {v3}, La/A;->b()I
+
+    move-result v4
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v5
+
+    if-le v4, v5, :cond_1
+
+    :cond_4
+    move-object v2, v3
+
+    goto :goto_0
+
+    :cond_5
+    if-eqz v2, :cond_6
+
+    .line 9235
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result p1
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v0
+
+    invoke-virtual {p0, p1, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_6
+
+    const/4 v1, 0x1
+
+    :cond_6
+    return v1
+.end method
+
+.method private static tapNodeOrBlind(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;)Z
+    .locals 3
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_2
+
+    if-nez p1, :cond_0
+
+    goto :goto_0
+
+    .line 5181
+    :cond_0
+    iget-boolean v1, p1, La/A;->f:Z
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {p0, p1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    return v2
+
+    .line 5184
+    :cond_1
+    invoke-virtual {p1}, La/A;->a()I
+
+    move-result v1
+
+    .line 5185
+    invoke-virtual {p1}, La/A;->b()I
+
+    move-result p1
+
+    if-lez v1, :cond_2
+
+    if-lez p1, :cond_2
+
+    .line 5186
+    invoke-virtual {p0, v1, p1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    move v0, v2
+
+    :cond_2
+    :goto_0
+    return v0
+.end method
+
+.method public static tapPangleCloseIfPresent(Ljava/lang/Object;)V
+    .locals 5
+
+    const-string v0, "event pangle_close_tapped {\"centerX\":"
+
+    .line 4496
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-nez v1, :cond_0
+
+    return-void
+
+    .line 4499
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 4501
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_3
+
+    .line 4502
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->hasPangleContainer(Ljava/util/List;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    goto :goto_0
+
+    .line 4505
+    :cond_1
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v2
+
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v3
+
+    invoke-static {v1, v2, v3}, Lcom/gajae/teraboxhelper/Automation;->findTopRightClose(Ljava/util/List;II)La/A;
+
+    move-result-object v1
+
+    if-nez v1, :cond_2
+
+    return-void
+
+    .line 4509
+    :cond_2
+    invoke-virtual {v1}, La/A;->a()I
+
+    move-result v2
+
+    invoke-virtual {v1}, La/A;->b()I
+
+    move-result v3
+
+    const-string v4, "com.dubox.drive"
+
+    invoke-virtual {p0, v2, v3, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+
+    move-result v2
+
+    .line 4510
+    const-string v3, "TBHelper"
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 4511
+    invoke-virtual {v1}, La/A;->a()I
+
+    move-result v0
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"centerY\":"
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, La/A;->b()I
+
+    move-result v0
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"dispatchAccepted\":"
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 4510
+    invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v2, :cond_4
+
+    .line 4514
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->noteAdCloseDispatched(Ljava/lang/Object;)V
+
+    const-wide/16 v0, 0x4b0
+
+    .line 4515
+    invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
+
+    goto :goto_1
+
+    :cond_3
+    :goto_0
+    return-void
+
+    .line 4518
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :catch_1
+    :cond_4
+    :goto_1
+    return-void
+.end method
+
+.method private static tapResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+    .locals 6
+
+    .line 9200
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 9204
+    :cond_0
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_1
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 9205
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-eqz v3, :cond_1
+
+    iget-object v3, v2, La/A;->c:Ljava/lang/String;
+
+    if-nez v3, :cond_2
+
+    goto :goto_0
+
+    .line 9208
+    :cond_2
+    iget-object v3, v2, La/A;->c:Ljava/lang/String;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v5, "/"
+
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result v3
+
+    if-lez v3, :cond_1
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v3
+
+    if-lez v3, :cond_1
+
+    .line 9211
+    invoke-virtual {v2}, La/A;->a()I
+
+    move-result p1
+
+    invoke-virtual {v2}, La/A;->b()I
+
+    move-result v0
+
+    invoke-virtual {p0, p1, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_3
+    return v1
+.end method
+
+.method private static tapUntil(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;I)Z
+    .locals 8
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/InterruptedException;
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    move v1, v0
+
+    move v2, v1
+
+    .line 8527
+    :goto_0
+    const-string v3, "}"
+
+    const-string v4, "\",\"expect\":\""
+
+    const-string v5, "event tap_until_failed {\"tap\":\""
+
+    const-string v6, "TBHelper"
+
+    const/4 v7, 0x1
+
+    if-ge v1, p3, :cond_4
+
+    .line 8528
+    invoke-static {p0, p2}, Lcom/gajae/teraboxhelper/Automation;->findResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_0
+
+    return v7
+
+    .line 8531
+    :cond_0
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/Automation;->tapResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    .line 8532
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\",\"reason\":\"tap_not_dispatched\",\"attempt\":"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v6, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+
+    :cond_1
+    move v2, v0
+
+    :goto_1
+    const/4 v3, 0x6
+
+    if-ge v2, v3, :cond_3
+
+    const-wide/16 v3, 0x2bc
+
+    .line 8539
+    invoke-static {v3, v4}, Ljava/lang/Thread;->sleep(J)V
+
+    .line 8540
+    invoke-static {p0, p2}, Lcom/gajae/teraboxhelper/Automation;->findResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_2
+
+    return v7
+
+    :cond_2
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_1
+
+    :cond_3
+    add-int/lit8 v1, v1, 0x1
+
+    move v2, v7
+
+    goto :goto_0
+
+    .line 8545
+    :cond_4
+    invoke-static {p0, p2}, Lcom/gajae/teraboxhelper/Automation;->findResource(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/lang/String;)La/A;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_5
+
+    move v0, v7
+
+    :cond_5
+    if-nez v0, :cond_6
+
+    .line 8550
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    invoke-direct {p0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "\",\"reason\":\"expect_never_appeared\",\"tapped\":"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v6, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_6
+    return v0
+.end method
+
+.method private static tapUntriedEmail(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/lang/String;
+    .locals 20
+
+    move-object/from16 v0, p0
+
+    .line 9308
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->readPickerFully(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Ljava/util/List;
+
+    move-result-object v1
+
+    .line 9320
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 9332
+    sget-object v3, Lcom/gajae/teraboxhelper/Automation;->lastPickedEmail:Ljava/lang/String;
+
+    const/4 v4, 0x1
+
+    const/4 v5, 0x0
+
+    if-eqz v3, :cond_1
+
+    invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v3
+
+    if-nez v3, :cond_1
+
+    if-eqz v1, :cond_1
+
+    move v3, v5
+
+    .line 9333
+    :goto_0
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v6
+
+    if-ge v3, v6, :cond_1
+
+    .line 9334
+    invoke-interface {v1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, La/A;
+
+    if-eqz v6, :cond_0
+
+    .line 9335
+    iget-boolean v7, v6, La/A;->h:Z
+
+    if-eqz v7, :cond_0
+
+    sget-object v7, Lcom/gajae/teraboxhelper/Automation;->lastPickedEmail:Ljava/lang/String;
+
+    invoke-static {v6}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_0
+
+    add-int/2addr v3, v4
+
+    goto :goto_1
+
+    :cond_0
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    move v3, v5
+
+    .line 9345
+    :goto_1
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->learnPickerNames(Lcom/gajae/teraboxhelper/RewardAccessibilityService;Ljava/util/List;)V
+
+    .line 9346
+    const-string v6, "\"}"
+
+    const-string v7, " "
+
+    const-string v8, "@"
+
+    const-string v9, "}"
+
+    const-string v10, ",\"spent\":"
+
+    const-string v11, "TBHelper"
+
+    if-eqz v1, :cond_f
+
+    move v12, v5
+
+    move v13, v12
+
+    move v14, v13
+
+    move v15, v14
+
+    .line 9347
+    :goto_2
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v4
+
+    if-ge v5, v4, :cond_e
+
+    add-int v4, v3, v5
+
+    .line 9348
+    invoke-interface {v1}, Ljava/util/List;->size()I
+
+    move-result v17
+
+    rem-int v4, v4, v17
+
+    invoke-interface {v1, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, La/A;
+
+    move/from16 v17, v3
+
+    if-eqz v4, :cond_8
+
+    .line 9349
+    iget-boolean v3, v4, La/A;->h:Z
+
+    if-nez v3, :cond_2
+
+    goto/16 :goto_4
+
+    :cond_2
+    add-int/lit8 v12, v12, 0x1
+
+    .line 9353
+    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 9354
+    invoke-virtual {v3, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v18
+
+    if-eqz v18, :cond_c
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v18
+
+    if-eqz v18, :cond_3
+
+    goto/16 :goto_6
+
+    :cond_3
+    add-int/lit8 v13, v13, 0x1
+
+    .line 9361
+    invoke-static {v0, v3}, Lcom/gajae/teraboxhelper/Automation;->emailTried(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v18
+
+    move/from16 v19, v12
+
+    const/16 v12, 0x20
+
+    if-eqz v18, :cond_9
+
+    add-int/lit8 v14, v14, 0x1
+
+    .line 9367
+    sget-object v4, Lcom/gajae/teraboxhelper/Automation;->emailsTriedThisRun:Ljava/util/Set;
+
+    invoke-interface {v4, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_4
+
+    const-string v4, "used_this_run"
+
+    goto :goto_3
+
+    .line 9368
+    :cond_4
+    invoke-static {v0, v3}, Lcom/gajae/teraboxhelper/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_5
+
+    .line 9369
+    invoke-static {v0, v3}, Lcom/gajae/teraboxhelper/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v0, v4}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_5
+
+    .line 9370
+    const-string v4, "done_today"
+
+    goto :goto_3
+
+    .line 9371
+    :cond_5
+    const-string v4, "in_use"
+
+    .line 9372
+    :goto_3
+    invoke-virtual {v2, v12}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v12, 0x3d
+
+    invoke-virtual {v2, v12}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 9376
+    invoke-static {v0, v3}, Lcom/gajae/teraboxhelper/Automation;->emailAccountSpent(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_7
+
+    add-int/lit8 v15, v15, 0x1
+
+    const/4 v3, 0x1
+
+    if-le v13, v3, :cond_6
+
+    if-lt v15, v13, :cond_6
+
+    .line 9386
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v12, "event picker_all_spent_suspicious {\"emails\":"
+
+    invoke-direct {v4, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v15}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v11, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_6
+    move/from16 v16, v3
+
+    goto/16 :goto_7
+
+    :cond_7
+    move/from16 v12, v19
+
+    :cond_8
+    :goto_4
+    const/16 v16, 0x1
+
+    goto/16 :goto_8
+
+    :cond_9
+    const/16 v16, 0x1
+
+    .line 9393
+    invoke-virtual {v4}, La/A;->a()I
+
+    move-result v18
+
+    if-lez v18, :cond_b
+
+    invoke-virtual {v4}, La/A;->b()I
+
+    move-result v18
+
+    if-gtz v18, :cond_a
+
+    goto :goto_5
+
+    .line 9398
+    :cond_a
+    invoke-virtual {v4}, La/A;->a()I
+
+    move-result v12
+
+    invoke-virtual {v4}, La/A;->b()I
+
+    move-result v4
+
+    invoke-virtual {v0, v12, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_d
+
+    .line 9399
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->lastPickerLabel:Ljava/lang/String;
+
+    sput-object v0, Lcom/gajae/teraboxhelper/Automation;->pickedDisplayName:Ljava/lang/String;
+
+    .line 9400
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->lastPickedEmail:Ljava/lang/String;
+
+    .line 9401
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "event account_picker_pick {\"picked\":\""
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "\",\"emails\":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ",\"skipped\":\""
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 9404
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 9401
+    invoke-static {v11, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-object v3
+
+    .line 9394
+    :cond_b
+    :goto_5
+    invoke-virtual {v2, v12}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "=zero_bounds"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_7
+
+    :cond_c
+    :goto_6
+    move/from16 v19, v12
+
+    const/16 v16, 0x1
+
+    .line 9355
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v4
+
+    if-nez v4, :cond_d
+
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    const/16 v12, 0x1e
+
+    if-gt v4, v12, :cond_d
+
+    .line 9356
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v3
+
+    sput-object v3, Lcom/gajae/teraboxhelper/Automation;->lastPickerLabel:Ljava/lang/String;
+
+    :cond_d
+    :goto_7
+    move/from16 v12, v19
+
+    :goto_8
+    add-int/lit8 v5, v5, 0x1
+
+    move/from16 v3, v17
+
+    goto/16 :goto_2
+
+    :cond_e
+    move v5, v12
+
+    goto :goto_9
+
+    :cond_f
+    move v13, v5
+
+    move v14, v13
+
+    move v15, v14
+
+    .line 9410
+    :goto_9
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "event account_picker_scan {\"visibleNodes\":"
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, ",\"emails\":"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v3, ",\"alreadyUsed\":"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v15}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v11, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 v2, 0x0
+
+    if-lez v13, :cond_17
+
+    if-lt v15, v13, :cond_17
+
+    .line 9430
+    invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v1
+
+    :cond_10
+    :goto_a
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_16
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, La/A;
+
+    if-eqz v3, :cond_10
+
+    .line 9431
+    iget-boolean v4, v3, La/A;->h:Z
+
+    if-nez v4, :cond_11
+
+    goto :goto_a
+
+    .line 9434
+    :cond_11
+    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v3
+
+    .line 9435
+    invoke-virtual {v3, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_10
+
+    invoke-virtual {v3, v7}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_12
+
+    goto :goto_a
+
+    .line 9438
+    :cond_12
+    invoke-static {v0, v3}, Lcom/gajae/teraboxhelper/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    .line 9439
+    invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v5
+
+    if-nez v5, :cond_10
+
+    invoke-static {v0, v4}, Lcom/gajae/teraboxhelper/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_13
+
+    goto :goto_a
+
+    .line 9442
+    :cond_13
+    const-string v5, "account_id"
+
+    const-string v9, ""
+
+    invoke-static {v0, v5, v9}, Lcom/gajae/teraboxhelper/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {v3, v5, v0}, Lcom/gajae/teraboxhelper/Automation;->sameAccountEmail(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_14
+
+    goto :goto_a
+
+    .line 9447
+    :cond_14
+    invoke-static {v0, v4}, Lcom/gajae/teraboxhelper/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
+
+    move-result v5
+
+    const/16 v9, 0xc8
+
+    if-lt v5, v9, :cond_15
+
+    goto :goto_a
+
+    .line 9452
+    :cond_15
+    invoke-static {v0, v4}, Lcom/gajae/teraboxhelper/Automation;->clearAccountDone(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 9454
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v5, "event picker_revive_account {\"email\":\""
+
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v5, "\",\"account\":\""
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v11, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    goto :goto_b
+
+    :cond_16
+    move-object v3, v2
+
+    :goto_b
+    if-nez v3, :cond_17
+
+    .line 9460
+    invoke-static/range {p0 .. p0}, Lcom/gajae/teraboxhelper/Automation;->markAllAccountsSpent(Landroid/content/Context;)V
+
+    :cond_17
+    return-object v2
+.end method
+
+.method public static text(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10907
+    const-string v0, "tj_text"
+
+    const v1, -0xe0c09
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static text(La/A;)Ljava/lang/String;
+    .locals 1
+
+    .line 6446
+    iget-object v0, p0, La/A;->d:Ljava/lang/String;
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, La/A;->d:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    .line 6447
+    iget-object p0, p0, La/A;->d:Ljava/lang/String;
+
+    return-object p0
+
+    .line 6449
+    :cond_0
+    iget-object v0, p0, La/A;->e:Ljava/lang/String;
+
+    if-eqz v0, :cond_1
+
+    .line 6450
+    iget-object p0, p0, La/A;->e:Ljava/lang/String;
+
+    return-object p0
+
+    .line 6452
+    :cond_1
+    const-string p0, ""
+
+    return-object p0
+.end method
+
+.method private static textView(Lcom/gajae/teraboxhelper/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
+    .locals 0
+
+    .line 11817
+    invoke-virtual {p0, p1}, Lcom/gajae/teraboxhelper/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
+
+    move-result-object p0
+
+    .line 11818
+    instance-of p1, p0, Landroid/widget/TextView;
+
+    if-eqz p1, :cond_0
+
+    check-cast p0, Landroid/widget/TextView;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return-object p0
+.end method
+
+.method public static themeLabel(Landroid/content/Context;)Ljava/lang/String;
+    .locals 1
+
+    .line 10550
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->themeMode(Landroid/content/Context;)I
+
+    move-result p0
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_1
+
+    const/4 v0, 0x2
+
+    if-eq p0, v0, :cond_0
+
+    .line 10553
+    const-string p0, "\uc2dc\uc2a4\ud15c \uc124\uc815"
+
+    return-object p0
+
+    .line 10552
+    :cond_0
+    const-string p0, "\uc5b4\ub4c8\uac8c"
+
+    return-object p0
+
+    .line 10551
+    :cond_1
+    const-string p0, "\ubc1d\uac8c"
+
+    return-object p0
+.end method
+
+.method public static themeMode(Landroid/content/Context;)I
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    return v0
+
+    .line 10491
+    :cond_0
+    :try_start_0
+    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
+
+    move-result-object p0
+
+    const-string v1, "theme_mode"
+
+    invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+
+    move-result p0
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 v1, 0x1
+
+    if-eq p0, v1, :cond_1
+
+    const/4 v1, 0x2
+
+    if-ne p0, v1, :cond_2
+
+    :cond_1
+    move v0, p0
+
+    :catch_0
+    :cond_2
+    return v0
+.end method
+
+.method private static today()Ljava/lang/String;
+    .locals 2
+
+    .line 6743
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->dayKeyAt(J)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method static topRightCloseCentre(Ljava/util/List;II)[I
+    .locals 12
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "La/A;",
+            ">;II)[I"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_9
+
+    if-lez p1, :cond_9
+
+    if-gtz p2, :cond_0
+
+    goto/16 :goto_2
+
+    .line 8959
+    :cond_0
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    move-object v1, v0
+
+    :cond_1
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_7
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, La/A;
+
+    if-eqz v2, :cond_1
+
+    .line 8960
+    iget-boolean v3, v2, La/A;->h:Z
+
+    if-nez v3, :cond_2
+
+    goto :goto_0
+
+    .line 8963
+    :cond_2
+    iget v3, v2, La/A;->k:I
+
+    iget v4, v2, La/A;->i:I
+
+    sub-int/2addr v3, v4
+
+    .line 8964
+    iget v4, v2, La/A;->l:I
+
+    iget v5, v2, La/A;->j:I
+
+    sub-int/2addr v4, v5
+
+    if-lez v3, :cond_1
+
+    if-gtz v4, :cond_3
+
+    goto :goto_0
+
+    .line 8968
+    :cond_3
+    iget v5, v2, La/A;->i:I
+
+    iget v6, v2, La/A;->k:I
+
+    add-int/2addr v5, v6
+
+    const/4 v6, 0x2
+
+    div-int/2addr v5, v6
+
+    .line 8969
+    iget v7, v2, La/A;->j:I
+
+    iget v8, v2, La/A;->l:I
+
+    add-int/2addr v7, v8
+
+    div-int/2addr v7, v6
+
+    mul-int/lit8 v8, p1, 0x51
+
+    .line 8970
+    div-int/lit8 v8, v8, 0x64
+
+    if-lt v5, v8, :cond_1
+
+    if-gt v5, p1, :cond_1
+
+    mul-int/lit8 v8, p2, 0x11
+
+    div-int/lit8 v8, v8, 0x64
+
+    if-le v7, v8, :cond_4
+
+    goto :goto_0
+
+    .line 8973
+    :cond_4
+    iget-object v8, v2, La/A;->b:Ljava/lang/String;
+
+    if-nez v8, :cond_5
+
+    const-string v2, ""
+
+    goto :goto_1
+
+    :cond_5
+    iget-object v2, v2, La/A;->b:Ljava/lang/String;
+
+    .line 8974
+    :goto_1
+    const-string v8, "Image"
+
+    invoke-virtual {v2, v8}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    const/4 v9, 0x1
+
+    const/4 v10, 0x0
+
+    const/16 v11, 0x46
+
+    if-eqz v8, :cond_6
+
+    if-gt v3, v11, :cond_6
+
+    if-gt v4, v11, :cond_6
+
+    if-nez v0, :cond_1
+
+    .line 8976
+    new-array v0, v6, [I
+
+    aput v5, v0, v10
+
+    aput v7, v0, v9
+
+    goto :goto_0
+
+    .line 8978
+    :cond_6
+    const-string v8, "View"
+
+    invoke-virtual {v2, v8}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    if-lt v3, v11, :cond_1
+
+    const/16 v2, 0xc8
+
+    if-gt v3, v2, :cond_1
+
+    const/16 v2, 0x50
+
+    if-lt v4, v2, :cond_1
+
+    const/16 v2, 0xdc
+
+    if-gt v4, v2, :cond_1
+
+    if-nez v1, :cond_1
+
+    .line 8980
+    new-array v1, v6, [I
+
+    aput v5, v1, v10
+
+    aput v7, v1, v9
+
+    goto :goto_0
+
+    :cond_7
+    if-eqz v0, :cond_8
+
+    goto :goto_2
+
+    :cond_8
+    move-object v0, v1
+
+    :cond_9
+    :goto_2
+    return-object v0
+.end method
+
+.method public static track(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10923
+    const-string v0, "tj_track"
+
+    const v1, -0xd8cebd
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static tryAlternateAdEscape(Ljava/lang/Object;J)Z
+    .locals 9
+
+    .line 3311
+    const-string v0, "skip"
+
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return v2
+
+    .line 3314
+    :cond_0
+    invoke-static {p1, p2}, Lcom/gajae/teraboxhelper/Automation;->mayCloseNow(J)Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    return v2
+
+    .line 3317
+    :cond_1
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 3319
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_b
+
+    .line 3320
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_2
+
+    goto/16 :goto_3
+
+    .line 3324
+    :cond_2
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_3
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p2
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const-string v1, "}"
+
+    const-string v3, "TBHelper"
+
+    const/4 v4, 0x1
+
+    if-eqz p2, :cond_9
+
+    :try_start_1
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, La/A;
+
+    if-eqz p2, :cond_3
+
+    .line 3325
+    iget-boolean v5, p2, La/A;->h:Z
+
+    if-nez v5, :cond_4
+
+    goto :goto_0
+
+    .line 3328
+    :cond_4
+    iget-object v5, p2, La/A;->c:Ljava/lang/String;
+    :try_end_1
+    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
+
+    const-string v6, ""
+
+    if-nez v5, :cond_5
+
+    move-object v5, v6
+
+    goto :goto_1
+
+    :cond_5
+    :try_start_2
+    iget-object v5, p2, La/A;->c:Ljava/lang/String;
+
+    invoke-virtual {v5}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v5
+
+    .line 3329
+    :goto_1
+    invoke-static {p2}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+
+    move-result-object v7
+
+    .line 3330
+    const-string v8, ":id/close"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_6
+
+    const-string v8, "close-or-skip"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_6
+
+    const-string v8, "dismiss"
+
+    .line 3331
+    invoke-virtual {v5, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_6
+
+    invoke-virtual {v5, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    const-string v5, "close"
+
+    .line 3332
+    invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    invoke-virtual {v7, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    const-string v5, "close button"
+
+    .line 3333
+    invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    const-string v5, "skip ad"
+
+    invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    const-string v5, "\ub2eb\uae30"
+
+    .line 3334
+    invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_6
+
+    const-string v5, "\uac74\ub108\ub6f0\uae30"
+
+    invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    .line 3338
+    :cond_6
+    invoke-virtual {p2}, La/A;->a()I
+
+    move-result v5
+
+    if-lez v5, :cond_3
+
+    invoke-virtual {p2}, La/A;->b()I
+
+    move-result v5
+
+    if-gtz v5, :cond_7
+
+    goto/16 :goto_0
+
+    .line 3341
+    :cond_7
+    invoke-virtual {p2}, La/A;->a()I
+
+    move-result v5
+
+    invoke-virtual {p2}, La/A;->b()I
+
+    move-result v7
+
+    invoke-virtual {p0, v5, v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->tapBlind(II)Z
+
+    move-result v5
+
+    .line 3342
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v8, "event alternate_escape_tapped {\"id\":\""
+
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 3343
+    iget-object v8, p2, La/A;->c:Ljava/lang/String;
+
+    if-nez v8, :cond_8
+
+    goto :goto_2
+
+    :cond_8
+    iget-object v6, p2, La/A;->c:Ljava/lang/String;
+
+    :goto_2
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, "\",\"label\":\""
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {p2}, Lcom/gajae/teraboxhelper/Automation;->text(La/A;)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, "\",\"centerX\":"
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 3344
+    invoke-virtual {p2}, La/A;->a()I
+
+    move-result v6
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v6, ",\"centerY\":"
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, La/A;->b()I
+
+    move-result p2
+
+    invoke-virtual {v7, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p2, ",\"dispatchAccepted\":"
+
+    invoke-virtual {v7, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    .line 3342
+    invoke-static {v3, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz v5, :cond_3
+
+    const-wide/16 p0, 0x3e8
+
+    .line 3347
+    invoke-static {p0, p1}, Ljava/lang/Thread;->sleep(J)V
+
+    return v4
+
+    .line 3353
+    :cond_9
+    invoke-virtual {p0, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->performGlobalAction(I)Z
+
+    move-result p0
+
+    .line 3355
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string p2, "event alternate_escape_back {\"dispatched\":"
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v3, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    if-eqz p0, :cond_a
+
+    const-wide/16 p1, 0x4b0
+
+    .line 3358
+    invoke-static {p1, p2}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_2
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
+
+    :cond_a
+    return p0
+
+    :catch_0
+    :cond_b
+    :goto_3
+    return v2
+
+    .line 3362
+    :catch_1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    return v2
+.end method
+
+.method public static tryTapTopRightAdvance(Ljava/lang/Object;)Z
+    .locals 6
+
+    const-string v0, "event ad_advance_page_tapped {\"centerX\":"
+
+    .line 1128
+    instance-of v1, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_0
+
+    return v2
+
+    .line 1131
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    .line 1132
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->advancePageBudgetLeft()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    .line 1136
+    :cond_1
+    :try_start_0
+    invoke-virtual {p0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+
+    move-result-object v1
+
+    .line 1137
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenWidth(Landroid/content/Context;)I
+
+    move-result v3
+
+    .line 1138
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->deviceScreenHeight(Landroid/content/Context;)I
+
+    move-result v4
+
+    .line 1137
+    invoke-static {v1, v3, v4}, Lcom/gajae/teraboxhelper/Automation;->findTopRightAdvance(Ljava/util/List;II)La/A;
+
+    move-result-object v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    .line 1142
+    :cond_2
+    invoke-virtual {v1}, La/A;->a()I
+
+    move-result v3
+
+    .line 1143
+    invoke-virtual {v1}, La/A;->b()I
+
+    move-result v1
+
+    if-lez v3, :cond_5
+
+    if-gtz v1, :cond_3
+
+    goto :goto_0
+
+    .line 1147
+    :cond_3
+    const-string v4, "com.dubox.drive"
+
+    invoke-virtual {p0, v3, v1, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_4
+
+    .line 1149
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->noteAdvancePageTap()V
+
+    .line 1151
+    :cond_4
+    const-string v4, "TBHelper"
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"centerY\":"
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"taps\":"
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget v0, Lcom/gajae/teraboxhelper/Automation;->advancePageTaps:I
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"watchedMs\":"
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 1155
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentAdElapsedMs()J
+
+    move-result-wide v0
+
+    invoke-virtual {v5, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v0, ",\"dispatchAccepted\":"
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v0, "}"
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 1151
+    invoke-static {v4, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    :cond_5
+    :goto_0
+    return v2
+.end method
+
+.method public static unregisterService(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 3426
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    if-eqz v0, :cond_0
+
+    .line 3427
+    sget-object v0, Lcom/gajae/teraboxhelper/Automation;->activeService:Lcom/gajae/teraboxhelper/ServiceHandle;
+
+    check-cast p0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+
+    invoke-virtual {v0, p0}, Lcom/gajae/teraboxhelper/ServiceHandle;->unregister(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static updateCtaBar(Ljava/lang/Object;I)V
+    .locals 1
+
+    .line 11859
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/MainActivity;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 11862
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/MainActivity;
+
+    .line 11864
+    :try_start_0
+    const-string v0, "ctaBar"
+
+    invoke-virtual {p0, v0}, Lcom/gajae/teraboxhelper/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    if-nez p1, :cond_1
+
+    const/4 p1, 0x0
+
+    goto :goto_0
+
+    :cond_1
+    const/16 p1, 0x8
+
+    .line 11866
+    :goto_0
+    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    :cond_2
+    return-void
+.end method
+
+.method public static updateHome(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 10935
+    instance-of v0, p0, Lcom/gajae/teraboxhelper/MainActivity;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    .line 10938
+    :cond_0
+    check-cast p0, Lcom/gajae/teraboxhelper/MainActivity;
+
+    .line 10940
+    :try_start_0
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->applyBottomNavigationInsets(Lcom/gajae/teraboxhelper/MainActivity;)V
+
+    .line 10941
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->calibrateAllAccounts(Landroid/content/Context;)V
+
+    .line 10942
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->fillRing(Lcom/gajae/teraboxhelper/MainActivity;)V
+
+    .line 10943
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->fillPill(Lcom/gajae/teraboxhelper/MainActivity;)V
+
+    .line 10944
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->fillTimeline(Lcom/gajae/teraboxhelper/MainActivity;)V
+
+    .line 10945
+    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->fillAccounts(Lcom/gajae/teraboxhelper/MainActivity;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    return-void
+.end method
+
+.method private static waitForForeignWindow(J)V
+    .locals 4
+
+    .line 5861
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x0
+
+    invoke-static {v2, v3, p0, p1}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide p0
+
+    add-long/2addr v0, p0
+
+    .line 5862
+    :goto_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p0
+
+    cmp-long p0, p0, v0
+
+    if-gez p0, :cond_2
+
+    .line 5863
+    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->currentNodes()Ljava/util/List;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
+
+    .line 5865
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, La/A;
+
+    if-eqz p1, :cond_0
+
+    .line 5866
+    iget-boolean v2, p1, La/A;->h:Z
+
+    if-eqz v2, :cond_0
+
+    iget-object v2, p1, La/A;->a:Ljava/lang/String;
+
+    if-eqz v2, :cond_0
+
+    const-string v2, "com.gajae.teraboxhelper"
+
+    iget-object p1, p1, La/A;->a:Ljava/lang/String;
+
+    .line 5867
+    invoke-virtual {v2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_1
+    const-wide/16 p0, 0xfa
+
+    .line 5873
+    :try_start_0
+    invoke-static {p0, p1}, Ljava/lang/Thread;->sleep(J)V
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    .line 5875
+    :catch_0
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
+
+    :cond_2
+    return-void
+.end method
+
+.method public static warn(Landroid/content/Context;)I
+    .locals 2
+
+    .line 10919
+    const-string v0, "tj_warn"
+
+    const/16 v1, -0x705d
+
+    invoke-static {p0, v0, v1}, Lcom/gajae/teraboxhelper/Automation;->color(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static wasAdLoadFailure(J)Z
+    .locals 0
+
+    .line 2286
+    invoke-static {p0, p1}, Lcom/gajae/teraboxhelper/AdTimingPolicy;->failedLoad(J)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static watchRequestedElapsedMs()J
+    .locals 4
+
+    .line 3256
+    sget-wide v0, Lcom/gajae/teraboxhelper/Automation;->watchRequestedAtMs:J
+
+    const-wide/16 v2, 0x0
+
+    cmp-long v2, v0, v2
+
+    if-nez v2, :cond_0
+
+    const-wide/16 v0, -0x1
+
+    return-wide v0
+
+    .line 3260
+    :cond_0
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    sub-long/2addr v2, v0
+
+    return-wide v2
+.end method
+
+.method public static watchWaitFloorMs()J
+    .locals 2
+
+    const-wide/16 v0, 0xfa
+
+    return-wide v0
+.end method
+
+.method private static wildcardMatches(Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 6
+
+    const/4 v0, 0x0
+
+    move v1, v0
+
+    move v2, v1
+
+    .line 9975
+    :goto_0
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-ge v1, v3, :cond_8
+
+    .line 9976
+    invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    const/16 v5, 0x2a
+
+    if-ne v3, v5, :cond_5
+
+    .line 9979
+    :goto_1
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    if-ge v1, v3, :cond_0
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    if-ne v3, v5, :cond_0
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_1
+
+    .line 9983
+    :cond_0
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    if-lt v1, v3, :cond_1
+
+    return v4
+
+    .line 9987
+    :cond_1
+    invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    .line 9994
+    invoke-virtual {p0, v3, v2}, Ljava/lang/String;->indexOf(II)I
+
+    move-result v2
+
+    const/4 v4, -0x1
+
+    :goto_2
+    if-ltz v2, :cond_3
+
+    .line 9996
+    invoke-static {p0, p1, v1, v2}, Lcom/gajae/teraboxhelper/Automation;->restMatches(Ljava/lang/String;Ljava/lang/String;II)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_2
+
+    move v4, v2
+
+    :cond_2
+    add-int/lit8 v2, v2, 0x1
+
+    .line 9995
+    invoke-virtual {p0, v3, v2}, Ljava/lang/String;->indexOf(II)I
+
+    move-result v2
+
+    goto :goto_2
+
+    :cond_3
+    if-gez v4, :cond_4
+
+    return v0
+
+    :cond_4
+    move v2, v4
+
+    goto :goto_0
+
+    .line 10005
+    :cond_5
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    if-ge v2, v4, :cond_7
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result v4
+
+    if-eq v4, v3, :cond_6
+
+    goto :goto_3
+
+    :cond_6
+    add-int/lit8 v2, v2, 0x1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_7
+    :goto_3
+    return v0
+
+    .line 10012
+    :cond_8
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    if-ne v2, v1, :cond_9
+
+    return v4
+
+    :cond_9
+    const/16 v1, 0x40
+
+    .line 10017
+    invoke-virtual {p1, v1}, Ljava/lang/String;->indexOf(I)I
+
+    move-result p1
+
+    if-gez p1, :cond_a
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
+
+    move-result p0
+
+    if-ne p0, v1, :cond_a
+
+    move v0, v4
+
+    :cond_a
+    return v0
+.end method

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">TeraBox 3.12.1의 정상 보상 화면을 열고 광고를 끝까지 시청한 뒤 안전하게 닫습니다. 광고를 건너뛰거나 보상 콜백을 조작하지 않습니다.</string>
+    <string name="app_name">테라쫀쿠</string>
+</resources>

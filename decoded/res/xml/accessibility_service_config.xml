@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  isAccessibilityTool="true" is what lets this service see and act on windows
+  outside the app it is watching. Without it Google's account picker was missing
+  from getWindows() and dispatchGesture onto it returned false, so switching
+  accounts could reach the picker and then go no further. The declaration is
+  accurate: this service exists to drive the UI on the user's behalf.
+-->
+<accessibility-service android:description="@string/accessibility_service_description" android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeWindowsChanged" android:accessibilityFeedbackType="feedbackGeneric" android:notificationTimeout="100" android:accessibilityFlags="flagIncludeNotImportantViews|flagReportViewIds|flagRetrieveInteractiveWindows" android:canRetrieveWindowContent="true" android:canPerformGestures="true" android:canTakeScreenshot="true" android:isAccessibilityTool="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

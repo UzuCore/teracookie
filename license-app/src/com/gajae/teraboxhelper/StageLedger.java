@@ -1,0 +1,85 @@
+package com.gajae.teraboxhelper;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.TreeMap;
+
+/**
+ * Pure parser and aggregator for stage-local reward counts.
+ *
+ * The stages 5, 10, 15, 70 and 100 are separate reward counters. Completing
+ * a smaller stage contributes its full size to the cumulative floor; taking
+ * just the largest value loses earlier credited progress. Shared by account
+ * reconciliation and display without access to Android or persistent state.
+ */
+final class StageLedger {
+    /** Daily reward allowance across all stages; no single stage reaches this. */
+    static final int MAX_DAILY_TOTAL = 200;
+
+    private StageLedger() { }
+
+    static LinkedHashMap<Integer, Integer> parse(String ledger) {
+        LinkedHashMap<Integer, Integer> totals = new LinkedHashMap<>();
+        if (ledger == null || ledger.isEmpty()) return totals;
+        for (String part : ledger.split("\\|")) {
+            String[] kv = part.split(":");
+            if (kv.length != 2) continue;
+            int total;
+            int value;
+            try {
+                total = Integer.parseInt(kv[0]);
+                value = Integer.parseInt(kv[1]);
+            } catch (NumberFormatException ignored) {
+                continue;
+            }
+            if (total <= 0 || total >= MAX_DAILY_TOTAL || value < 0 || value > total) continue;
+            Integer previous = totals.get(total);
+            if (previous == null || value > previous) totals.put(total, value);
+        }
+        return totals;
+    }
+
+    static int floor(String ledger) {
+        Map<Integer, Integer> stages = parse(ledger);
+        int largest = 0;
+        for (Integer total : stages.keySet()) {
+            if (total > largest) largest = total;
+        }
+        if (largest <= 0) return 0;
+        int sum = stages.get(largest);
+        for (Map.Entry<Integer, Integer> entry : stages.entrySet()) {
+            if (entry.getKey() < largest) sum += entry.getKey();
+        }
+        return Math.min(MAX_DAILY_TOTAL, sum);
+    }
+
+    static boolean topOneShort(String ledger) {
+        Map<Integer, Integer> stages = parse(ledger);
+        int largest = 0;
+        for (Integer total : stages.keySet()) {
+            if (total > largest) largest = total;
+        }
+        return largest > 0 && stages.get(largest) == largest - 1;
+    }
+
+    static String merge(String a, String b) {
+        TreeMap<Integer, Integer> merged = new TreeMap<>();
+        mergeInto(merged, parse(a));
+        mergeInto(merged, parse(b));
+        StringBuilder result = new StringBuilder();
+        for (Map.Entry<Integer, Integer> entry : merged.entrySet()) {
+            if (result.length() > 0) result.append('|');
+            result.append(entry.getKey()).append(':').append(entry.getValue());
+        }
+        return result.toString();
+    }
+
+    private static void mergeInto(TreeMap<Integer, Integer> target, Map<Integer, Integer> from) {
+        for (Map.Entry<Integer, Integer> entry : from.entrySet()) {
+            Integer previous = target.get(entry.getKey());
+            if (previous == null || entry.getValue() > previous) {
+                target.put(entry.getKey(), entry.getValue());
+            }
+        }
+    }
+}
