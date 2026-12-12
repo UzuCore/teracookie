@@ -125,11 +125,11 @@ public final class Automation {
             return false;
         }
         if ("not_spent".equals(reason)) {
-            // Only ad-entry failures may abandon a live account. A watched ad
-            // that paid nothing is a network/reward failure; keep trying it.
-            if (entryFailures < ENTRY_FAILURE_LIMIT) {
-                return false;
-            }
+            // Strict mode (user request 2026-12-13): never abandon an account
+            // while daily rewards remain, even if entryFailures >= ENTRY_FAILURE_LIMIT.
+            // Only switch when the account is proven spent (daily_reward_done,
+            // claimed_tiers, or zero_progress); otherwise keep retrying this account.
+            return false;
         }
         if (allSpent || cyclesDone >= maxCycles) {
             return false;
@@ -1729,11 +1729,32 @@ public final class Automation {
         long giftTappedAt = 0L;
         int screenW = deviceScreenWidth(s);
         int screenH = deviceScreenHeight(s);
+        boolean relaunchedFromLauncher = false;
         while (System.currentTimeMillis() < deadline) {
+            if (stopped(s)) {
+                return false;
+            }
+            String fgPkg = s.o == null ? "" : s.o;
+            if (!relaunchedFromLauncher
+                    && fgPkg.toLowerCase(java.util.Locale.ROOT).contains("launcher")) {
+                relaunchedFromLauncher = true;
+                boolean relaunched = launchHostCleanTask(s);
+                android.util.Log.i("TBHelper",
+                        "event gift_card_relaunched_from_launcher {\"foreground\":\""
+                                + fgPkg + "\",\"relaunched\":" + relaunched + "}");
+                sleepBriefly(1200L);
+                continue;
+            }
             List<a.A> nodes = s.F();
             if (nodes == null || nodes.isEmpty()) {
                 sleepBriefly(500L);
                 continue;
+            }
+            if (isActiveAdScreenForGiftCard(s, nodes)) {
+                android.util.Log.i("TBHelper",
+                        "event gift_card_skipped_active_ad {\"window\":\""
+                                + (s.n == null ? "" : s.n) + "\"}");
+                return false;
             }
             if (dismissAttendanceRewardPopup(s, nodes, screenW)) {
                 continue;
@@ -2009,6 +2030,33 @@ public final class Automation {
                         + ",\"dispatchAccepted\":" + ok + "}");
         sleepBriefly(800L);
         return true;
+    }
+
+    /**
+     * True when a full-screen rewarded ad is already active, so gift-card entry
+     * should exit immediately instead of burning 10 seconds on a timeout.
+     */
+    private static boolean isActiveAdScreenForGiftCard(
+            RewardAccessibilityService s, List<a.A> nodes) {
+        String win = s.n == null ? "" : s.n;
+        if (win.contains("MBRewardVideoActivity")
+                || win.contains("AppLovinFullscreenActivity")
+                || win.contains("VungleActivity")
+                || win.contains("TTRewardVideoActivity")
+                || win.contains("UnityAds")) {
+            return true;
+        }
+        for (a.A node : nodes) {
+            if (node == null || !node.h) {
+                continue;
+            }
+            String id = node.c == null ? "" : node.c;
+            if (id.contains("mbridge_tv_count") || id.contains("mbridge_vfpv")
+                    || id.contains("tt_video_ad_")) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** Sleep without leaking an interrupt into the watch loop. */
@@ -5157,6 +5205,9 @@ public final class Automation {
             return false;
         }
         RewardAccessibilityService s = (RewardAccessibilityService) service;
+        if (stopped(s)) {
+            return false;
+        }
         try {
             Intent info = new Intent("android.settings.APPLICATION_DETAILS_SETTINGS",
                     android.net.Uri.parse("package:com.dubox.drive"));
@@ -5164,7 +5215,13 @@ public final class Automation {
             info.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TASK);
             s.startActivity(info);
             if (!awaitSettingsOpen(s, 15000L)) {
+                if (stopped(s)) {
+                    return false;
+                }
                 log("host_force_stop_failed", "app info did not open");
+                return false;
+            }
+            if (stopped(s)) {
                 return false;
             }
             // Wait for Settings to draw the button instead of padding a fixed
@@ -5289,9 +5346,9 @@ public final class Automation {
                                              long timeoutMs) throws InterruptedException {
         return awaitCondition(timeoutMs, 150L, new Condition() {
             public boolean holds() {
-                return isSettingsPackage(s.o) || findForceStopButton(s) != null;
+                return stopped(s) || isSettingsPackage(s.o) || findForceStopButton(s) != null;
             }
-        });
+        }) && !stopped(s);
     }
 
     /**
@@ -5688,7 +5745,15 @@ public final class Automation {
      * this recovery. Prefer a clean task plus the actual home-screen check.
      */
     public static boolean recoverTimedOutAd(Object service) {
+        if (service instanceof RewardAccessibilityService
+                && stopped((RewardAccessibilityService) service)) {
+            return false;
+        }
         boolean homeReady = resetHostTask(service);
+        if (service instanceof RewardAccessibilityService
+                && stopped((RewardAccessibilityService) service)) {
+            return false;
+        }
         // A real 0.9.202 Vungle ad reappeared after CLEAR_TASK returned
         // homeReady=false. The old smali fallback tries
         // killBackgroundProcesses(), which is ineffective against another

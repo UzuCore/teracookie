@@ -42,16 +42,17 @@ public final class HandoverDecisionRealTest {
         check("missing", Automation.completeRoster(true, 2, 2, new int[]{200}), false);
         check("empty", Automation.completeRoster(true, 0, 0, new int[]{}), false);
         check("reset", Automation.completeRoster(false, 1, 1, new int[]{200}), false);
-        // The user's rule: the third failed try moves the run on.
-        check("three entry attempts switch",
+        // Strict mode (user request 2026-12-13): never abandon a live account
+        // while daily rewards remain, even after entry failures.
+        check("three entry attempts stay on live account",
                 Automation.shouldSwitchAccountOnEnd(
-                        "not_spent", true, 0, 5, false, 3, 3), true);
-        check("three entry attempts switch even with one round failure",
+                        "not_spent", true, 0, 5, false, 3, 3), false);
+        check("three entry attempts stay even with one round failure",
                 Automation.shouldSwitchAccountOnEnd(
-                        "not_spent", true, 0, 5, false, 1, 3), true);
-        check("more than the limit switches",
+                        "not_spent", true, 0, 5, false, 1, 3), false);
+        check("more than the limit still stays while not spent",
                 Automation.shouldSwitchAccountOnEnd(
-                        "not_spent", true, 0, 5, false, 3, 36), true);
+                        "not_spent", true, 0, 5, false, 3, 36), false);
 
         // A single transient page failure must not abandon a live account.
         check("two entry attempts stay",
