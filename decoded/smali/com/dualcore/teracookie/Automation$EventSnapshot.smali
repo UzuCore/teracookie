@@ -26,16 +26,16 @@
 .method constructor <init>(Ljava/lang/String;Ljava/lang/String;I)V
     .locals 0
 
-    .line 10815
+    .line 10896
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 10816
+    .line 10897
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$EventSnapshot;->raw:Ljava/lang/String;
 
-    .line 10817
+    .line 10898
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$EventSnapshot;->progress:Ljava/lang/String;
 
-    .line 10818
+    .line 10899
     iput p3, p0, Lcom/dualcore/teracookie/Automation$EventSnapshot;->round:I
 
     return-void

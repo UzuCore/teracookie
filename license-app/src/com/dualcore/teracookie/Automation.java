@@ -1735,6 +1735,9 @@ public final class Automation {
                 sleepBriefly(500L);
                 continue;
             }
+            if (dismissAttendanceRewardPopup(s, nodes, screenW)) {
+                continue;
+            }
             if (!giftTapped) {
                 a.A gift = null;
                 for (a.A node : nodes) {
@@ -1823,6 +1826,7 @@ public final class Automation {
             a.A caption = null;
             a.A watchById = null;
             a.A watchLabel = null;
+            boolean onGoldCentreTab = false;
             // The gift-card quick link opens the Gold centre tab. That page
             // keeps the home tab bar (llTabHome/mainTabView), so those ids are
             // NOT a reason to skip its banner coin: measured 2026-12-11 00:13,
@@ -1836,6 +1840,11 @@ public final class Automation {
                 String id = node.c == null ? "" : node.c;
                 String label = text(node).trim();
                 String lower = label.toLowerCase(java.util.Locale.ROOT);
+                if (label.equals("Gold 센터")
+                        || label.equals("기간한정 혜택")
+                        || label.contains("연속 출석체크")) {
+                    onGoldCentreTab = true;
+                }
                 boolean exactWatch = label.equals("영상 시청")
                         || lower.equals("watch video");
                 boolean namedWatch = exactWatch || label.startsWith("영상 시청")
@@ -1872,7 +1881,7 @@ public final class Automation {
                                 + "\",\"dispatchAccepted\":" + ok + "}");
                 return ok;
             }
-            if (caption != null && giftTapped) {
+            if (caption != null && (giftTapped || onGoldCentreTab)) {
                 // Measured on 1080x2340: caption centre (150,1035), leftmost
                 // coin (155,967). The 68 px offset follows the web page's
                 // width, not the phone's aspect ratio; the old height-based
@@ -1891,7 +1900,7 @@ public final class Automation {
                     return true;
                 }
             }
-            if (watchLabel != null && giftTapped) {
+            if (watchLabel != null && (giftTapped || onGoldCentreTab)) {
                 // A label-only watch entry: prefer native node click, then centre tap.
                 int x = watchLabel.a();
                 int y = watchLabel.b();
@@ -1928,6 +1937,78 @@ public final class Automation {
                         + (System.currentTimeMillis() - started)
                         + ",\"giftTapped\":" + giftTapped + "}");
         return false;
+    }
+
+    /**
+     * Dismiss the consecutive-attendance reward modal ("연속 출석체크 보상 획득")
+     * inside the Gold centre WebView so it does not intercept taps on the watch
+     * entry underneath and trigger a false account handover.
+     */
+    private static boolean dismissAttendanceRewardPopup(
+            RewardAccessibilityService s, List<a.A> nodes, int screenW) {
+        a.A exactTitle = null;
+        a.A genericTitle = null;
+        boolean hasBonusMarker = false;
+        for (a.A node : nodes) {
+            if (node == null || !node.h || !"com.dubox.drive".equals(node.a)) {
+                continue;
+            }
+            String label = text(node).trim();
+            if (label.isEmpty()) {
+                continue;
+            }
+            if (label.contains("연속 출석체크 보상 획득") || label.contains("연속 출석 보상")) {
+                exactTitle = node;
+            } else if (label.contains("출석체크 보상") || label.contains("출석 보상")) {
+                if (genericTitle == null) genericTitle = node;
+            }
+            if (label.contains("Gold 더블링") || label.contains("추가 보상")) {
+                hasBonusMarker = true;
+            }
+        }
+        a.A title = exactTitle != null ? exactTitle : (hasBonusMarker ? genericTitle : null);
+        if (title == null) {
+            return false;
+        }
+        a.A closeNode = null;
+        for (a.A node : nodes) {
+            if (node == null || !node.h || !"com.dubox.drive".equals(node.a)) {
+                continue;
+            }
+            if (!text(node).trim().isEmpty()) {
+                continue;
+            }
+            int w = node.k - node.i;
+            int h = node.l - node.j;
+            if (w < 24 || w > 150 || h < 24 || h > 150) {
+                continue;
+            }
+            int cx = node.a();
+            int cy = node.b();
+            if (cx >= title.k - 220 && cx <= title.k + 40
+                    && cy >= title.j - 160 && cy <= title.j) {
+                if (closeNode == null || cx > closeNode.a()) {
+                    closeNode = node;
+                }
+            }
+        }
+        int x;
+        int y;
+        if (closeNode != null) {
+            x = closeNode.a();
+            y = closeNode.b();
+        } else {
+            x = Math.max(1, title.k - Math.max(20, screenW * 28 / 1000));
+            y = Math.max(1, title.j - Math.max(40, screenW * 55 / 1000));
+        }
+        boolean ok = s.tapBlind(x, y);
+        android.util.Log.i("TBHelper",
+                "event attendance_popup_closed {\"x\":" + x
+                        + ",\"y\":" + y
+                        + ",\"matchedNode\":" + (closeNode != null)
+                        + ",\"dispatchAccepted\":" + ok + "}");
+        sleepBriefly(800L);
+        return true;
     }
 
     /** Sleep without leaking an interrupt into the watch loop. */
