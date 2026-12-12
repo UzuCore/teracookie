@@ -11,6 +11,9 @@ public class RewardAccessibilityService extends AccessibilityService implements 
     public volatile String n; // foreground window class
     public volatile String o; // foreground package
     public volatile int p;
+    public volatile long q;
+    public final java.util.concurrent.atomic.AtomicBoolean b = new java.util.concurrent.atomic.AtomicBoolean();
+    public static final java.util.concurrent.atomic.AtomicLong t = new java.util.concurrent.atomic.AtomicLong(-1);
 
     public final List<a.A> F() { return null; }
 

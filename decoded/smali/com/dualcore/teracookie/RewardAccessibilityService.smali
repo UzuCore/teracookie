@@ -691,6 +691,8 @@
 
     invoke-static {v12, v13}, Lcom/dualcore/teracookie/RewardAccessibilityService;->e(J)V
 
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->interruptPreparation()V
+
     const-string v2, "Stopped by user"
 
     const/4 v3, 0x0

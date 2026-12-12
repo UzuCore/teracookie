@@ -1172,8 +1172,6 @@
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->updateRewardProgress()V
 
-    invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->updateAccountInfo()V
-
     # Fills the ring, the run-state pill, the timeline and the account rows.
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->updateHome(Ljava/lang/Object;)V
 
@@ -1686,8 +1684,6 @@
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->appendDayAudit(Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->updateRewardProgress()V
-
-    invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->updateAccountInfo()V
 
     # Fills the ring, the run-state pill, the timeline and the account rows.
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->updateHome(Ljava/lang/Object;)V
@@ -2332,8 +2328,6 @@
 
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->updateRewardProgress()V
 
-    invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->updateAccountInfo()V
-
     # Fills the ring, the run-state pill, the timeline and the account rows.
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->updateHome(Ljava/lang/Object;)V
 
@@ -2884,114 +2878,7 @@
     goto :goto_4
 .end method
 
-.method public final updateAccountInfo()V
-    .locals 9
 
-    # Shows which TeraBox account the runs are hitting. The Gold balance is used
-    # as the marker because the helper already reads it every round (it rides
-    # along in progress_before) and it differs sharply between accounts, so no
-    # extra screen has to be opened to collect it.
-    const-string v0, "accountInfo"
-
-    invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/TextView;
-
-    if-eqz v1, :account_done
-
-    invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
-
-    move-result-object v2
-
-    const-string v3, "events"
-
-    const-string v4, "[]"
-
-    invoke-interface {v2, v3, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    :try_start_account
-    new-instance v4, Lorg/json/JSONArray;
-
-    invoke-direct {v4, v3}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
-    :try_end_account
-
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
-
-    move-result v5
-
-    add-int/lit8 v5, v5, -0x1
-
-    :account_loop
-    if-ltz v5, :account_unknown
-
-    invoke-virtual {v4, v5}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
-
-    move-result-object v6
-
-    if-eqz v6, :account_next
-
-    const-string v7, "details"
-
-    invoke-virtual {v6, v7}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
-
-    move-result-object v6
-
-    if-eqz v6, :account_next
-
-    const-string v7, "gold"
-
-    const-string v8, ""
-
-    invoke-virtual {v6, v7, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
-
-    move-result v7
-
-    if-nez v7, :account_next
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    const-string v8, "\uacc4\uc815 Gold "
-
-    invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v7
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-virtual {v1, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    goto :account_done
-
-    :account_next
-    add-int/lit8 v5, v5, -0x1
-
-    goto :account_loop
-
-    :account_unknown
-    const-string v0, "\uacc4\uc815 \u2014"
-
-    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    :account_done
-    return-void
-
-    :catch_account
-    goto :account_unknown
-
-    .catch Lorg/json/JSONException; {:try_start_account .. :try_end_account} :catch_account
-.end method
 
 .method public final updateRunButton()V
     .locals 5
@@ -3029,6 +2916,9 @@
 
     move-result v3
 
+    if-gtz v3, :goto_0
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->preparingRun()Z
+    move-result v3
     if-lez v3, :cond_1
 
     :goto_0

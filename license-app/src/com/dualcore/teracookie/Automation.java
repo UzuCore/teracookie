@@ -256,6 +256,7 @@ public final class Automation {
             return false;
         }
         RewardAccessibilityService s = (RewardAccessibilityService) service;
+        if (stopped(s)) return false;
         try {
             if (!isMultiAccountEnabled(s)) {
                 return false;
@@ -685,6 +686,10 @@ public final class Automation {
      * @return true when a follow-up or retry was booked
      */
     public static boolean onRunFinished(Context context, int completedRounds) {
+        if (context instanceof RewardAccessibilityService && stopped((RewardAccessibilityService) context)) {
+            android.util.Log.i("TBHelper", "event stopped_run_no_followup {}");
+            return false;
+        }
         if (dailyGoalsMet(context)) {
             clearRetries(context);
             try {
@@ -5638,6 +5643,7 @@ public final class Automation {
      * @return true when the intent was accepted
      */
     private static boolean launchHostCleanTask(Context context) {
+        if (context instanceof RewardAccessibilityService && stopped((RewardAccessibilityService) context)) return false;
         try {
             Intent intent = context.getPackageManager()
                     .getLaunchIntentForPackage("com.dubox.drive");
@@ -7089,10 +7095,11 @@ public final class Automation {
 
     private static void storeGold(Context context, long gold) {
         try {
-            a.g.s(context).edit()
-                    .putString(KEY_GOLD_DAY, today())
-                    .putLong(goldKey(context), gold)
-                    .apply();
+            String id = rememberedAccount(context);
+            SharedPreferences.Editor e = a.g.s(context).edit().putString(KEY_GOLD_DAY, today());
+            e.putLong(id.isEmpty() ? KEY_GOLD_SEEN : KEY_GOLD_SEEN + "_" + id, gold);
+            if (!id.isEmpty()) e.putString("gold_" + id, Long.toString(gold));
+            e.apply();
         } catch (RuntimeException ignored) {
             // bookkeeping only
         }
@@ -7363,7 +7370,10 @@ public final class Automation {
      * Called once when a run starts, while TeraBox is still on its home screen. Polls
      * because the storage figure arrives a moment after the window does.
      */
+    private static String verifiedAccount = "";
+
     public static void identifyAccount(Object service) {
+        verifiedAccount = "";
         if (!(service instanceof RewardAccessibilityService)) {
             return;
         }
@@ -7372,7 +7382,7 @@ public final class Automation {
         // before any key is resolved, so the upgrade does not split an account whose
         // capacity already moved.
         backfillAccountPairings(s);
-        if (readAccountId(s, 4)) {
+        if (readAccountId(s, 4) || stopped(s)) {
             return;
         }
         // TeraBox restores whatever page it was last on, which after a run is the
@@ -7380,7 +7390,7 @@ public final class Automation {
         // dumping it). Relaunching as a clean task lands on the home screen, where the
         // line is, and is also where the benefits entry is looked for anyway.
         launchHostCleanTask(s);
-        if (readAccountId(s, 8)) {
+        if (readAccountId(s, 8) || stopped(s)) {
             return;
         }
         android.util.Log.i("TBHelper", "event account_not_identified {}");
@@ -7395,7 +7405,9 @@ public final class Automation {
     private static boolean readAccountId(RewardAccessibilityService s, int tries) {
         try {
             for (int i = 0; i < tries; i++) {
+                if (stopped(s)) return false;
                 String storageId = accountIdFromNodes(s.F());
+                if (stopped(s)) return false;
                 if (!storageId.isEmpty()) {
                     // Capacity alone is not an account identity: TeraBox grants bonus
                     // space, so the same account reads "accountD-storage" one day and "14.7TB"
@@ -7406,6 +7418,7 @@ public final class Automation {
                     // used to LINK a new capacity back to an account already known,
                     // never as the key itself.
                     String id = resolveAccountKey(s, storageId);
+                    verifiedAccount = id;
                     SharedPreferences p = a.g.s(s);
                     String seen = p.getString(KEY_ACCOUNT_ORDER, "");
                     String prev = p.getString(KEY_ACCOUNT_ID, "");
@@ -7680,6 +7693,7 @@ public final class Automation {
             return false;
         }
         RewardAccessibilityService s = (RewardAccessibilityService) service;
+        if (stopped(s)) return false;
         if (!isMultiAccountEnabled(s)) {
             return false;
         }
@@ -7781,17 +7795,103 @@ public final class Automation {
         }
     }
 
+    // A failed round clears the active count before account switching finishes.
+    // The service generation still belongs to the worker until its finally block.
+    private static volatile Thread preparationWorker;
+
+    private static volatile long unreadableRun = -1L;
+
+    static boolean suppressFollowup(long run, long lastStop, long unreadable, boolean cancelled) {
+        return cancelled || (run >= 0 && (run <= lastStop || run == unreadable));
+    }
+
+    private static boolean stopped(RewardAccessibilityService s) {
+        return suppressFollowup(s.q, RewardAccessibilityService.t.get(), unreadableRun,
+                Thread.currentThread().isInterrupted() || s.b.get());
+    }
+
+    public static synchronized void interruptPreparation() {
+        Thread worker = preparationWorker;
+        preparationWorker = null;
+        if (worker != null) worker.interrupt();
+    }
+
+    public static boolean preparingRun() {
+        return preparationWorker != null;
+    }
+
+    public static java.util.List<a.A> readOpeningWindow(RewardAccessibilityService s) {
+        java.util.List<a.A> nodes = s.F();
+        if (stopped(s)) return null;
+        if (!nodes.isEmpty()) return nodes;
+        // An empty tree and unknown window during launch are not evidence of an ad.
+        long deadline = android.os.SystemClock.elapsedRealtime() + 6000L;
+        while (nodes.isEmpty() && !stopped(s) && android.os.SystemClock.elapsedRealtime() < deadline) {
+            try {
+                Thread.sleep(500L);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                return null;
+            }
+            if (stopped(s)) return null;
+            nodes = s.F();
+        }
+        if (stopped(s)) return null;
+        if (!nodes.isEmpty()) return nodes;
+        unreadableRun = s.q;
+        resetBenefitEntryFailures();
+        android.util.Log.w("TBHelper", "event opening_window_unreadable {}");
+        return null;
+    }
+
+    private static synchronized boolean beginPreparation(RewardAccessibilityService s) {
+        if (stopped(s) || preparationWorker != null) return false;
+        preparationWorker = Thread.currentThread();
+        return true;
+    }
+
+    private static synchronized void endPreparation() {
+        if (preparationWorker == Thread.currentThread()) preparationWorker = null;
+    }
+
+    public static void prepareRun(Object service) {
+        if (!(service instanceof RewardAccessibilityService)) return;
+        RewardAccessibilityService s = (RewardAccessibilityService) service;
+        if (!beginPreparation(s)) return;
+        try {
+            identifyAccount(s);
+            if (stopped(s)) return;
+            resetEmailsTried();
+            runAliCheckin(s);
+        } finally {
+            endPreparation();
+        }
+    }
+
     private static boolean performAccountSwitch(RewardAccessibilityService s,
                                                 int cycles, String current) {
+        if (!beginPreparation(s)) return false;
+        try {
+            return switchAccountsWhileRunning(s, cycles, current);
+        } finally {
+            endPreparation();
+        }
+    }
+
+    private static boolean switchAccountsWhileRunning(RewardAccessibilityService s,
+                                                int cycles, String current) {
+        if (stopped(s)) return false;
         // Calibration may just have closed the final 199/200 gap.
         if (dailyGoalsMet(s)) return false;
         // Try a clean-task reset first (works identically across all phone OEMs
         // without opening Settings). Only escalate to Settings force-stop when
         // clean-task relaunch fails to bring TeraBox home ready.
         if (!resetHostTask(s)) {
+            if (stopped(s)) return false;
             forceStopHost(s);
         }
 
+        if (stopped(s)) return false;
         boolean switched = switchToNextAccount(s);
         // Retry up to twice more. Two things make a first attempt miss: the home screen
         // is not always ready for the avatar tap moments after an ad closed, and the
@@ -7802,6 +7902,7 @@ public final class Automation {
             // But not when the picker itself said there is nothing left to pick. That
             // answer will not change by asking again, and each retry is another pair of
             // TeraBox relaunches.
+            if (stopped(s)) return false;
             if (allAccountsSpentToday(s)) {
                 android.util.Log.i("TBHelper", "event account_cycle_retry_skipped {}");
                 break;
@@ -7815,11 +7916,14 @@ public final class Automation {
                 Thread.currentThread().interrupt();
                 return false;
             }
+            if (stopped(s)) return false;
             dismissNotRespondingDialog(s);
             android.util.Log.i("TBHelper",
                     "event account_cycle_retry {\"attempt\":" + (attempt + 1) + "}");
+            if (stopped(s)) return false;
             switched = switchToNextAccount(s);
         }
+        if (stopped(s)) return false;
         if (!switched) {
             android.util.Log.i("TBHelper", "event account_cycle_no_switch {}");
             return false;
@@ -7832,6 +7936,7 @@ public final class Automation {
         boolean entryDriven = benefitEntryFailures() >= ENTRY_FAILURE_LIMIT;
         resetBenefitEntryFailures();
         android.util.Log.i("TBHelper", "event benefit_entry_failures_reset {}");
+        if (stopped(s)) return false;
         boolean booked = scheduleCycleRun(s);
         // Count only a booked run: booking can fail (no alarm service), and a
         // consumed quota with no run behind it silently lowers the daily cap.
@@ -8361,7 +8466,7 @@ public final class Automation {
     private static boolean awaitAccountLine(RewardAccessibilityService s, long timeoutMs)
             throws InterruptedException {
         long deadline = System.currentTimeMillis() + timeoutMs;
-        while (System.currentTimeMillis() < deadline) {
+        while (!stopped(s) && System.currentTimeMillis() < deadline) {
             if (!accountIdFromNodes(s.F()).isEmpty()) {
                 return true;
             }
@@ -8485,6 +8590,7 @@ public final class Automation {
             logStep(s, "ok_picker_readable");
             Thread.sleep(1200L);
 
+            if (stopped(s)) return false;
             String picked = tapUntriedEmail(s);
             if (picked == null) {
                 logStep(s, "no_untried_email");
@@ -8532,6 +8638,7 @@ public final class Automation {
                 // fact signed in - relaunch once and look again. A switch that had
                 // worked was scored as failed here, and the run stopped 165 rounds
                 // short.
+                if (stopped(s)) return false;
                 logStep(s, "after_unreadable_relaunch");
                 launchHostCleanTask(s);
                 dismissNotRespondingDialog(s);
@@ -8621,7 +8728,7 @@ public final class Automation {
     private static boolean awaitResource(RewardAccessibilityService s, String tail, long timeoutMs)
             throws InterruptedException {
         long deadline = System.currentTimeMillis() + timeoutMs;
-        while (System.currentTimeMillis() < deadline) {
+        while (!stopped(s) && System.currentTimeMillis() < deadline) {
             if (findResource(s, tail) != null) {
                 return true;
             }
@@ -8634,7 +8741,7 @@ public final class Automation {
     private static boolean awaitLabel(RewardAccessibilityService s, String needle, long timeoutMs)
             throws InterruptedException {
         long deadline = System.currentTimeMillis() + timeoutMs;
-        while (System.currentTimeMillis() < deadline) {
+        while (!stopped(s) && System.currentTimeMillis() < deadline) {
             if (findLabel(s, needle) != null) {
                 return true;
             }
@@ -8648,7 +8755,7 @@ public final class Automation {
                                             String needle, long timeoutMs)
             throws InterruptedException {
         long deadline = System.currentTimeMillis() + timeoutMs;
-        while (System.currentTimeMillis() < deadline) {
+        while (!stopped(s) && System.currentTimeMillis() < deadline) {
             if (hasForeignLabel(s, pkg, needle)) {
                 return true;
             }
@@ -9642,7 +9749,7 @@ public final class Automation {
      */
     private static void dismissAccountPicker(RewardAccessibilityService s) {
         try {
-            for (int i = 0; i < 2; i++) {
+            for (int i = 0; i < 2 && !stopped(s); i++) {
                 s.performGlobalAction(
                         android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK);
                 Thread.sleep(1200L);
@@ -10287,7 +10394,7 @@ public final class Automation {
             return;
         }
         RewardAccessibilityService s = (RewardAccessibilityService) service;
-        if (!isAliCheckinEnabled(s)) {
+        if (stopped(s) || !isAliCheckinEnabled(s)) {
             return;
         }
         if (aliDoneToday(s)) {
@@ -10310,69 +10417,199 @@ public final class Automation {
                 intent.setClassName(ALI_PKG, "com.aliexpress.app.FirstActivity");
             }
             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+            if (stopped(s)) return;
             s.startActivity(intent);
             Thread.sleep(1500L);
             // AliExpress opens a poplayer video on launch. It covers the account
             // and coin controls and made the claim button look absent. Close
             // only its own X; never tap arbitrary nodes in the foreign window.
             closeAliPoplayer(s);
-            if (!tapForeignExact(s, ALI_PKG, "계정", 20000L)) {
-                log("ali_checkin_failed", "account tab not found");
-                leaveAli(s);
-                return;
+            logAliStep(s, "launched");
+            if (!tapForeignExact(s, ALI_PKG, "계정", 10000L)) {
+                // AliExpress sometimes opens a full-screen promo WebView (e.g. 천원딜)
+                // over the home tab bar. Press Back once and retry "계정".
+                logAliStep(s, "promo_back_dismiss");
+                s.performGlobalAction(
+                        android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK);
+                Thread.sleep(1200L);
+                closeAliPoplayer(s);
+                if (!tapForeignExact(s, ALI_PKG, "계정", 10000L)) {
+                    logAliStep(s, "account_tab_missing");
+                    log("ali_checkin_failed", "account tab not found");
+                    auditAppend(s, "ali fail account_tab");
+                    leaveAli(s);
+                    return;
+                }
             }
+            logAliStep(s, "account_tab_tapped");
             Thread.sleep(1500L);
             if (!tapForeignExact(s, ALI_PKG, "코인받기", 15000L)) {
+                logAliStep(s, "coin_entry_missing");
                 log("ali_checkin_failed", "coin entry not found");
+                auditAppend(s, "ali fail coin_entry");
                 leaveAli(s);
                 return;
             }
+            logAliStep(s, "coin_entry_tapped");
             Thread.sleep(1200L);
             // The poplayer can reappear over the coin page.
             closeAliPoplayer(s);
-            if (awaitForeignExact(s, ALI_PKG, "코인 더 받기", 3000L)) {
+            logAliStep(s, "coin_page_opened");
+            if (awaitForeignExact(s, ALI_PKG, "코인 더 받기", 3000L)
+                    || isAliDailyCheckmarkVisible(s)) {
                 markAliDone(s);
                 android.util.Log.i("TBHelper", "event ali_checkin_already_done {}");
+                auditAppend(s, "ali already_done");
                 leaveAli(s);
                 return;
             }
             if (!awaitForeignExact(s, ALI_PKG, "받기", 20000L)) {
-                if (hasForeignExact(s, ALI_PKG, "코인 더 받기")) {
+                if (hasForeignExact(s, ALI_PKG, "코인 더 받기")
+                        || isAliDailyCheckmarkVisible(s)) {
                     markAliDone(s);
                     android.util.Log.i("TBHelper", "event ali_checkin_already_done {}");
+                    auditAppend(s, "ali already_done");
                 } else {
+                    logAliStep(s, "claim_button_missing");
                     log("ali_checkin_failed", "claim button not found");
+                    auditAppend(s, "ali fail claim_missing");
                 }
                 leaveAli(s);
                 return;
             }
             if (!tapForeignExact(s, ALI_PKG, "받기", 5000L)) {
+                logAliStep(s, "claim_tap_failed");
                 log("ali_checkin_failed", "claim tap failed");
+                auditAppend(s, "ali fail claim_tap");
                 leaveAli(s);
                 return;
             }
+            logAliStep(s, "claim_tapped");
             Thread.sleep(2500L);
-            if (awaitForeignExact(s, ALI_PKG, "코인 더 받기", 15000L)) {
+            if (awaitForeignExact(s, ALI_PKG, "코인 더 받기", 15000L)
+                    || isAliDailyCheckmarkVisible(s)) {
                 markAliDone(s);
                 android.util.Log.i("TBHelper", "event ali_checkin_done {}");
+                auditAppend(s, "ali done");
             } else {
+                logAliStep(s, "done_not_confirmed");
                 log("ali_checkin_failed", "done state not confirmed");
+                auditAppend(s, "ali fail done_unconfirmed");
             }
             leaveAli(s);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
         } catch (RuntimeException e) {
+            logAliStep(s, "exception");
             log("ali_checkin_failed", "exception");
+            auditAppend(s, "ali fail exception");
             leaveAli(s);
         } finally {
-            launchHostCleanTask(s);
+            if (!stopped(s)) {
+                launchHostCleanTask(s);
+                try {
+                    awaitPackage(s, "com.dubox.drive", 10000L);
+                    if (!stopped(s)) {
+                        awaitAccountLine(s, 6000L);
+                    }
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                }
+            }
+        }
+    }
+
+    /**
+     * Recognizes the redesigned AliExpress coins page where a completed daily
+     * check-in shows "매일 코인" + "오늘" + "✓" instead of the legacy "코인 더 받기".
+     */
+    private static boolean isAliDailyCheckmarkVisible(RewardAccessibilityService s) {
+        try {
+            List<a.A> nodes = s.readForeignWindow(ALI_PKG);
+            if (nodes == null || nodes.isEmpty()) {
+                return false;
+            }
+            boolean sawDailyCoins = false;
+            boolean sawToday = false;
+            boolean sawCheck = false;
+            for (a.A node : nodes) {
+                if (node == null || !node.h) {
+                    continue;
+                }
+                String t = text(node).trim();
+                if ("매일 코인".equals(t)) {
+                    sawDailyCoins = true;
+                } else if ("오늘".equals(t)) {
+                    sawToday = true;
+                } else if ("\u2713".equals(t) || "\u2714".equals(t)) {
+                    sawCheck = true;
+                }
+                if (sawDailyCoins && sawToday && sawCheck) {
+                    return true;
+                }
+            }
+        } catch (RuntimeException ignored) {
+            // fall through
+        }
+        return false;
+    }
+
+    /**
+     * Logs a compact diagnostic snapshot of the current AliExpress window
+     * (foreground package, window class, node count, and first 15 meaningful labels,
+     * skipping single-digit coin-roller ticks and raw image filenames).
+     */
+    private static void logAliStep(RewardAccessibilityService s, String detail) {
+        try {
+            List<a.A> nodes = s.readForeignWindow(ALI_PKG);
+            if (nodes == null || nodes.isEmpty()) {
+                nodes = s.F();
+            }
+            int count = nodes == null ? 0 : nodes.size();
+            StringBuilder labels = new StringBuilder();
+            int kept = 0;
+            if (nodes != null) {
+                for (a.A node : nodes) {
+                    if (node == null || !node.h) {
+                        continue;
+                    }
+                    String t = text(node).trim();
+                    if (t.isEmpty()) {
+                        continue;
+                    }
+                    if (t.length() == 1 && t.charAt(0) >= '0' && t.charAt(0) <= '9') {
+                        continue;
+                    }
+                    if (t.contains(".png_") || t.contains(".jpg_")) {
+                        continue;
+                    }
+                    if (t.length() > 36) {
+                        t = t.substring(0, 36);
+                    }
+                    if (kept > 0) {
+                        labels.append(" | ");
+                    }
+                    labels.append(t.replace('"', '\'').replace('\n', ' ').replace('\r', ' '));
+                    kept++;
+                    if (kept >= 15) {
+                        break;
+                    }
+                }
+            }
+            String pkg = s.o == null ? "" : s.o;
+            String win = s.n == null ? "" : s.n;
+            android.util.Log.i("TBHelper", "event ali_checkin_step {\"detail\":\""
+                    + detail + "\",\"pkg\":\"" + pkg + "\",\"window\":\"" + win
+                    + "\",\"nodes\":" + count + ",\"labels\":\"" + labels + "\"}");
+        } catch (RuntimeException ignored) {
+            // diagnostics only
         }
     }
 
     /** Backs out of AliExpress; the worker brings TeraBox back right after. */
     private static void leaveAli(RewardAccessibilityService s) {
         try {
-            for (int i = 0; i < 2; i++) {
+            for (int i = 0; i < 2 && !stopped(s); i++) {
                 s.performGlobalAction(
                         android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK);
                 Thread.sleep(1200L);
@@ -10455,7 +10692,7 @@ public final class Automation {
                                            String needle, long timeoutMs)
             throws InterruptedException {
         long deadline = System.currentTimeMillis() + timeoutMs;
-        while (System.currentTimeMillis() < deadline) {
+        while (!stopped(s) && System.currentTimeMillis() < deadline) {
             List<a.A> nodes = s.readForeignWindow(pkg);
             if (nodes != null) {
                 for (a.A node : nodes) {
@@ -10537,21 +10774,15 @@ public final class Automation {
         }
     }
 
-    /**
-     * Records the current account and its Gold, taking only the service.
-     *
-     * The Gold text is pulled from the newest logged event rather than passed in:
-     * the call site sits deep inside the worker loop where nearly every register is
-     * live, and reaching for one more would risk the kind of register clash that
-     * has broken this app before.
-     */
-    public static void rememberAccountSnapshotSafe(Object service) {
+    /** Use only this reading, even if a different account has a recent log entry. */
+    public static void rememberAccountSnapshotSafe(Object service, Object reading) {
         if (!(service instanceof RewardAccessibilityService)) {
             return;
         }
         RewardAccessibilityService s = (RewardAccessibilityService) service;
         registerService(s);
-        String gold = latestGold(s);
+        String gold = reading instanceof String ? ((String) reading).trim() : "";
+        if (parseGold(gold) <= 0 && !"0".equals(gold)) gold = "";
         rememberAccountSnapshot(s, gold);
         // First progress reading of this run: if Gold is above the last figure recorded,
         // a round was paid while the helper was not running and has to be credited.
@@ -10571,20 +10802,18 @@ public final class Automation {
     }
 
     /**
-     * One backward scan serves three callers that used to parse the whole
-     * 2000-event array separately: latest Gold, latest progress and last round.
+     * One backward scan serves two callers that used to parse the whole
+     * 2000-event array separately: latest progress and last round.
      * The parsed result is cached against the raw JSON, so the worker and the UI
      * share it until a new event is appended.
      */
     private static final class EventSnapshot {
         final String raw;
-        final String gold;
         final String progress;
         final int round;
 
-        EventSnapshot(String raw, String gold, String progress, int round) {
+        EventSnapshot(String raw, String progress, int round) {
             this.raw = raw;
-            this.gold = gold;
             this.progress = progress;
             this.round = round;
         }
@@ -10599,7 +10828,6 @@ public final class Automation {
             if (cached != null && cached.raw.equals(raw)) {
                 return cached;
             }
-            String gold = "";
             String progress = "";
             int round = 0;
             boolean roundFound = false;
@@ -10617,12 +10845,6 @@ public final class Automation {
                     round = d.optInt("round", 0);
                     roundFound = true;
                 }
-                if (gold.isEmpty()) {
-                    String g = d.optString("gold", "");
-                    if (!g.isEmpty() && g.indexOf('/') < 0) {
-                        gold = g;
-                    }
-                }
                 if (progress.isEmpty()) {
                     String p = d.optString("progress_after", "");
                     if (p.isEmpty()) {
@@ -10632,21 +10854,16 @@ public final class Automation {
                         progress = p;
                     }
                 }
-                if (roundFound && !gold.isEmpty() && !progress.isEmpty()) {
+                if (roundFound && !progress.isEmpty()) {
                     break;
                 }
             }
-            EventSnapshot next = new EventSnapshot(raw, gold, progress, round);
+            EventSnapshot next = new EventSnapshot(raw, progress, round);
             eventSnapshotCache = next;
             return next;
         } catch (org.json.JSONException | RuntimeException e) {
-            return new EventSnapshot("", "", "", 0);
+            return new EventSnapshot("", "", 0);
         }
-    }
-
-    /** Newest Gold figure from the stored event log, or "" when none. */
-    private static String latestGold(Context context) {
-        return eventSnapshot(context).gold;
     }
 
     /**
@@ -10667,10 +10884,8 @@ public final class Automation {
         }
         RewardAccessibilityService s = (RewardAccessibilityService) service;
         String rawId = accountIdFromNodes(s.F());
-        if (rawId.isEmpty()) {
-            return;
-        }
-        String id = resolveAccountKey(s, rawId);
+        String id = rawId.isEmpty() ? verifiedAccount : resolveAccountKey(s, rawId);
+        if (id.isEmpty()) return;
         try {
             SharedPreferences p = a.g.s(s);
             SharedPreferences.Editor e = p.edit();
@@ -10710,13 +10925,22 @@ public final class Automation {
 
     private static final String KEY_ACCOUNT_ORDER = "account_order";
 
+    static String displayGold(String snapshot, long seen) {
+        if ("0".equals(snapshot)) return "0";
+        long amount = parseGold(snapshot);
+        if (amount <= 0) amount = seen;
+        return amount > 0 ? String.format(java.util.Locale.US, "%,d", amount) : "";
+    }
+
     /** Gold last seen for an account, or "" when that account has not run yet. */
     public static String accountGold(Context context, String accountId) {
         if (context == null || accountId == null || accountId.isEmpty()) {
             return "";
         }
         try {
-            return a.g.s(context).getString("gold_" + accountId, "");
+            SharedPreferences p = a.g.s(context);
+            return displayGold(p.getString("gold_" + accountId, ""),
+                    p.getLong(KEY_GOLD_SEEN + "_" + accountId, 0L));
         } catch (RuntimeException e) {
             return "";
         }
@@ -11072,13 +11296,22 @@ public final class Automation {
         if (t == null) {
             return;
         }
-        String status = pref(a, "last_status", "");
-        int round = lastRound(a);
+        String status = "";
+        int round = 0;
+        try {
+            org.json.JSONObject snapshot = new org.json.JSONObject(pref(a, "status", "{}"));
+            status = snapshot.optString("state", "");
+            round = snapshot.optInt("round", 0);
+        } catch (org.json.JSONException ignored) {
+            // No saved state yet.
+        }
         // The stage names come from the run's own status string, so the pill says what
         // the automation is actually doing rather than a flat "running". Checked
         // longest-lived stage first: WATCHING is where most of a round is spent.
         String stage = null;
-        if (status.contains("WATCHING")) {
+        if (preparingRun() || status.equals("REQUESTED") || status.equals("VERIFYING_APP")) {
+            stage = "\uc900\ube44 \uc911";
+        } else if (status.contains("WATCHING")) {
             stage = "\uc2dc\uce6d \uc911";
         } else if (status.contains("OPENING")) {
             stage = "\uad11\uace0 \uc5ec\ub294 \uc911";
@@ -11216,9 +11449,6 @@ public final class Automation {
         android.view.ViewGroup container = (android.view.ViewGroup) containerView;
         String[] ids = knownAccounts(a);
         // One label + one track per account, so the child count follows the accounts.
-        android.widget.TextView info = textView(a, "accountInfo");
-        if (info != null) info.setVisibility(ids.length == 0 || info.getText().toString().endsWith("—")
-                ? android.view.View.GONE : android.view.View.VISIBLE);
         int wantChildren = accountRowChildCount(ids.length);
         while (container.getChildCount() > wantChildren) {
             container.removeViewAt(container.getChildCount() - 1);
@@ -11257,9 +11487,7 @@ public final class Automation {
             sb.append("\n").append(done).append(" / ").append(DAILY_TARGET);
             doneAll += done;
             targetAll += DAILY_TARGET;
-            if (!gold.isEmpty()) {
-                sb.append("  \u00b7 Gold ").append(gold);
-            }
+            sb.append("  \u00b7 Gold ").append(gold.isEmpty() ? "\u2014" : gold);
             if (live) {
                 sb.append("  \u00b7 \ud604\uc7ac");
             }
@@ -11916,6 +12144,48 @@ public final class Automation {
         return t;
     }
 
+    static long roundInterval(long earlier, long later, int first, int second) {
+        long ms = later - earlier;
+        return earlier > 0 && first > 0 && second == first + 1 && ms >= 5000 && ms <= 300000 ? ms : 0;
+    }
+
+    static int estimateMinutes(int rounds, long totalMs, int samples) {
+        // Fallback from the 2026-12-12 timed sample: 23 rewards in 1,264 seconds.
+        double perRound = samples >= 3 ? (double) totalMs / samples : 1264000.0 / 23;
+        return Math.max(1, (int) Math.round(rounds * perRound / 60000));
+    }
+
+    private static int viewingMinutes(MainActivity activity, int rounds) {
+        int samples = 0, nextRound = 0;
+        long total = 0, nextTime = 0;
+        try {
+            org.json.JSONArray events = new org.json.JSONArray(pref(activity, "events", "[]"));
+            for (int i = events.length() - 1; i >= 0 && samples < 30; i--) {
+                org.json.JSONObject event = events.optJSONObject(i);
+                if (event == null) continue;
+                String type = event.optString("type", "");
+                if (type.startsWith("run_") || "round_failed".equals(type) || "account_handover".equals(type)) {
+                    nextRound = 0;
+                    continue;
+                }
+                if (!"round_complete".equals(type)) continue;
+                org.json.JSONObject detail = event.optJSONObject("details");
+                int round = detail == null ? 0 : detail.optInt("round", 0);
+                long at = event.optLong("timestampMs", 0);
+                long delta = roundInterval(at, nextTime, round, nextRound);
+                if (delta > 0) {
+                    total += delta;
+                    samples++;
+                }
+                nextTime = at;
+                nextRound = round;
+            }
+        } catch (org.json.JSONException ignored) {
+            // An empty or damaged event history uses the measured baseline.
+        }
+        return estimateMinutes(rounds, total, samples);
+    }
+
     public static void showStartPrompt(final MainActivity a, int rounds,
             final android.content.DialogInterface.OnClickListener action) {
         boolean setup = rounds == 0;
@@ -11933,10 +12203,15 @@ public final class Automation {
         card.setBackground(bg);
         card.addView(promptText(a,setup ? "접근성 설정이 필요해요" : "광고 시청을 시작할까요?",20,true));
         if (!setup) {
-            int minutes = rounds * 2;
+            int count = rounds;
+            if (!isMultiAccountEnabled(a)) {
+                int remaining = DAILY_TARGET - accountRounds(a, rememberedAccount(a));
+                count = Math.max(0, Math.min(rounds, remaining));
+            }
+            int minutes = viewingMinutes(a, count);
             String duration = (minutes >= 60 ? minutes / 60 + "시간" : "")
                     + (minutes % 60 == 0 ? "" : (minutes >= 60 ? " " : "") + minutes % 60 + "분");
-            android.widget.TextView info = promptText(a,rounds + "회  ·  약 " + duration,17,true);
+            android.widget.TextView info = promptText(a,count == 0 ? "\uc624\ub298 \ubaa9\ud45c \uc644\ub8cc" : count + "회 기준  ·  약 " + duration,17,true);
             info.setPadding(0,dp(a,16),0,0);
             card.addView(info);
         }
@@ -11988,6 +12263,7 @@ public final class Automation {
         boolean running = button.getText().toString().contains("중지");
         button.setBackgroundTintList(null);
         GlassSurface.apply(button, "glassDark");
+        fillPill(a);
         button.setContentDescription(button.getText());
         button.setTextColor(0);
         icon.setImageResource(a.getResources().getIdentifier(

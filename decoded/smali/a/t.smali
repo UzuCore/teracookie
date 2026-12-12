@@ -2283,10 +2283,14 @@
 
     check-cast v9, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-static {v9}, Lcom/dualcore/teracookie/Automation;->readOpeningWindow(Lcom/dualcore/teracookie/RewardAccessibilityService;)Ljava/util/List;
 
     move-result-object v9
+    if-nez v9, :opening_tree_ready
+    const/4 v1, 0x0
+    return v1
 
+    :opening_tree_ready
     # The transfer activity can be left in selection mode after a previous
     # interrupted run. Back out at most twice, then re-read the accessibility
     # tree before attempting to locate the benefits entry.
@@ -5874,16 +5878,7 @@
     # counter stayed attached to whichever account was recorded last. Once per run.
     iget-object v2, v0, La/t;->a:La/r;
 
-    invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->identifyAccount(Ljava/lang/Object;)V
-
-    # Each run gets a clean picker history, so an account that still has rounds left
-    # is reachable again next time instead of being locked out for the day.
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetEmailsTried()V
-
-    # Once-a-day AliExpress coins check-in, before the TeraBox rounds begin. The
-    # helper skips it when disabled or already done today; v2 still holds the
-    # service reference and the call takes none, so no register is disturbed.
-    invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->runAliCheckin(Ljava/lang/Object;)V
+    invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->prepareRun(Ljava/lang/Object;)V
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -6413,12 +6408,10 @@
 
     :promo_reset_done
 
-    # Store the Gold figure against the account that is signed in now. The home
-    # screen lists every account and each row shows its own Gold; one shared value
-    # would be wrong as soon as accounts are cycled. v38 still holds the Gold text
-    # that was just logged, and v3 is reassigned below, so reading it here is safe.
+    # Pair the live Gold text in v38 with this service, never a previous log entry.
     iget-object v3, v0, La/t;->a:La/r;
-    invoke-static/range {v3 .. v3}, Lcom/dualcore/teracookie/Automation;->rememberAccountSnapshotSafe(Ljava/lang/Object;)V
+    move-object/from16 v37, v3
+    invoke-static/range {v37 .. v38}, Lcom/dualcore/teracookie/Automation;->rememberAccountSnapshotSafe(Ljava/lang/Object;Ljava/lang/Object;)V
 
     if-nez v14, :cond_12
 

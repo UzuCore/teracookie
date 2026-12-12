@@ -21,7 +21,7 @@
 .method constructor <init>()V
     .locals 0
 
-    .line 3071
+    .line 3076
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -32,7 +32,7 @@
 .method public run()V
     .locals 0
 
-    .line 3075
+    .line 3080
     :try_start_0
     invoke-static {}, Lcom/dualcore/teracookie/TouchMarker;->hide()V
     :try_end_0

@@ -19,6 +19,22 @@ public final class HandoverDecisionRealTest {
     }
 
     public static void main(String[] args) {
+        check("stopped worker", Automation.suppressFollowup(6, 7, -1, false), true);
+        check("stop then restart then stop", Automation.suppressFollowup(8, 9, -1, false), true);
+        check("stop boundary", Automation.suppressFollowup(9, 9, -1, false), true);
+        check("interrupted wait", Automation.suppressFollowup(10, 9, -1, true), true);
+        check("unreadable window", Automation.suppressFollowup(10, 9, 10, false), true);
+        check("new run", Automation.suppressFollowup(11, 9, 10, false), false);
+        check("account balance", "78,487".equals(Automation.displayGold("78487", 12)), true);
+        check("account history", "1,234".equals(Automation.displayGold("", 1234)), true);
+        check("unknown balance", Automation.displayGold("", 0).isEmpty(), true);
+        check("zero balance", "0".equals(Automation.displayGold("0", 1234)), true);
+        check("timed baseline", Automation.estimateMinutes(300, 0, 0) == 275, true);
+        check("recent mean", Automation.estimateMinutes(300, 135000, 3) == 225, true);
+        check("single round", Automation.estimateMinutes(1, 60000, 3) == 1, true);
+        check("consecutive", Automation.roundInterval(1000, 57000, 1, 2) == 56000, true);
+        check("restart", Automation.roundInterval(1000, 57000, 3, 1) == 0, true);
+        check("long break", Automation.roundInterval(1000, 700000, 1, 2) == 0, true);
         check("full roster", Automation.completeRoster(true, 4, 4, new int[]{200,200,200,200}), true);
         check("incomplete", Automation.completeRoster(true, 2, 2, new int[]{200,199}), false);
         check("unseen", Automation.completeRoster(true, 2, 2, new int[]{200,0}), false);
