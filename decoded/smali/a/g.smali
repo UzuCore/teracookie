@@ -151,7 +151,7 @@
     return p0
 .end method
 
-.method public static d(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+.method public static d(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     .locals 1
 
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -173,7 +173,7 @@
     return-void
 .end method
 
-.method public static e(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)V
+.method public static e(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     .locals 1
 
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -282,7 +282,7 @@
     return-object p0
 .end method
 
-.method public static h(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)La/f;
+.method public static h(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/f;
     .locals 13
 
     const-string v0, "request_dry_run"
@@ -484,7 +484,7 @@
     return v2
 .end method
 
-.method public static k(Lcom/gajae/teraboxhelper/RewardAccessibilityService;)Z
+.method public static k(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
     .locals 2
 
     const/4 v0, 0x0
@@ -602,7 +602,7 @@
 
     move-result-object p0
 
-    const-class v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    const-class v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-virtual {v1}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
@@ -731,7 +731,7 @@
 
     new-instance v2, Landroid/content/ComponentName;
 
-    const-class v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    const-class v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-virtual {v3}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
@@ -815,13 +815,13 @@
 
     new-instance v0, Landroid/content/Intent;
 
-    const-class v1, Lcom/gajae/teraboxhelper/RunRequestReceiver;
+    const-class v1, Lcom/dualcore/teracookie/RunRequestReceiver;
 
     invoke-direct {v0, p0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v2, "com.gajae.teraboxhelper.RUN_SLOT_"
+    const-string v2, "com.dualcore.teracookie.RUN_SLOT_"
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -852,7 +852,7 @@
     return-object p0
 .end method
 
-.method public static r(Lcom/gajae/teraboxhelper/RewardAccessibilityService;IJZ)Z
+.method public static r(Lcom/dualcore/teracookie/RewardAccessibilityService;IJZ)Z
     .locals 7
 
     if-gtz p1, :cond_0
@@ -1369,7 +1369,7 @@
 
     # Use an exact alarm when the system allows it, so the daily run is not
     # delayed by up to an hour; falls back to the inexact alarm otherwise.
-    invoke-static {v0, v3, v4, p0}, Lcom/gajae/teraboxhelper/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
+    invoke-static {v0, v3, v4, p0}, Lcom/dualcore/teracookie/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
 
     :cond_3
     :goto_0
@@ -1625,7 +1625,7 @@
 
     if-eqz v0, :manual_reset_failed
 
-    sget-object v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t:Ljava/util/concurrent/atomic/AtomicLong;
+    sget-object v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->t:Ljava/util/concurrent/atomic/AtomicLong;
 
     const-wide/16 v1, 0x0
 
@@ -1639,7 +1639,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->l([Ljava/lang/Object;)Lorg/json/JSONObject;
+    invoke-static {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->l([Ljava/lang/Object;)Lorg/json/JSONObject;
 
     move-result-object v0
 

@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/gajae/teraboxhelper/MainActivity;
+.field public final synthetic a:Lcom/dualcore/teracookie/MainActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/gajae/teraboxhelper/MainActivity;)V
+.method public synthetic constructor <init>(Lcom/dualcore/teracookie/MainActivity;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, La/k;->a:Lcom/gajae/teraboxhelper/MainActivity;
+    iput-object p1, p0, La/k;->a:Lcom/dualcore/teracookie/MainActivity;
 
     return-void
 .end method
@@ -28,15 +28,15 @@
 
     const/4 v0, 0x1
 
-    sget v1, Lcom/gajae/teraboxhelper/MainActivity;->i:I
+    sget v1, Lcom/dualcore/teracookie/MainActivity;->i:I
 
-    iget-object v1, p0, La/k;->a:Lcom/gajae/teraboxhelper/MainActivity;
+    iget-object v1, p0, La/k;->a:Lcom/dualcore/teracookie/MainActivity;
 
     const/4 v2, 0x0
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/MainActivity;->b()Z
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/MainActivity;->b()Z
 
     move-result v3
 

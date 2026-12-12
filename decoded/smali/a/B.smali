@@ -4,7 +4,7 @@
 
 
 # direct methods
-.method public static bridge synthetic a(Lcom/gajae/teraboxhelper/WakeActivity;)V
+.method public static bridge synthetic a(Lcom/dualcore/teracookie/WakeActivity;)V
     .locals 1
 
     const/4 v0, 0x1
@@ -14,7 +14,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic b(Lcom/gajae/teraboxhelper/WakeActivity;)V
+.method public static bridge synthetic b(Lcom/dualcore/teracookie/WakeActivity;)V
     .locals 1
 
     const/4 v0, 0x1

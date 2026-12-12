@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/gajae/teraboxhelper/WakeActivity;
+.field public final synthetic a:Lcom/dualcore/teracookie/WakeActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/gajae/teraboxhelper/WakeActivity;)V
+.method public synthetic constructor <init>(Lcom/dualcore/teracookie/WakeActivity;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, La/C;->a:Lcom/gajae/teraboxhelper/WakeActivity;
+    iput-object p1, p0, La/C;->a:Lcom/dualcore/teracookie/WakeActivity;
 
     return-void
 .end method
@@ -26,7 +26,7 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, La/C;->a:Lcom/gajae/teraboxhelper/WakeActivity;
+    iget-object v0, p0, La/C;->a:Lcom/dualcore/teracookie/WakeActivity;
 
     invoke-virtual {v0}, Landroid/app/Activity;->finish()V
 

@@ -24,54 +24,54 @@ $testOut | Where-Object { $_ -notmatch "warning|Note:|deprecat" } | ForEach-Obje
 if ($testCode -ne 0) { throw "test compile failed" }
 
 $cp = "$b\tests;$b\classes;$b\stubs;$aj"
-java -cp $cp com.gajae.teraboxhelper.AnrLabelTest
+java -cp $cp com.dualcore.teracookie.AnrLabelTest
 if ($LASTEXITCODE -ne 0) { throw "AnrLabelTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.StageLedgerTest
+java -cp $cp com.dualcore.teracookie.StageLedgerTest
 if ($LASTEXITCODE -ne 0) { throw "StageLedgerTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.AdBudgetTest
+java -cp $cp com.dualcore.teracookie.AdBudgetTest
 if ($LASTEXITCODE -ne 0) { throw "AdBudgetTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.AccountKeyTest
+java -cp $cp com.dualcore.teracookie.AccountKeyTest
 if ($LASTEXITCODE -ne 0) { throw "AccountKeyTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.PerfProfilerTest
+java -cp $cp com.dualcore.teracookie.PerfProfilerTest
 if ($LASTEXITCODE -ne 0) { throw "PerfProfilerTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.AdTimingPolicyTest
+java -cp $cp com.dualcore.teracookie.AdTimingPolicyTest
 if ($LASTEXITCODE -ne 0) { throw "AdTimingPolicyTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.CaptureRequestGateTest
+java -cp $cp com.dualcore.teracookie.CaptureRequestGateTest
 if ($LASTEXITCODE -ne 0) { throw "CaptureRequestGateTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.StageLedgerCodecTest
+java -cp $cp com.dualcore.teracookie.StageLedgerCodecTest
 if ($LASTEXITCODE -ne 0) { throw "StageLedgerCodecTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.ServiceHandleTest
+java -cp $cp com.dualcore.teracookie.ServiceHandleTest
 if ($LASTEXITCODE -ne 0) { throw "ServiceHandleTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.ScreenClassifierTest
+java -cp $cp com.dualcore.teracookie.ScreenClassifierTest
 if ($LASTEXITCODE -ne 0) { throw "ScreenClassifierTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.AdPatternTraceTest
+java -cp $cp com.dualcore.teracookie.AdPatternTraceTest
 if ($LASTEXITCODE -ne 0) { throw "AdPatternTraceTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.AdCloseControllerTest
+java -cp $cp com.dualcore.teracookie.AdCloseControllerTest
 if ($LASTEXITCODE -ne 0) { throw "AdCloseControllerTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.MBridgeSkipCloseTest
+java -cp $cp com.dualcore.teracookie.MBridgeSkipCloseTest
 if ($LASTEXITCODE -ne 0) { throw "MBridgeSkipCloseTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.VunglePixelGateTest
+java -cp $cp com.dualcore.teracookie.VunglePixelGateTest
 if ($LASTEXITCODE -ne 0) { throw "VunglePixelGateTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.TimeoutRecoveryPolicyTest
+java -cp $cp com.dualcore.teracookie.TimeoutRecoveryPolicyTest
 if ($LASTEXITCODE -ne 0) { throw "TimeoutRecoveryPolicyTest failed" }
 
-java -cp $cp com.gajae.teraboxhelper.HandoverDecisionRealTest
+java -cp $cp com.dualcore.teracookie.HandoverDecisionRealTest
 if ($LASTEXITCODE -ne 0) { throw "HandoverDecisionRealTest failed" }
-java -cp $cp com.gajae.teraboxhelper.AdCountdownProbeTest
+java -cp $cp com.dualcore.teracookie.AdCountdownProbeTest
 if ($LASTEXITCODE -ne 0) { throw "AdCountdownProbeTest failed" }
 
 Write-Output "TESTS_OK"

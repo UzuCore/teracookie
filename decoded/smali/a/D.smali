@@ -4,14 +4,14 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/gajae/teraboxhelper/WakeActivity;
+.field public final synthetic a:Lcom/dualcore/teracookie/WakeActivity;
 
 
 # direct methods
-.method public constructor <init>(Lcom/gajae/teraboxhelper/WakeActivity;)V
+.method public constructor <init>(Lcom/dualcore/teracookie/WakeActivity;)V
     .locals 0
 
-    iput-object p1, p0, La/D;->a:Lcom/gajae/teraboxhelper/WakeActivity;
+    iput-object p1, p0, La/D;->a:Lcom/dualcore/teracookie/WakeActivity;
 
     invoke-direct {p0}, Landroid/app/KeyguardManager$KeyguardDismissCallback;-><init>()V
 
@@ -27,7 +27,7 @@
 
     invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
 
-    iget-object v1, p0, La/D;->a:Lcom/gajae/teraboxhelper/WakeActivity;
+    iget-object v1, p0, La/D;->a:Lcom/dualcore/teracookie/WakeActivity;
 
     const-string v2, "keyguard_dismiss_cancelled"
 
@@ -43,7 +43,7 @@
 
     invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
 
-    iget-object v1, p0, La/D;->a:Lcom/gajae/teraboxhelper/WakeActivity;
+    iget-object v1, p0, La/D;->a:Lcom/dualcore/teracookie/WakeActivity;
 
     const-string v2, "keyguard_dismiss_error"
 
@@ -59,7 +59,7 @@
 
     invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
 
-    iget-object v1, p0, La/D;->a:Lcom/gajae/teraboxhelper/WakeActivity;
+    iget-object v1, p0, La/D;->a:Lcom/dualcore/teracookie/WakeActivity;
 
     const-string v2, "keyguard_dismissed"
 

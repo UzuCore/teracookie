@@ -7,19 +7,19 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/gajae/teraboxhelper/MainActivity;
+.field public final synthetic a:Lcom/dualcore/teracookie/MainActivity;
 
 .field public final synthetic b:I
 
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/gajae/teraboxhelper/MainActivity;I)V
+.method public synthetic constructor <init>(Lcom/dualcore/teracookie/MainActivity;I)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, La/j;->a:Lcom/gajae/teraboxhelper/MainActivity;
+    iput-object p1, p0, La/j;->a:Lcom/dualcore/teracookie/MainActivity;
 
     iput p2, p0, La/j;->b:I
 
@@ -33,9 +33,9 @@
     .locals 6
 
     move-object v5, p1
-    sget p1, Lcom/gajae/teraboxhelper/MainActivity;->i:I
+    sget p1, Lcom/dualcore/teracookie/MainActivity;->i:I
 
-    iget-object p1, p0, La/j;->a:Lcom/gajae/teraboxhelper/MainActivity;
+    iget-object p1, p0, La/j;->a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
@@ -81,8 +81,8 @@
     instance-of v1, v0, Landroid/view/View;
     if-eqz v1, :cond_style_done
     check-cast v0, Landroid/view/View;
-    iget-object v1, p0, La/j;->a:Lcom/gajae/teraboxhelper/MainActivity;
-    invoke-static {v1, v0}, Lcom/gajae/teraboxhelper/MainActivity;->applyMidnight(Landroid/content/Context;Landroid/view/View;)V
+    iget-object v1, p0, La/j;->a:Lcom/dualcore/teracookie/MainActivity;
+    invoke-static {v1, v0}, Lcom/dualcore/teracookie/MainActivity;->applyMidnight(Landroid/content/Context;Landroid/view/View;)V
     :cond_style_done
     return-void
 .end method

@@ -919,9 +919,9 @@
     .locals 8
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v2
     const-string v3, "\uc81c2\ub2e8\uacc4 \ubbf8\uc158 2:\ud074\ub9ad\ud558\uc5ec \uc601\uc0c1 \uc870\ud68c"
     invoke-static {v2, v3}, La/t;->w(Ljava/util/List;Ljava/lang/String;)Z
@@ -949,7 +949,7 @@
     iget-boolean v5, v4, La/A;->h:Z
     if-eqz v5, :onboard_skip_false
 
-    invoke-virtual {v0, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v0, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
     move-result v5
     if-eqz v5, :onboard_skip_false
     const-wide/16 v1, 0x2bc
@@ -957,7 +957,7 @@
     move-result v1
     if-eqz v1, :onboard_skip_false
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v2
     invoke-static {v2}, La/t;->x(Ljava/util/List;)Z
     move-result v3
@@ -969,7 +969,7 @@
     invoke-virtual {p0, v1, v2}, La/t;->m(J)Z
     move-result v1
     if-eqz v1, :onboard_skip_false
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v2
     invoke-static {v2}, La/t;->x(Ljava/util/List;)Z
     move-result v4
@@ -1024,9 +1024,9 @@
     .locals 8
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v2
     const-string v3, "middle_title_text"
     invoke-static {v3, v2}, La/t;->e(Ljava/lang/String;Ljava/util/List;)La/A;
@@ -1044,7 +1044,7 @@
     if-eqz v3, :mission_home_false
 
     const/4 v3, 0x1
-    invoke-virtual {v0, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v0, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
     move-result v3
     if-eqz v3, :mission_home_false
     const-wide/16 v1, 0x2bc
@@ -1052,7 +1052,7 @@
     move-result v1
     if-eqz v1, :mission_home_false
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v2
     invoke-static {v2}, La/t;->x(Ljava/util/List;)Z
     move-result v3
@@ -1175,7 +1175,7 @@
     # Never back/home/kill a Pangle reward video. The tree can be empty at the
     # instant the escape runs, so use the 60s flag set when ad_encountered saw a
     # Pangle container instead of re-reading F() here.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->isPangleAdRecent()Z
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->isPangleAdRecent()Z
 
     move-result v0
 
@@ -1183,13 +1183,13 @@
 
     iget-object v0, v1, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->hasPangleContainer(Ljava/util/List;)Z
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->hasPangleContainer(Ljava/util/List;)Z
 
     move-result v0
 
@@ -1210,9 +1210,9 @@
 
     if-gt v2, v3, :cond_9
 
-    check-cast v7, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v7, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v7, v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v7, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     move-result v3
 
@@ -1261,7 +1261,7 @@
     goto/16 :goto_6
 
     :cond_0
-    invoke-virtual {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v3
 
@@ -1373,7 +1373,7 @@
     :goto_2
     if-eqz v9, :cond_8
 
-    invoke-virtual {v7, v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v7, v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v3
 
@@ -1430,7 +1430,7 @@
     goto/16 :goto_6
 
     :cond_7
-    invoke-virtual {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v3
 
@@ -1478,9 +1478,9 @@
     goto/16 :goto_0
 
     :cond_9
-    check-cast v7, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v7, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v7, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v7, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     move-result v2
 
@@ -1523,7 +1523,7 @@
     goto/16 :goto_6
 
     :cond_a
-    invoke-virtual {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->g()Z
+    invoke-virtual {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->g()Z
 
     move-result v2
 
@@ -1532,7 +1532,7 @@
     goto :goto_3
 
     :cond_b
-    invoke-static {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->s(Landroid/content/Context;)Z
+    invoke-static {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->s(Landroid/content/Context;)Z
 
     :goto_3
     const-wide/16 v2, 0x1388
@@ -1546,7 +1546,7 @@
     goto/16 :goto_6
 
     :cond_c
-    invoke-virtual {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v4
 
@@ -1583,7 +1583,7 @@
     return v0
 
     :cond_d
-    invoke-virtual {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->g()Z
+    invoke-virtual {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->g()Z
 
     move-result v4
 
@@ -1609,7 +1609,7 @@
 
     :cond_f
     :try_start_0
-    invoke-virtual {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->g()Z
+    invoke-virtual {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->g()Z
 
     move-result v5
 
@@ -1643,7 +1643,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->l([Ljava/lang/Object;)Lorg/json/JSONObject;
+    invoke-static {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->l([Ljava/lang/Object;)Lorg/json/JSONObject;
 
     move-result-object v0
 
@@ -1696,7 +1696,7 @@
     return v6
 
     :cond_11
-    invoke-virtual {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->g()Z
+    invoke-virtual {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->g()Z
 
     move-result v0
 
@@ -1705,7 +1705,7 @@
     goto :goto_7
 
     :cond_12
-    invoke-static {v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->s(Landroid/content/Context;)Z
+    invoke-static {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->s(Landroid/content/Context;)Z
 
     :goto_7
     invoke-virtual {v1, v2, v3}, La/t;->m(J)Z
@@ -1725,11 +1725,11 @@
 
     # Compact monotonic performance spans are emitted only on phase changes.
     # The original structured event sink remains unchanged.
-    invoke-static {p1, p2}, Lcom/gajae/teraboxhelper/PerfProfiler;->onEvent(Ljava/lang/String;Lorg/json/JSONObject;)V
+    invoke-static {p1, p2}, Lcom/dualcore/teracookie/PerfProfiler;->onEvent(Ljava/lang/String;Lorg/json/JSONObject;)V
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1747,14 +1747,14 @@
     # (tt_full_reward_video_loading_container + "Loading") which must count as the
     # ad still being on screen - otherwise the watcher scores it as a finished ad
     # 94ms in and the following rounds fail while the ad loads.
-    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->isPangleLoadingScreen(Ljava/util/List;)Z
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->isPangleLoadingScreen(Ljava/util/List;)Z
     move-result v0
     if-eqz v0, :ad_check_loading_dialog
     const/4 v0, 0x1
     return v0
 
     :ad_check_loading_dialog
-    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->isHostLoadingDialog(Ljava/util/List;)Z
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->isHostLoadingDialog(Ljava/util/List;)Z
     move-result v0
     if-eqz v0, :ad_check_not_loading
     const/4 v0, 0x0
@@ -1788,7 +1788,7 @@
     # boolean is unambiguous, which is why it is used here.
     #
     # rewardCountdownOnScreen() keeps the markRewardCountdownSeen side effect.
-    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->rewardCountdownOnScreen(Ljava/util/List;)Z
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->rewardCountdownOnScreen(Ljava/util/List;)Z
 
     move-result v0
 
@@ -1806,7 +1806,7 @@
     # A screenshot at 14:37 confirmed the home dashboard (storage ring, mission
     # cards, tab bar). Checked after the SDK markers and the reward countdown, so a
     # real ad can never reach this.
-    invoke-static {p1}, Lcom/gajae/teraboxhelper/Automation;->isHostHomeDashboard(Ljava/util/List;)Z
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->isHostHomeDashboard(Ljava/util/List;)Z
 
     move-result v0
 
@@ -1824,9 +1824,9 @@
     :ad_check_not_home
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v0, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v0, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     if-eqz p1, :cond_7
 
@@ -2083,9 +2083,9 @@
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->g()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->g()Z
 
     move-result v1
 
@@ -2096,7 +2096,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {v0}, Lcom/gajae/teraboxhelper/WakeActivity;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Lcom/dualcore/teracookie/WakeActivity;->b(Landroid/content/Context;)Z
 
     move-result v1
 
@@ -2104,7 +2104,7 @@
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->q()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->q()Z
 
     move-result v0
 
@@ -2153,7 +2153,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->l([Ljava/lang/Object;)Lorg/json/JSONObject;
+    invoke-static {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->l([Ljava/lang/Object;)Lorg/json/JSONObject;
 
     move-result-object v1
 
@@ -2161,7 +2161,7 @@
 
     invoke-static {v0, v4, v1}, La/g;->v(Landroid/content/Context;Ljava/lang/String;Lorg/json/JSONObject;)V
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->g()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->g()Z
 
     move-result v1
 
@@ -2170,9 +2170,9 @@
     goto :goto_1
 
     :cond_4
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->c()V
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->c()V
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->g()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->g()Z
 
     move-result v1
 
@@ -2181,15 +2181,15 @@
     goto :goto_1
 
     :cond_5
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->M()V
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->M()V
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->q()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->q()Z
 
     move-result v1
 
     if-nez v1, :cond_6
 
-    invoke-static {v0}, Lcom/gajae/teraboxhelper/WakeActivity;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Lcom/dualcore/teracookie/WakeActivity;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -2269,9 +2269,9 @@
 
     iget-object v9, v0, La/t;->a:La/r;
 
-    check-cast v9, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v9, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v9
 
@@ -2281,9 +2281,9 @@
 
     iget-object v9, v0, La/t;->a:La/r;
 
-    check-cast v9, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v9, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v9
 
@@ -2310,11 +2310,11 @@
 
     iget-object v10, v0, La/t;->a:La/r;
 
-    check-cast v10, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v10, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v11, 0x1
 
-    invoke-virtual {v10, v11}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v10, v11}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     move-result v11
 
@@ -2389,9 +2389,9 @@
 
     iget-object v10, v0, La/t;->a:La/r;
 
-    check-cast v10, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v10, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v10, v10, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v10, v10, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     const-string v11, "com.android.systemui"
 
@@ -2425,9 +2425,9 @@
 
     iget-object v4, v0, La/t;->a:La/r;
 
-    check-cast v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v4, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v4, v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v4, v4, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     invoke-interface {v9}, Ljava/util/List;->size()I
 
@@ -2553,9 +2553,9 @@
     :cond_4
     iget-object v10, v0, La/t;->a:La/r;
 
-    check-cast v10, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v10, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v10, v10, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v10, v10, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     const/4 v11, 0x4
 
@@ -2710,9 +2710,9 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v1, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v1, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     const-string v29, "package"
 
@@ -2736,18 +2736,18 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1, v2, v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
+    invoke-virtual {v1, v2, v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
 
     goto :goto_5
 
     :cond_e
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1, v15}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v1, v15}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v1
 
@@ -2766,9 +2766,9 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v1, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v1, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     invoke-virtual {v15}, La/A;->d()Ljava/lang/String;
 
@@ -2821,11 +2821,11 @@
     if-eqz v1, :cond_2b
 
     # The helper's own dashboard is not an ad. Measured live 2026-12-04 13:13:40
-    # on 0.9.255: firstPackage=com.gajae.teraboxhelper with candidates holding
+    # on 0.9.255: firstPackage=com.dualcore.teracookie with candidates holding
     # ringGauge / rewardProgressCurrent / round1..round300 while TeraBox was still
     # launching. It was scored as a blocking ad, three attempts 2.4s apart logged
     # benefit_dialog_unavailable, and the round failed.
-    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->isOwnWindowOnly(Ljava/util/List;)Z
+    invoke-static {v9}, Lcom/dualcore/teracookie/Automation;->isOwnWindowOnly(Ljava/util/List;)Z
 
     move-result v1
 
@@ -2874,9 +2874,9 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v1, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v1, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     invoke-interface {v9}, Ljava/util/List;->size()I
 
@@ -2930,7 +2930,7 @@
 
     if-eqz v3, :no_pangle_mark_candidates
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->markPangleAdSeen()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->markPangleAdSeen()V
 
     :no_pangle_mark_candidates
     const-string v33, "firstPackage"
@@ -2967,7 +2967,7 @@
     # back to the front before continuing to watch.
     iget-object v9, v0, La/t;->a:La/r;
 
-    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->closeAdLandingPage(Ljava/lang/Object;)V
+    invoke-static {v9}, Lcom/dualcore/teracookie/Automation;->closeAdLandingPage(Ljava/lang/Object;)V
 
     # A live Pangle reward ad can also be sitting on the benefits page. Its X is
     # an unlabeled top-right control that the normal close scan skips, and the
@@ -2975,7 +2975,7 @@
     # 11-08. Tap that X when present; harmless when there is nothing to tap.
     iget-object v9, v0, La/t;->a:La/r;
 
-    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->tapPangleCloseIfPresent(Ljava/lang/Object;)V
+    invoke-static {v9}, Lcom/dualcore/teracookie/Automation;->tapPangleCloseIfPresent(Ljava/lang/Object;)V
 
     # Before settling in for the 60s wait, use any close control that is already on
     # screen. On 11-09 a Vungle "close-or-skip-button" sat at [970,142]-[1026,198]
@@ -2983,7 +2983,7 @@
     # for the endcard frame.
     iget-object v9, v0, La/t;->a:La/r;
 
-    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
+    invoke-static {v9}, Lcom/dualcore/teracookie/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
 
     # No jump here: a close tap only needs to happen once, and the wait below then
     # observes the result. Jumping back to :goto_e re-entered the loop with
@@ -2998,7 +2998,7 @@
     # paying ad early.
     iget-object v9, v0, La/t;->a:La/r;
 
-    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->escapeUntaggedAdSurface(Ljava/lang/Object;)Z
+    invoke-static {v9}, Lcom/dualcore/teracookie/Automation;->escapeUntaggedAdSurface(Ljava/lang/Object;)Z
 
     # A full-screen WebView with no control is the other inert surface. run25 hit it:
     # candidates was exactly "android.webkit.WebView clk=true box=0,89-1080,2340", the
@@ -3008,7 +3008,7 @@
     # Home. Both are refused before the watch gate.
     iget-object v9, v0, La/t;->a:La/r;
 
-    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->escapeWebViewOnlySurface(Ljava/lang/Object;)Z
+    invoke-static {v9}, Lcom/dualcore/teracookie/Automation;->escapeWebViewOnlySurface(Ljava/lang/Object;)Z
 
     :ad_encounter_after_known_close
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -3036,9 +3036,9 @@
 
     iget-object v9, v0, La/t;->a:La/r;
 
-    check-cast v9, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v9, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v13
 
@@ -3048,7 +3048,7 @@
     # button ("close-or-skip-button" at [970,142]-[1026,198], seen on 11-09).
     # Tapping it here ends the ad immediately instead of waiting out the 60s
     # window and then failing the following rounds on the same leftover screen.
-    invoke-static {v9}, Lcom/gajae/teraboxhelper/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
+    invoke-static {v9}, Lcom/dualcore/teracookie/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
 
     move-result v13
 
@@ -3063,7 +3063,7 @@
     goto/16 :goto_e
 
     :ad_encounter_after_close
-    invoke-virtual {v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v13
 
@@ -3356,7 +3356,7 @@
     # generic matcher can miss it (it rejects non-clickable inner images) or pick a
     # neighbouring control, which is why this ad kept sending Back/Home instead of
     # closing on the visible X at [933,145]-[1012,224].
-    invoke-static {v13}, Lcom/gajae/teraboxhelper/Automation;->findPangleCloseNode(La/util/List;)La/A;
+    invoke-static {v13}, Lcom/dualcore/teracookie/Automation;->findPangleCloseNode(La/util/List;)La/A;
 
     move-result-object v15
 
@@ -3375,7 +3375,7 @@
 
     if-ge v1, v3, :cond_25
 
-    invoke-virtual {v9, v15}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v9, v15}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v3
 
@@ -3516,9 +3516,9 @@
 
     iget-object v3, v0, La/t;->a:La/r;
 
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v3, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v3, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v3
 
@@ -3687,9 +3687,9 @@
 
     iget-object v3, v0, La/t;->a:La/r;
 
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v3, v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v3, v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v2
 
@@ -3836,9 +3836,9 @@
 
     iget-object v11, v0, La/t;->a:La/r;
 
-    check-cast v11, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v11, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v11, v10}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->j(Ljava/lang/String;)Z
+    invoke-virtual {v11, v10}, Lcom/dualcore/teracookie/RewardAccessibilityService;->j(Ljava/lang/String;)Z
 
     move-result v11
 
@@ -3875,11 +3875,11 @@
     # screen, the chest was covered, and `tapBonusBag` reported
     # bonus_bag_search_timeout for the whole round. The X of these dialogs has no
     # resource id, so dismissStartupPopup finds it by shape.
-    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->dismissStartupPopup(Ljava/lang/Object;)Z
+    invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->dismissStartupPopup(Ljava/lang/Object;)Z
 
     iget-object v3, v0, La/t;->a:La/r;
 
-    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
+    invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
 
     move-result v3
 
@@ -3980,7 +3980,7 @@
 
     move/from16 v24, p2
 
-    invoke-static/range {v23 .. v24}, Lcom/gajae/teraboxhelper/Automation;->promoDismissedThisAttempt(II)Z
+    invoke-static/range {v23 .. v24}, Lcom/dualcore/teracookie/Automation;->promoDismissedThisAttempt(II)Z
 
     move-result v24
 
@@ -3997,7 +3997,7 @@
     # `v23..v24` pair, but v23 holds an Integer at this point and the verifier
     # rejected the class - `register v23 has type Integer but expected Reference
     # java.lang.Object` at 0x5CA. The round number is not needed for the event.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->notePromoBannerOnly()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->notePromoBannerOnly()V
 
     :promo_first_of_attempt
     # Only the "취소" modal is the promo the user means. The same matcher also catches
@@ -4014,7 +4014,7 @@
     # while a reward panel or a live reward countdown is on screen.
     iget-object v1, v0, La/t;->a:La/r;
 
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->promoLooksLikeRewardUi(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->promoLooksLikeRewardUi(Ljava/lang/Object;)Z
 
     move-result v4
 
@@ -4024,7 +4024,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isManualCheckPromoLabel(Ljava/lang/String;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->isManualCheckPromoLabel(Ljava/lang/String;)Z
 
     move-result v4
 
@@ -4032,9 +4032,9 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v1, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v1
 
@@ -4044,7 +4044,7 @@
 
     # Count this modal as dismissed for the current (round, attempt), so the next popup
     # of the same attempt is recognised as the second.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->notePromoDismissedThisAttempt()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->notePromoDismissedThisAttempt()V
 
     invoke-static/range {p1 .. p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -4124,9 +4124,9 @@
 
     iget-object v3, v0, La/t;->a:La/r;
 
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v3, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v3, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v3
 
@@ -4203,9 +4203,9 @@
 
     iget-object v3, v0, La/t;->a:La/r;
 
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v3, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v3, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v3
 
@@ -4306,9 +4306,9 @@
 
     iget-object v10, v0, La/t;->a:La/r;
 
-    check-cast v10, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v10, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v10, v15}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->j(Ljava/lang/String;)Z
+    invoke-virtual {v10, v15}, Lcom/dualcore/teracookie/RewardAccessibilityService;->j(Ljava/lang/String;)Z
 
     move-result v10
 
@@ -4592,9 +4592,9 @@
 
     iget-object v15, v0, La/t;->a:La/r;
 
-    check-cast v15, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v15, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v15}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v15}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v15
 
@@ -4742,9 +4742,9 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1, v4, v15, v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v1, v4, v15, v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
 
     move-result v1
 
@@ -4763,9 +4763,9 @@
     :cond_5a
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
@@ -4812,9 +4812,9 @@
     :cond_5b
     iget-object v4, v0, La/t;->a:La/r;
 
-    check-cast v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v4, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v4, v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v4, v4, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     invoke-static {v4, v1}, La/t;->h(Ljava/lang/String;Ljava/util/List;)Z
 
@@ -4836,9 +4836,9 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v1, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v1, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     const-string v26, "round"
 
@@ -4864,11 +4864,11 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v4, 0x1
 
-    invoke-virtual {v1, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v1, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     const-wide/16 v14, 0x384
 
@@ -4958,9 +4958,9 @@
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v1, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v1, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     const-string v30, "step"
 
@@ -4995,14 +4995,14 @@
     # Once the count reaches the limit, tell the user in the app that this account
     # cannot progress right now - before the round budget expires - so the screen
     # never looks idle while the helper is stuck on a withheld page.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
     move-result v1
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->shouldReportProgressUnavailable(I)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->shouldReportProgressUnavailable(I)Z
     move-result v1
     if-eqz v1, :benefit_entry_limit_not_reached
 
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->reportProgressUnavailable(Ljava/lang/Object;)V
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->reportProgressUnavailable(Ljava/lang/Object;)V
 
     :benefit_entry_limit_not_reached
 
@@ -5013,39 +5013,39 @@
     # ignored here on purpose: this scan keeps its existing flow and the next pass
     # finds the panel if the tap landed.
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
 
     # The benefit scan can fail because an ad is still on screen. Close it here
     # before retrying, otherwise the next scans hit the same screen and three
     # rounds fail in a row within a second (11-09 00:48, rounds 33-35).
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
 
     # A blank WebView (10 nodes, no id, no text) swallows the whole screen and never
     # turns into the benefits page; two batches lost three rounds in a row to it on
     # 11-09 (02:07, 02:10). Restart TeraBox immediately instead of scanning a dead
     # page until the step budget runs out.
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->restartIfBlankWebView(Ljava/lang/Object;)V
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->restartIfBlankWebView(Ljava/lang/Object;)V
 
     # A mis-tap on the treasure chest can land on "비밀공간"(SafeBox) or another
     # promo sub-page. Those never contain the benefits entry, so leave at once
     # instead of scanning them for the rest of the round (11-09).
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->escapeWrongTeraPage(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->escapeWrongTeraPage(Ljava/lang/Object;)Z
 
     # Same screen three times in a row means nothing here can dismiss it (a stuck
     # "Confirm to close?" dialog did exactly that on 11-09 and ended a batch with
     # 283 rewards owed). Reset the host once instead of failing again.
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->resetHostIfStuck(Ljava/lang/Object;)V
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->resetHostIfStuck(Ljava/lang/Object;)V
 
     # The page never showed the benefit entry. One cause is a Play Store page left
     # inside TeraBox's WebView after the store was force-stopped: the 18:39:53 case
     # reached ad_encountered, but a page reached through this path would otherwise
     # never be checked. Press Back for it here too.
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->escapeHostedStorePage(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->escapeHostedStorePage(Ljava/lang/Object;)Z
 
     # The wrong page was left. Do not jump to :goto_0 here: that label expects the
     # step counter in v3 and the verifier rejects this path's register types
@@ -5061,15 +5061,15 @@
     # accounts including one at 0/200. When that catalogue is on screen there is
     # nothing to find, so report it once and stop burning ~14 s per scan.
     iget-object v1, v0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v1
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->isGoldExchangeCatalogue(Ljava/util/List;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->isGoldExchangeCatalogue(Ljava/util/List;)Z
     move-result v1
     if-eqz v1, :benefits_page_absent
 
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
     move-result v1
     if-eqz v1, :gold_centre_not_opened
 
@@ -5082,7 +5082,7 @@
     # detection is kept: the scan loop's exit is driven by the step counter in the
     # caller and an earlier attempt to force it here (const v13/v21) did not shorten
     # the loop in live testing, so it is not claimed to.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->noteGoldExchangeCatalogueSeen()Z
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->noteGoldExchangeCatalogueSeen()Z
 
     # The Gold centre on this build is the exchange catalogue, not the reward panel.
     # MEASURED 2026-12-09 with a fresh TeraBox install: the rewarded-video entry is
@@ -5091,7 +5091,7 @@
     # instead of leaving the run with nothing to press. The result is ignored: the
     # next scan finds the panel if the tap landed.
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
 
     :benefits_absent_already_noted
 
@@ -5102,7 +5102,7 @@
     # restarting anything. Tried once per round and before the restart below,
     # because a restart only lands on the same page again.
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->openBenefitFromGiftCard(Ljava/lang/Object;)Z
     move-result v1
     if-nez v1, :benefit_scan_no_restart
 
@@ -5110,21 +5110,21 @@
     # never appears. After enough failed scans, restart TeraBox once so the next
     # scans start from its home screen. Only v1 is touched here: every other
     # register in this method is still live. restartHost logs the event itself.
-    invoke-static/range {v21 .. v21}, Lcom/gajae/teraboxhelper/Automation;->shouldRestartHostForBenefits(I)Z
+    invoke-static/range {v21 .. v21}, Lcom/dualcore/teracookie/Automation;->shouldRestartHostForBenefits(I)Z
     move-result v1
     if-eqz v1, :benefit_scan_no_restart
 
     iget-object v1, v0, La/t;->a:La/r;
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->restartHost(Ljava/lang/Object;)V
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->restartHost(Ljava/lang/Object;)V
 
     :benefit_scan_no_restart
     if-nez v8, :cond_5e
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1, v2, v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
+    invoke-virtual {v1, v2, v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
 
     const/4 v8, 0x1
 
@@ -5161,9 +5161,9 @@
 
     iget-object v2, v0, La/t;->a:La/r;
 
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v3, v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v3, v2, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     const-string v4, "com.dubox.drive"
 
@@ -5365,7 +5365,7 @@
 
     iput v6, v0, La/t;->checkinCloseAttempts:I
 
-    invoke-virtual {v2, v13}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v2, v13}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v14
 
@@ -5394,9 +5394,9 @@
     :checkin_close_verify
     iget-object v2, v0, La/t;->a:La/r;
 
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
@@ -5587,10 +5587,10 @@
 
     iget-object v2, v0, La/t;->a:La/r;
 
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
 
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v2
 
@@ -5609,7 +5609,7 @@
 
     move-object v4, v10
 
-    check-cast v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v4, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     iget-boolean v7, v0, La/t;->b:Z
 
@@ -5619,12 +5619,12 @@
 
     const/4 v5, 0x4
 
-    invoke-virtual/range {v4 .. v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v4 .. v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     :try_start_0
     move-object v5, v10
 
-    check-cast v5, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v5, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -5708,7 +5708,7 @@
 
     iget-object v2, v0, La/t;->a:La/r;
 
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -5781,9 +5781,9 @@
 
     iget-object v2, v0, La/t;->a:La/r;
 
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v2
 
@@ -5800,7 +5800,7 @@
 
     move-object v13, v2
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v15, "Launching TeraBox"
 
@@ -5814,13 +5814,13 @@
 
     move/from16 v14, v19
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     iget-object v2, v0, La/t;->a:La/r;
 
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v2
 
@@ -5831,9 +5831,9 @@
     :cond_5
     iget-object v2, v0, La/t;->a:La/r;
 
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->g()Z
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->g()Z
 
     move-result v3
 
@@ -5844,7 +5844,7 @@
     goto :goto_4
 
     :cond_6
-    invoke-static {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->s(Landroid/content/Context;)Z
+    invoke-static {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->s(Landroid/content/Context;)Z
 
     move-result v2
 
@@ -5874,16 +5874,16 @@
     # counter stayed attached to whichever account was recorded last. Once per run.
     iget-object v2, v0, La/t;->a:La/r;
 
-    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->identifyAccount(Ljava/lang/Object;)V
+    invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->identifyAccount(Ljava/lang/Object;)V
 
     # Each run gets a clean picker history, so an account that still has rounds left
     # is reachable again next time instead of being locked out for the day.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetEmailsTried()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetEmailsTried()V
 
     # Once-a-day AliExpress coins check-in, before the TeraBox rounds begin. The
     # helper skips it when disabled or already done today; v2 still holds the
     # service reference and the call takes none, so no register is disturbed.
-    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->runAliCheckin(Ljava/lang/Object;)V
+    invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->runAliCheckin(Ljava/lang/Object;)V
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -5912,9 +5912,9 @@
 
     iget-object v5, v0, La/t;->a:La/r;
 
-    check-cast v5, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v5, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v5
 
@@ -5927,7 +5927,7 @@
     # A NEW round begins here, so clear the per-round ad tally the verdict badge
     # reports. It must NOT live in l(): that runs once per ATTEMPT, which reset the
     # tally between attempt 1 and attempt 2 and made every badge read attempt:1.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetAdsThisRound()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetAdsThisRound()V
 
     # Start the total two-minute wall-clock deadline for this round.
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -6083,7 +6083,7 @@
 
     move-object v13, v5
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     iget-boolean v5, v0, La/t;->b:Z
 
@@ -6093,7 +6093,7 @@
 
     const/16 v14, 0xd
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -6160,7 +6160,7 @@
 
     move-object/from16 v18, v14
 
-    check-cast v18, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v18, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v20, "Opening daily benefits"
 
@@ -6170,7 +6170,7 @@
 
     move/from16 v22, v17
 
-    invoke-virtual/range {v18 .. v23}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v18 .. v23}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     move/from16 v15, v22
 
@@ -6189,9 +6189,9 @@
 
     iget-object v14, v0, La/t;->a:La/r;
 
-    check-cast v14, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v14, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v14}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v14}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v14
 
@@ -6235,18 +6235,18 @@
     # v4/v5 here instead broke verification: `move-object/from16 v44, v5` below
     # expects v5 to stay a reference, and `move-result-wide v4` had made it wide
     # (VerifyError "copy-reference v44<-v5 type=Conflict" on 0.9.253).
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->lastBenefitsTreeWasEmpty()Z
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->lastBenefitsTreeWasEmpty()Z
 
     move-result v84
 
     if-nez v84, :benefits_tree_ok
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->emptyTreeRetryMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->emptyTreeRetryMs()J
 
     move-result-wide v84
 
     # v84 is past v15, so the pair must travel through the /range form.
-    invoke-static/range {v84 .. v85}, Lcom/gajae/teraboxhelper/Automation;->awaitBenefitsTree(J)Z
+    invoke-static/range {v84 .. v85}, Lcom/dualcore/teracookie/Automation;->awaitBenefitsTree(J)Z
 
     goto :benefits_tree_settled
 
@@ -6259,7 +6259,7 @@
     # Every healthy transition in that run took 414-457 ms, so the page simply
     # had not redrawn yet; pause instead of hammering it.
     :benefits_tree_ok
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->pauseBeforeBenefitsRetry()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->pauseBeforeBenefitsRetry()V
 
     :benefits_tree_settled
     # This is an inner scan, not a try: the try counter is bumped once per
@@ -6293,7 +6293,7 @@
 
     iget v3, v0, La/t;->e:I
 
-    check-cast v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v4, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move/from16 v17, v15
 
@@ -6317,13 +6317,13 @@
 
     move-object/from16 v4, v62
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     iget-object v13, v0, La/t;->a:La/r;
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v13}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v13}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v13
 
@@ -6405,11 +6405,11 @@
 
     if-ne v12, v1, :promo_reset_done
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetPromoCount()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetPromoCount()V
 
     # Same place, same reason: the load-failure retry allowance is per round, and a new
     # round must start with it full or a long run would run out for good.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetLoadRetryBudget()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetLoadRetryBudget()V
 
     :promo_reset_done
 
@@ -6418,17 +6418,17 @@
     # would be wrong as soon as accounts are cycled. v38 still holds the Gold text
     # that was just logged, and v3 is reassigned below, so reading it here is safe.
     iget-object v3, v0, La/t;->a:La/r;
-    invoke-static/range {v3 .. v3}, Lcom/gajae/teraboxhelper/Automation;->rememberAccountSnapshotSafe(Ljava/lang/Object;)V
+    invoke-static/range {v3 .. v3}, Lcom/dualcore/teracookie/Automation;->rememberAccountSnapshotSafe(Ljava/lang/Object;)V
 
     if-nez v14, :cond_12
 
     # No progress counter. If the benefits page shows only claimed tiers the
     # daily allowance is used up, so mark it and stop instead of retrying.
     iget-object v3, v0, La/t;->a:La/r;
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    invoke-virtual {v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    invoke-virtual {v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v3
-    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->dailyRewardUsedUp(Ljava/util/List;)Z
+    invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->dailyRewardUsedUp(Ljava/util/List;)Z
     move-result v3
     if-eqz v3, :daily_reward_check_done
     const/4 v3, 0x1
@@ -6448,7 +6448,7 @@
     # only reached when the page showed no readable N/M counter, i.e. the page is
     # not a usable benefits page yet. A round that does have a counter goes to
     # :cond_12 and pays nothing extra.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->pauseBeforeBenefitsRetry()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->pauseBeforeBenefitsRetry()V
 
     nop
 
@@ -6511,7 +6511,7 @@
 
     iget v15, v0, La/t;->e:I
 
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move/from16 v18, v15
 
@@ -6535,7 +6535,7 @@
 
     move-object/from16 v6, v62
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     invoke-static {v3}, La/t;->g(Ljava/util/List;)Z
 
@@ -6563,11 +6563,11 @@
     :cond_15
     iget-object v13, v0, La/t;->a:La/r;
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v14, "watch"
 
-    invoke-virtual {v13, v14}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->j(Ljava/lang/String;)Z
+    invoke-virtual {v13, v14}, Lcom/dualcore/teracookie/RewardAccessibilityService;->j(Ljava/lang/String;)Z
 
     move-result v14
 
@@ -6586,7 +6586,7 @@
 
     if-eqz v3, :cond_14
 
-    invoke-virtual {v13, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v13, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v3
 
@@ -6615,7 +6615,7 @@
 
     # Remember the tap time so the ad load latency can be measured when the ad
     # actually starts (or when the attempt is scored NOT_STARTED).
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->noteWatchRequested()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->noteWatchRequested()V
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -6636,7 +6636,7 @@
     # The window is adaptive: Automation.adLoadingWindowMs() returns 4s normally
     # and 10s after a start that recently needed longer. The window is a ceiling,
     # so f() still returns the moment an ad surface appears (normally <1s).
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->adLoadingWindowMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->adLoadingWindowMs()J
 
     move-result-wide v15
 
@@ -6655,9 +6655,9 @@
 
     iget-object v3, v0, La/t;->a:La/r;
 
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v3
 
@@ -6665,9 +6665,9 @@
 
     iget-object v3, v0, La/t;->a:La/r;
 
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v3
 
@@ -6681,7 +6681,7 @@
 
     iget v13, v0, La/t;->e:I
 
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move v14, v15
 
@@ -6701,7 +6701,7 @@
 
     move/from16 v18, v62
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     move/from16 v15, v17
 
@@ -6747,13 +6747,13 @@
     invoke-virtual {v0, v13, v3}, La/t;->d(Ljava/lang/String;Lorg/json/JSONObject;)V
 
     # An ad really started, so the "no ad started" streak is over.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetAdStartFailures()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetAdStartFailures()V
 
     # markAdStarted() internally records the start latency from noteWatchRequested(),
     # so nothing has to be threaded through this method's registers. An earlier
     # version called watchRequestedElapsedMs() here and used v11/v12; both are wide
     # in l()V, which produced "copy-cat1 ... type=Long" VerifyError at 0x51C.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->markAdStarted()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->markAdStarted()V
 
     # Tell the verdict badge that a new ad started, so the outcome is attributed to
     # the right attempt. Takes NO arguments on purpose: this method's registers are
@@ -6761,7 +6761,7 @@
     # into v3/v13 here and v13 is reassigned as a wide pair two lines below, which
     # produced `VerifyError: register v23 has type Integer` at 0x5CA and killed the
     # process on launch.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->noteAdStarting()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->noteAdStarting()V
 
     move-wide/from16 v13, v16
 
@@ -6793,36 +6793,36 @@
     iput-boolean v3, v0, La/t;->cocosBadgeProbeTapped:Z
 
     # Stall detection keeps its state in Automation, so clear it per ad too.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetStallTracking()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetStallTracking()V
 
     # Media-advance tap budget lives in Automation as well; one per round.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetMediaAdvanceTracking()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetMediaAdvanceTracking()V
 
     # Top-right ">>" page advance budget (Pangle express-video creatives).
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetAdvancePageTracking()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetAdvancePageTracking()V
 
     # A reward countdown only extends the budget for the ad that showed it.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetRewardCountdown()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetRewardCountdown()V
 
     # Pangle/landing markers are per-ad too: a sighting in one round must not
     # inflate the next round's budget.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetAdPatternTracking()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetAdPatternTracking()V
 
     # One wrong-page escape per round.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetWrongPageGuard()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetWrongPageGuard()V
 
     # Stuck-screen detection is per round as well.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetStuckScreen()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetStuckScreen()V
 
     # The close-tap dedupe is per round too.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetCloseTapDedupe()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetCloseTapDedupe()V
 
     # Android's "TeraBox isn't responding" dialog steals focus and makes every node
     # read return the dialog instead of TeraBox, which looked like a missing benefits
     # page. Clear it at the top of each round; it is a no-op when absent.
     iget-object v3, v0, La/t;->a:La/r;
 
-    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->clearNotResponding(Ljava/lang/Object;)V
+    invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->clearNotResponding(Ljava/lang/Object;)V
 
     # A freshly installed or freshly cleared TeraBox shows onboarding popups instead
     # of the home screen: the tutorial overlay ("건너뛰기" = tv_back) and promo web
@@ -6832,13 +6832,13 @@
     # alone by this call - it holds the `watch` entry the round needs.
     iget-object v3, v0, La/t;->a:La/r;
 
-    invoke-static {v3}, Lcom/gajae/teraboxhelper/Automation;->dismissStartupPopup(Ljava/lang/Object;)Z
+    invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->dismissStartupPopup(Ljava/lang/Object;)Z
 
     const/4 v3, 0x0
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetEarlyCloseProbe()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetEarlyCloseProbe()V
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->resetGoldCentreRecovery()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetGoldCentreRecovery()V
 
     const/16 v16, 0x0
 
@@ -6862,7 +6862,7 @@
     # Vungle gets a later, bounded close opportunity. Never use blanket 300s.
     move-wide/from16 v84, v13
     move-wide/from16 v86, v32
-    invoke-static/range {v84 .. v87}, Lcom/gajae/teraboxhelper/AdCloseController;->extendVungleWatchDeadline(JJ)J
+    invoke-static/range {v84 .. v87}, Lcom/dualcore/teracookie/AdCloseController;->extendVungleWatchDeadline(JJ)J
     move-result-wide v13
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -6879,9 +6879,9 @@
 
     iget-object v4, v0, La/t;->a:La/r;
 
-    check-cast v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v4, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v4
 
@@ -6934,9 +6934,9 @@
 
     iget-object v4, v0, La/t;->a:La/r;
 
-    check-cast v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v4, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v4
 
@@ -6957,7 +6957,7 @@
     # jumped on TRUE and emitted the return for exactly the blips it was meant to
     # suppress - the log showed ad_return_guard verdict=young at 186ms followed by
     # ad_returned_naturally at 219ms, 26ms later.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->isAdTooYoungToReturn()Z
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->isAdTooYoungToReturn()Z
 
     move-result v38
 
@@ -7003,13 +7003,13 @@
     invoke-virtual {v0, v4, v3}, La/t;->d(Ljava/lang/String;Lorg/json/JSONObject;)V
 
     # Confirmed screen transition is distinct from accepting a gesture.
-    invoke-static {v15, v12}, Lcom/gajae/teraboxhelper/AdPatternTrace;->onReturned(II)V
+    invoke-static {v15, v12}, Lcom/dualcore/teracookie/AdPatternTrace;->onReturned(II)V
 
     # The ad is over. Drop its start time so the "no close control, restart TeraBox"
     # verdict cannot fire on a later screen: on 11-09 08:24 a stale start time made
     # that verdict relaunch TeraBox right after a Temu/Vungle ad had already paid,
     # throwing away the advance and scoring the round NOT_REWARDED.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->clearAdStart()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->clearAdStart()V
 
     # clearAdStart only zeroes Automation.lastAdStartMs; the round deadline in q() reads
     # La/t;->f:J. A flag-based fix here (0.9.154) was reverted: the next attempt's
@@ -7039,7 +7039,7 @@
 
     iget-object v9, v0, La/t;->a:La/r;
 
-    check-cast v9, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v9, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     # Diagnostic only: log structural ad markers and persistent close controls.
     # Never touches the screen and is throttled in the Java helper.
@@ -7047,9 +7047,9 @@
     move-object/from16 v85, v9
     move/from16 v86, v15
     move/from16 v87, v12
-    invoke-static/range {v84 .. v87}, Lcom/gajae/teraboxhelper/AdPatternTrace;->observe(Ljava/util/List;Ljava/lang/Object;II)V
+    invoke-static/range {v84 .. v87}, Lcom/dualcore/teracookie/AdPatternTrace;->observe(Ljava/util/List;Ljava/lang/Object;II)V
 
-    iget-object v9, v9, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v9, v9, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     if-eqz v9, :cond_18
 
@@ -7089,7 +7089,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     if-nez v67, :external_escape_wait_entry
 
-    const-string v1, "com.gajae.teraboxhelper"
+    const-string v1, "com.dualcore.teracookie"
 
     invoke-virtual {v9, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
@@ -7125,7 +7125,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     sub-long v39, v13, v39
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->storeSettleMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->storeSettleMs()J
 
     move-result-wide v41
 
@@ -7149,9 +7149,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v1, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v1, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     invoke-virtual {v9, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -7260,7 +7260,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     # Same close gate, read from AdTimingPolicy. Kept in step with the tap
     # gates below so the escape wait cannot end 1s before they open.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->closeGateMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->closeGateMs()J
 
     move-result-wide v41
 
@@ -7319,8 +7319,8 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # Do not run ad-close matching against a foreground store or another
     # external app. Keep observing until TeraBox returns or the round deadline.
     iget-object v9, v0, La/t;->a:La/r;
-    check-cast v9, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v9, v9, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    check-cast v9, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v9, v9, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     if-eqz v9, :external_foreground_wait_only
     const-string v10, "com.dubox.drive"
     invoke-virtual {v10, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -7779,11 +7779,11 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # iget-object uses two 4-bit register fields: bridge through low v7 and
     # restore its original int 2 for the existing decision immediately below.
     iget-object v7, v0, La/t;->a:La/r;
-    check-cast v7, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v7, Lcom/dualcore/teracookie/RewardAccessibilityService;
     move-object/from16 v85, v7
     const/4 v7, 0x2
     move-wide/from16 v86, v39
-    invoke-static/range {v84 .. v87}, Lcom/gajae/teraboxhelper/AdCloseController;->tryCloseSecondaryPanel(Ljava/util/List;Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+    invoke-static/range {v84 .. v87}, Lcom/dualcore/teracookie/AdCloseController;->tryCloseSecondaryPanel(Ljava/util/List;Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     move-result v84
     if-eqz v84, :secondary_vungle_panel_no_action
     goto/16 :cond_3b
@@ -7796,11 +7796,11 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # node. No store CTA, unnamed target or global Back action.
     move-object/from16 v84, v68
     iget-object v7, v0, La/t;->a:La/r;
-    check-cast v7, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v7, Lcom/dualcore/teracookie/RewardAccessibilityService;
     move-object/from16 v85, v7
     const/4 v7, 0x2
     move-wide/from16 v86, v39
-    invoke-static/range {v84 .. v87}, Lcom/gajae/teraboxhelper/MBridgeSkipClose;->tryMatureSkip(Ljava/util/List;Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+    invoke-static/range {v84 .. v87}, Lcom/dualcore/teracookie/MBridgeSkipClose;->tryMatureSkip(Ljava/util/List;Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     move-result v84
     if-eqz v84, :mbridge_mature_skip_no_action
     goto/16 :cond_3b
@@ -7817,11 +7817,11 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # and full 160s safety recovery remain unchanged.
     move-object/from16 v84, v68
     iget-object v7, v0, La/t;->a:La/r;
-    check-cast v7, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v7, Lcom/dualcore/teracookie/RewardAccessibilityService;
     move-object/from16 v85, v7
     const/4 v7, 0x2
     move-wide/from16 v86, v39
-    invoke-static/range {v84 .. v87}, Lcom/gajae/teraboxhelper/AdCloseController;->tryOneBackAfterStalledVungleX(Ljava/util/List;Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+    invoke-static/range {v84 .. v87}, Lcom/dualcore/teracookie/AdCloseController;->tryOneBackAfterStalledVungleX(Ljava/util/List;Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     move-result v84
     if-eqz v84, :vungle_one_back_no_action
     goto/16 :cond_3b
@@ -7833,9 +7833,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v5, v1, La/q;->b:La/A;
 
-    check-cast v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v4, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v4, v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v4, v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v4
 
@@ -7978,7 +7978,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v7, v1, La/q;->b:La/A;
 
-    check-cast v5, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v5, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     # A first eligible close attempt remains at 44s, avoiding needless
     # waiting on cooperative Vungle creatives. If the click was dispatched
@@ -7986,7 +7986,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # of hammering the same X twice within ~1s, then giving up at 135s.
     move-object/from16 v84, v7
     move-wide/from16 v85, v39
-    invoke-static/range {v84 .. v86}, Lcom/gajae/teraboxhelper/AdCloseController;->shouldDeferVungleClose(La/A;J)Z
+    invoke-static/range {v84 .. v86}, Lcom/dualcore/teracookie/AdCloseController;->shouldDeferVungleClose(La/A;J)Z
     move-result v84
     if-eqz v84, :vungle_approved_close_retry_ready
     goto/16 :cond_3b
@@ -7997,7 +7997,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-object/from16 v84, v5
     move-object/from16 v85, v7
     move-wide/from16 v86, v39
-    invoke-static/range {v84 .. v87}, Lcom/gajae/teraboxhelper/AdCloseController;->tapVerifiedClose(Lcom/gajae/teraboxhelper/RewardAccessibilityService;La/A;J)Z
+    invoke-static/range {v84 .. v87}, Lcom/dualcore/teracookie/AdCloseController;->tapVerifiedClose(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;J)Z
 
     move-result v5
 
@@ -8067,7 +8067,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     # The ad is still in front here. Report good/miss now so the badge never
     # has to be drawn over the benefits page after the ad returns.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->noteAdCloseDispatched()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->noteAdCloseDispatched()V
 
     invoke-virtual {v0, v9, v10}, La/t;->o(J)Z
 
@@ -8090,11 +8090,11 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v5, 0x1
 
-    invoke-virtual {v1, v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v1, v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     move-result v1
 
@@ -8167,7 +8167,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # Read-only close-aware polling. A verified visible X gets 550ms polling
     # while waiting for the unchanged 44s reward eligibility gate; otherwise
     # remain at 1200ms, especially after any dispatch (no double tap storm).
-    invoke-static {}, Lcom/gajae/teraboxhelper/AdPatternTrace;->recommendedWatchPollMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/AdPatternTrace;->recommendedWatchPollMs()J
     move-result-wide v4
 
     invoke-virtual {v0, v4, v5}, La/t;->o(J)Z
@@ -8200,9 +8200,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :goto_21
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v1
 
@@ -8254,21 +8254,21 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v4
 
-    invoke-virtual {v1, v3, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
+    invoke-virtual {v1, v3, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
 
     # Leave an unclosed ad untouched at the deadline. Reward progress is
     # checked separately; this event does not count the round as complete.
     # Only this round fails: recover to the TeraBox home and report TIMED_OUT
     # so the batch continues under the consecutive-failure tolerance.
     iget-object v1, v0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v5, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v5, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     const-string v2, "ad_watch_timeout_left_open"
     const-string v3, "windowClass"
     filled-new-array {v3, v5}, [Ljava/lang/Object;
@@ -8282,13 +8282,13 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # v1 held the JSONObject for the log above, so re-read the service first.
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->noteAdWatchFailed(Ljava/lang/Object;)V
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->noteAdWatchFailed(Ljava/lang/Object;)V
 
     # Only a fully exhausted verified Vungle X enters the fast recovery
     # credit-verification state. Any unpaid result restores 160s in Java.
-    invoke-static {}, Lcom/gajae/teraboxhelper/AdCloseController;->onExpiredWatchRecovery()V
+    invoke-static {}, Lcom/dualcore/teracookie/AdCloseController;->onExpiredWatchRecovery()V
     invoke-virtual {v0}, La/t;->s()Z
 
     const/4 v3, 0x5
@@ -8300,9 +8300,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :cond_40
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v1
 
@@ -8392,9 +8392,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v1
 
@@ -8453,7 +8453,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # A NOT_STARTED means no ad appeared, so its wait is NOT a start latency and must
     # not widen the loading window. Just clear the pending tap so a later ad_started
     # cannot be attributed to this attempt.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->clearWatchRequested()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->clearWatchRequested()V
 
     # The X is not the only way out. Try the labelled close/skip control, then one
     # guarded Back - but only after the minimum watch time, so this can never cost
@@ -8462,14 +8462,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-wide v2, v0, La/t;->f:J
 
-    invoke-static {v1, v2, v3}, Lcom/gajae/teraboxhelper/Automation;->tryAlternateAdEscape(Ljava/lang/Object;J)Z
+    invoke-static {v1, v2, v3}, Lcom/dualcore/teracookie/Automation;->tryAlternateAdEscape(Ljava/lang/Object;J)Z
 
     # A run of "no ad started" answers usually means the ad SDK is wedged
     # ("another fullscreen ad is already showing"). Clear TeraBox's task after the
     # second one instead of paying 25s per attempt for dozens of rounds.
     iget-object v1, v0, La/t;->a:La/r;
 
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->clearHostAfterAdStartFailures(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->clearHostAfterAdStartFailures(Ljava/lang/Object;)Z
 
     iget-wide v1, v0, La/t;->f:J
 
@@ -8568,7 +8568,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v13, v1
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move/from16 v17, v15
 
@@ -8580,7 +8580,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move/from16 v18, v3
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     move/from16 v15, v17
 
@@ -8615,7 +8615,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # which the scan never taps, so the following rounds fail on the same screen.
     iget-object v1, v0, La/t;->a:La/r;
 
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -8637,9 +8637,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :cond_4b
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
@@ -8700,13 +8700,13 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # check is one no-arg call, so no long has to cross the call boundary either.
     if-nez v2, :reward_check_normal
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->shouldRetryAsLoadFailure()Z
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->shouldRetryAsLoadFailure()Z
 
     move-result v80
 
     if-eqz v80, :reward_check_normal
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->clearAdStart()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->clearAdStart()V
 
     # Retry the SAME attempt number. A failed load is not an attempt's fault - the
     # creative never arrived - so spending the budget on it ends the round for a reason
@@ -8721,7 +8721,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     #
     # The cap lives in Java and is read through a no-argument call: invoke-static
     # arguments are limited to v0..v15 and every one of those is live here.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->loadRetryAllowedThisRound()Z
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->loadRetryAllowedThisRound()Z
 
     move-result v80
 
@@ -8734,7 +8734,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :reward_check_normal
     iget-object v3, v0, La/t;->a:La/r;
 
-    invoke-static {v3, v2}, Lcom/gajae/teraboxhelper/Automation;->rewardEarned(Ljava/lang/Object;Z)Z
+    invoke-static {v3, v2}, Lcom/dualcore/teracookie/Automation;->rewardEarned(Ljava/lang/Object;Z)Z
 
     move-result v2
 
@@ -8866,9 +8866,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v1
 
@@ -8885,7 +8885,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v13, v1
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move/from16 v17, v15
 
@@ -8897,7 +8897,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move/from16 v18, v2
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -8964,7 +8964,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v13, v1
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/16 v16, 0x0
 
@@ -8972,7 +8972,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move/from16 v18, v3
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -9000,7 +9000,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     # A rewarded round breaks any streak of benefit-entry failures, so the
     # handover rule only ever sees CONSECUTIVE entry failures.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->clearBenefitEntryFailures()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->clearBenefitEntryFailures()V
+
+    # Stop on the final credited round without another entry attempt.
+    iget-object v1, v0, La/t;->a:La/r;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->dailyGoalsMet(Landroid/content/Context;)Z
+    move-result v1
+    if-nez v1, :daily_goals_met
 
     move v3, v2
 
@@ -9026,7 +9033,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v13, v1
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v15, "Stopped by user"
 
@@ -9036,7 +9043,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     const/16 v14, 0xe
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -9135,7 +9142,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v13, v2
 
-    check-cast v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v13, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     iget-boolean v2, v0, La/t;->b:Z
 
@@ -9145,7 +9152,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     const/16 v14, 0xd
 
-    invoke-virtual/range {v13 .. v18}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v13 .. v18}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -9251,7 +9258,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # path is only reached when the round produced nothing, which is exactly the
     # condition the try counter exists to measure. Skipping it made
     # entryFailures stay at 0 while three rounds failed (measured 0.9.335).
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->noteBenefitEntryFailure()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->noteBenefitEntryFailure()V
 
     const/4 v9, 0x3
 
@@ -9260,13 +9267,15 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget-boolean v9, v0, La/t;->dailyRewardDone:Z
     if-eqz v9, :daily_done_not_detected
 
+    :daily_goals_met
+
     iget-object v2, v0, La/t;->a:La/r;
 
     # TeraBox hides the progress counter once the allowance is gone, so record the
     # full count here; otherwise the dashboard freezes at the last value read
     # (199/200) even though the day really is finished. v2 stays a service
     # reference, so no register types change.
-    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->markDailyRewardComplete(Ljava/lang/Object;)V
+    invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->markDailyRewardComplete(Ljava/lang/Object;)V
 
     # With multi-account on, this account being finished is not the end of the
     # night: switch TeraBox to one that has not run today and book a fresh run.
@@ -9274,7 +9283,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # returns normally and the RUN_SLOT_0 alarm picks the new account up, so the
     # loop itself is untouched. Returns false (and changes nothing) when the
     # setting is off or every account has already run.
-    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->onDailyRewardDone(Ljava/lang/Object;)Z
+    invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->onDailyRewardDone(Ljava/lang/Object;)Z
 
     new-instance v3, Ljava/lang/StringBuilder;
     const-string v4, "\uc624\ub298\uc740 \ubcf4\uc0c1\uc744 \ubaa8\ub4e0 \ubc1b\uc558\uc2b5\ub2c8\ub2e4. \uc774\ubc88 \uc2e4\ud589 \uc644\ub8cc "
@@ -9290,11 +9299,11 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget-boolean v14, v0, La/t;->b:Z
     iget v3, v0, La/t;->e:I
     move-object v11, v2
-    check-cast v11, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v11, Lcom/dualcore/teracookie/RewardAccessibilityService;
     move/from16 v16, v3
     move/from16 v15, v17
     const/16 v12, 0xc
-    invoke-virtual/range {v11 .. v16}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v11 .. v16}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
     move-result-object v3
@@ -9317,7 +9326,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # ad that paid nothing (v3 = consecutiveFailures) keeps the same account in
     # the round loop. benefitEntryFailures() is incremented only when no ad
     # started, so reward-only failures can no longer end the run.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->benefitEntryFailures()I
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
     move-result v3
 
@@ -9366,7 +9375,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v11, v2
 
-    check-cast v11, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v11, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move/from16 v16, v3
 
@@ -9374,7 +9383,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     const/16 v12, 0xf
 
-    invoke-virtual/range {v11 .. v16}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v11 .. v16}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -9430,7 +9439,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-object/from16 v85, v2
     const/4 v1, 0x3
     move/from16 v86, v1
-    invoke-static/range {v84 .. v86}, Lcom/gajae/teraboxhelper/Automation;->onRunEndedWithoutRewards(Ljava/lang/Object;Ljava/lang/String;I)Z
+    invoke-static/range {v84 .. v86}, Lcom/dualcore/teracookie/Automation;->onRunEndedWithoutRewards(Ljava/lang/Object;Ljava/lang/String;I)Z
 
     return-void
 
@@ -9463,9 +9472,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v1
 
@@ -9479,7 +9488,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object/from16 v20, v1
 
-    check-cast v20, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v20, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v22, "Stopped by user"
 
@@ -9489,7 +9498,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move/from16 v24, v4
 
-    invoke-virtual/range {v20 .. v25}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v20 .. v25}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     iget v1, v0, La/t;->e:I
 
@@ -9540,13 +9549,13 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v5, v1
 
-    check-cast v5, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v5, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v8, 0x0
 
     const/16 v6, 0xc
 
-    invoke-virtual/range {v5 .. v10}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v5 .. v10}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     iget v1, v0, La/t;->c:I
 
@@ -9585,7 +9594,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v11, v1
 
-    check-cast v11, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v11, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v13, "Could not launch TeraBox"
 
@@ -9593,7 +9602,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move/from16 v16, v2
 
-    invoke-virtual/range {v11 .. v16}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v11 .. v16}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     return-void
 
@@ -9619,13 +9628,13 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v11, v10
 
-    check-cast v11, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v11, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v15, 0x0
 
     move/from16 v16, v1
 
-    invoke-virtual/range {v11 .. v16}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v11 .. v16}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     const-string v1, "target_version_rejected"
 
@@ -9659,7 +9668,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v11, v4
 
-    invoke-virtual/range {v11 .. v16}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v11 .. v16}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     move-object/from16 v1, v83
 
@@ -9686,14 +9695,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     if-nez v0, :unexpected_screen_not_found
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v2, "com.dubox.drive"
-    iget-object v3, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v3, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v3
     if-eqz v3, :unexpected_screen_not_found
 
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     if-eqz v1, :unexpected_screen_not_found
     const-string v2, "LocalMediaBackupListActivity"
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -9713,8 +9722,8 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
     move-result-object v3
     iget-object v4, p0, La/t;->a:La/r;
-    check-cast v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v4, v4, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    check-cast v4, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v4, v4, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     const-string v1, "round"
     const-string v2, "windowClass"
     filled-new-array {v1, v3, v2, v4}, [Ljava/lang/Object;
@@ -9780,7 +9789,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # little room; the attempt count is bounded elsewhere, so a round cannot stretch
     # indefinitely.
     iget-wide v2, p0, La/t;->f:J
-    invoke-static {v2, v3}, Lcom/gajae/teraboxhelper/Automation;->adTooYoungToTimeOut(J)Z
+    invoke-static {v2, v3}, Lcom/dualcore/teracookie/Automation;->adTooYoungToTimeOut(J)Z
     move-result v4
     if-nez v4, :round_deadline_not_reached
 
@@ -9804,16 +9813,16 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     if-lez v4, :round_deadline_not_reached
 
-    invoke-static {v2, v3}, Lcom/gajae/teraboxhelper/Automation;->adTooYoungToTimeOut(J)Z
+    invoke-static {v2, v3}, Lcom/dualcore/teracookie/Automation;->adTooYoungToTimeOut(J)Z
     move-result v4
     if-nez v4, :round_deadline_not_reached
 
     # A Pangle reward video shows a bare "13s" ticker and only reveals its X once
     # the countdown ends; sampling it here lets roundDeadlineMs extend the budget
     # instead of abandoning a healthy ad at 120s (11-08 r12 timed out that way).
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->sampleRewardCountdownFromService()V
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->sampleRewardCountdownFromService()V
     iget v2, p0, La/t;->currentRound:I
-    invoke-static {v2}, Lcom/gajae/teraboxhelper/Automation;->roundDeadlineMs(I)J
+    invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->roundDeadlineMs(I)J
     move-result-wide v2
     add-long/2addr v0, v2
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -9846,8 +9855,8 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     if-ge v9, v10, :round_timeout_log_failure
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     if-eqz v1, :round_timeout_log_failure
     const-string v2, "AppLovinFullscreenActivity"
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -9888,8 +9897,8 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result-object v6
     const-string v7, "windowClass"
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v8, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v8, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     filled-new-array/range {v1 .. v8}, [Ljava/lang/Object;
     move-result-object v1
     invoke-static {v1}, La/t;->b([Ljava/lang/Object;)Lorg/json/JSONObject;
@@ -9913,7 +9922,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     :round_timeout_first_time
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
     iget v9, p0, La/t;->currentRound:I
     invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
     move-result-object v9
@@ -9925,9 +9934,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     const-string v3, "attempt"
     move-object v4, v9
     const-string v5, "windowClass"
-    iget-object v6, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v6, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     const-string v7, "package"
-    iget-object v8, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v8, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     filled-new-array/range {v1 .. v8}, [Ljava/lang/Object;
     move-result-object v5
     invoke-static {v5}, La/t;->b([Ljava/lang/Object;)Lorg/json/JSONObject;
@@ -9939,17 +9948,17 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # guess between "blank surface" and "ad with no reachable X" because nothing was
     # logged here; one line settles it next time.
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     const-string v5, "round_timeout"
-    invoke-virtual {v1, v5, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
+    invoke-virtual {v1, v5, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
 
     const-string v1, "round_timeout_ad_left_open"
     const-string v2, "Ad observation timed out after the end-card transition grace; no close X appeared and three Back recovery attempts did not return to TeraBox."
     iget-object v3, p0, La/t;->a:La/r;
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v4, v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v4, v3, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     filled-new-array {v1, v4}, [Ljava/lang/Object;
     move-result-object v5
     invoke-static {v5}, La/t;->b([Ljava/lang/Object;)Lorg/json/JSONObject;
@@ -10007,7 +10016,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # the watch, this check did not include launchers, and the round sat with
     # home_probe home:false until it was cancelled - the reward was lost. Launchers
     # differ per OEM, so Java matches them by shape.
-    invoke-static {p0}, Lcom/gajae/teraboxhelper/Automation;->isHomeLauncherPackage(Ljava/lang/String;)Z
+    invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isHomeLauncherPackage(Ljava/lang/String;)Z
     move-result v0
     if-nez v0, :external_store_package_true
 
@@ -10104,8 +10113,8 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # True while a store app is still in front, so the caller knows whether
     # another close attempt is needed.
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-static {v1}, La/t;->isExternalStorePackage(Ljava/lang/String;)Z
     move-result v2
     return v2
@@ -10125,8 +10134,8 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :external_return_package_allowed
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     if-eqz v1, :external_store_return_not_requested
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v1
@@ -10143,7 +10152,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     const/4 v3, 0x0
     const/4 v4, 0x0
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->closeStoreIfForeground()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->closeStoreIfForeground()Z
     move-result v2
     if-eqz v2, :external_store_return_log_result
     const/4 v3, 0x1
@@ -10157,7 +10166,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v2
     if-eqz v2, :external_store_return_log_result
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->closeStoreIfForeground()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->closeStoreIfForeground()Z
     move-result v2
     if-eqz v2, :external_store_return_log_result
     add-int/lit8 v4, v4, 0x1
@@ -10168,7 +10177,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v2
     if-eqz v2, :external_store_return_log_result
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->closeStoreIfForeground()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->closeStoreIfForeground()Z
     move-result v2
     if-eqz v2, :external_store_return_log_result
     add-int/lit8 v4, v4, 0x1
@@ -10177,7 +10186,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :external_store_return_legacy_back
     # Do not dispatch Back to leave the store; terminate the foreground store
     # process and bring TeraBox back instead.
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->closeStoreIfForeground()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->closeStoreIfForeground()Z
     move-result v2
     move v3, v2
     move v4, v2
@@ -10254,14 +10263,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     invoke-static {v0, v1, v2}, La/g;->t(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     iget-object v3, p0, La/t;->a:La/r;
-    check-cast v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v1, "windowPackage"
-    iget-object v2, v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v2, v3, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-static {v0, v1, v2}, La/g;->t(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     const-string v1, "windowClass"
-    iget-object v2, v3, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v2, v3, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     invoke-static {v0, v1, v2}, La/g;->t(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     const-string v1, "nodePackage"
@@ -10346,7 +10355,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     invoke-virtual {p0, v1, v0}, La/t;->d(Ljava/lang/String;Lorg/json/JSONObject;)V
 
     # Dispatch means an attempt was queued, not that the ad screen closed.
-    invoke-static/range {p1 .. p7}, Lcom/gajae/teraboxhelper/AdPatternTrace;->onCloseAttempt(La/A;Ljava/lang/String;ZIIJ)V
+    invoke-static/range {p1 .. p7}, Lcom/dualcore/teracookie/AdPatternTrace;->onCloseAttempt(La/A;Ljava/lang/String;ZIIJ)V
     return-void
 .end method
 
@@ -10371,14 +10380,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :html_left_attempt_ready
 
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v2, "com.dubox.drive"
-    iget-object v3, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v3, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v3
     if-eqz v3, :html_left_rejected
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v5
     if-eqz v5, :html_left_rejected
     invoke-static {v1}, La/d;->b(Landroid/content/Context;)La/d;
@@ -10492,7 +10501,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
     move-result-wide v4
     iput-wide v4, p0, La/t;->htmlStageLastTransitionMs:J
-    invoke-virtual {v1, v11, v12, v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v1, v11, v12, v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v13
 
     const-string v3, "round"
@@ -10562,8 +10571,8 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget-boolean v0, p0, La/t;->playableLeftAttempted:Z
     if-nez v0, :cocos_left_rejected
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v2
     if-eqz v2, :cocos_left_rejected
     invoke-static {v1}, La/d;->b(Landroid/content/Context;)La/d;
@@ -10581,7 +10590,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     const/4 v0, 0x1
     iput-boolean v0, p0, La/t;->playableLeftAttempted:Z
     const-string v9, "com.dubox.drive"
-    invoke-virtual {v1, v7, v8, v9}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v1, v7, v8, v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v10
 
     const-string v0, "round"
@@ -10644,14 +10653,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     if-ge v0, v1, :cocos_post_swipe_rejected
 
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v2, "com.dubox.drive"
-    iget-object v3, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v3, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v3
     if-eqz v3, :cocos_post_swipe_rejected
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-eqz v4, :cocos_post_swipe_rejected
     invoke-static {v1}, La/d;->b(Landroid/content/Context;)La/d;
@@ -10702,7 +10711,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move v2, v10
     move v3, v11
     move v4, v12
-    invoke-virtual/range {v0 .. v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->gestureSwipe(IIIILjava/lang/String;)Z
+    invoke-virtual/range {v0 .. v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->gestureSwipe(IIIILjava/lang/String;)Z
     move-result v0
 
     const-string v3, "round"
@@ -10770,14 +10779,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     if-nez v0, :cocos_swipe_rejected
 
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v2, "com.dubox.drive"
-    iget-object v3, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v3, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v3
     if-eqz v3, :cocos_swipe_rejected
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-eqz v4, :cocos_swipe_rejected
     invoke-static {v1}, La/d;->b(Landroid/content/Context;)La/d;
@@ -10816,7 +10825,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move v2, v10
     move v3, v11
     move v4, v12
-    invoke-virtual/range {v0 .. v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->gestureSwipe(IIIILjava/lang/String;)Z
+    invoke-virtual/range {v0 .. v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->gestureSwipe(IIIILjava/lang/String;)Z
     move-result v0
 
     const-string v3, "round"
@@ -10882,14 +10891,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     if-eqz v0, :playable_left_rejected
 
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v2, "com.dubox.drive"
-    iget-object v3, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v3, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v3
     if-eqz v3, :playable_left_rejected
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-eqz v4, :playable_left_rejected
     invoke-static {v4}, La/m;->v(Ljava/util/List;)Z
@@ -10940,7 +10949,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     div-int/lit8 v9, v9, 0x64
 
     :playable_left_coordinates_ready
-    invoke-virtual {v1, v8, v9, v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v1, v8, v9, v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v10
 
     const-string v11, "round"
@@ -11005,16 +11014,16 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget-boolean v0, p0, La/t;->playableLeftAttempted:Z
     if-eqz v0, :playable_canvas_swipe_rejected
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v2, "com.dubox.drive"
-    iget-object v3, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v3, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v3
     if-eqz v3, :playable_canvas_swipe_rejected
 
     # The outer ad-watch loop already waits after a transition. Do not call
     # its o(J) watch loop recursively from this recognizer.
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-eqz v4, :playable_canvas_swipe_rejected
     invoke-static {v1}, La/d;->b(Landroid/content/Context;)La/d;
@@ -11055,7 +11064,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move v2, v10
     move v3, v11
     move v4, v12
-    invoke-virtual/range {v0 .. v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->gestureSwipe(IIIILjava/lang/String;)Z
+    invoke-virtual/range {v0 .. v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->gestureSwipe(IIIILjava/lang/String;)Z
     move-result v0
 
     const-string v3, "round"
@@ -11127,14 +11136,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     if-eqz v0, :royal_kingdom_swipe_rejected
 
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v2, "com.dubox.drive"
-    iget-object v3, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v3, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v3
     if-eqz v3, :royal_kingdom_swipe_rejected
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-eqz v4, :royal_kingdom_swipe_rejected
     invoke-static {v1}, La/d;->b(Landroid/content/Context;)La/d;
@@ -11182,7 +11191,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move v2, v10
     move v3, v11
     move v4, v12
-    invoke-virtual/range {v0 .. v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->gestureSwipe(IIIILjava/lang/String;)Z
+    invoke-virtual/range {v0 .. v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->gestureSwipe(IIIILjava/lang/String;)Z
     move-result v0
 
     const-string v3, "round"
@@ -11265,14 +11274,14 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     if-ge v0, v1, :explicit_close_button_rejected
 
     iget-object v2, p0, La/t;->a:La/r;
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v3, "com.dubox.drive"
-    iget-object v4, v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v4, v2, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v4
     if-eqz v4, :explicit_close_button_rejected
 
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-eqz v4, :explicit_close_button_rejected
     invoke-static {v2}, La/d;->b(Landroid/content/Context;)La/d;
@@ -11367,7 +11376,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget v0, p0, La/t;->explicitAppLovinCloseAttempts:I
     add-int/lit8 v0, v0, 0x1
     iput v0, p0, La/t;->explicitAppLovinCloseAttempts:I
-    invoke-virtual {v2, v10, v11, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v2, v10, v11, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v4
     move v0, v10
     move v1, v11
@@ -11424,8 +11433,8 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     .locals 4
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    invoke-static {v0, p1, p2}, Lcom/gajae/teraboxhelper/AdCloseController;->tryVungleRewardEarlyClose(Lcom/gajae/teraboxhelper/RewardAccessibilityService;J)Z
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    invoke-static {v0, p1, p2}, Lcom/dualcore/teracookie/AdCloseController;->tryVungleRewardEarlyClose(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     move-result v0
     return v0
 .end method
@@ -11479,7 +11488,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # Live 0.9.218 evidence: 5 of 33 taps still landed at 44002-44539ms because
     # only this path bypassed the policy. move-wide keeps v0 intact for the
     # probe call below.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->closeGateMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->closeGateMs()J
     move-result-wide v2
     cmp-long v4, v0, v2
     if-gez v4, :early_close_gate_open
@@ -11489,13 +11498,13 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # 33s gate be shorter?" from data instead of guessing, at no risk - nothing is
     # tapped here. v5..v11 are free at this point; the original flow assigns them
     # only after the gate opens.
-    invoke-static {v0, v1}, Lcom/gajae/teraboxhelper/Automation;->shouldProbeEarlyClose(J)Z
+    invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->shouldProbeEarlyClose(J)Z
     move-result v5
     if-eqz v5, :image_close_x_rejected
 
     iget-object v5, p0, La/t;->a:La/r;
-    check-cast v5, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    invoke-virtual {v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    check-cast v5, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    invoke-virtual {v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v6
     if-eqz v6, :image_close_x_rejected
     invoke-static {v5}, La/d;->b(Landroid/content/Context;)La/d;
@@ -11509,19 +11518,19 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     const/4 v11, 0x1
 
     :early_close_probe_log
-    invoke-static {v0, v1, v11}, Lcom/gajae/teraboxhelper/Automation;->logEarlyCloseProbe(JZ)V
+    invoke-static {v0, v1, v11}, Lcom/dualcore/teracookie/Automation;->logEarlyCloseProbe(JZ)V
     goto :image_close_x_rejected
 
     :early_close_gate_open
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
     move-object v14, v0
 
     const-string v1, "com.dubox.drive"
     # TouchMarker can change cached window state. Require a live full-screen
     # ad marker and a bounded close candidate from the accessibility snapshot.
-    invoke-virtual {v14}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v14}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v1
     invoke-static {v1}, La/m;->ab(Ljava/util/List;)Z
     move-result v2
@@ -11546,10 +11555,10 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # generic matcher can return a neighbouring control first (observed tapping
     # (982,324) and only then the true X at (972,273) on 11-08), so when a Pangle
     # container is present, replace the candidate with the exact X node.
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->hasPangleContainer(Ljava/util/List;)Z
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->hasPangleContainer(Ljava/util/List;)Z
     move-result v6
     if-eqz v6, :image_close_x_keep_candidate
-    invoke-static {v1}, Lcom/gajae/teraboxhelper/Automation;->findPangleCloseNode(Ljava/util/List;)La/A;
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->findPangleCloseNode(Ljava/util/List;)La/A;
     move-result-object v6
     if-nez v6, :image_close_x_keep_candidate
     move-object v5, v6
@@ -11560,7 +11569,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     invoke-virtual {v5}, La/A;->b()I
     move-result v7
     const-string v8, "com.dubox.drive"
-    invoke-virtual {v14, v6, v7, v8}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v14, v6, v7, v8}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v8
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -11606,15 +11615,15 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     :mbridge_x_check_window
     iget-object v1, p0, La/t;->a:La/r;
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
-    iget-object v2, v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v2, v1, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     if-eqz v2, :mbridge_x_rejected
     const-string v3, "MBRewardVideoActivity"
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
     move-result v2
     if-eqz v2, :mbridge_x_rejected
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-eqz v4, :mbridge_x_rejected
     invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
@@ -11648,7 +11657,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     mul-int/lit8 v9, v7, 0x4b
     const/16 v10, 0x3e8
     div-int/2addr v9, v10
-    invoke-virtual {v1, v8, v9, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v1, v8, v9, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v10
 
     const-string v11, "round"
@@ -11737,9 +11746,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :ad_link_attempt_allowed
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const-string v1, "com.dubox.drive"
-    iget-object v2, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v2, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v2
     if-eqz v2, :ad_link_rejected
@@ -11750,12 +11759,12 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget-wide v10, p0, La/t;->f:J
     sub-long/2addr v8, v10
     # Read the gate from AdTimingPolicy; this used to embed 0xabe0 (44000).
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->closeGateMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->closeGateMs()J
     move-result-wide v10
     cmp-long v12, v8, v10
     if-ltz v12, :ad_link_rejected
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v3
     if-eqz v3, :ad_link_rejected
 
@@ -11803,7 +11812,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iput-boolean v8, p0, La/t;->adLinkRetryReady:Z
     invoke-virtual {v7}, La/A;->d()Ljava/lang/String;
     move-result-object v9
-    invoke-virtual {v0, v7}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->J(La/A;)Z
+    invoke-virtual {v0, v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
     move-result v10
 
     const-string v11, "round"
@@ -11831,7 +11840,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result-object v13
     invoke-static {v11, v12, v13}, La/g;->t(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
     const-string v12, "windowClass"
-    iget-object v13, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v13, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     invoke-static {v11, v12, v13}, La/g;->t(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
     const-string v12, "linkAttempt"
     iget v13, p0, La/t;->adLinkAttempts:I
@@ -11872,10 +11881,10 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     :cocos_badge_attempts_left
     iget-object v2, p0, La/t;->a:La/r;
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v3, "com.dubox.drive"
-    iget-object v4, v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v4, v2, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v4
     if-nez v4, :cocos_badge_package_ok
@@ -11883,7 +11892,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     return v0
 
     :cocos_badge_package_ok
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-nez v4, :cocos_badge_have_nodes
     const/4 v0, 0x0
@@ -11894,7 +11903,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # probe sent a centre-screen tap and later an unrelated top-left tap.
     # These are not Cocos playables. Do not probe or open a store when the
     # original live node tree already identifies a different SDK's Skip.
-    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->hasVerifiedMBridgePlayableSkip(Ljava/util/List;)Z
+    invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->hasVerifiedMBridgePlayableSkip(Ljava/util/List;)Z
     move-result v8
     if-eqz v8, :cocos_badge_not_mbridge_skip
     const/4 v0, 0x0
@@ -11928,7 +11937,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     return v0
 
     :cocos_badge_find
-    invoke-static {v4, v6, v7}, Lcom/gajae/teraboxhelper/Automation;->findTopLeftStoreBadge(Ljava/util/List;II)La/A;
+    invoke-static {v4, v6, v7}, Lcom/dualcore/teracookie/Automation;->findTopLeftStoreBadge(Ljava/util/List;II)La/A;
     move-result-object v8
     if-nez v8, :cocos_badge_found
 
@@ -11944,7 +11953,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iput-boolean v0, p0, La/t;->cocosBadgeProbeTapped:Z
     div-int/lit8 v9, v6, 0x2
     div-int/lit8 v10, v7, 0x2
-    invoke-virtual {v2, v9, v10, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v2, v9, v10, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v11
 
     const-string v0, "round"
@@ -11985,7 +11994,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v9
     invoke-virtual {v8}, La/A;->b()I
     move-result v10
-    invoke-virtual {v2, v9, v10, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v2, v9, v10, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v11
 
     const-string v0, "round"
@@ -12050,10 +12059,10 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # budget. Automation.findStalledTopLeftControl only returns a node once the
     # layout has stopped changing, and caps taps per round.
     iget-object v2, p0, La/t;->a:La/r;
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v3, "com.dubox.drive"
-    iget-object v4, v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v4, v2, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v4
     if-nez v4, :stall_package_ok
@@ -12061,7 +12070,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     return v0
 
     :stall_package_ok
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-nez v4, :stall_have_nodes
     const/4 v0, 0x0
@@ -12071,7 +12080,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # A verified Vungle X already exists at top-right. Probing a seemingly
     # stalled top-left control in this exact situation hit (88,340) four
     # times on a live ad and did not dismiss it. Avoid this unrelated input.
-    invoke-static {v4}, Lcom/gajae/teraboxhelper/AdCloseController;->shouldAvoidStallProbe(Ljava/util/List;)Z
+    invoke-static {v4}, Lcom/dualcore/teracookie/AdCloseController;->shouldAvoidStallProbe(Ljava/util/List;)Z
     move-result v8
     if-eqz v8, :stall_probe_not_vungle
     const/4 v0, 0x0
@@ -12082,7 +12091,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget v6, v5, La/d;->e:I
     iget v7, v5, La/d;->f:I
 
-    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->hasPangleContainer(Ljava/util/List;)Z
+    invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->hasPangleContainer(Ljava/util/List;)Z
 
     move-result v8
 
@@ -12110,12 +12119,12 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # Read the gate from AdTimingPolicy (single source of truth). This path
     # used to embed 0xabe0 (44000) and would keep a Pangle X tap at 44s after
     # the policy moved to 45s.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->closeGateMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->closeGateMs()J
     move-result-wide v10
     cmp-long v8, v8, v10
     if-gez v8, :stall_pangle_wait
 
-    invoke-static {v4, v6, v7}, Lcom/gajae/teraboxhelper/Automation;->findTopRightClose(Ljava/util/List;II)La/A;
+    invoke-static {v4, v6, v7}, Lcom/dualcore/teracookie/Automation;->findTopRightClose(Ljava/util/List;II)La/A;
 
     move-result-object v8
 
@@ -12129,7 +12138,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v10
 
-    invoke-virtual {v2, v9, v10, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v2, v9, v10, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
 
     move-result v11
 
@@ -12152,7 +12161,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     div-int/2addr v9, v10
 
-    invoke-virtual {v2, v8, v9, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v2, v8, v9, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
 
     move-result v11
 
@@ -12164,7 +12173,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     return v0
 
     :stall_not_pangle
-    invoke-static {v4, v6, v7}, Lcom/gajae/teraboxhelper/Automation;->findStalledTopLeftControl(Ljava/util/List;II)La/A;
+    invoke-static {v4, v6, v7}, Lcom/dualcore/teracookie/Automation;->findStalledTopLeftControl(Ljava/util/List;II)La/A;
     move-result-object v8
     if-nez v8, :stall_found
     const/4 v0, 0x0
@@ -12175,7 +12184,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v9
     invoke-virtual {v8}, La/A;->b()I
     move-result v10
-    invoke-virtual {v2, v9, v10, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v2, v9, v10, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v11
 
     const-string v0, "round"
@@ -12220,10 +12229,10 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # round) and all target filtering live in Automation.findTopLeftMediaAdvance;
     # close/skip ids, store labels and TeraBox chrome are refused there.
     iget-object v2, p0, La/t;->a:La/r;
-    check-cast v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v3, "com.dubox.drive"
-    iget-object v4, v2, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v4, v2, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v4
     if-nez v4, :media_advance_package_ok
@@ -12231,7 +12240,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     return v0
 
     :media_advance_package_ok
-    invoke-virtual {v2}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v4
     if-nez v4, :media_advance_have_nodes
     const/4 v0, 0x0
@@ -12240,7 +12249,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :media_advance_have_nodes
     # Pangle reward ads render the >| control over a store CTA. Tapping it at
     # 33s opened AliExpress and lost the reward; wait for the countdown/X.
-    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->hasPangleContainer(Ljava/util/List;)Z
+    invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->hasPangleContainer(Ljava/util/List;)Z
 
     move-result v5
 
@@ -12256,7 +12265,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget v6, v5, La/d;->e:I
     iget v7, v5, La/d;->f:I
 
-    invoke-static {v4, v6, v7}, Lcom/gajae/teraboxhelper/Automation;->findTopLeftMediaAdvance(Ljava/util/List;II)La/A;
+    invoke-static {v4, v6, v7}, Lcom/dualcore/teracookie/Automation;->findTopLeftMediaAdvance(Ljava/util/List;II)La/A;
     move-result-object v8
     if-nez v8, :media_advance_found
     const/4 v0, 0x0
@@ -12267,7 +12276,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v9
     invoke-virtual {v8}, La/A;->b()I
     move-result v10
-    invoke-virtual {v2, v9, v10, v3}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v2, v9, v10, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v11
 
     const-string v0, "round"
@@ -12363,7 +12372,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     iget-wide v2, p0, La/t;->f:J
     sub-long/2addr v0, v2
     # Read the gate from AdTimingPolicy; see the endcard X path above.
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->closeGateMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->closeGateMs()J
     move-result-wide v2
     cmp-long v4, v0, v2
     if-ltz v4, :endcard_next_action_rejected
@@ -12430,16 +12439,16 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     :endcard_next_resolve_service
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
     move-object v13, v0
 
     const-string v1, "com.dubox.drive"
-    iget-object v2, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v2, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v2
     if-eqz v2, :endcard_next_action_rejected
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
     move-result-object v1
     invoke-static {v1}, La/m;->v(Ljava/util/List;)Z
     move-result v2
@@ -12457,7 +12466,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     invoke-virtual {v5}, La/A;->b()I
     move-result v7
     const-string v8, "com.dubox.drive"
-    invoke-virtual {v13, v6, v7, v8}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->m(IILjava/lang/String;)Z
+    invoke-virtual {v13, v6, v7, v8}, Lcom/dualcore/teracookie/RewardAccessibilityService;->m(IILjava/lang/String;)Z
     move-result v8
 
     const-string v9, "round"
@@ -12485,12 +12494,12 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result-object v11
     invoke-static {v9, v10, v11}, La/g;->t(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
     const-string v10, "windowClass"
-    iget-object v11, v13, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v11, v13, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     invoke-static {v9, v10, v11}, La/g;->t(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
 
     if-eqz v8, :endcard_next_dispatch_rejected
     const-string v10, "ad_endcard_transition_candidates"
-    invoke-virtual {v13, v10, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
+    invoke-virtual {v13, v10, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->n(Ljava/lang/String;Ljava/util/List;)V
     const-string v10, "ad_endcard_next_clicked"
     invoke-virtual {p0, v10, v9}, La/t;->d(Ljava/lang/String;Lorg/json/JSONObject;)V
     const/4 v0, 0x1
@@ -12512,7 +12521,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
 
 
@@ -12527,15 +12536,15 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget v5, p0, La/t;->e:I
 
-    invoke-virtual/range {v0 .. v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v0 .. v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->b:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     const/4 v2, 0x1
 
     invoke-virtual {v1, v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
-    invoke-static {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->z(Landroid/content/Context;)V
+    invoke-static {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->z(Landroid/content/Context;)V
 
     const-string v1, "reason"
 
@@ -12569,12 +12578,12 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v3, 0x0
 
     :home_recovery_back_loop
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     if-eqz v1, :home_recovery_not_confirmed
 
@@ -12586,7 +12595,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     if-eqz v2, :home_recovery_dispatch_back
 
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     if-eqz v1, :home_recovery_not_confirmed
 
@@ -12605,7 +12614,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     const/4 v4, 0x1
 
-    invoke-virtual {v0, v4}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v0, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     const-wide/16 v4, 0x1f4
 
@@ -12626,7 +12635,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     invoke-virtual {v1}, Ljava/lang/Thread;->interrupt()V
 
     :home_recovery_verify
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     if-eqz v1, :home_recovery_not_confirmed
 
@@ -12638,7 +12647,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     if-eqz v2, :home_recovery_not_confirmed
 
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     if-eqz v1, :home_recovery_not_confirmed
 
@@ -12659,7 +12668,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # 0.9.198 observed two extra close taps on the same Vungle X after a
     # timeout because normal launch restored its WebView. Prefer a verified
     # CLEAR_TASK recovery first, preserving the legacy fallback on failure.
-    invoke-static {v0}, Lcom/gajae/teraboxhelper/Automation;->recoverTimedOutAd(Ljava/lang/Object;)Z
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->recoverTimedOutAd(Ljava/lang/Object;)Z
     move-result v1
     if-eqz v1, :home_recovery_legacy_fallback
     const/4 v0, 0x1
@@ -12670,7 +12679,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # only affects background processes, so first send HOME to move TeraBox off
     # the foreground, then kill it, relaunch it and re-check for MainActivity.
     const/4 v1, 0x2
-    invoke-virtual {v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     const-wide/16 v4, 0x3e8
     :try_start_hang_home_wait
@@ -12718,7 +12727,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     const-string v2, "terabox_hang_force_restart"
     invoke-virtual {p0, v2, v1}, La/t;->d(Ljava/lang/String;Lorg/json/JSONObject;)V
 
-    invoke-static {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->s(Landroid/content/Context;)Z
+    invoke-static {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->s(Landroid/content/Context;)Z
 
     const-wide/16 v4, 0xbb8
     :try_start_hang_sleep
@@ -12734,13 +12743,13 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     invoke-virtual {v4}, Ljava/lang/Thread;->interrupt()V
 
     :home_recovery_hang_verify
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->o:Ljava/lang/String;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     if-eqz v1, :home_recovery_hang_failed
     const-string v2, "com.dubox.drive"
     invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v2
     if-eqz v2, :home_recovery_hang_failed
-    iget-object v1, v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->n:Ljava/lang/String;
+    iget-object v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
     if-eqz v1, :home_recovery_hang_failed
     const-string v2, ".ui.MainActivity"
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -12759,7 +12768,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     # v4/v5: inclusive wait timer; v6/v7: requested delay, never mutated;
     # v8/v9: one actual Thread.sleep sample. Original v0-v3 untouched.
-    invoke-static {}, Lcom/gajae/teraboxhelper/PerfProfiler;->begin()J
+    invoke-static {}, Lcom/dualcore/teracookie/PerfProfiler;->begin()J
     move-result-wide v4
     move-wide v6, p1
 
@@ -12784,7 +12793,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     const/4 v0, 0x0
 
-    invoke-static {v4, v5, v6, v7, v0}, Lcom/gajae/teraboxhelper/PerfProfiler;->endWait(JJZ)V
+    invoke-static {v4, v5, v6, v7, v0}, Lcom/dualcore/teracookie/PerfProfiler;->endWait(JJZ)V
     return v0
 
     :check_round_timeout
@@ -12796,7 +12805,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     const/4 v0, 0x0
 
-    invoke-static {v4, v5, v6, v7, v0}, Lcom/gajae/teraboxhelper/PerfProfiler;->endWait(JJZ)V
+    invoke-static {v4, v5, v6, v7, v0}, Lcom/dualcore/teracookie/PerfProfiler;->endWait(JJZ)V
     return v0
 
     :continue_wait
@@ -12804,9 +12813,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-object v1, v0
 
-    check-cast v1, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v1, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result v1
 
@@ -12841,10 +12850,10 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result-wide v0
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/PerfProfiler;->begin()J
+    invoke-static {}, Lcom/dualcore/teracookie/PerfProfiler;->begin()J
     move-result-wide v8
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
-    invoke-static {v8, v9}, Lcom/gajae/teraboxhelper/PerfProfiler;->endSleep(J)V
+    invoke-static {v8, v9}, Lcom/dualcore/teracookie/PerfProfiler;->endSleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -12859,19 +12868,19 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     const/4 p1, 0x0
 
-    invoke-static {v4, v5, v6, v7, p1}, Lcom/gajae/teraboxhelper/PerfProfiler;->endWait(JJZ)V
+    invoke-static {v4, v5, v6, v7, p1}, Lcom/dualcore/teracookie/PerfProfiler;->endWait(JJZ)V
     return p1
 
     :cond_0
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->r()Z
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->r()Z
 
     move-result p1
 
     xor-int/lit8 p1, p1, 0x1
 
-    invoke-static {v4, v5, v6, v7, p1}, Lcom/gajae/teraboxhelper/PerfProfiler;->endWait(JJZ)V
+    invoke-static {v4, v5, v6, v7, p1}, Lcom/dualcore/teracookie/PerfProfiler;->endWait(JJZ)V
     return p1
 .end method
 
@@ -12901,7 +12910,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     # Automation is public and already re-exports the same value.
     iget v4, p0, La/t;->currentRound:I
 
-    invoke-static {v4}, Lcom/gajae/teraboxhelper/Automation;->adWatchCapMs(I)J
+    invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->adWatchCapMs(I)J
 
     move-result-wide v2
 
@@ -12913,7 +12922,7 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     sub-long/2addr v0, v4
 
-    invoke-static {}, Lcom/gajae/teraboxhelper/Automation;->watchWaitFloorMs()J
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->watchWaitFloorMs()J
 
     move-result-wide v2
 
@@ -12952,9 +12961,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
 
@@ -12968,11 +12977,11 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     move-result v1
 
@@ -12988,9 +12997,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
 
@@ -13010,11 +13019,11 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->t(I)Z
+    invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     move-result v1
 
@@ -13030,9 +13039,9 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v0, p0, La/t;->a:La/r;
 
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-virtual {v0}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->F()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
 
@@ -13065,13 +13074,13 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     .locals 6
 
     iget-object v0, p0, La/t;->a:La/r;
-    check-cast v0, Lcom/gajae/teraboxhelper/RewardAccessibilityService;
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
     const/16 v1, 0xb
     const-string v2, "Safety check ended before video entry because TeraBox reward progress was not verified."
     const/4 v3, 0x1
     iget v4, p0, La/t;->currentRound:I
     iget v5, p0, La/t;->e:I
-    invoke-virtual/range {v0 .. v5}, Lcom/gajae/teraboxhelper/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
+    invoke-virtual/range {v0 .. v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->H(ILjava/lang/String;ZII)V
 
     const-string v0, "round"
     iget v1, p0, La/t;->currentRound:I

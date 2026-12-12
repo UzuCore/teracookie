@@ -95,7 +95,7 @@ if ($count -lt 1) { throw "No generated smali found" }
 # Never prune decompiled app classes merely because a static scan missed a call.
 $stale = @($previous | Where-Object { $_ -and $_ -notin $generated })
 foreach ($rel in $stale) {
-    if ($rel -notmatch '^com[\\/]gajae[\\/]teraboxhelper[\\/][^\\/]+\.smali$') {
+    if ($rel -notmatch '^com[\\/]dualcore[\\/]teracookie[\\/][^\\/]+\.smali$') {
         throw "Unexpected entry in generated smali manifest: $rel"
     }
     $dst = Join-Path "$decoded\smali" $rel
