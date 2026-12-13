@@ -9591,7 +9591,11 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     iget-object v1, v0, La/t;->a:La/r;
 
-    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->returnToHelperHome(Ljava/lang/Object;)V
+    iget v2, v0, La/t;->c:I
+
+    iget v3, v0, La/t;->e:I
+
+    invoke-static {v1, v2, v3}, Lcom/dualcore/teracookie/Automation;->onConfiguredRoundsComplete(Ljava/lang/Object;II)V
 
     return-void
 

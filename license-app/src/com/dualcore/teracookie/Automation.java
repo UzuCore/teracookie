@@ -721,6 +721,23 @@ public final class Automation {
      * its configured rounds so the user immediately sees the completion status instead
      * of a motionless TeraBox screen.
      */
+    /**
+     * Called right after `run_complete` (Configured rounds completed).
+     * When running a full daily quota (>= DAILY_TARGET, i.e. 200) with multi-account
+     * enabled, hands over to the next account via {@link #onDailyRewardDone}; only
+     * returns to MainActivity when no follow-up account switch was booked (e.g. a
+     * short test batch like 5/5, single-account mode, or all accounts finished).
+     */
+    public static void onConfiguredRoundsComplete(
+            Object service, int configuredRounds, int completedRounds) {
+        if (configuredRounds >= DAILY_TARGET && completedRounds >= DAILY_TARGET) {
+            if (onDailyRewardDone(service)) {
+                return;
+            }
+        }
+        returnToHelperHome(service);
+    }
+
     public static void returnToHelperHome(Object service) {
         if (!(service instanceof Context)) {
             return;

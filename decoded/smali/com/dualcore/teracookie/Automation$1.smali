@@ -40,7 +40,7 @@
         }
     .end annotation
 
-    .line 3052
+    .line 3069
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existing:Landroid/widget/TextView;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$1;->val$family:Ljava/lang/String;
@@ -65,7 +65,7 @@
 
     const-string v0, "event ad_family_label_updated {\"family\":\""
 
-    .line 3056
+    .line 3073
     :try_start_0
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existing:Landroid/widget/TextView;
 
@@ -73,37 +73,37 @@
 
     iget-object v3, p0, Lcom/dualcore/teracookie/Automation$1;->val$safeType:Ljava/lang/String;
 
-    .line 3058
+    .line 3075
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$000()I
 
     move-result v4
 
     iget-object v5, p0, Lcom/dualcore/teracookie/Automation$1;->val$hint:Ljava/lang/String;
 
-    .line 3057
+    .line 3074
     invoke-static {v2, v3, v4, v5}, Lcom/dualcore/teracookie/Automation;->adFamilyChipText(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 3056
+    .line 3073
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 3059
+    .line 3076
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existingCard:Landroid/view/View;
 
     if-eqz v1, :cond_1
 
-    .line 3060
+    .line 3077
     invoke-virtual {v1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
     move-result-object v1
 
-    .line 3061
+    .line 3078
     instance-of v2, v1, Landroid/graphics/drawable/GradientDrawable;
 
     if-eqz v2, :cond_0
 
-    .line 3062
+    .line 3079
     check-cast v1, Landroid/graphics/drawable/GradientDrawable;
 
     iget v2, p0, Lcom/dualcore/teracookie/Automation$1;->val$color:I
@@ -112,7 +112,7 @@
 
     goto :goto_0
 
-    .line 3064
+    .line 3081
     :cond_0
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existingCard:Landroid/view/View;
 
@@ -120,7 +120,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setBackgroundColor(I)V
 
-    .line 3067
+    .line 3084
     :cond_1
     :goto_0
     const-string v1, "TBHelper"

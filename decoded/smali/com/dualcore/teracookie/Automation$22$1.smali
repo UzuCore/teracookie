@@ -51,7 +51,7 @@
         }
     .end annotation
 
-    .line 13343
+    .line 13360
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$22$1;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     iput-object p3, p0, Lcom/dualcore/teracookie/Automation$22$1;->val$fam:Ljava/lang/String;
@@ -70,7 +70,7 @@
 .method public run()V
     .locals 3
 
-    .line 13346
+    .line 13363
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$2000()Z
 
     move-result v0
@@ -89,14 +89,14 @@
 
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$22$1;->val$fam:Ljava/lang/String;
 
-    .line 13347
+    .line 13364
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->access$500(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 13348
+    .line 13365
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$22$1;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$22$1;->val$fam:Ljava/lang/String;
