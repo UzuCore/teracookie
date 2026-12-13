@@ -2138,6 +2138,7 @@ public final class Automation {
 
     /**
      * Dismisses TeraBox's full-screen event/promo image popup (ivActivityImg + ivClose)
+     * or the Gold-box promo popup ("열어보시고 더 많은 Gold를 획득하세요" / "포기하기")
      * immediately inside openBenefitFromGiftCard instead of waiting for a 45s retry.
      */
     private static boolean dismissEventImagePopup(
@@ -2145,6 +2146,8 @@ public final class Automation {
         if (isDailyBenefitPanel(nodes)) {
             return false;
         }
+        a.A giveUpNode = null;
+        boolean hasGoldBoxPromo = false;
         for (a.A node : nodes) {
             if (node == null || !node.h || !"com.dubox.drive".equals(node.a)) {
                 continue;
@@ -2159,6 +2162,21 @@ public final class Automation {
                 sleepBriefly(1000L);
                 return ok;
             }
+            String label = text(node).trim();
+            if (label.equals("포기하기")) {
+                giveUpNode = node;
+            } else if (label.contains("열어보시고 더 많은") || label.equals("지금 열기")) {
+                hasGoldBoxPromo = true;
+            }
+        }
+        if (giveUpNode != null && hasGoldBoxPromo) {
+            boolean ok = tapNodeOrBlind(s, giveUpNode);
+            android.util.Log.i("TBHelper",
+                    "event gift_card_event_popup_closed {\"label\":\"포기하기\",\"x\":"
+                            + giveUpNode.a() + ",\"y\":" + giveUpNode.b()
+                            + ",\"dispatchAccepted\":" + ok + "}");
+            sleepBriefly(800L);
+            return ok;
         }
         return false;
     }
