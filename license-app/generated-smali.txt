@@ -17,6 +17,7 @@ com\dualcore\teracookie\Automation$17.smali
 com\dualcore\teracookie\Automation$18.smali
 com\dualcore\teracookie\Automation$19.smali
 com\dualcore\teracookie\Automation$2.smali
+com\dualcore\teracookie\Automation$20$1.smali
 com\dualcore\teracookie\Automation$20.smali
 com\dualcore\teracookie\Automation$21.smali
 com\dualcore\teracookie\Automation$22.smali

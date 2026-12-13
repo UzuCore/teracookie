@@ -40,7 +40,7 @@
         }
     .end annotation
 
-    .line 2827
+    .line 2830
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$2;->val$wm:Landroid/view/WindowManager;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$2;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
@@ -63,7 +63,7 @@
 .method public run()V
     .locals 6
 
-    .line 2830
+    .line 2833
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$2;->val$wm:Landroid/view/WindowManager;
 
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$2;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;

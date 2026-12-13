@@ -2730,6 +2730,9 @@ public final class Automation {
     private static volatile boolean pendingOverlayStopPrompt;
     private static volatile boolean overlayPauseActive;
     private static volatile long overlayPauseResumeUntil;
+    private static volatile RewardAccessibilityService pausedOverlayService;
+    private static volatile String pausedOverlayFamily = "";
+    private static volatile String pausedOverlayType = "";
     private static volatile android.app.Dialog overlayStopDialog;
 
     private static boolean isOverlayPauseProtected() {
@@ -3015,6 +3018,9 @@ public final class Automation {
         try {
             overlayPauseActive = true;
             pendingOverlayStopPrompt = true;
+            pausedOverlayService = ctx;
+            pausedOverlayFamily = adFamilyLabelFamily;
+            pausedOverlayType = adFamilyLabelType;
             android.util.Log.i("TBHelper", "event ad_overlay_pause_tapped {}");
             hideAdFamilyLabel();
             Intent intent = new Intent(ctx, MainActivity.class);
@@ -12590,6 +12596,20 @@ public final class Automation {
                         host.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
                                 | Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
                         a.startActivity(host);
+                    }
+                    final RewardAccessibilityService svc = pausedOverlayService;
+                    final String fam = pausedOverlayFamily;
+                    final String typ = pausedOverlayType;
+                    if (svc != null && fam != null && !fam.isEmpty()) {
+                        new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(
+                                new Runnable() {
+                                    @Override
+                                    public void run() {
+                                        if (!overlayPauseActive && !stopped(svc)) {
+                                            showAdFamilyLabel(svc, fam, typ);
+                                        }
+                                    }
+                                }, 500L);
                     }
                 } catch (RuntimeException ignored) {
                     // Best effort return to TeraBox.
