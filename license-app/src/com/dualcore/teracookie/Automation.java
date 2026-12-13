@@ -258,7 +258,38 @@ public final class Automation {
         RewardAccessibilityService s = (RewardAccessibilityService) service;
         if (stopped(s)) return false;
         try {
+            String rawCurrentPre = accountIdFromNodes(s.F());
+            String currentPre = rawCurrentPre.isEmpty()
+                    ? pref(s, KEY_ACCOUNT_ID, "")
+                    : resolveAccountKey(s, rawCurrentPre);
+            int countedPre = accountRounds(s, currentPre);
+            int claimedPre = countClaimedTiersOnScreen(s);
+            boolean progressPre = hasLiveProgressCounterOnScreen(s);
             if (!isMultiAccountEnabled(s)) {
+                // Even in single-account mode, finalize a visibly finished (5 Claimed,
+                // no live N/M counter) account so bookOwedRounds stops retrying every 45s.
+                if (isCompletedByClaimedTiers(countedPre, claimedPre,
+                        progressPre, benefitEntryFailures())) {
+                    if (countedPre < DAILY_TARGET) {
+                        setAccountRounds(s, currentPre, DAILY_TARGET);
+                    }
+                    markAccountDone(s, currentPre);
+                    markDailyRewardComplete(s);
+                    android.util.Log.i("TBHelper",
+                            "event account_completed_from_claimed_tiers {\"account\":\""
+                                    + currentPre + "\",\"counted\":" + DAILY_TARGET
+                                    + ",\"claimed\":" + claimedPre + ",\"singleAccount\":true}");
+                    try {
+                        Intent home = new Intent(s, MainActivity.class);
+                        home.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                                | Intent.FLAG_ACTIVITY_CLEAR_TOP
+                                | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                        s.startActivity(home);
+                        android.util.Log.i("TBHelper", "event daily_complete_return_home {}");
+                    } catch (RuntimeException ignored) {
+                        // Best effort home return.
+                    }
+                }
                 return false;
             }
             int cycles = cycleCount(s);
@@ -7631,8 +7662,7 @@ public final class Automation {
      * whenever TeraBox already credited rounds this app missed.
      */
     public static void syncProgressOnStart(Object service, String progress) {
-        if (!(service instanceof RewardAccessibilityService)
-                || progress == null || progress.isEmpty()) {
+        if (!(service instanceof RewardAccessibilityService)) {
             return;
         }
         RewardAccessibilityService s = (RewardAccessibilityService) service;
@@ -7645,6 +7675,23 @@ public final class Automation {
                 }
             }
             if (current == null || current.isEmpty()) {
+                return;
+            }
+            if (progress == null || progress.isEmpty()) {
+                // Finished page has no N/M counter and shows all 5 tiers Claimed.
+                // Immediately sync the counter to 200/200 and mark done at start.
+                int claimed = countClaimedTiersOnScreen(s);
+                if (claimed >= 5 && !hasLiveProgressCounterOnScreen(s)) {
+                    int before = accountRounds(s, current);
+                    if (before < DAILY_TARGET) {
+                        setAccountRounds(s, current, DAILY_TARGET);
+                    }
+                    markAccountDone(s, current);
+                    android.util.Log.i("TBHelper",
+                            "event round_count_synced_on_start {\"account\":\"" + current
+                                    + "\",\"progress\":\"claimed_5\",\"from\":" + before
+                                    + ",\"to\":" + DAILY_TARGET + "}");
+                }
                 return;
             }
             recordStageProgress(s, current, progress);
