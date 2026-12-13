@@ -1730,6 +1730,8 @@ public final class Automation {
         int screenW = deviceScreenWidth(s);
         int screenH = deviceScreenHeight(s);
         boolean relaunchedFromLauncher = false;
+        boolean relaunchedFromLoading = false;
+        long loadingSince = 0L;
         while (System.currentTimeMillis() < deadline) {
             if (stopped(s)) {
                 return false;
@@ -1743,6 +1745,25 @@ public final class Automation {
                                 + fgPkg + "\",\"relaunched\":" + relaunched + "}");
                 sleepBriefly(1200L);
                 continue;
+            }
+            String winCls = s.n == null ? "" : s.n;
+            if (winCls.contains("widget.dialog.Loading")) {
+                if (loadingSince == 0L) {
+                    loadingSince = System.currentTimeMillis();
+                } else if (!relaunchedFromLoading
+                        && System.currentTimeMillis() - loadingSince >= 6000L) {
+                    relaunchedFromLoading = true;
+                    boolean relaunched = launchHostCleanTask(s);
+                    android.util.Log.i("TBHelper",
+                            "event gift_card_relaunched_from_loading {\"relaunched\":"
+                                    + relaunched + "}");
+                    loadingSince = 0L;
+                    deadline = Math.max(deadline, System.currentTimeMillis() + 8000L);
+                    sleepBriefly(1500L);
+                    continue;
+                }
+            } else {
+                loadingSince = 0L;
             }
             List<a.A> nodes = s.F();
             if (nodes == null || nodes.isEmpty()) {
@@ -1909,22 +1930,21 @@ public final class Automation {
                     }
                 }
             }
-            // The resource id is the strongest entry signal. The daily-benefit
-            // dialog exposes id=watch and it is the same rewarded-video button
-            // the banner coin opens, so tap it before any coordinate guess. The
-            // old order tried the coin first and hit a "Claimed" row on this
-            // layout (measured 2026-12-10 23:53:40).
+            // The resource id is the strongest signal that the daily-benefit
+            // dialog is ALREADY open. Do NOT tap id/watch here: clicking watch
+            // during OPENING_BENEFITS/RETURNING_TO_TERABOX launches an ad outside
+            // WATCHING_AD, causing ad_encountered_while_opening and round_failed.
+            // Return true so the worker reads progress_before and starts the ad
+            // through STARTING_AD -> WATCHING_AD properly.
             if (watchById != null) {
                 int x = watchById.a();
                 int y = watchById.b();
-                boolean ok = tapNodeOrBlind(s, watchById);
                 android.util.Log.i("TBHelper",
-                        "event gift_card_watch_tapped {\"centerX\":" + x
+                        "event gift_card_watch_ready {\"centerX\":" + x
                                 + ",\"centerY\":" + y
                                 + ",\"resourceId\":\""
-                                + (watchById.c == null ? "" : watchById.c)
-                                + "\",\"dispatchAccepted\":" + ok + "}");
-                return ok;
+                                + (watchById.c == null ? "" : watchById.c) + "\"}");
+                return true;
             }
             if (caption != null && (giftTapped || onGoldCentreTab)) {
                 // Measured on 1080x2340: caption centre (150,1035), leftmost

@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 3104
+    .line 3124
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$3;->val$ctx:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,7 +43,7 @@
 .method public onClick(Landroid/view/View;)V
     .locals 0
 
-    .line 3107
+    .line 3127
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$3;->val$ctx:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$200(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
