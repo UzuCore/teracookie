@@ -53,6 +53,24 @@ final class StageLedger {
         return Math.min(MAX_DAILY_TOTAL, sum);
     }
 
+    /**
+     * Cumulative daily floor implied by a single live TeraBox stage reading (value/total).
+     * TeraBox unlocks the five fixed stages sequentially (5 -> 10 -> 15 -> 70 -> 100 = 200),
+     * so seeing e.g. 72/100 proves at least 5+10+15+70+72 = 172 rewards were already credited
+     * even if this app missed earlier stages.
+     */
+    static int cumulativeFloorFromReading(int value, int total) {
+        if (value < 0 || total <= 0 || value > total) return 0;
+        int prior;
+        if (total == 5) prior = 0;
+        else if (total == 10) prior = 5;
+        else if (total == 15) prior = 15;
+        else if (total == 70) prior = 30;
+        else if (total == 100) prior = 100;
+        else return 0;
+        return Math.min(MAX_DAILY_TOTAL, prior + value);
+    }
+
     static boolean topOneShort(String ledger) {
         Map<Integer, Integer> stages = parse(ledger);
         int largest = 0;

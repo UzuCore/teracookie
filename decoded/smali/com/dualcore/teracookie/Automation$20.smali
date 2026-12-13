@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 12596
+    .line 12642
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,7 +43,7 @@
 .method public run()V
     .locals 5
 
-    .line 12603
+    .line 12649
     :try_start_0
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
@@ -55,7 +55,7 @@
 
     if-nez v0, :cond_0
 
-    .line 12605
+    .line 12651
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->getPackageManager()Landroid/content/pm/PackageManager;
@@ -72,26 +72,26 @@
 
     const/high16 v1, 0x10020000
 
-    .line 12607
+    .line 12653
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 12609
+    .line 12655
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v1, v0}, Lcom/dualcore/teracookie/MainActivity;->startActivity(Landroid/content/Intent;)V
 
-    .line 12612
+    .line 12658
     :cond_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1200()Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move-result-object v0
 
-    .line 12613
+    .line 12659
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1300()Ljava/lang/String;
 
     move-result-object v1
 
-    .line 12614
+    .line 12660
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1400()Ljava/lang/String;
 
     move-result-object v2
@@ -100,14 +100,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 12615
+    .line 12661
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
 
     if-nez v3, :cond_1
 
-    .line 12616
+    .line 12662
     new-instance v3, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;

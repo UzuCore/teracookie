@@ -6394,6 +6394,15 @@
 
     invoke-virtual {v0, v15, v3}, La/t;->d(Ljava/lang/String;Lorg/json/JSONObject;)V
 
+    # Sync lagging local counter up to TeraBox's live stage reading right at start.
+    iget-object v1, v0, La/t;->a:La/r;
+
+    move-object/from16 v84, v1
+
+    move-object/from16 v85, v36
+
+    invoke-static/range {v84 .. v85}, Lcom/dualcore/teracookie/Automation;->syncProgressOnStart(Ljava/lang/Object;Ljava/lang/String;)V
+
     # A round's promo counter must start at its FIRST attempt. Clearing it only at
     # round end (round_complete / round_failed) carried the previous round's count across
     # the boundary: run36 logged target_promo_dismissed for round 14 while the abandonment

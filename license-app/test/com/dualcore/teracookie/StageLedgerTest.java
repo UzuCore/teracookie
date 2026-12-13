@@ -43,6 +43,15 @@ public final class StageLedgerTest {
         check("empty not final", false, Automation.stageTopOneShort(""));
         check("null not final", false, Automation.stageTopOneShort(null));
 
+        check("cumulative 3/5", 3, StageLedger.cumulativeFloorFromReading(3, 5));
+        check("cumulative 4/10", 9, StageLedger.cumulativeFloorFromReading(4, 10));
+        check("cumulative 2/15", 17, StageLedger.cumulativeFloorFromReading(2, 15));
+        check("cumulative 5/70", 35, StageLedger.cumulativeFloorFromReading(5, 70));
+        check("cumulative 72/100", 172, StageLedger.cumulativeFloorFromReading(72, 100));
+        check("cumulative 100/100", 200, StageLedger.cumulativeFloorFromReading(100, 100));
+        check("cumulative unknown total", 0, StageLedger.cumulativeFloorFromReading(5, 200));
+        check("cumulative invalid", 0, StageLedger.cumulativeFloorFromReading(-1, 100));
+
         if (failed == 0) {
             System.out.println("STAGE_LEDGER_OK");
         } else {

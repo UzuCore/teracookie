@@ -7458,6 +7458,52 @@ public final class Automation {
         return "stages_" + accountId + "_" + today();
     }
 
+    /**
+     * Top-up sync called as soon as TeraBox's live "current/total" stage reading
+     * is observed at the start of a round. Pulls a lagging local counter up to
+     * TeraBox's true cumulative progress (5 -> 10 -> 15 -> 70 -> 100 = 200)
+     * whenever TeraBox already credited rounds this app missed.
+     */
+    public static void syncProgressOnStart(Object service, String progress) {
+        if (!(service instanceof RewardAccessibilityService)
+                || progress == null || progress.isEmpty()) {
+            return;
+        }
+        RewardAccessibilityService s = (RewardAccessibilityService) service;
+        try {
+            String current = rememberedAccount(s);
+            if (current == null || current.isEmpty()) {
+                String raw = accountIdFromNodes(s.F());
+                if (!raw.isEmpty()) {
+                    current = resolveAccountKey(s, raw);
+                }
+            }
+            if (current == null || current.isEmpty()) {
+                return;
+            }
+            recordStageProgress(s, current, progress);
+            calibrateCountToStages(s, current);
+            Matcher m = PROGRESS.matcher(progress);
+            if (!m.find()) {
+                return;
+            }
+            int value = Integer.parseInt(m.group(1));
+            int total = Integer.parseInt(m.group(2));
+            int floor = StageLedger.cumulativeFloorFromReading(value, total);
+            int before = accountRounds(s, current);
+            if (floor > before) {
+                setAccountRounds(s, current, floor);
+                android.util.Log.i("TBHelper",
+                        "event round_count_synced_on_start {\"account\":\"" + current
+                                + "\",\"progress\":\"" + progress
+                                + "\",\"from\":" + before
+                                + ",\"to\":" + floor + "}");
+            }
+        } catch (RuntimeException ignored) {
+            // Bookkeeping only; never disturb the run.
+        }
+    }
+
     /** Records an observed "current/total" reading into today's ledger. */
     private static void recordStageProgress(Context context, String accountId, String progress) {
         if (accountId == null || accountId.isEmpty() || progress == null) {

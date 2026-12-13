@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 12673
+    .line 12719
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$23$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$23$1;->this$0:Lcom/dualcore/teracookie/Automation$23;
@@ -58,10 +58,10 @@
 .method public run()V
     .locals 1
 
-    .line 12676
+    .line 12722
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 
-    .line 12677
+    .line 12723
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$23$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->isFinishing()Z
@@ -70,12 +70,12 @@
 
     if-nez v0, :cond_0
 
-    .line 12678
+    .line 12724
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$23$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->updateRunButton()V
 
-    .line 12679
+    .line 12725
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$23$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->updateHome(Ljava/lang/Object;)V
