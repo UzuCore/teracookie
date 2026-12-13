@@ -1850,6 +1850,7 @@ public final class Automation {
             a.A caption = null;
             a.A watchById = null;
             a.A watchLabel = null;
+            a.A bonusBag = null;
             boolean onGoldCentreTab = false;
             // The gift-card quick link opens the Gold centre tab. That page
             // keeps the home tab bar (llTabHome/mainTabView), so those ids are
@@ -1864,6 +1865,11 @@ public final class Automation {
                 String id = node.c == null ? "" : node.c;
                 String label = text(node).trim();
                 String lower = label.toLowerCase(java.util.Locale.ROOT);
+                if (id.endsWith("/bonus_bag") || id.endsWith(":id/bonus_bag")) {
+                    if (bonusBag == null && node.a() > 0 && node.b() > 0) {
+                        bonusBag = node;
+                    }
+                }
                 if (label.equals("Gold 센터")
                         || label.equals("기간한정 혜택")
                         || label.contains("연속 출석체크")) {
@@ -1935,6 +1941,27 @@ public final class Automation {
                                 + ",\"dispatchAccepted\":" + ok + "}");
                 return ok;
             }
+            if ((giftTapped || onGoldCentreTab) && bonusBag != null
+                    && System.currentTimeMillis() - (giftTapped ? giftTappedAt : started) >= 2000L) {
+                // On new accounts (day 1), the Gold centre banner has no "영상 시청" coin,
+                // only the floating treasure chest (id/bonus_bag) on the right.
+                int side = Math.max(1, Math.min(bonusBag.k - bonusBag.i, bonusBag.l - bonusBag.j));
+                int bx = bonusBag.a();
+                int by = bonusBag.b();
+                if (closeSitsNear(nodes, bx, by, side)) {
+                    bx = Math.max(1, bx - side / 4);
+                    by = Math.max(1, by + side / 6);
+                }
+                boolean ok = s.tapBlind(bx, by);
+                android.util.Log.i("TBHelper",
+                        "event gift_card_bonus_bag_fallback_tapped {\"centerX\":" + bx
+                                + ",\"centerY\":" + by
+                                + ",\"dispatchAccepted\":" + ok + "}");
+                if (ok) {
+                    sleepBriefly(1500L);
+                    return true;
+                }
+            }
             if (giftTapped
                     && System.currentTimeMillis() - giftTappedAt >= 6000L) {
                 // Neither a caption nor a watch row was exposed. Last resort:
@@ -1981,9 +2008,12 @@ public final class Automation {
             if (label.isEmpty()) {
                 continue;
             }
-            if (label.contains("연속 출석체크 보상 획득") || label.contains("연속 출석 보상")) {
+            if (label.contains("연속 출석체크 보상 획득")
+                    || label.contains("연속 출석 보상")
+                    || label.contains("출석체크 성공")) {
                 exactTitle = node;
-            } else if (label.contains("출석체크 보상") || label.contains("출석 보상")) {
+            } else if (!label.startsWith("다음")
+                    && (label.contains("출석체크 보상") || label.contains("출석 보상"))) {
                 if (genericTitle == null) genericTitle = node;
             }
             if (label.contains("Gold 더블링") || label.contains("추가 보상")) {
@@ -1995,6 +2025,8 @@ public final class Automation {
             return false;
         }
         a.A closeNode = null;
+        int minCloseX = screenW * 70 / 100;
+        int maxCloseX = screenW * 96 / 100;
         for (a.A node : nodes) {
             if (node == null || !node.h || !"com.dubox.drive".equals(node.a)) {
                 continue;
@@ -2004,13 +2036,13 @@ public final class Automation {
             }
             int w = node.k - node.i;
             int h = node.l - node.j;
-            if (w < 24 || w > 150 || h < 24 || h > 150) {
+            if (w < 24 || w > 160 || h < 24 || h > 160) {
                 continue;
             }
             int cx = node.a();
             int cy = node.b();
-            if (cx >= title.k - 220 && cx <= title.k + 40
-                    && cy >= title.j - 160 && cy <= title.j) {
+            if (cx >= minCloseX && cx <= maxCloseX
+                    && cy >= title.j - 260 && cy <= title.j) {
                 if (closeNode == null || cx > closeNode.a()) {
                     closeNode = node;
                 }
@@ -2022,8 +2054,8 @@ public final class Automation {
             x = closeNode.a();
             y = closeNode.b();
         } else {
-            x = Math.max(1, title.k - Math.max(20, screenW * 28 / 1000));
-            y = Math.max(1, title.j - Math.max(40, screenW * 55 / 1000));
+            x = Math.max(1, screenW * 855 / 1000);
+            y = Math.max(1, title.j - Math.max(60, screenW * 85 / 1000));
         }
         boolean ok = s.tapBlind(x, y);
         android.util.Log.i("TBHelper",

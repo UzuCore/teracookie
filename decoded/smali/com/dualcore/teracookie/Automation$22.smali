@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 12779
+    .line 12811
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$22;->val$dialog:Landroid/app/Dialog;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$22;->val$resumeHost:Ljava/lang/Runnable;
@@ -49,10 +49,10 @@
 
     const/4 p1, 0x0
 
-    .line 12781
+    .line 12813
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1702(Landroid/app/Dialog;)Landroid/app/Dialog;
 
-    .line 12782
+    .line 12814
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v0
@@ -65,22 +65,22 @@
 
     const/4 p1, 0x0
 
-    .line 12783
+    .line 12815
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1602(Z)Z
 
-    .line 12784
+    .line 12816
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$22;->val$dialog:Landroid/app/Dialog;
 
     invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
-    .line 12785
+    .line 12817
     const-string p1, "TBHelper"
 
     const-string v0, "event ad_overlay_pause_cancelled {}"
 
     invoke-static {p1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 12786
+    .line 12818
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$22;->val$resumeHost:Ljava/lang/Runnable;
 
     invoke-interface {p1}, Ljava/lang/Runnable;->run()V
