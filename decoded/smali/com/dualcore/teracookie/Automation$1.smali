@@ -26,11 +26,13 @@
 
 .field final synthetic val$family:Ljava/lang/String;
 
+.field final synthetic val$hint:Ljava/lang/String;
+
 .field final synthetic val$safeType:Ljava/lang/String;
 
 
 # direct methods
-.method constructor <init>(Landroid/widget/TextView;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;I)V
+.method constructor <init>(Landroid/widget/TextView;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;I)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -38,16 +40,18 @@
         }
     .end annotation
 
-    .line 3046
+    .line 3052
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existing:Landroid/widget/TextView;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$1;->val$family:Ljava/lang/String;
 
     iput-object p3, p0, Lcom/dualcore/teracookie/Automation$1;->val$safeType:Ljava/lang/String;
 
-    iput-object p4, p0, Lcom/dualcore/teracookie/Automation$1;->val$existingCard:Landroid/view/View;
+    iput-object p4, p0, Lcom/dualcore/teracookie/Automation$1;->val$hint:Ljava/lang/String;
 
-    iput p5, p0, Lcom/dualcore/teracookie/Automation$1;->val$color:I
+    iput-object p5, p0, Lcom/dualcore/teracookie/Automation$1;->val$existingCard:Landroid/view/View;
+
+    iput p6, p0, Lcom/dualcore/teracookie/Automation$1;->val$color:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -57,11 +61,11 @@
 
 # virtual methods
 .method public run()V
-    .locals 5
+    .locals 6
 
     const-string v0, "event ad_family_label_updated {\"family\":\""
 
-    .line 3050
+    .line 3056
     :try_start_0
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existing:Landroid/widget/TextView;
 
@@ -69,34 +73,37 @@
 
     iget-object v3, p0, Lcom/dualcore/teracookie/Automation$1;->val$safeType:Ljava/lang/String;
 
-    .line 3051
+    .line 3058
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$000()I
 
     move-result v4
 
-    invoke-static {v2, v3, v4}, Lcom/dualcore/teracookie/Automation;->adFamilyChipText(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    iget-object v5, p0, Lcom/dualcore/teracookie/Automation$1;->val$hint:Ljava/lang/String;
+
+    .line 3057
+    invoke-static {v2, v3, v4, v5}, Lcom/dualcore/teracookie/Automation;->adFamilyChipText(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 3050
+    .line 3056
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 3052
+    .line 3059
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existingCard:Landroid/view/View;
 
     if-eqz v1, :cond_1
 
-    .line 3053
+    .line 3060
     invoke-virtual {v1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
     move-result-object v1
 
-    .line 3054
+    .line 3061
     instance-of v2, v1, Landroid/graphics/drawable/GradientDrawable;
 
     if-eqz v2, :cond_0
 
-    .line 3055
+    .line 3062
     check-cast v1, Landroid/graphics/drawable/GradientDrawable;
 
     iget v2, p0, Lcom/dualcore/teracookie/Automation$1;->val$color:I
@@ -105,7 +112,7 @@
 
     goto :goto_0
 
-    .line 3057
+    .line 3064
     :cond_0
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existingCard:Landroid/view/View;
 
@@ -113,7 +120,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setBackgroundColor(I)V
 
-    .line 3060
+    .line 3067
     :cond_1
     :goto_0
     const-string v1, "TBHelper"

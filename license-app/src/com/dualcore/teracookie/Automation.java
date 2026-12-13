@@ -2936,14 +2936,17 @@ public final class Automation {
         if (win.contains("applovin") || win.contains("mbridge") || win.contains("vungle")
                 || win.contains("ttfull") || win.contains("pangle")
                 || win.contains("playable") || win.contains("video")
-                || win.contains("dialog") || win.contains("loading")) {
+                || win.contains("dialog") || win.contains("loading")
+                || win.contains("adactivity") || win.contains("reward")
+                || win.contains("interstitial") || win.contains("fullscreen")
+                || win.contains("unity") || win.contains("bigo")
+                || win.contains("moloco") || win.contains("admob")) {
             return true;
         }
-        // AppLovin can render inside TeraBox's own MainActivity. There the window
-        // class says nothing about the ad, so require the live ad clock and the
-        // already-classified family. This is what keeps the chip up after
-        // clearAdStart() on an end card while still hiding it on the benefits page.
-        return currentAdElapsedMs() >= 0L && "applovin".equals(family);
+        // Some ad SDKs render inside TeraBox's own MainActivity or a custom activity.
+        // Whenever the live ad watch clock is running (WATCHING_AD), keep the
+        // monitoring bar visible regardless of ad family.
+        return currentAdElapsedMs() >= 0L;
     }
 
     /**
@@ -2988,6 +2991,7 @@ public final class Automation {
     private static volatile boolean adFamilyLabelRequested;
     private static volatile String adFamilyLabelFamily = "";
     private static volatile String adFamilyLabelType = "";
+    private static volatile String adFamilyLabelHint = "";
     private static volatile boolean pendingOverlayStopPrompt;
     private static volatile boolean overlayPauseActive;
     private static volatile long overlayPauseTappedAt;
@@ -3030,7 +3034,8 @@ public final class Automation {
         if (!adLabelScreenOn(s, family)) {
             return;
         }
-        final String display = adFamilyChipText(family, safeType, chipElapsedSeconds());
+        final String hint = unknownAdHint(s.n, s.o);
+        final String display = adFamilyChipText(family, safeType, chipElapsedSeconds(), hint);
         final int color = adFamilyColor(family);
         // A type change (playable -> video -> endcard) must update the existing
         // chip, not remove and re-add it. The remove/add handoff could leave the
@@ -3041,6 +3046,7 @@ public final class Automation {
             final android.view.View existingCard = adFamilyLabelCard;
             adFamilyLabelFamily = family;
             adFamilyLabelType = safeType;
+            adFamilyLabelHint = hint;
             try {
                 new android.os.Handler(android.os.Looper.getMainLooper()).post(
                         new Runnable() {
@@ -3048,7 +3054,8 @@ public final class Automation {
                             public void run() {
                                 try {
                                     existing.setText(
-                                            adFamilyChipText(family, safeType, chipElapsedSeconds()));
+                                            adFamilyChipText(family, safeType,
+                                                    chipElapsedSeconds(), hint));
                                     if (existingCard != null) {
                                         android.graphics.drawable.Drawable d = existingCard.getBackground();
                                         if (d instanceof android.graphics.drawable.GradientDrawable) {
@@ -3079,6 +3086,7 @@ public final class Automation {
         adFamilyLabelRequested = true;
         adFamilyLabelFamily = family;
         adFamilyLabelType = safeType;
+        adFamilyLabelHint = hint;
         try {
             final android.view.WindowManager wm = (android.view.WindowManager)
                     s.getSystemService(Context.WINDOW_SERVICE);
@@ -3109,7 +3117,47 @@ public final class Automation {
         if ("mbridge".equals(family)) return "MBridge 광고";
         if ("pangle".equals(family)) return "Pangle 광고";
         if ("unity".equals(family)) return "Unity 광고";
-        return "기타 광고";
+        return "미식별 광고";
+    }
+
+    /** Short activity/package identifier appended to "미식별 광고" so unknown ads can be reported. */
+    static String unknownAdHint(String windowClass, String pkg) {
+        String raw = "";
+        if (windowClass != null && !windowClass.trim().isEmpty()) {
+            String wc = windowClass.trim();
+            int dot = wc.lastIndexOf('.');
+            String simple = dot >= 0 ? wc.substring(dot + 1) : wc;
+            int dollar = simple.lastIndexOf('$');
+            if (dollar >= 0 && dollar + 1 < simple.length()) {
+                simple = simple.substring(dollar + 1);
+            }
+            if ((simple.equalsIgnoreCase("AdActivity") || simple.equalsIgnoreCase("Activity"))
+                    && dot > 0) {
+                String[] parts = wc.substring(0, dot).split("\\.");
+                String vendor = "";
+                for (int i = parts.length - 1; i >= 0; i--) {
+                    String p = parts[i];
+                    if (!p.equals("ads") && !p.equals("ad") && !p.equals("ui")
+                            && !p.equals("activity") && !p.equals("interstitial")
+                            && !p.equals("reward") && !p.equals("android")
+                            && !p.equals("com") && !p.equals("sg") && !p.equals("net")) {
+                        vendor = p;
+                        break;
+                    }
+                }
+                raw = vendor.isEmpty() ? simple : (vendor + "." + simple);
+            } else {
+                raw = simple;
+            }
+        } else if (pkg != null && !pkg.trim().isEmpty() && !"com.dubox.drive".equals(pkg)) {
+            String p = pkg.trim();
+            int dot = p.lastIndexOf('.');
+            raw = dot >= 0 ? p.substring(dot + 1) : p;
+        }
+        if (raw.length() > 20) {
+            raw = raw.substring(0, 20);
+        }
+        return raw;
     }
 
     /** The creative format shown after the network name. */
@@ -3123,7 +3171,14 @@ public final class Automation {
 
     /** "AppLovin 광고 · 영상 · 11s"; the time is the live ad watch age. */
     static String adFamilyChipText(String family, String type, int seconds) {
+        return adFamilyChipText(family, type, seconds, "");
+    }
+
+    static String adFamilyChipText(String family, String type, int seconds, String unknownHint) {
         String name = adFamilyDisplayName(family);
+        if ("미식별 광고".equals(name) && unknownHint != null && !unknownHint.isEmpty()) {
+            name = name + "(" + unknownHint + ")";
+        }
         String typeName = adTypeDisplayName(type);
         String base = "알 수 없음".equals(typeName) ? name : name + " · " + typeName;
         if (seconds >= 0) {
@@ -3336,7 +3391,7 @@ public final class Automation {
                     try {
                         labelText.setText(
                                 adFamilyChipText(adFamilyLabelFamily,
-                                        adFamilyLabelType, seconds));
+                                        adFamilyLabelType, seconds, adFamilyLabelHint));
                         if (seconds > 0 && seconds % 10 == 0) {
                             android.util.Log.i("TBHelper",
                                     "event ad_family_label_tick {\"seconds\":" + seconds + "}");
@@ -4958,6 +5013,7 @@ public final class Automation {
                         // Guarded by the same clickable+visible filter as every other
                         // candidate, and only acted on when an ad is on screen.
                         || id.equals("close")
+                        || id.endsWith(":id/ivclose")
                         || id.contains("closebutton")
                         || id.contains("tt_video_ad_close_layout")
                         || label.equals("close button")

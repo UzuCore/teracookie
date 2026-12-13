@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 12282
+    .line 12338
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$17;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$17;->val$id:Ljava/lang/String;
@@ -47,12 +47,12 @@
 .method public onClick(Landroid/view/View;)V
     .locals 1
 
-    .line 12284
+    .line 12340
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$17;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$17;->val$id:Ljava/lang/String;
 
-    invoke-static {p1, v0}, Lcom/dualcore/teracookie/Automation;->access$1200(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lcom/dualcore/teracookie/Automation;->access$1300(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
 
     return-void
 .end method

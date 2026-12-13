@@ -41,7 +41,7 @@
         }
     .end annotation
 
-    .line 12247
+    .line 12303
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$16;->val$act:Lcom/dualcore/teracookie/MainActivity;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$16;->val$current:Ljava/lang/String;
@@ -66,7 +66,7 @@
         }
     .end annotation
 
-    .line 12247
+    .line 12303
     check-cast p1, Ljava/lang/String;
 
     check-cast p2, Ljava/lang/String;
@@ -81,21 +81,21 @@
 .method public compare(Ljava/lang/String;Ljava/lang/String;)I
     .locals 3
 
-    .line 12250
+    .line 12306
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$16;->val$act:Lcom/dualcore/teracookie/MainActivity;
 
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$16;->val$current:Ljava/lang/String;
 
-    invoke-static {v0, p1, v1}, Lcom/dualcore/teracookie/Automation;->access$1100(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v0, p1, v1}, Lcom/dualcore/teracookie/Automation;->access$1200(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)I
 
     move-result v0
 
-    .line 12251
+    .line 12307
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$16;->val$act:Lcom/dualcore/teracookie/MainActivity;
 
     iget-object v2, p0, Lcom/dualcore/teracookie/Automation$16;->val$current:Ljava/lang/String;
 
-    invoke-static {v1, p2, v2}, Lcom/dualcore/teracookie/Automation;->access$1100(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v1, p2, v2}, Lcom/dualcore/teracookie/Automation;->access$1200(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)I
 
     move-result v1
 
@@ -105,7 +105,7 @@
 
     return v0
 
-    .line 12253
+    .line 12309
     :cond_0
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$16;->val$act:Lcom/dualcore/teracookie/MainActivity;
 

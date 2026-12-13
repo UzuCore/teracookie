@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 13118
+    .line 13174
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$21;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,7 +43,7 @@
 .method public run()V
     .locals 5
 
-    .line 13125
+    .line 13181
     :try_start_0
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$21;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
@@ -55,7 +55,7 @@
 
     if-nez v0, :cond_0
 
-    .line 13127
+    .line 13183
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$21;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->getPackageManager()Landroid/content/pm/PackageManager;
@@ -72,27 +72,27 @@
 
     const/high16 v1, 0x10020000
 
-    .line 13129
+    .line 13185
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 13131
+    .line 13187
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$21;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v1, v0}, Lcom/dualcore/teracookie/MainActivity;->startActivity(Landroid/content/Intent;)V
 
-    .line 13134
+    .line 13190
     :cond_0
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1300()Lcom/dualcore/teracookie/RewardAccessibilityService;
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1400()Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move-result-object v0
 
-    .line 13135
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1400()Ljava/lang/String;
+    .line 13191
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1500()Ljava/lang/String;
 
     move-result-object v1
 
-    .line 13136
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1500()Ljava/lang/String;
+    .line 13192
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1600()Ljava/lang/String;
 
     move-result-object v2
 
@@ -100,14 +100,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 13137
+    .line 13193
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
 
     if-nez v3, :cond_1
 
-    .line 13138
+    .line 13194
     new-instance v3, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
