@@ -32,7 +32,7 @@
 .method constructor <init>(ZZZILjava/lang/String;Ljava/lang/String;)V
     .locals 0
 
-    .line 994
+    .line 998
     iput-boolean p1, p0, Lcom/dualcore/teracookie/AdCloseController$1;->val$postSecondary:Z
 
     iput-boolean p2, p0, Lcom/dualcore/teracookie/AdCloseController$1;->val$lateRetry:Z
@@ -55,17 +55,17 @@
 .method public onCancelled(Landroid/accessibilityservice/GestureDescription;)V
     .locals 3
 
-    .line 1009
+    .line 1013
     iget-boolean p1, p0, Lcom/dualcore/teracookie/AdCloseController$1;->val$postSecondary:Z
 
     if-eqz p1, :cond_1
 
-    .line 1010
+    .line 1014
     const-class p1, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p1
 
-    .line 1011
+    .line 1015
     :try_start_0
     iget v0, p0, Lcom/dualcore/teracookie/AdCloseController$1;->val$generation:I
 
@@ -77,10 +77,10 @@
 
     const/4 v0, 0x1
 
-    .line 1012
+    .line 1016
     invoke-static {v0}, Lcom/dualcore/teracookie/AdCloseController;->access$202(Z)Z
 
-    .line 1014
+    .line 1018
     :cond_0
     monitor-exit p1
 
@@ -95,7 +95,7 @@
 
     throw v0
 
-    .line 1016
+    .line 1020
     :cond_1
     iget-boolean p1, p0, Lcom/dualcore/teracookie/AdCloseController$1;->val$lateRetry:Z
 
@@ -107,7 +107,7 @@
 
     invoke-static {v2, p1, v0, v1}, Lcom/dualcore/teracookie/AdCloseController;->access$000(ZZZI)V
 
-    .line 1018
+    .line 1022
     :goto_0
     const-string p1, "TBHelper"
 
@@ -145,12 +145,12 @@
 .method public onCompleted(Landroid/accessibilityservice/GestureDescription;)V
     .locals 3
 
-    .line 997
+    .line 1001
     iget-boolean p1, p0, Lcom/dualcore/teracookie/AdCloseController$1;->val$postSecondary:Z
 
     if-nez p1, :cond_0
 
-    .line 998
+    .line 1002
     iget-boolean p1, p0, Lcom/dualcore/teracookie/AdCloseController$1;->val$lateRetry:Z
 
     iget-boolean v0, p0, Lcom/dualcore/teracookie/AdCloseController$1;->val$secondary:Z
@@ -161,7 +161,7 @@
 
     invoke-static {v2, p1, v0, v1}, Lcom/dualcore/teracookie/AdCloseController;->access$000(ZZZI)V
 
-    .line 1000
+    .line 1004
     :cond_0
     new-instance p1, Ljava/lang/StringBuilder;
 

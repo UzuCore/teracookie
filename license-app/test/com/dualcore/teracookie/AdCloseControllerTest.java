@@ -80,6 +80,10 @@ public final class AdCloseControllerTest {
                         java.util.Arrays.asList(screenRoot, mbridgeClose)), true);
         check("MBridge close X recognised by itself",
                 AdCloseController.isVerifiedTopRightClose(mbridgeClose, 1080, 2400), true);
+        a.A nonClickableWebClose = a.A.of("com.dubox.drive", "android.widget.TextView",
+                "close", "", false, true, 940, 150, 1036, 246);
+        check("MBridge WebView non-clickable bare close X recognised",
+                AdCloseController.isVerifiedTopRightClose(nonClickableWebClose, 1080, 2400), true);
         check("namespaced MBridge playing close recognised",
                 AdCloseController.isVerifiedTopRightClose(a.A.of("com.dubox.drive",
                         "android.widget.ImageView",

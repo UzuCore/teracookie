@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 13005
+    .line 13012
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$dialog:Landroid/app/Dialog;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$20;->val$action:Landroid/content/DialogInterface$OnClickListener;
@@ -47,12 +47,12 @@
 .method public onClick(Landroid/view/View;)V
     .locals 2
 
-    .line 13007
+    .line 13014
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$dialog:Landroid/app/Dialog;
 
     invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
-    .line 13008
+    .line 13015
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$action:Landroid/content/DialogInterface$OnClickListener;
 
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$20;->val$dialog:Landroid/app/Dialog;

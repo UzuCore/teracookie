@@ -4911,11 +4911,18 @@ public final class Automation {
                 }
             }
 
+            int screenW = deviceScreenWidth(s);
+            int screenH = deviceScreenHeight(s);
             for (a.A node : nodes) {
-                if (node == null || !node.h || !node.f) {
+                if (node == null || !node.h) {
                     continue;
                 }
                 String id = node.c == null ? "" : node.c.toLowerCase();
+                boolean bareWebClose = id.equals("close")
+                        && AdCloseController.isVerifiedTopRightClose(node, screenW, screenH);
+                if (!node.f && !bareWebClose) {
+                    continue;
+                }
                 String label = text(node).toLowerCase();
                 // The literal m-playable-skip id is MBridge's own skip control, and
                 // MBridge often renders it without a label. Accept the exact id, but

@@ -157,7 +157,7 @@
 .method private static actOnExactLiveNode(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;IIZ)Z
     .locals 9
 
-    .line 897
+    .line 901
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getRootInActiveWindow()Landroid/view/accessibility/AccessibilityNodeInfo;
 
     move-result-object v0
@@ -168,20 +168,20 @@
 
     return v1
 
-    .line 899
+    .line 903
     :cond_0
     new-instance v2, Ljava/util/ArrayDeque;
 
     invoke-direct {v2}, Ljava/util/ArrayDeque;-><init>()V
 
-    .line 900
+    .line 904
     invoke-virtual {v2, v0}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
 
     move v0, v1
 
     move v3, v0
 
-    .line 904
+    .line 908
     :goto_0
     :try_start_0
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->isEmpty()Z
@@ -196,7 +196,7 @@
 
     if-ge v0, v5, :cond_7
 
-    .line 905
+    .line 909
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->removeFirst()Ljava/lang/Object;
 
     move-result-object v0
@@ -208,7 +208,7 @@
 
     if-nez v3, :cond_3
 
-    .line 907
+    .line 911
     :try_start_1
     invoke-static {v0, p1, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->matchesLiveNode(Landroid/view/accessibility/AccessibilityNodeInfo;La/A;II)Z
 
@@ -220,7 +220,7 @@
 
     const/16 v3, 0x10
 
-    .line 908
+    .line 912
     invoke-virtual {v0, v3}, Landroid/view/accessibility/AccessibilityNodeInfo;->performAction(I)Z
 
     move-result v3
@@ -249,7 +249,7 @@
     :goto_2
     if-nez v3, :cond_5
 
-    .line 912
+    .line 916
     invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getChildCount()I
 
     move-result v6
@@ -265,21 +265,21 @@
     :goto_3
     if-ge v7, v6, :cond_5
 
-    .line 913
+    .line 917
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->size()I
 
     move-result v8
 
     if-ge v8, v5, :cond_5
 
-    .line 914
+    .line 918
     invoke-virtual {v0, v7}, Landroid/view/accessibility/AccessibilityNodeInfo;->getChild(I)Landroid/view/accessibility/AccessibilityNodeInfo;
 
     move-result-object v8
 
     if-eqz v8, :cond_4
 
-    .line 915
+    .line 919
     invoke-virtual {v2, v8}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -289,7 +289,7 @@
 
     goto :goto_3
 
-    .line 919
+    .line 923
     :goto_4
     :try_start_2
     invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->recycle()V
@@ -297,7 +297,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    .line 920
+    .line 924
     :catch_0
     :try_start_3
     throw p2
@@ -305,7 +305,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_4
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    .line 919
+    .line 923
     :cond_5
     :try_start_4
     invoke-virtual {v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->recycle()V
@@ -327,7 +327,7 @@
     :goto_5
     move v1, v3
 
-    .line 926
+    .line 930
     :catch_2
     :goto_6
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->isEmpty()Z
@@ -336,7 +336,7 @@
 
     if-nez p2, :cond_9
 
-    .line 927
+    .line 931
     :try_start_5
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->removeFirst()Ljava/lang/Object;
 
@@ -353,7 +353,7 @@
     :catchall_1
     move-exception p0
 
-    .line 926
+    .line 930
     :catch_3
     :goto_7
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->isEmpty()Z
@@ -362,7 +362,7 @@
 
     if-nez p1, :cond_8
 
-    .line 927
+    .line 931
     :try_start_6
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->removeFirst()Ljava/lang/Object;
 
@@ -376,11 +376,11 @@
 
     goto :goto_7
 
-    .line 929
+    .line 933
     :cond_8
     throw p0
 
-    .line 926
+    .line 930
     :catch_4
     :goto_8
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->isEmpty()Z
@@ -389,7 +389,7 @@
 
     if-nez p2, :cond_9
 
-    .line 927
+    .line 931
     :try_start_7
     invoke-virtual {v2}, Ljava/util/ArrayDeque;->removeFirst()Ljava/lang/Object;
 
@@ -408,7 +408,7 @@
 
     if-eqz p4, :cond_a
 
-    .line 931
+    .line 935
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/AdCloseController;->showTapMarker(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)V
 
     :cond_a
@@ -424,13 +424,13 @@
 
     const/4 v1, 0x0
 
-    .line 402
+    .line 406
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->secondaryDispatchAccepted:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 403
+    .line 407
     monitor-exit v0
 
     return-void
@@ -448,7 +448,7 @@
 
     const/4 v0, 0x1
 
-    .line 960
+    .line 964
     invoke-static {p0, p1, p2, p3, v0}, Lcom/dualcore/teracookie/AdCloseController;->actOnExactLiveNode(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;IIZ)Z
 
     move-result p0
@@ -470,7 +470,7 @@
     :cond_0
     mul-int v1, p2, p4
 
-    .line 290
+    .line 294
     div-int/lit16 v1, v1, 0x3e8
 
     const/16 v2, 0xa
@@ -481,7 +481,7 @@
 
     mul-int/2addr p4, p3
 
-    .line 291
+    .line 295
     div-int/lit16 p4, p4, 0x3e8
 
     invoke-static {v2, p4}, Ljava/lang/Math;->max(II)I
@@ -490,12 +490,12 @@
 
     mul-int/2addr p2, p5
 
-    .line 292
+    .line 296
     div-int/lit16 p2, p2, 0x3e8
 
     mul-int/2addr p3, p5
 
-    .line 293
+    .line 297
     div-int/lit16 p3, p3, 0x3e8
 
     if-lt p0, v1, :cond_1
@@ -530,7 +530,7 @@
 
     goto :goto_0
 
-    .line 744
+    .line 748
     :cond_0
     :try_start_0
     sget-boolean p2, Lcom/dualcore/teracookie/AdCloseController;->everSawVungleCountdownThisAd:Z
@@ -543,7 +543,7 @@
 
     return v2
 
-    .line 745
+    .line 749
     :cond_1
     :try_start_1
     invoke-static {p0, p1, v2, v1}, Lcom/dualcore/teracookie/AdCloseController;->stableCountdownGone(JZZ)Z
@@ -560,17 +560,17 @@
     :goto_0
     if-eqz p2, :cond_3
 
-    .line 740
+    .line 744
     :try_start_2
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->everSawVungleCountdownThisAd:Z
 
-    .line 741
+    .line 745
     :cond_3
     invoke-static {p0, p1, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableCountdownGone(JZZ)Z
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 742
+    .line 746
     monitor-exit v0
 
     return v2
@@ -590,7 +590,7 @@
 
     monitor-enter v0
 
-    .line 710
+    .line 714
     :try_start_0
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCountdownGoneX:Z
     :try_end_0
@@ -615,7 +615,7 @@
 
     monitor-enter v0
 
-    .line 426
+    .line 430
     :try_start_0
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->rewardCountdownEverSeen:Z
     :try_end_0
@@ -625,12 +625,12 @@
 
     if-nez v1, :cond_0
 
-    .line 427
+    .line 431
     monitor-exit v0
 
     return v2
 
-    .line 429
+    .line 433
     :cond_0
     :try_start_1
     sget-wide v3, Lcom/dualcore/teracookie/AdCloseController;->rewardCountdownLastSeenAgeMs:J
@@ -645,7 +645,7 @@
 
     if-gez v1, :cond_1
 
-    .line 430
+    .line 434
     monitor-exit v0
 
     return v5
@@ -664,7 +664,7 @@
     :cond_2
     move v2, v5
 
-    .line 432
+    .line 436
     :goto_0
     monitor-exit v0
 
@@ -683,7 +683,7 @@
 
     const/4 v0, 0x0
 
-    .line 968
+    .line 972
     invoke-static {p0, p1, p2, p3, v0}, Lcom/dualcore/teracookie/AdCloseController;->actOnExactLiveNode(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;IIZ)Z
 
     move-result p2
@@ -692,14 +692,14 @@
 
     return v0
 
-    .line 970
+    .line 974
     :cond_0
     :try_start_0
     new-instance v2, Landroid/graphics/Path;
 
     invoke-direct {v2}, Landroid/graphics/Path;-><init>()V
 
-    .line 971
+    .line 975
     invoke-virtual {p1}, La/A;->a()I
 
     move-result p2
@@ -714,7 +714,7 @@
 
     invoke-virtual {v2, p2, p3}, Landroid/graphics/Path;->moveTo(FF)V
 
-    .line 972
+    .line 976
     new-instance p2, Landroid/accessibilityservice/GestureDescription$Builder;
 
     invoke-direct {p2}, Landroid/accessibilityservice/GestureDescription$Builder;-><init>()V
@@ -729,17 +729,17 @@
 
     invoke-direct/range {v1 .. v6}, Landroid/accessibilityservice/GestureDescription$StrokeDescription;-><init>(Landroid/graphics/Path;JJ)V
 
-    .line 973
+    .line 977
     invoke-virtual {p2, p3}, Landroid/accessibilityservice/GestureDescription$Builder;->addStroke(Landroid/accessibilityservice/GestureDescription$StrokeDescription;)Landroid/accessibilityservice/GestureDescription$Builder;
 
     move-result-object p2
 
-    .line 974
+    .line 978
     invoke-virtual {p2}, Landroid/accessibilityservice/GestureDescription$Builder;->build()Landroid/accessibilityservice/GestureDescription;
 
     move-result-object p2
 
-    .line 980
+    .line 984
     iget-object p3, p1, La/A;->c:Ljava/lang/String;
 
     if-eqz p3, :cond_1
@@ -754,7 +754,7 @@
 
     if-eqz p3, :cond_1
 
-    .line 981
+    .line 985
     const-string p3, "secondary_x"
 
     goto :goto_0
@@ -765,7 +765,7 @@
     :goto_0
     move-object v6, p3
 
-    .line 982
+    .line 986
     const-string p3, "secondary_x"
 
     invoke-virtual {p3, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -774,7 +774,7 @@
 
     if-eqz p5, :cond_2
 
-    .line 983
+    .line 987
     const-string p3, "post_secondary_primary"
 
     :goto_1
@@ -785,7 +785,7 @@
     :cond_2
     if-eqz p4, :cond_3
 
-    .line 984
+    .line 988
     const-string p3, "late"
 
     goto :goto_1
@@ -802,7 +802,7 @@
 
     goto :goto_1
 
-    .line 986
+    .line 990
     :goto_2
     const-class p3, Lcom/dualcore/teracookie/AdCloseController;
 
@@ -810,7 +810,7 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 987
+    .line 991
     :try_start_1
     sget v8, Lcom/dualcore/teracookie/AdCloseController;->gestureGeneration:I
 
@@ -818,19 +818,19 @@
 
     if-eqz p4, :cond_5
 
-    .line 989
+    .line 993
     sput-boolean v9, Lcom/dualcore/teracookie/AdCloseController;->lateGestureCompletionRequired:Z
 
-    .line 990
+    .line 994
     sput-boolean v0, Lcom/dualcore/teracookie/AdCloseController;->lateGestureExecutionCompleted:Z
 
-    .line 992
+    .line 996
     :cond_5
     monitor-exit p3
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
-    .line 993
+    .line 997
     :try_start_2
     new-instance p3, Lcom/dualcore/teracookie/AdCloseController$1;
 
@@ -846,14 +846,14 @@
 
     const/4 v1, 0x0
 
-    .line 1025
+    .line 1029
     invoke-virtual {p0, p2, p3, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
 
     move-result p2
 
     if-eqz p2, :cond_6
 
-    .line 1027
+    .line 1031
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/AdCloseController;->showTapMarker(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)V
 
     :cond_6
@@ -861,23 +861,23 @@
 
     if-eqz p5, :cond_8
 
-    .line 1030
+    .line 1034
     const-class p0, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p0
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
 
-    .line 1031
+    .line 1035
     :try_start_3
     sget p1, Lcom/dualcore/teracookie/AdCloseController;->gestureGeneration:I
 
     if-ne v8, p1, :cond_7
 
-    .line 1032
+    .line 1036
     sput-boolean v9, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryDisabledForSession:Z
 
-    .line 1034
+    .line 1038
     :cond_7
     monitor-exit p0
 
@@ -899,23 +899,23 @@
 
     if-eqz p4, :cond_a
 
-    .line 1037
+    .line 1041
     const-class p0, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p0
     :try_end_4
     .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_0
 
-    .line 1038
+    .line 1042
     :try_start_5
     sget p1, Lcom/dualcore/teracookie/AdCloseController;->gestureGeneration:I
 
     if-ne v8, p1, :cond_9
 
-    .line 1039
+    .line 1043
     sput-boolean v0, Lcom/dualcore/teracookie/AdCloseController;->lateGestureCompletionRequired:Z
 
-    .line 1041
+    .line 1045
     :cond_9
     monitor-exit p0
 
@@ -940,7 +940,7 @@
     :catchall_2
     move-exception p0
 
-    .line 992
+    .line 996
     :try_start_7
     monitor-exit p3
     :try_end_7
@@ -954,16 +954,16 @@
     :catch_0
     if-eqz p4, :cond_b
 
-    .line 1046
+    .line 1050
     const-class p0, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p0
 
-    .line 1047
+    .line 1051
     :try_start_9
     sput-boolean v0, Lcom/dualcore/teracookie/AdCloseController;->lateGestureCompletionRequired:Z
 
-    .line 1048
+    .line 1052
     monitor-exit p0
 
     goto :goto_5
@@ -989,7 +989,7 @@
 
     monitor-enter v0
 
-    .line 622
+    .line 626
     :try_start_0
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->primaryXDispatchAccepted:Z
 
@@ -1072,7 +1072,7 @@
 
     goto :goto_0
 
-    .line 774
+    .line 778
     :cond_0
     iget-boolean p1, p0, La/A;->h:Z
 
@@ -1100,7 +1100,7 @@
 
     iget-object p2, p0, La/A;->b:Ljava/lang/String;
 
-    .line 775
+    .line 779
     invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
@@ -1111,7 +1111,7 @@
 
     iget-object p2, p0, La/A;->c:Ljava/lang/String;
 
-    .line 776
+    .line 780
     invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
@@ -1120,7 +1120,7 @@
 
     goto :goto_0
 
-    .line 777
+    .line 781
     :cond_1
     iget p1, p0, La/A;->k:I
 
@@ -1128,19 +1128,19 @@
 
     sub-int/2addr p1, p2
 
-    .line 778
+    .line 782
     iget p2, p0, La/A;->l:I
 
     iget v1, p0, La/A;->j:I
 
     sub-int/2addr p2, v1
 
-    .line 779
+    .line 783
     invoke-virtual {p0}, La/A;->a()I
 
     move-result v1
 
-    .line 780
+    .line 784
     invoke-virtual {p0}, La/A;->b()I
 
     move-result p0
@@ -1159,7 +1159,7 @@
 
     mul-int/lit8 p1, p3, 0x8
 
-    .line 781
+    .line 785
     div-int/lit8 p1, p1, 0xa
 
     if-lt v1, p1, :cond_2
@@ -1200,7 +1200,7 @@
 
     goto :goto_1
 
-    .line 654
+    .line 658
     :cond_0
     iget-boolean p1, p0, La/A;->h:Z
 
@@ -1226,7 +1226,7 @@
 
     goto :goto_1
 
-    .line 655
+    .line 659
     :cond_1
     iget-object p1, p0, La/A;->c:Ljava/lang/String;
 
@@ -1245,7 +1245,7 @@
 
     move-result-object p1
 
-    .line 656
+    .line 660
     :goto_0
     const-string p2, "close-or-skip-button"
 
@@ -1265,7 +1265,7 @@
 
     return v0
 
-    .line 659
+    .line 663
     :cond_3
     iget p1, p0, La/A;->k:I
 
@@ -1273,7 +1273,7 @@
 
     sub-int/2addr p1, p2
 
-    .line 660
+    .line 664
     iget p2, p0, La/A;->l:I
 
     iget v1, p0, La/A;->j:I
@@ -1294,20 +1294,20 @@
 
     goto :goto_1
 
-    .line 662
+    .line 666
     :cond_4
     invoke-virtual {p0}, La/A;->a()I
 
     move-result p1
 
-    .line 663
+    .line 667
     invoke-virtual {p0}, La/A;->b()I
 
     move-result p0
 
     mul-int/lit8 p2, p3, 0x7
 
-    .line 664
+    .line 668
     div-int/lit8 p2, p2, 0xa
 
     if-lt p1, p2, :cond_5
@@ -1340,7 +1340,7 @@
 
     goto :goto_1
 
-    .line 1315
+    .line 1319
     :cond_0
     iget-boolean v1, p0, La/A;->h:Z
 
@@ -1366,7 +1366,7 @@
 
     goto :goto_1
 
-    .line 1316
+    .line 1320
     :cond_1
     iget-object v1, p0, La/A;->c:Ljava/lang/String;
 
@@ -1385,7 +1385,7 @@
 
     move-result-object v1
 
-    .line 1317
+    .line 1321
     :goto_0
     const-string v2, "close-or-skip-button"
 
@@ -1405,7 +1405,7 @@
 
     return v0
 
-    .line 1318
+    .line 1322
     :cond_3
     iget v1, p0, La/A;->k:I
 
@@ -1413,7 +1413,7 @@
 
     sub-int/2addr v1, v2
 
-    .line 1319
+    .line 1323
     iget v2, p0, La/A;->l:I
 
     iget v3, p0, La/A;->j:I
@@ -1434,20 +1434,20 @@
 
     goto :goto_1
 
-    .line 1321
+    .line 1325
     :cond_4
     invoke-virtual {p0}, La/A;->a()I
 
     move-result v1
 
-    .line 1322
+    .line 1326
     invoke-virtual {p0}, La/A;->b()I
 
     move-result p0
 
     mul-int/lit8 v2, p1, 0x7
 
-    .line 1323
+    .line 1327
     div-int/lit8 v2, v2, 0xa
 
     if-lt v1, v2, :cond_5
@@ -1474,7 +1474,7 @@
 
     monitor-enter v0
 
-    .line 450
+    .line 454
     :try_start_0
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->shortRecoveryEnabledForTests:Z
 
@@ -1494,7 +1494,7 @@
 
     if-nez v1, :cond_3
 
-    .line 452
+    .line 456
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->rewardCountdownActive()Z
 
     move-result v1
@@ -1545,7 +1545,7 @@
 
     const-wide/32 v6, 0x1fbd0
 
-    .line 459
+    .line 463
     invoke-static {v6, v7, v4, v5}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v4
@@ -1560,13 +1560,13 @@
 
     move-wide v2, v4
 
-    .line 461
+    .line 465
     :cond_2
     monitor-exit v0
 
     return-wide v2
 
-    .line 457
+    .line 461
     :cond_3
     :goto_0
     monitor-exit v0
@@ -1710,7 +1710,7 @@
 
     monitor-enter v0
 
-    .line 336
+    .line 340
     :try_start_0
     sget v1, Lcom/dualcore/teracookie/AdCloseController;->gestureGeneration:I
     :try_end_0
@@ -1871,20 +1871,16 @@
 
     const/4 v0, 0x0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_5
 
     .line 261
     iget-boolean v1, p0, La/A;->h:Z
 
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
     iget-boolean v1, p0, La/A;->g:Z
 
-    if-eqz v1, :cond_4
-
-    iget-boolean v1, p0, La/A;->f:Z
-
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
     const-string v1, "com.dubox.drive"
 
@@ -1895,13 +1891,13 @@
 
     move-result v1
 
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
     iget-object v1, p0, La/A;->c:Ljava/lang/String;
 
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
-    if-lez p1, :cond_4
+    if-lez p1, :cond_5
 
     if-gtz p2, :cond_0
 
@@ -1917,7 +1913,7 @@
 
     move-result-object v1
 
-    .line 267
+    .line 269
     const-string v2, "close"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -1926,18 +1922,19 @@
 
     if-nez v2, :cond_2
 
-    const-string v2, ":id/close"
+    .line 270
+    const-string v3, ":id/close"
 
-    invoke-virtual {v1, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+    invoke-virtual {v1, v3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
-    move-result v2
+    move-result v3
 
-    if-nez v2, :cond_2
+    if-nez v3, :cond_2
 
-    const-string v2, ":id/mbridge_rl_playing_close"
+    const-string v3, ":id/mbridge_rl_playing_close"
 
-    .line 268
-    invoke-virtual {v1, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+    .line 271
+    invoke-virtual {v1, v3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v1
 
@@ -1948,16 +1945,26 @@
     :cond_1
     return v0
 
-    .line 270
+    .line 273
     :cond_2
     :goto_0
+    iget-boolean v1, p0, La/A;->f:Z
+
+    if-nez v1, :cond_3
+
+    if-nez v2, :cond_3
+
+    return v0
+
+    .line 274
+    :cond_3
     iget v1, p0, La/A;->k:I
 
     iget v2, p0, La/A;->i:I
 
     sub-int v3, v1, v2
 
-    .line 271
+    .line 275
     iget v1, p0, La/A;->l:I
 
     iget v2, p0, La/A;->j:I
@@ -1972,28 +1979,28 @@
 
     move v6, p2
 
-    .line 272
+    .line 276
     invoke-static/range {v3 .. v8}, Lcom/dualcore/teracookie/AdCloseController;->closeSized(IIIIII)Z
 
     move-result v1
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_4
 
     return v0
 
-    .line 276
-    :cond_3
+    .line 280
+    :cond_4
     iget v1, p0, La/A;->i:I
 
     mul-int/lit8 p1, p1, 0x53
 
     div-int/lit8 p1, p1, 0x64
 
-    if-lt v1, p1, :cond_4
+    if-lt v1, p1, :cond_5
 
     iget p1, p0, La/A;->j:I
 
-    if-ltz p1, :cond_4
+    if-ltz p1, :cond_5
 
     iget p0, p0, La/A;->l:I
 
@@ -2001,11 +2008,11 @@
 
     div-int/lit8 p2, p2, 0x64
 
-    if-gt p0, p2, :cond_4
+    if-gt p0, p2, :cond_5
 
     const/4 v0, 0x1
 
-    :cond_4
+    :cond_5
     :goto_1
     return v0
 .end method
@@ -2062,11 +2069,11 @@
 
     const/4 v1, 0x1
 
-    .line 406
+    .line 410
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->rewardCountdownEverSeen:Z
 
-    .line 407
+    .line 411
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
     move-result-wide v1
@@ -2077,12 +2084,12 @@
 
     if-ltz v3, :cond_0
 
-    .line 409
+    .line 413
     sput-wide v1, Lcom/dualcore/teracookie/AdCloseController;->rewardCountdownLastSeenAgeMs:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 411
+    .line 415
     :cond_0
     monitor-exit v0
 
@@ -2105,16 +2112,16 @@
 
     const/4 v1, 0x1
 
-    .line 415
+    .line 419
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->rewardCountdownEverSeen:Z
 
-    .line 416
+    .line 420
     sput-wide p0, Lcom/dualcore/teracookie/AdCloseController;->rewardCountdownLastSeenAgeMs:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 417
+    .line 421
     monitor-exit v0
 
     return-void
@@ -2136,13 +2143,13 @@
 
     const/4 v1, 0x1
 
-    .line 436
+    .line 440
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->secondaryXEverSeen:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 437
+    .line 441
     monitor-exit v0
 
     return-void
@@ -2162,7 +2169,7 @@
 
     if-eqz p0, :cond_10
 
-    .line 851
+    .line 855
     invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isVisibleToUser()Z
 
     move-result v1
@@ -2175,7 +2182,7 @@
 
     if-eqz v1, :cond_10
 
-    .line 852
+    .line 856
     invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isClickable()Z
 
     move-result v1
@@ -2184,7 +2191,7 @@
 
     goto/16 :goto_5
 
-    .line 853
+    .line 857
     :cond_0
     invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getPackageName()Ljava/lang/CharSequence;
 
@@ -2192,7 +2199,7 @@
 
     if-eqz v1, :cond_10
 
-    .line 854
+    .line 858
     const-string v2, "com.dubox.drive"
 
     invoke-virtual {v2, v1}, Ljava/lang/String;->contentEquals(Ljava/lang/CharSequence;)Z
@@ -2203,7 +2210,7 @@
 
     goto/16 :goto_5
 
-    .line 855
+    .line 859
     :cond_1
     invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getViewIdResourceName()Ljava/lang/String;
 
@@ -2213,7 +2220,7 @@
 
     return v0
 
-    .line 857
+    .line 861
     :cond_2
     const-string v2, "close-or-skip-button"
 
@@ -2227,7 +2234,7 @@
 
     if-nez v3, :cond_4
 
-    .line 858
+    .line 862
     invoke-virtual {v1, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v3
@@ -2245,7 +2252,7 @@
     :goto_0
     move v3, v5
 
-    .line 859
+    .line 863
     :goto_1
     const-string v6, "android-product-view-close-button"
 
@@ -2253,7 +2260,7 @@
 
     move-result v7
 
-    .line 860
+    .line 864
     const-string v8, "com.dubox.drive:id/mbridge_rl_playing_close"
 
     invoke-virtual {v8, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -2268,7 +2275,7 @@
 
     return v0
 
-    .line 862
+    .line 866
     :cond_5
     iget-object v9, p1, La/A;->c:Ljava/lang/String;
 
@@ -2276,7 +2283,7 @@
 
     return v0
 
-    .line 863
+    .line 867
     :cond_6
     iget-object v9, p1, La/A;->c:Ljava/lang/String;
 
@@ -2288,7 +2295,7 @@
 
     iget-object v2, p1, La/A;->c:Ljava/lang/String;
 
-    .line 864
+    .line 868
     invoke-virtual {v2, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v2
@@ -2311,10 +2318,10 @@
 
     if-eqz v7, :cond_9
 
-    .line 865
+    .line 869
     iget-object v2, p1, La/A;->c:Ljava/lang/String;
 
-    .line 866
+    .line 870
     invoke-virtual {v2, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
@@ -2326,7 +2333,7 @@
 
     iget-object v2, p1, La/A;->c:Ljava/lang/String;
 
-    .line 867
+    .line 871
     invoke-virtual {v2, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
@@ -2338,14 +2345,14 @@
     :cond_a
     if-eqz v1, :cond_c
 
-    .line 869
+    .line 873
     invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getClassName()Ljava/lang/CharSequence;
 
     move-result-object v2
 
     if-eqz v2, :cond_b
 
-    .line 870
+    .line 874
     const-string v4, "android.widget.ImageView"
 
     invoke-virtual {v4, v2}, Ljava/lang/String;->contentEquals(Ljava/lang/CharSequence;)Z
@@ -2357,16 +2364,16 @@
     :cond_b
     return v0
 
-    .line 872
+    .line 876
     :cond_c
     new-instance v2, Landroid/graphics/Rect;
 
     invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
 
-    .line 873
+    .line 877
     invoke-virtual {p0, v2}, Landroid/view/accessibility/AccessibilityNodeInfo;->getBoundsInScreen(Landroid/graphics/Rect;)V
 
-    .line 874
+    .line 878
     invoke-virtual {v2}, Landroid/graphics/Rect;->isEmpty()Z
 
     move-result p0
@@ -2375,23 +2382,23 @@
 
     return v0
 
-    .line 875
+    .line 879
     :cond_d
     invoke-virtual {v2}, Landroid/graphics/Rect;->centerX()I
 
     move-result p0
 
-    .line 876
+    .line 880
     invoke-virtual {v2}, Landroid/graphics/Rect;->centerY()I
 
     move-result v4
 
-    .line 877
+    .line 881
     invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
 
     move-result v6
 
-    .line 878
+    .line 882
     invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
 
     move-result v2
@@ -2412,7 +2419,7 @@
 
     mul-int/lit8 v1, p2, 0x8
 
-    .line 882
+    .line 886
     div-int/lit8 v1, v1, 0xa
 
     if-lt p0, v1, :cond_10
@@ -2444,7 +2451,7 @@
 
     mul-int/lit8 v1, p2, 0x7
 
-    .line 886
+    .line 890
     div-int/lit8 v1, v1, 0xa
 
     if-lt p0, v1, :cond_10
@@ -2472,7 +2479,7 @@
 
     mul-int/lit8 v1, p2, 0x55
 
-    .line 889
+    .line 893
     div-int/lit8 v1, v1, 0x64
 
     if-lt p0, v1, :cond_10
@@ -2487,7 +2494,7 @@
 
     if-gt v4, p3, :cond_10
 
-    .line 890
+    .line 894
     :goto_4
     invoke-virtual {p1}, La/A;->a()I
 
@@ -2503,7 +2510,7 @@
 
     if-gt p0, p2, :cond_10
 
-    .line 891
+    .line 895
     invoke-virtual {p1}, La/A;->b()I
 
     move-result p0
@@ -2530,7 +2537,7 @@
 
     monitor-enter v0
 
-    .line 308
+    .line 312
     :try_start_0
     sget v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
@@ -2540,15 +2547,15 @@
 
     sput v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
-    .line 309
+    .line 313
     sput-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->lateCloseAttempted:Z
 
-    .line 310
+    .line 314
     sput-wide p0, Lcom/dualcore/teracookie/AdCloseController;->lastAcceptedLateRetryAgeMs:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 311
+    .line 315
     monitor-exit v0
 
     return-void
@@ -2568,7 +2575,7 @@
 
     monitor-enter v0
 
-    .line 320
+    .line 324
     :try_start_0
     sget v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
@@ -2578,17 +2585,17 @@
 
     sput v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
-    .line 321
+    .line 325
     sput-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->primaryXDispatchAccepted:Z
 
     const-wide/32 v1, 0xafc8
 
-    .line 322
+    .line 326
     sput-wide v1, Lcom/dualcore/teracookie/AdCloseController;->firstPrimaryAcceptedAtAgeMs:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 323
+    .line 327
     monitor-exit v0
 
     return-void
@@ -2610,16 +2617,16 @@
 
     const/4 v1, 0x1
 
-    .line 326
+    .line 330
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->earlyGestureAttempted:Z
 
-    .line 327
+    .line 331
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->earlyGestureDispatchAccepted:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 328
+    .line 332
     monitor-exit v0
 
     return-void
@@ -2635,7 +2642,7 @@
 .method static noteGestureResultForTest(ZZZI)V
     .locals 0
 
-    .line 358
+    .line 362
     invoke-static {p0, p1, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->onVungleTouchResult(ZZZI)V
 
     return-void
@@ -2650,16 +2657,16 @@
 
     const/4 v1, 0x1
 
-    .line 496
+    .line 500
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->oneBackAttempted:Z
 
-    .line 497
+    .line 501
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->oneBackPendingCredit:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 498
+    .line 502
     monitor-exit v0
 
     return-void
@@ -2681,13 +2688,13 @@
 
     const/4 v1, 0x1
 
-    .line 398
+    .line 402
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryPendingCredit:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 399
+    .line 403
     monitor-exit v0
 
     return-void
@@ -2709,13 +2716,13 @@
 
     const/4 v1, 0x1
 
-    .line 389
+    .line 393
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryAttempted:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 390
+    .line 394
     monitor-exit v0
 
     return-void
@@ -2737,18 +2744,18 @@
 
     const/4 v1, 0x1
 
-    .line 362
+    .line 366
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->earlyGestureAttempted:Z
 
     const/4 v1, 0x0
 
-    .line 363
+    .line 367
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->earlyGestureDispatchAccepted:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 364
+    .line 368
     monitor-exit v0
 
     return-void
@@ -2770,21 +2777,21 @@
 
     const/4 v1, 0x1
 
-    .line 367
+    .line 371
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->secondaryXAttempted:Z
 
-    .line 368
+    .line 372
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->secondaryDispatchAccepted:Z
 
     const-wide/32 v1, 0x11170
 
-    .line 369
+    .line 373
     sput-wide v1, Lcom/dualcore/teracookie/AdCloseController;->secondaryDispatchAgeMs:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 370
+    .line 374
     monitor-exit v0
 
     return-void
@@ -2804,7 +2811,7 @@
 
     monitor-enter v0
 
-    .line 298
+    .line 302
     :try_start_0
     sget v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
@@ -2814,7 +2821,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 299
+    .line 303
     monitor-exit v0
 
     return-void
@@ -2834,7 +2841,7 @@
 
     monitor-enter v0
 
-    .line 302
+    .line 306
     :try_start_0
     sget v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
@@ -2844,17 +2851,17 @@
 
     sput v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
-    .line 303
+    .line 307
     sput-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->lateCloseAttempted:Z
 
     const-wide/32 v1, 0x1ccf0
 
-    .line 304
+    .line 308
     sput-wide v1, Lcom/dualcore/teracookie/AdCloseController;->lastAcceptedLateRetryAgeMs:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 305
+    .line 309
     monitor-exit v0
 
     return-void
@@ -2874,7 +2881,7 @@
 
     monitor-enter v0
 
-    .line 562
+    .line 566
     :try_start_0
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->oneBackPendingCredit:Z
 
@@ -2882,12 +2889,12 @@
 
     if-eqz v1, :cond_0
 
-    .line 565
+    .line 569
     sput-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->oneBackDisabledForSession:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 567
+    .line 571
     :try_start_1
     const-string v1, "TBHelper"
 
@@ -2898,7 +2905,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 571
+    .line 575
     :catch_0
     :cond_0
     :try_start_2
@@ -2918,13 +2925,13 @@
 
     goto :goto_0
 
-    .line 572
+    .line 576
     :cond_1
     sput-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->shortRecoveryPendingCredit:Z
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 574
+    .line 578
     :try_start_3
     const-string v1, "TBHelper"
 
@@ -2935,13 +2942,13 @@
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_1
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 577
+    .line 581
     :catch_1
     monitor-exit v0
 
     return-void
 
-    .line 571
+    .line 575
     :cond_2
     :goto_0
     monitor-exit v0
@@ -2969,11 +2976,11 @@
 
     monitor-enter v3
 
-    .line 581
+    .line 585
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/MBridgeSkipClose;->onRewardVerdict(Z)V
 
-    .line 582
+    .line 586
     sget-boolean v4, Lcom/dualcore/teracookie/AdCloseController;->oneBackPendingCredit:Z
 
     const/4 v5, 0x1
@@ -2982,17 +2989,17 @@
 
     if-eqz v4, :cond_1
 
-    .line 583
+    .line 587
     sput-boolean v6, Lcom/dualcore/teracookie/AdCloseController;->oneBackPendingCredit:Z
 
     if-nez p0, :cond_0
 
-    .line 584
+    .line 588
     sput-boolean v5, Lcom/dualcore/teracookie/AdCloseController;->oneBackDisabledForSession:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 586
+    .line 590
     :cond_0
     :try_start_1
     const-string v4, "TBHelper"
@@ -3024,7 +3031,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 596
+    .line 600
     :catch_0
     :cond_1
     :try_start_2
@@ -3032,17 +3039,17 @@
 
     if-eqz v2, :cond_3
 
-    .line 597
+    .line 601
     sput-boolean v6, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryPendingCredit:Z
 
     if-nez p0, :cond_2
 
-    .line 598
+    .line 602
     sput-boolean v5, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryDisabledForSession:Z
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 600
+    .line 604
     :cond_2
     :try_start_3
     const-string v2, "TBHelper"
@@ -3074,7 +3081,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_1
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 606
+    .line 610
     :catch_1
     :cond_3
     :try_start_4
@@ -3088,19 +3095,19 @@
 
     return-void
 
-    .line 607
+    .line 611
     :cond_4
     :try_start_5
     sput-boolean v6, Lcom/dualcore/teracookie/AdCloseController;->shortRecoveryPendingCredit:Z
 
     if-nez p0, :cond_5
 
-    .line 608
+    .line 612
     sput-boolean v5, Lcom/dualcore/teracookie/AdCloseController;->shortRecoveryDisabledForSession:Z
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
-    .line 610
+    .line 614
     :cond_5
     :try_start_6
     const-string v1, "TBHelper"
@@ -3132,7 +3139,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_6 .. :try_end_6} :catch_2
     .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
-    .line 615
+    .line 619
     :catch_2
     monitor-exit v3
 
@@ -3153,7 +3160,7 @@
 
     monitor-enter v0
 
-    .line 344
+    .line 348
     :try_start_0
     sget v1, Lcom/dualcore/teracookie/AdCloseController;->gestureGeneration:I
     :try_end_0
@@ -3168,7 +3175,7 @@
     :cond_0
     if-eqz p2, :cond_1
 
-    .line 346
+    .line 350
     :try_start_1
     sput-boolean p0, Lcom/dualcore/teracookie/AdCloseController;->secondaryDispatchAccepted:Z
 
@@ -3177,18 +3184,18 @@
     :cond_1
     if-eqz p1, :cond_2
 
-    .line 348
+    .line 352
     sput-boolean p0, Lcom/dualcore/teracookie/AdCloseController;->lateGestureExecutionCompleted:Z
 
     goto :goto_0
 
-    .line 350
+    .line 354
     :cond_2
     sput-boolean p0, Lcom/dualcore/teracookie/AdCloseController;->earlyGestureDispatchAccepted:Z
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 352
+    .line 356
     :goto_0
     monitor-exit v0
 
@@ -3209,7 +3216,7 @@
 
     monitor-enter v0
 
-    .line 378
+    .line 382
     :try_start_0
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->secondaryXAttempted:Z
 
@@ -3251,7 +3258,7 @@
 
     if-gtz p2, :cond_0
 
-    .line 384
+    .line 388
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->rewardCountdownActive()Z
 
     move-result p0
@@ -3273,7 +3280,7 @@
     :cond_0
     const/4 p0, 0x0
 
-    .line 378
+    .line 382
     :goto_0
     monitor-exit v0
 
@@ -3296,18 +3303,18 @@
 
     const/4 v1, 0x1
 
-    .line 331
+    .line 335
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->lateGestureCompletionRequired:Z
 
     const/4 v1, 0x0
 
-    .line 332
+    .line 336
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->lateGestureExecutionCompleted:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 333
+    .line 337
     monitor-exit v0
 
     return-void
@@ -3329,24 +3336,24 @@
 
     const/4 v1, 0x0
 
-    .line 682
+    .line 686
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->vungleCountdownGoneX:Z
 
     const-wide/16 v2, -0x1
 
-    .line 683
+    .line 687
     sput-wide v2, Lcom/dualcore/teracookie/AdCloseController;->vungleCountdownGoneFirstAgeMs:J
 
-    .line 684
+    .line 688
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->rewardEarlyCloseAttempted:Z
 
-    .line 685
+    .line 689
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->everSawVungleCountdownThisAd:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 686
+    .line 690
     monitor-exit v0
 
     return-void
@@ -3368,19 +3375,19 @@
 
     const/4 v1, 0x0
 
-    .line 490
+    .line 494
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->oneBackPendingCredit:Z
 
-    .line 491
+    .line 495
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->oneBackDisabledForSession:Z
 
-    .line 492
+    .line 496
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->oneBackAttempted:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 493
+    .line 497
     monitor-exit v0
 
     return-void
@@ -3402,16 +3409,16 @@
 
     const/4 v1, 0x0
 
-    .line 393
+    .line 397
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryPendingCredit:Z
 
-    .line 394
+    .line 398
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryDisabledForSession:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 395
+    .line 399
     monitor-exit v0
 
     return-void
@@ -3433,21 +3440,21 @@
 
     const/4 v1, 0x1
 
-    .line 440
+    .line 444
     :try_start_0
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->shortRecoveryEnabledForTests:Z
 
     const/4 v1, 0x0
 
-    .line 441
+    .line 445
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->shortRecoveryDisabledForSession:Z
 
-    .line 442
+    .line 446
     sput-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->shortRecoveryPendingCredit:Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 443
+    .line 447
     monitor-exit v0
 
     return-void
@@ -3604,7 +3611,7 @@
 
     monitor-enter v0
 
-    .line 755
+    .line 759
     :try_start_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->isVungleCloseRecent()Z
 
@@ -3620,7 +3627,7 @@
 
     return p0
 
-    .line 756
+    .line 760
     :cond_0
     :try_start_1
     invoke-static {p0, p1, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->countdownExpiredSignal(JZZ)Z
@@ -3648,7 +3655,7 @@
 
     monitor-enter v0
 
-    .line 315
+    .line 319
     :try_start_0
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->primaryXDispatchAccepted:Z
 
@@ -3886,7 +3893,7 @@
 .method private static showTapMarker(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)V
     .locals 1
 
-    .line 951
+    .line 955
     :try_start_0
     invoke-virtual {p1}, La/A;->a()I
 
@@ -3898,7 +3905,7 @@
 
     invoke-static {p0, v0, p1}, Lcom/dualcore/teracookie/TouchMarker;->show(Landroid/content/Context;II)V
 
-    .line 952
+    .line 956
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideTouchMarkerAfterDelay()V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -3928,7 +3935,7 @@
 
     goto :goto_1
 
-    .line 700
+    .line 704
     :cond_0
     :try_start_0
     sget-boolean p2, Lcom/dualcore/teracookie/AdCloseController;->vungleCountdownGoneX:Z
@@ -3958,29 +3965,29 @@
 
     move v2, p3
 
-    .line 705
+    .line 709
     :cond_2
     monitor-exit v0
 
     return v2
 
-    .line 701
+    .line 705
     :cond_3
     :goto_0
     :try_start_1
     sput-boolean p3, Lcom/dualcore/teracookie/AdCloseController;->vungleCountdownGoneX:Z
 
-    .line 702
+    .line 706
     sput-wide p0, Lcom/dualcore/teracookie/AdCloseController;->vungleCountdownGoneFirstAgeMs:J
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 703
+    .line 707
     monitor-exit v0
 
     return v2
 
-    .line 696
+    .line 700
     :cond_4
     :goto_1
     :try_start_2
@@ -3988,12 +3995,12 @@
 
     const-wide/16 p0, -0x1
 
-    .line 697
+    .line 701
     sput-wide p0, Lcom/dualcore/teracookie/AdCloseController;->vungleCountdownGoneFirstAgeMs:J
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 698
+    .line 702
     monitor-exit v0
 
     return v2
@@ -4025,19 +4032,19 @@
 
     goto :goto_1
 
-    .line 835
+    .line 839
     :cond_0
     :try_start_0
     invoke-virtual {p0}, La/A;->a()I
 
     move-result v4
 
-    .line 836
+    .line 840
     invoke-virtual {p0}, La/A;->b()I
 
     move-result p0
 
-    .line 837
+    .line 841
     sget-wide v5, Lcom/dualcore/teracookie/AdCloseController;->secondaryFirstObservedAtAgeMs:J
 
     cmp-long v2, v5, v2
@@ -4052,7 +4059,7 @@
 
     sub-int v2, v4, v2
 
-    .line 839
+    .line 843
     invoke-static {v2}, Ljava/lang/Math;->abs(I)I
 
     move-result v2
@@ -4065,7 +4072,7 @@
 
     sub-int v2, p0, v2
 
-    .line 840
+    .line 844
     invoke-static {v2}, Ljava/lang/Math;->abs(I)I
 
     move-result v2
@@ -4074,7 +4081,7 @@
 
     goto :goto_0
 
-    .line 846
+    .line 850
     :cond_1
     sget-wide v2, Lcom/dualcore/teracookie/AdCloseController;->secondaryFirstObservedAtAgeMs:J
     :try_end_0
@@ -4095,21 +4102,21 @@
 
     return v1
 
-    .line 841
+    .line 845
     :cond_3
     :goto_0
     :try_start_1
     sput-wide p1, Lcom/dualcore/teracookie/AdCloseController;->secondaryFirstObservedAtAgeMs:J
 
-    .line 842
+    .line 846
     sput v4, Lcom/dualcore/teracookie/AdCloseController;->secondaryFirstX:I
 
-    .line 843
+    .line 847
     sput p0, Lcom/dualcore/teracookie/AdCloseController;->secondaryFirstY:I
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 844
+    .line 848
     monitor-exit v0
 
     return v1
@@ -4118,21 +4125,21 @@
     :goto_1
     const-wide/16 p0, -0x1
 
-    .line 830
+    .line 834
     :try_start_2
     sput-wide p0, Lcom/dualcore/teracookie/AdCloseController;->secondaryFirstObservedAtAgeMs:J
 
     const/4 p0, -0x1
 
-    .line 831
+    .line 835
     sput p0, Lcom/dualcore/teracookie/AdCloseController;->secondaryFirstX:I
 
-    .line 832
+    .line 836
     sput p0, Lcom/dualcore/teracookie/AdCloseController;->secondaryFirstY:I
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 833
+    .line 837
     monitor-exit v0
 
     return v1
@@ -4164,19 +4171,19 @@
 
     goto :goto_1
 
-    .line 636
+    .line 640
     :cond_0
     :try_start_0
     invoke-virtual {p0}, La/A;->a()I
 
     move-result v4
 
-    .line 637
+    .line 641
     invoke-virtual {p0}, La/A;->b()I
 
     move-result p0
 
-    .line 638
+    .line 642
     sget-wide v5, Lcom/dualcore/teracookie/AdCloseController;->unchangedPrimaryFirstSeenAgeMs:J
 
     cmp-long v2, v5, v2
@@ -4191,7 +4198,7 @@
 
     sub-int v2, v4, v2
 
-    .line 640
+    .line 644
     invoke-static {v2}, Ljava/lang/Math;->abs(I)I
 
     move-result v2
@@ -4204,7 +4211,7 @@
 
     sub-int v2, p0, v2
 
-    .line 641
+    .line 645
     invoke-static {v2}, Ljava/lang/Math;->abs(I)I
 
     move-result v2
@@ -4213,7 +4220,7 @@
 
     goto :goto_0
 
-    .line 647
+    .line 651
     :cond_1
     sget-wide v2, Lcom/dualcore/teracookie/AdCloseController;->unchangedPrimaryFirstSeenAgeMs:J
     :try_end_0
@@ -4234,21 +4241,21 @@
 
     return v1
 
-    .line 642
+    .line 646
     :cond_3
     :goto_0
     :try_start_1
     sput-wide p1, Lcom/dualcore/teracookie/AdCloseController;->unchangedPrimaryFirstSeenAgeMs:J
 
-    .line 643
+    .line 647
     sput v4, Lcom/dualcore/teracookie/AdCloseController;->unchangedPrimaryX:I
 
-    .line 644
+    .line 648
     sput p0, Lcom/dualcore/teracookie/AdCloseController;->unchangedPrimaryY:I
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 645
+    .line 649
     monitor-exit v0
 
     return v1
@@ -4257,20 +4264,20 @@
     :goto_1
     const-wide/16 p0, -0x1
 
-    .line 632
+    .line 636
     :try_start_2
     sput-wide p0, Lcom/dualcore/teracookie/AdCloseController;->unchangedPrimaryFirstSeenAgeMs:J
 
     const/4 p0, -0x1
 
-    .line 633
+    .line 637
     sput p0, Lcom/dualcore/teracookie/AdCloseController;->unchangedPrimaryY:I
 
     sput p0, Lcom/dualcore/teracookie/AdCloseController;->unchangedPrimaryX:I
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 634
+    .line 638
     monitor-exit v0
 
     return v1
@@ -4306,25 +4313,25 @@
 
     goto/16 :goto_c
 
-    .line 1334
+    .line 1338
     :cond_0
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->rememberService(Ljava/lang/Object;)V
 
-    .line 1335
+    .line 1339
     invoke-static/range {p1 .. p1}, Lcom/dualcore/teracookie/AdCloseController;->guardVungleSecondaryFromGenericTap(La/A;)Z
 
     move-result v3
 
     if-eqz v3, :cond_2
 
-    .line 1336
+    .line 1340
     invoke-static {}, Lcom/dualcore/teracookie/AdCloseController;->logSecondarySuppressionOnce()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    .line 1337
+    .line 1341
     const-string v0, "TBHelper"
 
     const-string v1, "event vungle_generic_secondary_tap_suppressed {\"safeSpecializedPath\":true}"
@@ -4341,7 +4348,7 @@
 
     const/4 v6, 0x1
 
-    .line 1347
+    .line 1351
     :try_start_0
     invoke-virtual/range {p0 .. p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getResources()Landroid/content/res/Resources;
 
@@ -4351,7 +4358,7 @@
 
     move-result-object v5
 
-    .line 1351
+    .line 1355
     iget v3, v5, Landroid/util/DisplayMetrics;->widthPixels:I
 
     iget v4, v5, Landroid/util/DisplayMetrics;->heightPixels:I
@@ -4370,7 +4377,7 @@
 
     if-gez v3, :cond_6
 
-    .line 1356
+    .line 1360
     :try_start_1
     invoke-virtual/range {p0 .. p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -4386,7 +4393,7 @@
     :goto_0
     if-eqz v3, :cond_3
 
-    .line 1358
+    .line 1362
     :try_start_2
     invoke-static {v3}, Lcom/dualcore/teracookie/AdCountdownProbe;->vungleCountdownVisible(Ljava/util/List;)Z
 
@@ -4410,7 +4417,7 @@
     :cond_3
     move v3, v11
 
-    .line 1359
+    .line 1363
     :goto_1
     invoke-static {v9, v10, v3, v6}, Lcom/dualcore/teracookie/AdCloseController;->rewardEarlyCloseEligible(JZZ)Z
 
@@ -4418,14 +4425,14 @@
 
     if-eqz v3, :cond_6
 
-    .line 1360
+    .line 1364
     const-class v3, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter v3
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
 
-    .line 1363
+    .line 1367
     :try_start_3
     sget-boolean v4, Lcom/dualcore/teracookie/AdCloseController;->rewardEarlyCloseAttempted:Z
 
@@ -4435,16 +4442,16 @@
 
     return v11
 
-    .line 1364
+    .line 1368
     :cond_4
     sput-boolean v6, Lcom/dualcore/teracookie/AdCloseController;->rewardEarlyCloseAttempted:Z
 
-    .line 1365
+    .line 1369
     monitor-exit v3
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    .line 1366
+    .line 1370
     :try_start_4
     iget v3, v5, Landroid/util/DisplayMetrics;->widthPixels:I
 
@@ -4456,14 +4463,14 @@
 
     if-eqz v3, :cond_6
 
-    .line 1369
+    .line 1373
     const-class v1, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter v1
     :try_end_4
     .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_1
 
-    .line 1370
+    .line 1374
     :try_start_5
     sget v2, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
@@ -4471,26 +4478,26 @@
 
     sput v2, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
-    .line 1371
+    .line 1375
     sput-boolean v6, Lcom/dualcore/teracookie/AdCloseController;->primaryXDispatchAccepted:Z
 
-    .line 1372
+    .line 1376
     sget-wide v2, Lcom/dualcore/teracookie/AdCloseController;->firstPrimaryAcceptedAtAgeMs:J
 
     cmp-long v2, v2, v14
 
     if-gez v2, :cond_5
 
-    .line 1373
+    .line 1377
     sput-wide v9, Lcom/dualcore/teracookie/AdCloseController;->firstPrimaryAcceptedAtAgeMs:J
 
-    .line 1375
+    .line 1379
     :cond_5
     monitor-exit v1
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
-    .line 1377
+    .line 1381
     :try_start_6
     const-string v1, "TBHelper"
 
@@ -4518,7 +4525,7 @@
     :catchall_0
     move-exception v0
 
-    .line 1375
+    .line 1379
     :try_start_7
     monitor-exit v1
     :try_end_7
@@ -4532,7 +4539,7 @@
     :catchall_1
     move-exception v0
 
-    .line 1365
+    .line 1369
     :try_start_9
     monitor-exit v3
     :try_end_9
@@ -4543,7 +4550,7 @@
     :try_end_a
     .catch Ljava/lang/RuntimeException; {:try_start_a .. :try_end_a} :catch_1
 
-    .line 1388
+    .line 1392
     :cond_6
     :try_start_b
     iget v0, v5, Landroid/util/DisplayMetrics;->widthPixels:I
@@ -4558,7 +4565,7 @@
 
     if-nez v16, :cond_a
 
-    .line 1389
+    .line 1393
     :try_start_c
     iget v0, v5, Landroid/util/DisplayMetrics;->widthPixels:I
 
@@ -4570,7 +4577,7 @@
 
     if-eqz v0, :cond_a
 
-    .line 1391
+    .line 1395
     iget v0, v5, Landroid/util/DisplayMetrics;->widthPixels:I
 
     iget v1, v5, Landroid/util/DisplayMetrics;->heightPixels:I
@@ -4581,12 +4588,12 @@
 
     if-nez v0, :cond_7
 
-    .line 1396
+    .line 1400
     iget v1, v5, Landroid/util/DisplayMetrics;->widthPixels:I
 
     iget v3, v5, Landroid/util/DisplayMetrics;->heightPixels:I
 
-    .line 1397
+    .line 1401
     invoke-static {v7, v8, v1, v3, v11}, Lcom/dualcore/teracookie/AdCloseController;->actOnExactLiveNode(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;IIZ)Z
 
     move-result v1
@@ -4605,7 +4612,7 @@
 
     if-eqz v1, :cond_8
 
-    .line 1400
+    .line 1404
     invoke-virtual/range {p0 .. p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v3
@@ -4623,7 +4630,7 @@
     :goto_3
     move v3, v6
 
-    .line 1401
+    .line 1405
     :goto_4
     const-string v4, "TBHelper"
 
@@ -4675,7 +4682,7 @@
     :cond_a
     if-eqz v16, :cond_10
 
-    .line 1415
+    .line 1419
     :try_start_d
     invoke-virtual/range {p0 .. p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -4683,7 +4690,7 @@
 
     if-eqz v0, :cond_b
 
-    .line 1417
+    .line 1421
     invoke-static {v0}, Lcom/dualcore/teracookie/AdCountdownProbe;->vungleCountdownVisible(Ljava/util/List;)Z
 
     move-result v0
@@ -4696,7 +4703,7 @@
     :cond_b
     move v0, v6
 
-    .line 1422
+    .line 1426
     :goto_5
     :try_start_e
     invoke-static {v9, v10, v0, v6}, Lcom/dualcore/teracookie/AdCloseController;->rewardEarlyCloseEligible(JZZ)Z
@@ -4707,7 +4714,7 @@
 
     if-eqz v0, :cond_d
 
-    .line 1423
+    .line 1427
     :try_start_f
     iget v0, v5, Landroid/util/DisplayMetrics;->widthPixels:I
 
@@ -4719,14 +4726,14 @@
 
     if-eqz v0, :cond_d
 
-    .line 1426
+    .line 1430
     const-class v2, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter v2
     :try_end_f
     .catch Ljava/lang/RuntimeException; {:try_start_f .. :try_end_f} :catch_3
 
-    .line 1427
+    .line 1431
     :try_start_10
     sget v0, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
@@ -4734,26 +4741,26 @@
 
     sput v0, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
-    .line 1428
+    .line 1432
     sput-boolean v6, Lcom/dualcore/teracookie/AdCloseController;->primaryXDispatchAccepted:Z
 
-    .line 1429
+    .line 1433
     sget-wide v3, Lcom/dualcore/teracookie/AdCloseController;->firstPrimaryAcceptedAtAgeMs:J
 
     cmp-long v0, v3, v14
 
     if-gez v0, :cond_c
 
-    .line 1430
+    .line 1434
     sput-wide v9, Lcom/dualcore/teracookie/AdCloseController;->firstPrimaryAcceptedAtAgeMs:J
 
-    .line 1432
+    .line 1436
     :cond_c
     monitor-exit v2
     :try_end_10
     .catchall {:try_start_10 .. :try_end_10} :catchall_2
 
-    .line 1434
+    .line 1438
     :try_start_11
     const-string v0, "TBHelper"
 
@@ -4781,7 +4788,7 @@
     :catchall_2
     move-exception v0
 
-    .line 1432
+    .line 1436
     :try_start_12
     monitor-exit v2
     :try_end_12
@@ -4792,7 +4799,7 @@
     :try_end_13
     .catch Ljava/lang/RuntimeException; {:try_start_13 .. :try_end_13} :catch_3
 
-    .line 1443
+    .line 1447
     :cond_d
     :try_start_14
     invoke-static/range {p0 .. p3}, Lcom/dualcore/teracookie/VunglePixelGate;->allowPrimaryXTouch(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;J)Z
@@ -4810,7 +4817,7 @@
 
     if-ltz v0, :cond_f
 
-    .line 1451
+    .line 1455
     :try_start_15
     iget v3, v5, Landroid/util/DisplayMetrics;->widthPixels:I
 
@@ -4867,7 +4874,7 @@
     :goto_6
     if-nez v0, :cond_11
 
-    .line 1456
+    .line 1460
     :try_start_17
     iget v0, v11, Landroid/util/DisplayMetrics;->widthPixels:I
 
@@ -4912,7 +4919,7 @@
     :goto_8
     if-nez v16, :cond_12
 
-    .line 1464
+    .line 1468
     invoke-virtual/range {p0 .. p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v0
@@ -4922,7 +4929,7 @@
     :cond_12
     if-nez v0, :cond_14
 
-    .line 1465
+    .line 1469
     invoke-virtual/range {p0 .. p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->J(La/A;)Z
 
     move-result v1
@@ -4940,13 +4947,13 @@
     :goto_9
     move/from16 v1, v18
 
-    .line 1466
+    .line 1470
     :goto_a
     const-class v2, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter v2
 
-    .line 1467
+    .line 1471
     :try_start_18
     sget v3, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
@@ -4958,16 +4965,16 @@
 
     if-ltz v3, :cond_15
 
-    .line 1468
+    .line 1472
     sput-boolean v18, Lcom/dualcore/teracookie/AdCloseController;->lateCloseAttempted:Z
 
     :cond_15
     if-eqz v1, :cond_17
 
-    .line 1470
+    .line 1474
     sput-boolean v18, Lcom/dualcore/teracookie/AdCloseController;->primaryXDispatchAccepted:Z
 
-    .line 1471
+    .line 1475
     sget-wide v4, Lcom/dualcore/teracookie/AdCloseController;->firstPrimaryAcceptedAtAgeMs:J
 
     cmp-long v4, v4, v14
@@ -4979,16 +4986,16 @@
     :cond_16
     if-ltz v3, :cond_17
 
-    .line 1473
+    .line 1477
     sput-wide v9, Lcom/dualcore/teracookie/AdCloseController;->lastAcceptedLateRetryAgeMs:J
 
-    .line 1476
+    .line 1480
     :cond_17
     monitor-exit v2
     :try_end_18
     .catchall {:try_start_18 .. :try_end_18} :catchall_3
 
-    .line 1478
+    .line 1482
     :try_start_19
     const-string v2, "TBHelper"
 
@@ -5048,7 +5055,7 @@
     :catchall_3
     move-exception v0
 
-    .line 1476
+    .line 1480
     :try_start_1a
     monitor-exit v2
     :try_end_1a
@@ -5082,7 +5089,7 @@
 
     if-eqz p1, :cond_10
 
-    .line 1136
+    .line 1140
     const-string v1, "com.dubox.drive"
 
     iget-object v2, p1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
@@ -5093,7 +5100,7 @@
 
     if-eqz v1, :cond_10
 
-    .line 1137
+    .line 1141
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->isVungleCloseRecent()Z
 
     move-result v1
@@ -5102,7 +5109,7 @@
 
     goto/16 :goto_4
 
-    .line 1138
+    .line 1142
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
@@ -5110,34 +5117,34 @@
 
     if-ltz v1, :cond_1
 
-    .line 1139
+    .line 1143
     invoke-static {}, Lcom/dualcore/teracookie/AdCloseController;->markVungleRewardCountdownSeen()V
 
-    .line 1146
+    .line 1150
     :cond_1
     const-class v1, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter v1
 
-    .line 1147
+    .line 1151
     :try_start_0
     sget-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->secondaryXAttempted:Z
 
-    .line 1148
+    .line 1152
     monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_4
 
     if-eqz v2, :cond_2
 
-    .line 1150
+    .line 1154
     invoke-static {p0, p1, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->tryPostSecondaryPrimary(Ljava/util/List;Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
     move-result p0
 
     return p0
 
-    .line 1152
+    .line 1156
     :cond_2
     invoke-static {}, Lcom/dualcore/teracookie/AdCloseController;->secondaryActionEligible()Z
 
@@ -5147,7 +5154,7 @@
 
     return v0
 
-    .line 1158
+    .line 1162
     :cond_3
     :try_start_1
     invoke-virtual {p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getResources()Landroid/content/res/Resources;
@@ -5158,13 +5165,13 @@
 
     move-result-object v1
 
-    .line 1159
+    .line 1163
     iget v4, v1, Landroid/util/DisplayMetrics;->widthPixels:I
 
-    .line 1160
+    .line 1164
     iget v5, v1, Landroid/util/DisplayMetrics;->heightPixels:I
 
-    .line 1161
+    .line 1165
     invoke-static {p0, p2, p3, v4, v5}, Lcom/dualcore/teracookie/AdCloseController;->verifiedSecondaryCandidate(Ljava/util/List;JII)La/A;
 
     move-result-object v1
@@ -5173,18 +5180,18 @@
 
     if-eqz v1, :cond_4
 
-    .line 1163
+    .line 1167
     const-class v3, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter v3
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
 
-    .line 1164
+    .line 1168
     :try_start_2
     sput-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->secondaryXEverSeen:Z
 
-    .line 1165
+    .line 1169
     monitor-exit v3
 
     goto :goto_0
@@ -5199,7 +5206,7 @@
     :try_start_3
     throw p0
 
-    .line 1167
+    .line 1171
     :cond_4
     :goto_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -5224,7 +5231,7 @@
 
     check-cast v8, La/A;
 
-    .line 1168
+    .line 1172
     invoke-static {v8, p2, p3, v4, v5}, Lcom/dualcore/teracookie/AdCloseController;->exactVungleClose(La/A;JII)Z
 
     move-result v9
@@ -5250,22 +5257,22 @@
     :goto_2
     if-nez v1, :cond_c
 
-    .line 1180
+    .line 1184
     invoke-static {v6, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableSecondaryX(La/A;J)Z
 
-    .line 1181
+    .line 1185
     invoke-static {v3, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableUndismissedPrimary(La/A;J)Z
 
     move-result v1
 
-    .line 1182
+    .line 1186
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
     move-result p0
 
     if-eqz v1, :cond_b
 
-    .line 1186
+    .line 1190
     invoke-static {p2, p3, p0}, Lcom/dualcore/teracookie/AdCloseController;->earlyGestureEligible(JI)Z
 
     move-result p0
@@ -5274,7 +5281,7 @@
 
     goto :goto_3
 
-    .line 1189
+    .line 1193
     :cond_8
     invoke-static {p1, v3, p2, p3}, Lcom/dualcore/teracookie/VunglePixelGate;->allowPrimaryXTouch(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;J)Z
 
@@ -5284,13 +5291,13 @@
 
     return v0
 
-    .line 1192
+    .line 1196
     :cond_9
     const-class p0, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p0
 
-    .line 1193
+    .line 1197
     :try_start_4
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->earlyGestureAttempted:Z
 
@@ -5300,11 +5307,11 @@
 
     return v0
 
-    .line 1194
+    .line 1198
     :cond_a
     sput-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->earlyGestureAttempted:Z
 
-    .line 1195
+    .line 1199
     monitor-exit p0
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
@@ -5315,12 +5322,12 @@
 
     move-object v2, p1
 
-    .line 1196
+    .line 1200
     invoke-static/range {v2 .. v7}, Lcom/dualcore/teracookie/AdCloseController;->dispatchVerifiedLateGesture(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;IIZZ)Z
 
     move-result p0
 
-    .line 1198
+    .line 1202
     const-string p1, "TBHelper"
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -5352,7 +5359,7 @@
     :catchall_1
     move-exception p1
 
-    .line 1195
+    .line 1199
     :try_start_5
     monitor-exit p0
     :try_end_5
@@ -5364,11 +5371,11 @@
     :goto_3
     return v0
 
-    .line 1203
+    .line 1207
     :cond_c
     invoke-static {v6, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableUndismissedPrimary(La/A;J)Z
 
-    .line 1204
+    .line 1208
     invoke-static {v1, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableSecondaryX(La/A;J)Z
 
     move-result p0
@@ -5377,13 +5384,13 @@
 
     return v0
 
-    .line 1205
+    .line 1209
     :cond_d
     const-class p0, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p0
 
-    .line 1206
+    .line 1210
     :try_start_6
     sget-boolean v3, Lcom/dualcore/teracookie/AdCloseController;->secondaryXAttempted:Z
 
@@ -5393,11 +5400,11 @@
 
     return v0
 
-    .line 1207
+    .line 1211
     :cond_e
     sput-boolean v2, Lcom/dualcore/teracookie/AdCloseController;->secondaryXAttempted:Z
 
-    .line 1208
+    .line 1212
     monitor-exit p0
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_3
@@ -5410,29 +5417,29 @@
 
     move-object v3, v1
 
-    .line 1209
+    .line 1213
     invoke-static/range {v2 .. v7}, Lcom/dualcore/teracookie/AdCloseController;->dispatchVerifiedLateGesture(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;IIZZ)Z
 
     move-result p0
 
-    .line 1211
+    .line 1215
     const-class p1, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p1
 
     if-eqz p0, :cond_f
 
-    .line 1212
+    .line 1216
     :try_start_7
     sput-wide p2, Lcom/dualcore/teracookie/AdCloseController;->secondaryDispatchAgeMs:J
 
-    .line 1213
+    .line 1217
     :cond_f
     monitor-exit p1
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_2
 
-    .line 1215
+    .line 1219
     :try_start_8
     const-string p1, "TBHelper"
 
@@ -5450,7 +5457,7 @@
 
     invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1217
+    .line 1221
     invoke-virtual {v1}, La/A;->a()I
 
     move-result p2
@@ -5481,7 +5488,7 @@
 
     move-result-object p2
 
-    .line 1215
+    .line 1219
     invoke-static {p1, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_8
     .catch Ljava/lang/RuntimeException; {:try_start_8 .. :try_end_8} :catch_0
@@ -5492,7 +5499,7 @@
     :catchall_2
     move-exception p0
 
-    .line 1213
+    .line 1217
     :try_start_9
     monitor-exit p1
     :try_end_9
@@ -5503,7 +5510,7 @@
     :catchall_3
     move-exception p1
 
-    .line 1208
+    .line 1212
     :try_start_a
     monitor-exit p0
     :try_end_a
@@ -5517,7 +5524,7 @@
     :catchall_4
     move-exception p0
 
-    .line 1148
+    .line 1152
     :try_start_b
     monitor-exit v1
     :try_end_b
@@ -5549,7 +5556,7 @@
 
     if-eqz p1, :cond_b
 
-    .line 509
+    .line 513
     const-string v1, "com.dubox.drive"
 
     iget-object v2, p1, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
@@ -5560,19 +5567,19 @@
 
     if-eqz v1, :cond_b
 
-    .line 510
+    .line 514
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->isVungleCloseRecent()Z
 
     move-result v1
 
     if-eqz v1, :cond_b
 
-    .line 512
+    .line 516
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
     move-result v1
 
-    .line 511
+    .line 515
     invoke-static {p2, p3, v1}, Lcom/dualcore/teracookie/AdCloseController;->verifiedOneBackEligible(JI)Z
 
     move-result v1
@@ -5581,7 +5588,7 @@
 
     goto/16 :goto_3
 
-    .line 516
+    .line 520
     :cond_0
     :try_start_0
     invoke-virtual {p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getResources()Landroid/content/res/Resources;
@@ -5592,15 +5599,15 @@
 
     move-result-object v1
 
-    .line 517
+    .line 521
     iget v2, v1, Landroid/util/DisplayMetrics;->widthPixels:I
 
-    .line 518
+    .line 522
     iget v1, v1, Landroid/util/DisplayMetrics;->heightPixels:I
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_2
 
-    .line 523
+    .line 527
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v3
@@ -5623,7 +5630,7 @@
 
     if-eqz v5, :cond_1
 
-    .line 524
+    .line 528
     const-string v6, "com.dubox.drive"
 
     iget-object v7, v5, La/A;->a:Ljava/lang/String;
@@ -5636,7 +5643,7 @@
 
     goto :goto_0
 
-    .line 525
+    .line 529
     :cond_2
     const-string v6, "android-product-view-close-button"
 
@@ -5652,7 +5659,7 @@
 
     iget-object v7, v5, La/A;->c:Ljava/lang/String;
 
-    .line 526
+    .line 530
     invoke-virtual {v6, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v6
@@ -5661,7 +5668,7 @@
 
     goto :goto_1
 
-    .line 527
+    .line 531
     :cond_3
     invoke-static {v5, p2, p3, v2, v1}, Lcom/dualcore/teracookie/AdCloseController;->exactVungleClose(La/A;JII)Z
 
@@ -5688,14 +5695,14 @@
     :cond_7
     if-eqz v4, :cond_b
 
-    .line 531
+    .line 535
     invoke-static {v4, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableUndismissedPrimary(La/A;J)Z
 
     move-result v3
 
     if-eqz v3, :cond_b
 
-    .line 532
+    .line 536
     invoke-static {p1, v4, v2, v1, v0}, Lcom/dualcore/teracookie/AdCloseController;->actOnExactLiveNode(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;IIZ)Z
 
     move-result v1
@@ -5704,26 +5711,26 @@
 
     goto :goto_3
 
-    .line 533
+    .line 537
     :cond_8
     const-class v1, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter v1
 
-    .line 535
+    .line 539
     :try_start_1
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
     move-result p0
 
-    .line 534
+    .line 538
     invoke-static {p2, p3, p0}, Lcom/dualcore/teracookie/AdCloseController;->verifiedOneBackEligible(JI)Z
 
     move-result p0
 
     if-nez p0, :cond_9
 
-    .line 535
+    .line 539
     monitor-exit v1
 
     return v0
@@ -5731,15 +5738,15 @@
     :cond_9
     const/4 p0, 0x1
 
-    .line 536
+    .line 540
     sput-boolean p0, Lcom/dualcore/teracookie/AdCloseController;->oneBackAttempted:Z
 
-    .line 537
+    .line 541
     monitor-exit v1
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .line 540
+    .line 544
     :try_start_2
     invoke-virtual {p1, p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
@@ -5747,7 +5754,7 @@
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
 
-    .line 542
+    .line 546
     :catch_0
     const-class p1, Lcom/dualcore/teracookie/AdCloseController;
 
@@ -5755,23 +5762,23 @@
 
     if-eqz v0, :cond_a
 
-    .line 544
+    .line 548
     :try_start_3
     sput-boolean p0, Lcom/dualcore/teracookie/AdCloseController;->oneBackPendingCredit:Z
 
     goto :goto_2
 
-    .line 546
+    .line 550
     :cond_a
     sput-boolean p0, Lcom/dualcore/teracookie/AdCloseController;->oneBackDisabledForSession:Z
 
-    .line 548
+    .line 552
     :goto_2
     monitor-exit p1
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 550
+    .line 554
     :try_start_4
     const-string p0, "TBHelper"
 
@@ -5809,7 +5816,7 @@
     :catchall_0
     move-exception p0
 
-    .line 548
+    .line 552
     :try_start_5
     monitor-exit p1
     :try_end_5
@@ -5820,7 +5827,7 @@
     :catchall_1
     move-exception p0
 
-    .line 537
+    .line 541
     :try_start_6
     monitor-exit v1
     :try_end_6
@@ -5849,7 +5856,7 @@
 
     const/4 v0, 0x0
 
-    .line 1068
+    .line 1072
     :try_start_0
     invoke-virtual {p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getResources()Landroid/content/res/Resources;
 
@@ -5859,20 +5866,20 @@
 
     move-result-object v1
 
-    .line 1069
+    .line 1073
     iget v4, v1, Landroid/util/DisplayMetrics;->widthPixels:I
 
-    .line 1070
+    .line 1074
     iget v5, v1, Landroid/util/DisplayMetrics;->heightPixels:I
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
 
-    .line 1074
+    .line 1078
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
     move-result v1
 
-    .line 1077
+    .line 1081
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -5901,7 +5908,7 @@
 
     if-eqz v7, :cond_0
 
-    .line 1078
+    .line 1082
     const-string v9, "com.dubox.drive"
 
     iget-object v10, v7, La/A;->a:Ljava/lang/String;
@@ -5918,7 +5925,7 @@
 
     goto :goto_0
 
-    .line 1079
+    .line 1083
     :cond_1
     const-string v9, "android-product-view-close-button"
 
@@ -5932,7 +5939,7 @@
 
     move v6, v8
 
-    .line 1080
+    .line 1084
     :cond_2
     invoke-static {v7, p2, p3, v4, v5}, Lcom/dualcore/teracookie/AdCloseController;->exactVungleClose(La/A;JII)Z
 
@@ -5945,7 +5952,7 @@
     :cond_3
     if-eqz v3, :cond_4
 
-    .line 1082
+    .line 1086
     invoke-static {v2, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableUndismissedPrimary(La/A;J)Z
 
     return v0
@@ -5955,7 +5962,7 @@
 
     goto :goto_0
 
-    .line 1087
+    .line 1091
     :cond_5
     invoke-static {p2, p3, v1, v6}, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryEligible(JIZ)Z
 
@@ -5967,7 +5974,7 @@
 
     goto :goto_2
 
-    .line 1092
+    .line 1096
     :cond_6
     invoke-static {v3, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableUndismissedPrimary(La/A;J)Z
 
@@ -5977,7 +5984,7 @@
 
     return v0
 
-    .line 1093
+    .line 1097
     :cond_7
     invoke-static {p1, v3, p2, p3}, Lcom/dualcore/teracookie/VunglePixelGate;->allowPrimaryXTouch(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;J)Z
 
@@ -5987,13 +5994,13 @@
 
     return v0
 
-    .line 1096
+    .line 1100
     :cond_8
     const-class p0, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p0
 
-    .line 1097
+    .line 1101
     :try_start_1
     invoke-static {p2, p3, v1, v6}, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryEligible(JIZ)Z
 
@@ -6001,16 +6008,16 @@
 
     if-nez v1, :cond_9
 
-    .line 1098
+    .line 1102
     monitor-exit p0
 
     return v0
 
-    .line 1100
+    .line 1104
     :cond_9
     sput-boolean v8, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryAttempted:Z
 
-    .line 1101
+    .line 1105
     monitor-exit p0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
@@ -6021,23 +6028,23 @@
 
     move-object v2, p1
 
-    .line 1106
+    .line 1110
     invoke-static/range {v2 .. v7}, Lcom/dualcore/teracookie/AdCloseController;->dispatchVerifiedLateGesture(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;IIZZ)Z
 
     move-result p0
 
     if-eqz p0, :cond_a
 
-    .line 1109
+    .line 1113
     const-class p1, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p1
 
-    .line 1110
+    .line 1114
     :try_start_2
     sput-boolean v8, Lcom/dualcore/teracookie/AdCloseController;->postSecondaryPrimaryPendingCredit:Z
 
-    .line 1111
+    .line 1115
     monitor-exit p1
 
     goto :goto_1
@@ -6051,7 +6058,7 @@
 
     throw p0
 
-    .line 1114
+    .line 1118
     :cond_a
     :goto_1
     :try_start_3
@@ -6091,7 +6098,7 @@
     :catchall_1
     move-exception p1
 
-    .line 1101
+    .line 1105
     :try_start_4
     monitor-exit p0
     :try_end_4
@@ -6099,7 +6106,7 @@
 
     throw p1
 
-    .line 1089
+    .line 1093
     :cond_b
     :goto_2
     invoke-static {v2, p2, p3}, Lcom/dualcore/teracookie/AdCloseController;->stableUndismissedPrimary(La/A;J)Z
@@ -6121,19 +6128,19 @@
 
     if-ltz v1, :cond_d
 
-    .line 1246
+    .line 1250
     const-string v1, "com.dubox.drive"
 
     iget-object v2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
-    .line 1247
+    .line 1251
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
     if-eqz v1, :cond_d
 
-    .line 1248
+    .line 1252
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->isVungleCloseRecent()Z
 
     move-result v1
@@ -6142,7 +6149,7 @@
 
     goto/16 :goto_1
 
-    .line 1251
+    .line 1255
     :cond_0
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
@@ -6153,7 +6160,7 @@
 
     if-eqz v1, :cond_d
 
-    .line 1255
+    .line 1259
     invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
 
     move-result v2
@@ -6162,7 +6169,7 @@
 
     goto/16 :goto_1
 
-    .line 1259
+    .line 1263
     :cond_1
     :try_start_1
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getResources()Landroid/content/res/Resources;
@@ -6173,15 +6180,15 @@
 
     move-result-object v2
 
-    .line 1260
+    .line 1264
     iget v3, v2, Landroid/util/DisplayMetrics;->widthPixels:I
 
-    .line 1261
+    .line 1265
     iget v2, v2, Landroid/util/DisplayMetrics;->heightPixels:I
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
 
-    .line 1267
+    .line 1271
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v4
@@ -6204,7 +6211,7 @@
 
     if-eqz v6, :cond_2
 
-    .line 1268
+    .line 1272
     const-string v7, "com.dubox.drive"
 
     iget-object v8, v6, La/A;->a:Ljava/lang/String;
@@ -6220,14 +6227,14 @@
     :cond_3
     const-wide/32 v7, 0xafc8
 
-    .line 1269
+    .line 1273
     invoke-static {v6, v7, v8, v3, v2}, Lcom/dualcore/teracookie/AdCloseController;->exactVungleClose(La/A;JII)Z
 
     move-result v7
 
     if-nez v7, :cond_4
 
-    .line 1270
+    .line 1274
     invoke-static {v6, v3, v2}, Lcom/dualcore/teracookie/AdCloseController;->exactVungleCloseIgnoringAge(La/A;II)Z
 
     move-result v7
@@ -6249,17 +6256,17 @@
     :cond_6
     if-nez v5, :cond_7
 
-    .line 1277
+    .line 1281
     invoke-static {v1}, Lcom/dualcore/teracookie/AdCountdownProbe;->vungleCountdownVisible(Ljava/util/List;)Z
 
     move-result p0
 
-    .line 1276
+    .line 1280
     invoke-static {p1, p2, p0, v0}, Lcom/dualcore/teracookie/AdCloseController;->countdownExpiredSignal(JZZ)Z
 
     return v0
 
-    .line 1280
+    .line 1284
     :cond_7
     invoke-static {v1}, Lcom/dualcore/teracookie/AdCountdownProbe;->vungleCountdownVisible(Ljava/util/List;)Z
 
@@ -6267,7 +6274,7 @@
 
     const/4 v4, 0x1
 
-    .line 1286
+    .line 1290
     invoke-static {p1, p2, v1, v4}, Lcom/dualcore/teracookie/AdCloseController;->rewardEarlyCloseEligible(JZZ)Z
 
     move-result v1
@@ -6276,13 +6283,13 @@
 
     return v0
 
-    .line 1291
+    .line 1295
     :cond_8
     const-class v1, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter v1
 
-    .line 1292
+    .line 1296
     :try_start_2
     sget-boolean v6, Lcom/dualcore/teracookie/AdCloseController;->rewardEarlyCloseAttempted:Z
 
@@ -6292,16 +6299,16 @@
 
     return v0
 
-    .line 1293
+    .line 1297
     :cond_9
     sput-boolean v4, Lcom/dualcore/teracookie/AdCloseController;->rewardEarlyCloseAttempted:Z
 
-    .line 1294
+    .line 1298
     monitor-exit v1
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    .line 1295
+    .line 1299
     invoke-static {p0, v5, p1, p2}, Lcom/dualcore/teracookie/VunglePixelGate;->allowPrimaryXTouch(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;J)Z
 
     move-result v1
@@ -6310,7 +6317,7 @@
 
     return v0
 
-    .line 1296
+    .line 1300
     :cond_a
     invoke-static {p0, v5, v3, v2}, Lcom/dualcore/teracookie/AdCloseController;->clickExactLiveNode(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;II)Z
 
@@ -6320,13 +6327,13 @@
 
     return v0
 
-    .line 1298
+    .line 1302
     :cond_b
     const-class p0, Lcom/dualcore/teracookie/AdCloseController;
 
     monitor-enter p0
 
-    .line 1299
+    .line 1303
     :try_start_3
     sget v0, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
@@ -6334,10 +6341,10 @@
 
     sput v0, Lcom/dualcore/teracookie/AdCloseController;->vungleCloseAttemptCount:I
 
-    .line 1300
+    .line 1304
     sput-boolean v4, Lcom/dualcore/teracookie/AdCloseController;->primaryXDispatchAccepted:Z
 
-    .line 1301
+    .line 1305
     sget-wide v0, Lcom/dualcore/teracookie/AdCloseController;->firstPrimaryAcceptedAtAgeMs:J
 
     const-wide/16 v2, 0x0
@@ -6348,13 +6355,13 @@
 
     sput-wide p1, Lcom/dualcore/teracookie/AdCloseController;->firstPrimaryAcceptedAtAgeMs:J
 
-    .line 1302
+    .line 1306
     :cond_c
     monitor-exit p0
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 1304
+    .line 1308
     :try_start_4
     const-string p0, "TBHelper"
 
@@ -6386,7 +6393,7 @@
     :catchall_0
     move-exception p1
 
-    .line 1302
+    .line 1306
     :try_start_5
     monitor-exit p0
     :try_end_5
@@ -6397,7 +6404,7 @@
     :catchall_1
     move-exception p0
 
-    .line 1294
+    .line 1298
     :try_start_6
     monitor-exit v1
     :try_end_6
@@ -6418,7 +6425,7 @@
 
     monitor-enter v0
 
-    .line 473
+    .line 477
     :try_start_0
     sget-boolean v1, Lcom/dualcore/teracookie/AdCloseController;->oneBackAttempted:Z
 
@@ -6490,14 +6497,14 @@
 
     if-eqz v1, :cond_0
 
-    .line 482
+    .line 486
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/AdCloseController;->countdownQuietLongEnough(J)Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    .line 483
+    .line 487
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->rewardCountdownActive()Z
 
     move-result p0
@@ -6527,7 +6534,7 @@
     :cond_0
     const/4 p0, 0x0
 
-    .line 473
+    .line 477
     :goto_0
     monitor-exit v0
 
@@ -6579,7 +6586,7 @@
 
     goto/16 :goto_1
 
-    .line 801
+    .line 805
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
@@ -6589,7 +6596,7 @@
 
     return-object v0
 
-    .line 805
+    .line 809
     :cond_1
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -6617,7 +6624,7 @@
 
     if-eqz v4, :cond_2
 
-    .line 806
+    .line 810
     iget-boolean v5, v4, La/A;->h:Z
 
     if-eqz v5, :cond_2
@@ -6638,7 +6645,7 @@
 
     goto :goto_0
 
-    .line 807
+    .line 811
     :cond_3
     invoke-static {v4, p1, p2, p3, p4}, Lcom/dualcore/teracookie/AdCloseController;->exactVungleClose(La/A;JII)Z
 
@@ -6650,7 +6657,7 @@
 
     move v1, v6
 
-    .line 808
+    .line 812
     :cond_4
     const-string v5, "android-product-view-install-button"
 
@@ -6666,7 +6673,7 @@
 
     iget-object v5, v4, La/A;->b:Ljava/lang/String;
 
-    .line 809
+    .line 813
     invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v5
@@ -6675,7 +6682,7 @@
 
     move v2, v6
 
-    .line 812
+    .line 816
     :cond_5
     const-string v5, "android-product-view-close-button"
 
@@ -6693,7 +6700,7 @@
 
     iget-object v5, v4, La/A;->b:Ljava/lang/String;
 
-    .line 813
+    .line 817
     invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v5
@@ -6702,7 +6709,7 @@
 
     goto :goto_0
 
-    .line 814
+    .line 818
     :cond_6
     iget v5, v4, La/A;->k:I
 
@@ -6710,19 +6717,19 @@
 
     sub-int/2addr v5, v6
 
-    .line 815
+    .line 819
     iget v6, v4, La/A;->l:I
 
     iget v7, v4, La/A;->j:I
 
     sub-int/2addr v6, v7
 
-    .line 816
+    .line 820
     invoke-virtual {v4}, La/A;->a()I
 
     move-result v7
 
-    .line 817
+    .line 821
     invoke-virtual {v4}, La/A;->b()I
 
     move-result v8
@@ -6744,7 +6751,7 @@
     :cond_7
     mul-int/lit8 v5, p3, 0x55
 
-    .line 819
+    .line 823
     div-int/lit8 v5, v5, 0x64
 
     if-lt v7, v5, :cond_2

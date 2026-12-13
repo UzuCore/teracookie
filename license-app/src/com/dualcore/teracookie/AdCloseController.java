@@ -258,15 +258,19 @@ public final class AdCloseController {
      * 1080x2400 made the same X invisible on a 720-wide phone.
      */
     static boolean isVerifiedTopRightClose(a.A node, int screenW, int screenH) {
-        if (node == null || !node.h || !node.g || !node.f
+        if (node == null || !node.h || !node.g
                 || !HOST.equals(node.a) || node.c == null
                 || screenW <= 0 || screenH <= 0) {
             return false;
         }
         String id = node.c.toLowerCase(Locale.ROOT);
-        boolean named = id.equals("close") || id.endsWith(":id/close")
+        // MBridge WebView endcards (e.g. TikTok) render the DOM close button as
+        // bare id="close" with clickable=false (JS handles touch events directly).
+        boolean bareWebClose = id.equals("close");
+        boolean named = bareWebClose || id.endsWith(":id/close")
                 || id.endsWith(":id/mbridge_rl_playing_close");
         if (!named) return false;
+        if (!node.f && !bareWebClose) return false;
         int w = node.k - node.i;
         int h = node.l - node.j;
         if (!closeSized(w, h, screenW, screenH, 15, 150)) return false;
