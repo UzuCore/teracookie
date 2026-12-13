@@ -2200,6 +2200,15 @@ public final class Automation {
                 hasUpdatePrompt = true;
             }
             String label = text(node).trim();
+            if (label.equals("백업 잠시 보류")) {
+                boolean ok = tapNodeOrBlind(s, node);
+                android.util.Log.i("TBHelper",
+                        "event gift_card_event_popup_closed {\"label\":\"백업 잠시 보류\",\"x\":"
+                                + node.a() + ",\"y\":" + node.b()
+                                + ",\"dispatchAccepted\":" + ok + "}");
+                sleepBriefly(800L);
+                return ok;
+            }
             if (label.equals("포기하기")) {
                 giveUpNode = node;
             } else if (label.contains("열어보시고 더 많은") || label.equals("지금 열기")) {
@@ -8973,6 +8982,24 @@ public final class Automation {
                     if (tapped) {
                         Thread.sleep(1500L);
                         return true;
+                    }
+                }
+            }
+            if (host) {
+                for (a.A node : nodes) {
+                    if (node == null || !node.h) {
+                        continue;
+                    }
+                    String label = text(node).trim();
+                    if (label.equals("백업 잠시 보류")) {
+                        boolean tapped = tapNodeOrBlind(s, node);
+                        android.util.Log.i("TBHelper",
+                                "event startup_popup_dismissed {\"label\":\"백업 잠시 보류\",\"accepted\":"
+                                        + tapped + "}");
+                        if (tapped) {
+                            Thread.sleep(1000L);
+                            return true;
+                        }
                     }
                 }
             }
