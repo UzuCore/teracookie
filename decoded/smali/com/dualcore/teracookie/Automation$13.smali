@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation;->awaitSettingsOpen(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
+    value = Lcom/dualcore/teracookie/Automation;->forceStopHost(Ljava/lang/Object;)Z
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field final synthetic val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
+.field final synthetic val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
 
 # direct methods
@@ -30,8 +30,8 @@
         }
     .end annotation
 
-    .line 5347
-    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$13;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
+    .line 5376
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$13;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -43,44 +43,22 @@
 .method public holds()Z
     .locals 1
 
-    .line 5349
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$13;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
+    .line 5378
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$13;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$900(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$13;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
-
-    iget-object v0, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
-
-    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->isSettingsPackage(Ljava/lang/String;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$13;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
-
-    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$700(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
+    invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
 
-    if-eqz v0, :cond_0
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->accountIdFromNodes(Ljava/util/List;)Ljava/lang/String;
 
-    goto :goto_0
+    move-result-object v0
 
-    :cond_0
-    const/4 v0, 0x0
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
-    goto :goto_1
+    move-result v0
 
-    :cond_1
-    :goto_0
-    const/4 v0, 0x1
+    xor-int/lit8 v0, v0, 0x1
 
-    :goto_1
     return v0
 .end method

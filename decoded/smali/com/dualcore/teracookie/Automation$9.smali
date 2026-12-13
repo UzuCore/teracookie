@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation;->forceStopHost(Ljava/lang/Object;)Z
+    value = Lcom/dualcore/teracookie/Automation;->forceStopPackage(Ljava/lang/Object;Ljava/lang/String;)Z
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 5231
+    .line 5263
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$9;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,14 +43,19 @@
 .method public holds()Z
     .locals 1
 
-    .line 5233
+    .line 5265
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$9;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$700(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$800(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
+
+    .line 5266
+    iget-boolean v0, v0, La/A;->g:Z
+
+    if-nez v0, :cond_0
 
     const/4 v0, 0x1
 

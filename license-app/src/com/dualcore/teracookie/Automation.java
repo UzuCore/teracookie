@@ -2715,12 +2715,16 @@ public final class Automation {
         return age;
     }
 
-    /** The small persistent chip that names the ad family and creative type. */
+    /** The persistent top monitoring bar that names the ad family, creative type, and pause button. */
     private static volatile android.view.View adFamilyLabelView;
+    private static volatile android.widget.TextView adFamilyLabelText;
+    private static volatile android.view.View adFamilyLabelCard;
     private static volatile android.view.WindowManager adFamilyLabelWindow;
     private static volatile boolean adFamilyLabelRequested;
     private static volatile String adFamilyLabelFamily = "";
     private static volatile String adFamilyLabelType = "";
+    private static volatile boolean pendingOverlayStopPrompt;
+    private static volatile android.app.Dialog overlayStopDialog;
 
     /**
      * Shows or updates the ad-family chip.
@@ -2753,9 +2757,9 @@ public final class Automation {
         // chip, not remove and re-add it. The remove/add handoff could leave the
         // new view detached (measured 2026-12-10 16:39: the second "shown" log
         // fired but no overlay window existed).
-        if (adFamilyLabelView instanceof android.widget.TextView) {
-            final android.widget.TextView existing =
-                    (android.widget.TextView) adFamilyLabelView;
+        if (adFamilyLabelText != null) {
+            final android.widget.TextView existing = adFamilyLabelText;
+            final android.view.View existingCard = adFamilyLabelCard;
             adFamilyLabelFamily = family;
             adFamilyLabelType = safeType;
             try {
@@ -2766,17 +2770,24 @@ public final class Automation {
                                 try {
                                     existing.setText(
                                             adFamilyChipText(family, safeType, chipElapsedSeconds()));
-                                    existing.setBackgroundColor(color);
+                                    if (existingCard != null) {
+                                        android.graphics.drawable.Drawable d = existingCard.getBackground();
+                                        if (d instanceof android.graphics.drawable.GradientDrawable) {
+                                            ((android.graphics.drawable.GradientDrawable) d).setColor(color);
+                                        } else {
+                                            existingCard.setBackgroundColor(color);
+                                        }
+                                    }
                                     android.util.Log.i("TBHelper",
                                             "event ad_family_label_updated {\"family\":\""
                                                     + family + "\",\"type\":\"" + safeType + "\"}");
                                 } catch (RuntimeException ignored) {
-                                    // The chip was removed between the check and this post.
+                                    // The bar was removed between the check and this post.
                                 }
                             }
                         });
             } catch (RuntimeException ignored) {
-                // A missing chip must not disturb the ad.
+                // A missing label must not disturb the ad.
             }
             return;
         }
@@ -2853,50 +2864,105 @@ public final class Automation {
     }
 
     private static void addAdFamilyLabelOnMain(
-            android.view.WindowManager wm, RewardAccessibilityService ctx,
+            android.view.WindowManager wm, final RewardAccessibilityService ctx,
             String family, String type, String display, int color) {
         if (adFamilyLabelView != null) {
             return;
         }
         try {
+            float density = ctx.getResources().getDisplayMetrics().density;
+            int outerPadH = Math.round(8f * density);
+
+            android.widget.FrameLayout wrapper = new android.widget.FrameLayout(ctx);
+            wrapper.setPadding(outerPadH, 0, outerPadH, 0);
+
+            android.widget.LinearLayout bar = new android.widget.LinearLayout(ctx);
+            bar.setOrientation(android.widget.LinearLayout.HORIZONTAL);
+            bar.setGravity(android.view.Gravity.CENTER_VERTICAL);
+            bar.setPadding(Math.round(12f * density), Math.round(6f * density),
+                    Math.round(8f * density), Math.round(6f * density));
+            android.graphics.drawable.GradientDrawable barBg =
+                    new android.graphics.drawable.GradientDrawable();
+            barBg.setColor(color);
+            barBg.setCornerRadius(10f * density);
+            bar.setBackground(barBg);
+
+            android.widget.LinearLayout leftCol = new android.widget.LinearLayout(ctx);
+            leftCol.setOrientation(android.widget.LinearLayout.VERTICAL);
+
+            android.widget.TextView header = new android.widget.TextView(ctx);
+            header.setText("테라쫀쿠 모니터링");
+            header.setTextColor(0xCCFFFFFF);
+            header.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 9f);
+            header.setIncludeFontPadding(false);
+
             android.widget.TextView text = new android.widget.TextView(ctx);
             text.setText(display);
             text.setTextColor(0xFFFFFFFF);
-            text.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 11f);
+            text.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 12f);
             text.setTypeface(text.getTypeface(), android.graphics.Typeface.BOLD);
-            text.setGravity(android.view.Gravity.CENTER);
-            // Padding is in dp so the chip keeps the same visual size on a
-            // 720p phone (density 2.0) and a 1440p one (density 3.5+). The old
-            // 16x5 px padding shrank to ~5x1.7 dp at high density and grew on
-            // low-density phones.
-            float density = ctx.getResources().getDisplayMetrics().density;
-            text.setPadding(Math.round(8f * density), Math.round(2.5f * density),
-                    Math.round(8f * density), Math.round(2.5f * density));
-            text.setBackgroundColor(color);
+            text.setIncludeFontPadding(false);
+            text.setPadding(0, Math.round(2f * density), 0, 0);
+
+            leftCol.addView(header);
+            leftCol.addView(text);
+
+            android.widget.LinearLayout.LayoutParams leftLp =
+                    new android.widget.LinearLayout.LayoutParams(
+                            0, android.view.ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+            bar.addView(leftCol, leftLp);
+
+            android.widget.TextView pauseBtn = new android.widget.TextView(ctx);
+            pauseBtn.setText("일시정지");
+            pauseBtn.setTextColor(0xFFFFFFFF);
+            pauseBtn.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 11f);
+            pauseBtn.setTypeface(pauseBtn.getTypeface(), android.graphics.Typeface.BOLD);
+            pauseBtn.setGravity(android.view.Gravity.CENTER);
+            pauseBtn.setPadding(Math.round(11f * density), Math.round(5f * density),
+                    Math.round(11f * density), Math.round(5f * density));
+            android.graphics.drawable.GradientDrawable btnBg =
+                    new android.graphics.drawable.GradientDrawable();
+            btnBg.setColor(0x38000000);
+            btnBg.setCornerRadius(8f * density);
+            btnBg.setStroke(Math.max(1, Math.round(1f * density)), 0x55FFFFFF);
+            pauseBtn.setBackground(btnBg);
+            pauseBtn.setClickable(true);
+            pauseBtn.setOnClickListener(new android.view.View.OnClickListener() {
+                @Override
+                public void onClick(android.view.View v) {
+                    onAdOverlayPauseTapped(ctx);
+                }
+            });
+
+            android.widget.LinearLayout.LayoutParams btnLp =
+                    new android.widget.LinearLayout.LayoutParams(
+                            android.view.ViewGroup.LayoutParams.WRAP_CONTENT,
+                            android.view.ViewGroup.LayoutParams.WRAP_CONTENT);
+            btnLp.setMarginStart(Math.round(8f * density));
+            bar.addView(pauseBtn, btnLp);
+
+            wrapper.addView(bar, new android.widget.FrameLayout.LayoutParams(
+                    android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                    android.view.ViewGroup.LayoutParams.WRAP_CONTENT));
 
             android.view.WindowManager.LayoutParams lp =
                     new android.view.WindowManager.LayoutParams(
-                            android.view.WindowManager.LayoutParams.WRAP_CONTENT,
+                            android.view.WindowManager.LayoutParams.MATCH_PARENT,
                             android.view.WindowManager.LayoutParams.WRAP_CONTENT,
                             android.view.WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY,
                             android.view.WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE
-                                    | android.view.WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
                                     | android.view.WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN
                                     | android.view.WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
                             android.graphics.PixelFormat.TRANSLUCENT);
-            // Left side, lower than the top-left CTA row. The user asked to keep
-            // it on the left but move it down so it does not sit over a left-side
-            // Google Play button. The top-right X stays clear. The window is
-            // NOT_TOUCHABLE, so it never blocks a click even when it overlaps.
             lp.gravity = android.view.Gravity.TOP | android.view.Gravity.LEFT;
-            lp.x = Math.round(8f * density);
-            // 110 dp below the status bar keeps the same visual place on
-            // 720p, 1080p and 1440p phones; a fixed 300 px moved up on taller
-            // screens and could sit on the top-left CTA row.
+            lp.x = 0;
+            // 110 dp below the status bar keeps the bar below top CTA/close buttons.
             lp.y = Math.round(110f * density);
 
-            wm.addView(text, lp);
-            adFamilyLabelView = text;
+            wm.addView(wrapper, lp);
+            adFamilyLabelView = wrapper;
+            adFamilyLabelText = text;
+            adFamilyLabelCard = bar;
             adFamilyLabelWindow = wm;
             adFamilyLabelFamily = family;
             adFamilyLabelType = type;
@@ -2907,7 +2973,7 @@ public final class Automation {
             } catch (RuntimeException ignored) {
                 // Logging only.
             }
-            startAdFamilyLabelLifetime(wm, text, ctx);
+            startAdFamilyLabelLifetime(wm, wrapper, text, ctx);
         } catch (RuntimeException e) {
             adFamilyLabelRequested = false;
             adFamilyLabelFamily = "";
@@ -2915,10 +2981,27 @@ public final class Automation {
         }
     }
 
-    /** Removes the chip as soon as the ad screen is gone. */
+    /** Called when the user taps the "일시정지" button on the ad monitoring bar. */
+    private static void onAdOverlayPauseTapped(RewardAccessibilityService ctx) {
+        try {
+            pendingOverlayStopPrompt = true;
+            android.util.Log.i("TBHelper", "event ad_overlay_pause_tapped {}");
+            hideAdFamilyLabel();
+            Intent intent = new Intent(ctx, MainActivity.class);
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                    | Intent.FLAG_ACTIVITY_SINGLE_TOP
+                    | Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
+            ctx.startActivity(intent);
+        } catch (RuntimeException ignored) {
+            pendingOverlayStopPrompt = false;
+        }
+    }
+
+    /** Removes the monitoring bar as soon as the ad screen is gone. */
     private static void startAdFamilyLabelLifetime(
             final android.view.WindowManager wm,
             final android.view.View view,
+            final android.widget.TextView labelText,
             final RewardAccessibilityService ctx) {
         final android.os.Handler handler =
                 new android.os.Handler(android.os.Looper.getMainLooper());
@@ -2942,10 +3025,10 @@ public final class Automation {
                     return;
                 }
                 int seconds = chipElapsedSeconds();
-                if (seconds != lastSecond[0] && view instanceof android.widget.TextView) {
+                if (seconds != lastSecond[0] && labelText != null) {
                     lastSecond[0] = seconds;
                     try {
-                        ((android.widget.TextView) view).setText(
+                        labelText.setText(
                                 adFamilyChipText(adFamilyLabelFamily,
                                         adFamilyLabelType, seconds));
                         if (seconds > 0 && seconds % 10 == 0) {
@@ -2953,7 +3036,7 @@ public final class Automation {
                                     "event ad_family_label_tick {\"seconds\":" + seconds + "}");
                         }
                     } catch (RuntimeException ignored) {
-                        // The chip was removed between the check and this tick.
+                        // The bar was removed between the check and this tick.
                     }
                 }
                 handler.postDelayed(this, 300L);
@@ -2971,6 +3054,8 @@ public final class Automation {
         }
         if (adFamilyLabelView == view) {
             adFamilyLabelView = null;
+            adFamilyLabelText = null;
+            adFamilyLabelCard = null;
             adFamilyLabelWindow = null;
             adFamilyLabelRequested = false;
             adFamilyLabelFamily = "";
@@ -2990,6 +3075,8 @@ public final class Automation {
         final android.view.View view = adFamilyLabelView;
         final android.view.WindowManager wm = adFamilyLabelWindow;
         adFamilyLabelView = null;
+        adFamilyLabelText = null;
+        adFamilyLabelCard = null;
         adFamilyLabelWindow = null;
         adFamilyLabelRequested = false;
         adFamilyLabelFamily = "";
@@ -11290,6 +11377,7 @@ public final class Automation {
             fillPill(a);
             fillTimeline(a);
             fillAccounts(a);
+            maybeShowOverlayStopPrompt(a);
         } catch (RuntimeException ignored) {
             // the screen is display-only; never let it break the run
         }
@@ -12402,6 +12490,122 @@ public final class Automation {
         w.setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(0));
         w.setDimAmount(.32f);
         w.setLayout(Math.min(dp(a,380),a.getResources().getDisplayMetrics().widthPixels-dp(a,40)),-2);
+        dialog.show();
+    }
+
+    /**
+     * Shows a confirmation dialog when the user returns to the app via the
+     * "일시정지" button on the ad monitoring bar.
+     */
+    private static void maybeShowOverlayStopPrompt(final MainActivity a) {
+        if (!pendingOverlayStopPrompt) {
+            return;
+        }
+        pendingOverlayStopPrompt = false;
+        if (a.isFinishing()) {
+            return;
+        }
+        try {
+            if (overlayStopDialog != null && overlayStopDialog.isShowing()) {
+                return;
+            }
+        } catch (RuntimeException ignored) {
+            overlayStopDialog = null;
+        }
+        final android.app.Dialog dialog = new android.app.Dialog(a);
+        overlayStopDialog = dialog;
+        dialog.requestWindowFeature(android.view.Window.FEATURE_NO_TITLE);
+        android.widget.LinearLayout card = new android.widget.LinearLayout(a);
+        card.setOrientation(android.widget.LinearLayout.VERTICAL);
+        int pad = dp(a, 20);
+        card.setPadding(pad, dp(a, 28), pad, pad);
+        android.graphics.drawable.GradientDrawable bg = new android.graphics.drawable.GradientDrawable(
+                android.graphics.drawable.GradientDrawable.Orientation.TL_BR,
+                new int[]{0xffe1ecff, 0xfff5f3f2, 0xfff8e6ee});
+        bg.setCornerRadius(dp(a, 30));
+        bg.setStroke(dp(a, 1), 0xbaffffff);
+        card.setBackground(bg);
+        card.addView(promptText(a, "시청을 중지할까요?", 20, true));
+        android.widget.TextView note = promptText(a,
+                "확인을 누르면 자동 시청을 중지합니다.\n취소를 누르면 광고 화면으로 돌아갑니다.", 14, false);
+        note.setPadding(0, dp(a, 12), 0, dp(a, 22));
+        card.addView(note);
+        android.widget.LinearLayout row = new android.widget.LinearLayout(a);
+        android.widget.Button cancel = new android.widget.Button(a);
+        android.widget.Button ok = new android.widget.Button(a);
+        cancel.setText("취소");
+        ok.setText("확인");
+        for (android.widget.Button b : new android.widget.Button[]{cancel, ok}) {
+            b.setStateListAnimator(null);
+            b.setElevation(0);
+            b.setBackgroundTintList(null);
+            GlassSurface.apply(b, b == ok ? "glassDark" : "glassCard");
+            b.setTextColor(b == ok ? 0xffffffff : text(a));
+            b.setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 16);
+            b.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+            b.setPadding(0, 0, 0, 0);
+            b.setMinHeight(dp(a, 54));
+            android.widget.LinearLayout.LayoutParams lp =
+                    new android.widget.LinearLayout.LayoutParams(0, -2, 1);
+            if (b == ok) lp.setMarginStart(dp(a, 8));
+            row.addView(b, lp);
+        }
+        final Runnable resumeHost = new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    Intent host = a.getPackageManager().getLaunchIntentForPackage("com.dubox.drive");
+                    if (host != null) {
+                        host.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                                | Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
+                        a.startActivity(host);
+                    }
+                } catch (RuntimeException ignored) {
+                    // Best effort return to TeraBox.
+                }
+            }
+        };
+        cancel.setOnClickListener(new android.view.View.OnClickListener() {
+            public void onClick(android.view.View v) {
+                overlayStopDialog = null;
+                dialog.dismiss();
+                android.util.Log.i("TBHelper", "event ad_overlay_pause_cancelled {}");
+                resumeHost.run();
+            }
+        });
+        dialog.setOnCancelListener(new android.content.DialogInterface.OnCancelListener() {
+            @Override
+            public void onCancel(android.content.DialogInterface d) {
+                overlayStopDialog = null;
+                android.util.Log.i("TBHelper", "event ad_overlay_pause_cancelled {}");
+                resumeHost.run();
+            }
+        });
+        ok.setOnClickListener(new android.view.View.OnClickListener() {
+            public void onClick(android.view.View v) {
+                overlayStopDialog = null;
+                dialog.dismiss();
+                android.util.Log.i("TBHelper", "event ad_overlay_pause_confirmed {}");
+                try {
+                    RewardAccessibilityService.z(a);
+                } catch (RuntimeException ignored) {
+                    // Fallback ignored.
+                }
+                updateHome(a);
+            }
+        });
+        card.addView(row);
+        android.widget.ScrollView scroll = new android.widget.ScrollView(a);
+        scroll.addView(card);
+        dialog.setContentView(scroll);
+        dialog.setCanceledOnTouchOutside(true);
+        android.view.Window w = dialog.getWindow();
+        if (w != null) {
+            w.setBackgroundDrawable(new android.graphics.drawable.ColorDrawable(0));
+            w.setDimAmount(.32f);
+            w.setLayout(Math.min(dp(a, 380),
+                    a.getResources().getDisplayMetrics().widthPixels - dp(a, 40)), -2);
+        }
         dialog.show();
     }
     public static void styleRunButton(MainActivity a, android.widget.TextView button) {

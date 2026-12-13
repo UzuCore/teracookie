@@ -3,12 +3,12 @@
 .source "Automation.java"
 
 # interfaces
-.implements Lcom/dualcore/teracookie/Automation$Condition;
+.implements Ljava/lang/Runnable;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation;->forceStopPackage(Ljava/lang/Object;Ljava/lang/String;)Z
+    value = Lcom/dualcore/teracookie/Automation;->hideTouchMarkerAfterDelay()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,22 +17,11 @@
 .end annotation
 
 
-# instance fields
-.field final synthetic val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
-
-
 # direct methods
-.method constructor <init>(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
+.method constructor <init>()V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
 
-    .line 5151
-    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$6;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
-
+    .line 3292
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -40,25 +29,15 @@
 
 
 # virtual methods
-.method public holds()Z
-    .locals 1
+.method public run()V
+    .locals 0
 
-    .line 5153
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$6;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
+    .line 3296
+    :try_start_0
+    invoke-static {}, Lcom/dualcore/teracookie/TouchMarker;->hide()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$700(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    return v0
+    :catch_0
+    return-void
 .end method

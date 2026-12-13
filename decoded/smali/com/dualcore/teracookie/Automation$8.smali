@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 5176
+    .line 5255
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$8;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,19 +43,14 @@
 .method public holds()Z
     .locals 1
 
-    .line 5178
+    .line 5257
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$8;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$700(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$900(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
-
-    .line 5179
-    iget-boolean v0, v0, La/A;->g:Z
-
-    if-nez v0, :cond_0
 
     const/4 v0, 0x1
 

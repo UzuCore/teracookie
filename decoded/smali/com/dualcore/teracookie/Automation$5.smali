@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation;->hideTouchMarkerAfterDelay()V
+    value = Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,11 +17,26 @@
 .end annotation
 
 
-# direct methods
-.method constructor <init>()V
-    .locals 0
+# instance fields
+.field final synthetic val$view:Landroid/view/View;
 
-    .line 3205
+.field final synthetic val$wm:Landroid/view/WindowManager;
+
+
+# direct methods
+.method constructor <init>(Landroid/view/WindowManager;Landroid/view/View;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 3089
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$5;->val$wm:Landroid/view/WindowManager;
+
+    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$5;->val$view:Landroid/view/View;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -30,11 +45,15 @@
 
 # virtual methods
 .method public run()V
-    .locals 0
+    .locals 2
 
-    .line 3209
+    .line 3093
     :try_start_0
-    invoke-static {}, Lcom/dualcore/teracookie/TouchMarker;->hide()V
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$5;->val$wm:Landroid/view/WindowManager;
+
+    iget-object v1, p0, Lcom/dualcore/teracookie/Automation$5;->val$view:Landroid/view/View;
+
+    invoke-interface {v0, v1}, Landroid/view/WindowManager;->removeViewImmediate(Landroid/view/View;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 

@@ -3,12 +3,12 @@
 .source "Automation.java"
 
 # interfaces
-.implements Landroid/view/View$OnApplyWindowInsetsListener;
+.implements Lcom/dualcore/teracookie/Automation$Condition;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation;->applyBottomNavigationInsets(Lcom/dualcore/teracookie/MainActivity;)V
+    value = Lcom/dualcore/teracookie/Automation;->awaitSettingsOpen(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,17 +18,11 @@
 
 
 # instance fields
-.field final synthetic val$baseBottom:I
-
-.field final synthetic val$baseLeft:I
-
-.field final synthetic val$baseRight:I
-
-.field final synthetic val$baseTop:I
+.field final synthetic val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
 
 # direct methods
-.method constructor <init>(IIII)V
+.method constructor <init>(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -36,14 +30,8 @@
         }
     .end annotation
 
-    .line 11334
-    iput p1, p0, Lcom/dualcore/teracookie/Automation$14;->val$baseLeft:I
-
-    iput p2, p0, Lcom/dualcore/teracookie/Automation$14;->val$baseTop:I
-
-    iput p3, p0, Lcom/dualcore/teracookie/Automation$14;->val$baseRight:I
-
-    iput p4, p0, Lcom/dualcore/teracookie/Automation$14;->val$baseBottom:I
+    .line 5434
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$14;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -52,56 +40,47 @@
 
 
 # virtual methods
-.method public onApplyWindowInsets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
-    .locals 5
+.method public holds()Z
+    .locals 1
 
-    if-eqz p2, :cond_1
+    .line 5436
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$14;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 11340
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x1e
-
-    if-lt v0, v1, :cond_0
-
-    .line 11342
-    invoke-static {}, Landroid/view/WindowInsets$Type;->navigationBars()I
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$1000(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
-    .line 11341
-    invoke-virtual {p2, v0}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$14;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
+
+    iget-object v0, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
+
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->isSettingsPackage(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$14;->val$s:Lcom/dualcore/teracookie/RewardAccessibilityService;
+
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$800(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
     move-result-object v0
 
-    iget v0, v0, Landroid/graphics/Insets;->bottom:I
+    if-eqz v0, :cond_0
 
     goto :goto_0
 
-    .line 11344
     :cond_0
-    invoke-virtual {p2}, Landroid/view/WindowInsets;->getSystemWindowInsetBottom()I
-
-    move-result v0
-
-    goto :goto_0
-
-    :cond_1
     const/4 v0, 0x0
 
-    .line 11347
+    goto :goto_1
+
+    :cond_1
     :goto_0
-    iget v1, p0, Lcom/dualcore/teracookie/Automation$14;->val$baseLeft:I
+    const/4 v0, 0x1
 
-    iget v2, p0, Lcom/dualcore/teracookie/Automation$14;->val$baseTop:I
-
-    iget v3, p0, Lcom/dualcore/teracookie/Automation$14;->val$baseRight:I
-
-    iget v4, p0, Lcom/dualcore/teracookie/Automation$14;->val$baseBottom:I
-
-    add-int/2addr v4, v0
-
-    invoke-virtual {p1, v1, v2, v3, v4}, Landroid/view/View;->setPadding(IIII)V
-
-    return-object p2
+    :goto_1
+    return v0
 .end method

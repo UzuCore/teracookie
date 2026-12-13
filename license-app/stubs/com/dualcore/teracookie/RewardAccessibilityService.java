@@ -39,6 +39,8 @@ public class RewardAccessibilityService extends AccessibilityService implements 
 
     public static boolean s(Context c) { return false; }
 
+    public static void z(Context c) { }
+
     @Override
     public void onAccessibilityEvent(AccessibilityEvent e) { }
 
