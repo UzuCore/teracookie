@@ -3,12 +3,12 @@
 .source "Automation.java"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Landroid/content/DialogInterface$OnClickListener;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation;->showStartPrompt(Lcom/dualcore/teracookie/MainActivity;ILandroid/content/DialogInterface$OnClickListener;)V
+    value = Lcom/dualcore/teracookie/Automation;->showAccountDetails(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,13 @@
 
 
 # instance fields
-.field final synthetic val$dialog:Landroid/app/Dialog;
+.field final synthetic val$a:Lcom/dualcore/teracookie/MainActivity;
+
+.field final synthetic val$id:Ljava/lang/String;
 
 
 # direct methods
-.method constructor <init>(Landroid/app/Dialog;)V
+.method constructor <init>(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -30,8 +32,10 @@
         }
     .end annotation
 
-    .line 13092
-    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$dialog:Landroid/app/Dialog;
+    .line 12626
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
+
+    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$19;->val$id:Ljava/lang/String;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -40,13 +44,30 @@
 
 
 # virtual methods
-.method public onClick(Landroid/view/View;)V
+.method public onClick(Landroid/content/DialogInterface;I)V
     .locals 0
 
-    .line 13093
-    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$dialog:Landroid/app/Dialog;
+    .line 12629
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
-    invoke-virtual {p1}, Landroid/app/Dialog;->cancel()V
+    iget-object p2, p0, Lcom/dualcore/teracookie/Automation$19;->val$id:Ljava/lang/String;
+
+    invoke-static {p1, p2}, Lcom/dualcore/teracookie/Automation;->excludeAccount(Landroid/content/Context;Ljava/lang/String;)V
+
+    .line 12630
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
+
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1400(Lcom/dualcore/teracookie/MainActivity;)V
+
+    .line 12631
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
+
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1500(Lcom/dualcore/teracookie/MainActivity;)V
+
+    .line 12632
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
+
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1600(Lcom/dualcore/teracookie/MainActivity;)V
 
     return-void
 .end method

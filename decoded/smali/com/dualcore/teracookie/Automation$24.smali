@@ -3,7 +3,7 @@
 .source "Automation.java"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnDismissListener;
+.implements Landroid/content/DialogInterface$OnCancelListener;
 
 
 # annotations
@@ -17,11 +17,22 @@
 .end annotation
 
 
-# direct methods
-.method constructor <init>()V
-    .locals 0
+# instance fields
+.field final synthetic val$resumeHost:Ljava/lang/Runnable;
 
-    .line 13230
+
+# direct methods
+.method constructor <init>(Ljava/lang/Runnable;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 13368
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$resumeHost:Ljava/lang/Runnable;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -29,26 +40,41 @@
 
 
 # virtual methods
-.method public onDismiss(Landroid/content/DialogInterface;)V
-    .locals 1
-
-    .line 13233
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1800()Landroid/app/Dialog;
-
-    move-result-object v0
-
-    if-ne v0, p1, :cond_0
+.method public onCancel(Landroid/content/DialogInterface;)V
+    .locals 4
 
     const/4 p1, 0x0
 
-    .line 13234
-    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1802(Landroid/app/Dialog;)Landroid/app/Dialog;
+    .line 13371
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$2102(Landroid/app/Dialog;)Landroid/app/Dialog;
 
-    :cond_0
+    .line 13372
+    invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
+
+    move-result-wide v0
+
+    const-wide/16 v2, 0x7d0
+
+    add-long/2addr v0, v2
+
+    invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->access$2202(J)J
+
     const/4 p1, 0x0
 
-    .line 13236
-    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1702(Z)Z
+    .line 13373
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$2002(Z)Z
+
+    .line 13374
+    const-string p1, "TBHelper"
+
+    const-string v0, "event ad_overlay_pause_cancelled {}"
+
+    invoke-static {p1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 13375
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$resumeHost:Ljava/lang/Runnable;
+
+    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
 
     return-void
 .end method

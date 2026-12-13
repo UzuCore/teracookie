@@ -3,12 +3,12 @@
 .source "Automation.java"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/view/View$OnClickListener;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation;->maybeShowOverlayStopPrompt(Lcom/dualcore/teracookie/MainActivity;)V
+    value = Lcom/dualcore/teracookie/Automation;->showStartPrompt(Lcom/dualcore/teracookie/MainActivity;ILandroid/content/DialogInterface$OnClickListener;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,13 @@
 
 
 # instance fields
-.field final synthetic val$a:Lcom/dualcore/teracookie/MainActivity;
+.field final synthetic val$action:Landroid/content/DialogInterface$OnClickListener;
+
+.field final synthetic val$dialog:Landroid/app/Dialog;
 
 
 # direct methods
-.method constructor <init>(Lcom/dualcore/teracookie/MainActivity;)V
+.method constructor <init>(Landroid/app/Dialog;Landroid/content/DialogInterface$OnClickListener;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -30,8 +32,10 @@
         }
     .end annotation
 
-    .line 13174
-    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$21;->val$a:Lcom/dualcore/teracookie/MainActivity;
+    .line 13243
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$21;->val$dialog:Landroid/app/Dialog;
+
+    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$21;->val$action:Landroid/content/DialogInterface$OnClickListener;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -40,93 +44,22 @@
 
 
 # virtual methods
-.method public run()V
-    .locals 5
+.method public onClick(Landroid/view/View;)V
+    .locals 2
 
-    .line 13181
-    :try_start_0
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$21;->val$a:Lcom/dualcore/teracookie/MainActivity;
+    .line 13245
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$21;->val$dialog:Landroid/app/Dialog;
 
-    const/4 v1, 0x1
+    invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
-    invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/MainActivity;->moveTaskToBack(Z)Z
+    .line 13246
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$21;->val$action:Landroid/content/DialogInterface$OnClickListener;
 
-    move-result v0
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$21;->val$dialog:Landroid/app/Dialog;
 
-    if-nez v0, :cond_0
+    const/4 v1, -0x1
 
-    .line 13183
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$21;->val$a:Lcom/dualcore/teracookie/MainActivity;
+    invoke-interface {p1, v0, v1}, Landroid/content/DialogInterface$OnClickListener;->onClick(Landroid/content/DialogInterface;I)V
 
-    invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->getPackageManager()Landroid/content/pm/PackageManager;
-
-    move-result-object v0
-
-    const-string v1, "com.dubox.drive"
-
-    invoke-virtual {v0, v1}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
-
-    const/high16 v1, 0x10020000
-
-    .line 13185
-    invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
-
-    .line 13187
-    iget-object v1, p0, Lcom/dualcore/teracookie/Automation$21;->val$a:Lcom/dualcore/teracookie/MainActivity;
-
-    invoke-virtual {v1, v0}, Lcom/dualcore/teracookie/MainActivity;->startActivity(Landroid/content/Intent;)V
-
-    .line 13190
-    :cond_0
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1400()Lcom/dualcore/teracookie/RewardAccessibilityService;
-
-    move-result-object v0
-
-    .line 13191
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1500()Ljava/lang/String;
-
-    move-result-object v1
-
-    .line 13192
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1600()Ljava/lang/String;
-
-    move-result-object v2
-
-    if-eqz v0, :cond_1
-
-    if-eqz v1, :cond_1
-
-    .line 13193
-    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
-
-    move-result v3
-
-    if-nez v3, :cond_1
-
-    .line 13194
-    new-instance v3, Landroid/os/Handler;
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v4
-
-    invoke-direct {v3, v4}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
-    new-instance v4, Lcom/dualcore/teracookie/Automation$21$1;
-
-    invoke-direct {v4, p0, v0, v1, v2}, Lcom/dualcore/teracookie/Automation$21$1;-><init>(Lcom/dualcore/teracookie/Automation$21;Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)V
-
-    const-wide/16 v0, 0x1f4
-
-    invoke-virtual {v3, v4, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-    :try_end_0
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
-
-    :catch_0
-    :cond_1
     return-void
 .end method

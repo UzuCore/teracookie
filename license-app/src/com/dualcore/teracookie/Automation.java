@@ -9020,6 +9020,16 @@ public final class Automation {
                         return true;
                     }
                 }
+                if (host && rid.endsWith("/img_close")) {
+                    boolean tapped = tapNodeOrBlind(s, node);
+                    android.util.Log.i("TBHelper",
+                            "event startup_popup_dismissed {\"id\":\"img_close\",\"accepted\":"
+                                    + tapped + "}");
+                    if (tapped) {
+                        Thread.sleep(1000L);
+                        return true;
+                    }
+                }
                 if (host && rid.endsWith("/tv_cancel")) {
                     boolean tapped = tapNodeOrBlind(s, node);
                     android.util.Log.i("TBHelper",
@@ -9365,6 +9375,10 @@ public final class Automation {
                 return false;
             }
             logStep(s, "ok_login_history");
+            registeredSwitchNames = extractRegisteredSwitchNames(s.F());
+            android.util.Log.i("TBHelper",
+                    "event registered_switch_names {\"count\":" + registeredSwitchNames.size()
+                            + ",\"names\":\"" + registeredSwitchNames + "\"}");
             Thread.sleep(1500L);
 
             // The last name row is "add account"; it opens the login page without
@@ -10335,6 +10349,24 @@ public final class Automation {
         rememberPickerRoster(nodes);
         if (dailyGoalsMet(s)) return null;
         learnPickerNames(s, nodes);
+        java.util.HashMap<String, String> pickerDisplayNames = new java.util.HashMap<>();
+        if (nodes != null) {
+            String curDisp = "";
+            for (a.A n : nodes) {
+                if (n == null || !n.h) continue;
+                String t = text(n).trim();
+                if (t.isEmpty()) continue;
+                if (t.contains("@") && !t.contains(" ")) {
+                    if (!curDisp.isEmpty()) {
+                        pickerDisplayNames.put(t, curDisp.toLowerCase(java.util.Locale.ROOT));
+                    }
+                    curDisp = "";
+                } else if (t.length() <= 30) {
+                    curDisp = t;
+                }
+            }
+        }
+        java.util.Set<String> allowedNames = registeredSwitchNames;
         if (nodes != null) {
             for (int step = 0; step < nodes.size(); step++) {
                 a.A node = nodes.get((startIndex + step) % nodes.size());
@@ -10348,6 +10380,17 @@ public final class Automation {
                         lastPickerLabel = label.trim();
                     }
                     continue;
+                }
+                if (isAccountExcluded(s, label)) {
+                    diag.append(' ').append(label).append("=excluded");
+                    continue;
+                }
+                if (allowedNames != null && !allowedNames.isEmpty()) {
+                    String disp = pickerDisplayNames.get(label);
+                    if (disp != null && !disp.isEmpty() && !allowedNames.contains(disp)) {
+                        diag.append(' ').append(label).append("=unregistered");
+                        continue;
+                    }
                 }
                 emails++;
                 if (emailTried(s, label)) {
@@ -11810,6 +11853,10 @@ public final class Automation {
                 // activity keeps a row: the account in use, rounds recorded
                 // today, a done-today mark, or a ledger total. A stale mapping
                 // alone no longer qualifies, so ghost rows are pruned.
+                if (isAccountExcluded(context, x)) {
+                    changed = true;
+                    continue;
+                }
                 if (!x.equals(current)
                         && accountRounds(context, x) == 0
                         && !accountDoneToday(context, x)
@@ -12473,7 +12520,99 @@ public final class Automation {
         }
     }
 
-    private static void showAccountDetails(MainActivity a, String id) {
+    private static final String KEY_EXCLUDED_ACCOUNTS = "excluded_accounts";
+    private static volatile java.util.Set<String> registeredSwitchNames = new java.util.HashSet<>();
+
+    /**
+     * Extracts normalized display names registered on TeraBox's "계정 바꾸기" screen
+     * (excluding the trailing "계정 추가" / "Add account" row).
+     */
+    static java.util.Set<String> extractRegisteredSwitchNames(List<a.A> nodes) {
+        java.util.Set<String> names = new java.util.HashSet<>();
+        if (nodes == null) {
+            return names;
+        }
+        for (a.A node : nodes) {
+            if (node == null || !node.h || node.c == null) {
+                continue;
+            }
+            if (!node.c.endsWith("/tv_name")) {
+                continue;
+            }
+            String t = text(node).trim();
+            if (t.isEmpty() || t.equals("계정 추가")
+                    || t.equalsIgnoreCase("add account")) {
+                continue;
+            }
+            names.add(t.toLowerCase(java.util.Locale.ROOT));
+        }
+        return names;
+    }
+
+    static boolean isAccountExcluded(Context context, String accountIdOrEmail) {
+        if (context == null || accountIdOrEmail == null || accountIdOrEmail.isEmpty()) {
+            return false;
+        }
+        try {
+            String raw = a.g.s(context).getString(KEY_EXCLUDED_ACCOUNTS, "");
+            if (raw == null || raw.isEmpty()) {
+                return false;
+            }
+            String storedEmail = storedAccountEmail(context, accountIdOrEmail);
+            String splitEmail = "";
+            int colon = accountIdOrEmail.indexOf(':');
+            if (colon > 0 && colon + 1 < accountIdOrEmail.length()) {
+                splitEmail = accountIdOrEmail.substring(colon + 1);
+            }
+            for (String token : raw.split("\\|")) {
+                if (token.isEmpty()) {
+                    continue;
+                }
+                if (token.equalsIgnoreCase(accountIdOrEmail)
+                        || (!storedEmail.isEmpty() && emailMatches(storedEmail, token))
+                        || (!splitEmail.isEmpty() && emailMatches(splitEmail, token))
+                        || (accountIdOrEmail.contains("@") && emailMatches(accountIdOrEmail, token))) {
+                    return true;
+                }
+            }
+        } catch (RuntimeException ignored) {
+            // bookkeeping only
+        }
+        return false;
+    }
+
+    public static void excludeAccount(Context context, String accountId) {
+        if (context == null || accountId == null || accountId.isEmpty()) {
+            return;
+        }
+        try {
+            SharedPreferences prefs = a.g.s(context);
+            String raw = prefs.getString(KEY_EXCLUDED_ACCOUNTS, "");
+            StringBuilder sb = new StringBuilder(raw == null || raw.isEmpty() ? "|" : raw);
+            if (!sb.toString().contains("|" + accountId + "|")) {
+                sb.append(accountId).append('|');
+            }
+            String email = storedAccountEmail(context, accountId);
+            if (!email.isEmpty() && !sb.toString().contains("|" + email + "|")) {
+                sb.append(email).append('|');
+            }
+            int colon = accountId.indexOf(':');
+            if (colon > 0 && colon + 1 < accountId.length()) {
+                String splitEmail = accountId.substring(colon + 1);
+                if (!splitEmail.isEmpty() && !sb.toString().contains("|" + splitEmail + "|")) {
+                    sb.append(splitEmail).append('|');
+                }
+            }
+            prefs.edit().putString(KEY_EXCLUDED_ACCOUNTS, sb.toString()).apply();
+            android.util.Log.i("TBHelper",
+                    "event account_excluded {\"account\":\"" + accountId
+                            + "\",\"email\":\"" + email + "\"}");
+        } catch (RuntimeException ignored) {
+            // bookkeeping only
+        }
+    }
+
+    private static void showAccountDetails(final MainActivity a, final String id) {
         int count = accountRounds(a,id);
         String gold = accountGold(a,id);
         String detail = (id.equals(rememberedAccount(a)) ? "현재 계정  ·  " : "")
@@ -12484,6 +12623,15 @@ public final class Automation {
                 + "\n다음 초기화    오전 1시";
         new android.app.AlertDialog.Builder(a)
                 .setTitle(accountLabel(a,id)).setMessage(detail)
+                .setNegativeButton("자동 전환 제외", new android.content.DialogInterface.OnClickListener() {
+                    @Override
+                    public void onClick(android.content.DialogInterface d, int which) {
+                        excludeAccount(a, id);
+                        fillRing(a);
+                        fillPill(a);
+                        fillAccounts(a);
+                    }
+                })
                 .setPositiveButton("닫기",null).show();
     }
 

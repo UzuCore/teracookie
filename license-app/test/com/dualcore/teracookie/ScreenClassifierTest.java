@@ -279,6 +279,15 @@ public final class ScreenClassifierTest {
         check("benefit scroll: comfortably visible watch button needs no scroll",
                 Automation.needsDailyBenefitScroll(Arrays.asList(tbTitle, tbGold, visibleWatch), 2400, 84), false);
 
+        // Registered switch-account display-name extraction:
+        a.A sw1 = a.A.of("com.dubox.drive", "TextView", "com.dubox.drive:id/tv_name", "수틀림", false, true);
+        a.A sw2 = a.A.of("com.dubox.drive", "TextView", "com.dubox.drive:id/tv_name", "변재일", false, true);
+        a.A swAdd = a.A.of("com.dubox.drive", "TextView", "com.dubox.drive:id/tv_name", "계정 추가", false, true);
+        java.util.Set<String> regNames = Automation.extractRegisteredSwitchNames(Arrays.asList(sw1, sw2, swAdd));
+        check("registered switch names: includes 수틀림", regNames.contains("수틀림"), true);
+        check("registered switch names: excludes 계정 추가", regNames.contains("계정 추가"), false);
+        check("registered switch names: size 2", regNames.size() == 2, true);
+
         System.out.println("SCREEN_CLASSIFIER_OK cases=" + count);
     }
 }

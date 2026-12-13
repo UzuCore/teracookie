@@ -3,7 +3,7 @@
 .source "Automation.java"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnCancelListener;
+.implements Landroid/view/View$OnClickListener;
 
 
 # annotations
@@ -18,11 +18,13 @@
 
 
 # instance fields
+.field final synthetic val$dialog:Landroid/app/Dialog;
+
 .field final synthetic val$resumeHost:Ljava/lang/Runnable;
 
 
 # direct methods
-.method constructor <init>(Ljava/lang/Runnable;)V
+.method constructor <init>(Landroid/app/Dialog;Ljava/lang/Runnable;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -30,8 +32,10 @@
         }
     .end annotation
 
-    .line 13220
-    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$23;->val$resumeHost:Ljava/lang/Runnable;
+    .line 13358
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$23;->val$dialog:Landroid/app/Dialog;
+
+    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$23;->val$resumeHost:Ljava/lang/Runnable;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -40,15 +44,15 @@
 
 
 # virtual methods
-.method public onCancel(Landroid/content/DialogInterface;)V
+.method public onClick(Landroid/view/View;)V
     .locals 4
 
     const/4 p1, 0x0
 
-    .line 13223
-    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1802(Landroid/app/Dialog;)Landroid/app/Dialog;
+    .line 13360
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$2102(Landroid/app/Dialog;)Landroid/app/Dialog;
 
-    .line 13224
+    .line 13361
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v0
@@ -57,21 +61,26 @@
 
     add-long/2addr v0, v2
 
-    invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->access$1902(J)J
+    invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->access$2202(J)J
 
     const/4 p1, 0x0
 
-    .line 13225
-    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1702(Z)Z
+    .line 13362
+    invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$2002(Z)Z
 
-    .line 13226
+    .line 13363
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$23;->val$dialog:Landroid/app/Dialog;
+
+    invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
+
+    .line 13364
     const-string p1, "TBHelper"
 
     const-string v0, "event ad_overlay_pause_cancelled {}"
 
     invoke-static {p1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 13227
+    .line 13365
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$23;->val$resumeHost:Ljava/lang/Runnable;
 
     invoke-interface {p1}, Ljava/lang/Runnable;->run()V
