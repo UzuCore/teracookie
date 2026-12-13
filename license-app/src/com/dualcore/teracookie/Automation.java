@@ -1750,6 +1750,22 @@ public final class Automation {
                 continue;
             }
             if (isActiveAdScreenForGiftCard(s, nodes)) {
+                if (giftTapped) {
+                    // Tapping the gift-card tab often triggers a 5s Vungle/AppLovin
+                    // interstitial before showing the Gold centre. Dismiss it inline
+                    // instead of aborting and burning attempts 1..3 in 6 seconds.
+                    boolean dismissed = dismissGiftCardInterstitial(s);
+                    android.util.Log.i("TBHelper",
+                            "event gift_card_interstitial_handled {\"window\":\""
+                                    + (s.n == null ? "" : s.n)
+                                    + "\",\"dismissed\":" + dismissed + "}");
+                    if (dismissed) {
+                        // Extend deadline so the Gold centre has time to render after close.
+                        deadline = Math.max(deadline, System.currentTimeMillis() + 8000L);
+                        giftTappedAt = System.currentTimeMillis();
+                        continue;
+                    }
+                }
                 android.util.Log.i("TBHelper",
                         "event gift_card_skipped_active_ad {\"window\":\""
                                 + (s.n == null ? "" : s.n) + "\"}");
@@ -2092,6 +2108,32 @@ public final class Automation {
                 sleepBriefly(1000L);
                 return ok;
             }
+        }
+        return false;
+    }
+
+    /**
+     * Dismisses a short interstitial ad (e.g., 5s Vungle/AppLovin) that appears
+     * right after tapping the gift-card tab, without burning worker attempts.
+     */
+    private static boolean dismissGiftCardInterstitial(RewardAccessibilityService s) {
+        long end = System.currentTimeMillis() + 12000L;
+        while (System.currentTimeMillis() < end) {
+            if (stopped(s)) {
+                return false;
+            }
+            List<a.A> cur = s.F();
+            if (cur != null && !isActiveAdScreenForGiftCard(s, cur)) {
+                return true;
+            }
+            if (tapKnownCloseControl(s)) {
+                sleepBriefly(1000L);
+                List<a.A> after = s.F();
+                if (after != null && !isActiveAdScreenForGiftCard(s, after)) {
+                    return true;
+                }
+            }
+            sleepBriefly(500L);
         }
         return false;
     }
