@@ -41,7 +41,7 @@
         }
     .end annotation
 
-    .line 12039
+    .line 12067
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$16;->val$act:Lcom/dualcore/teracookie/MainActivity;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$16;->val$current:Ljava/lang/String;
@@ -66,7 +66,7 @@
         }
     .end annotation
 
-    .line 12039
+    .line 12067
     check-cast p1, Ljava/lang/String;
 
     check-cast p2, Ljava/lang/String;
@@ -81,7 +81,7 @@
 .method public compare(Ljava/lang/String;Ljava/lang/String;)I
     .locals 3
 
-    .line 12042
+    .line 12070
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$16;->val$act:Lcom/dualcore/teracookie/MainActivity;
 
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$16;->val$current:Ljava/lang/String;
@@ -90,7 +90,7 @@
 
     move-result v0
 
-    .line 12043
+    .line 12071
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$16;->val$act:Lcom/dualcore/teracookie/MainActivity;
 
     iget-object v2, p0, Lcom/dualcore/teracookie/Automation$16;->val$current:Ljava/lang/String;
@@ -105,7 +105,7 @@
 
     return v0
 
-    .line 12045
+    .line 12073
     :cond_0
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$16;->val$act:Lcom/dualcore/teracookie/MainActivity;
 

@@ -2148,6 +2148,8 @@ public final class Automation {
         }
         a.A giveUpNode = null;
         boolean hasGoldBoxPromo = false;
+        a.A updateCancelNode = null;
+        boolean hasUpdatePrompt = false;
         for (a.A node : nodes) {
             if (node == null || !node.h || !"com.dubox.drive".equals(node.a)) {
                 continue;
@@ -2162,12 +2164,28 @@ public final class Automation {
                 sleepBriefly(1000L);
                 return ok;
             }
+            if (rid.endsWith("/tv_cancel")) {
+                updateCancelNode = node;
+            } else if (rid.endsWith("/tv_tera_box")) {
+                hasUpdatePrompt = true;
+            }
             String label = text(node).trim();
             if (label.equals("포기하기")) {
                 giveUpNode = node;
             } else if (label.contains("열어보시고 더 많은") || label.equals("지금 열기")) {
                 hasGoldBoxPromo = true;
+            } else if (label.contains("즉시 업데이트") || label.equalsIgnoreCase("update now")) {
+                hasUpdatePrompt = true;
             }
+        }
+        if (updateCancelNode != null && hasUpdatePrompt) {
+            boolean ok = tapNodeOrBlind(s, updateCancelNode);
+            android.util.Log.i("TBHelper",
+                    "event gift_card_event_popup_closed {\"id\":\"tv_cancel\",\"x\":"
+                            + updateCancelNode.a() + ",\"y\":" + updateCancelNode.b()
+                            + ",\"dispatchAccepted\":" + ok + "}");
+            sleepBriefly(800L);
+            return ok;
         }
         if (giveUpNode != null && hasGoldBoxPromo) {
             boolean ok = tapNodeOrBlind(s, giveUpNode);
@@ -8781,6 +8799,16 @@ public final class Automation {
                                     + tapped + "}");
                     if (tapped) {
                         Thread.sleep(1500L);
+                        return true;
+                    }
+                }
+                if (host && rid.endsWith("/tv_cancel")) {
+                    boolean tapped = tapNodeOrBlind(s, node);
+                    android.util.Log.i("TBHelper",
+                            "event startup_popup_dismissed {\"id\":\"tv_cancel\",\"accepted\":"
+                                    + tapped + "}");
+                    if (tapped) {
+                        Thread.sleep(1000L);
                         return true;
                     }
                 }
