@@ -2886,6 +2886,12 @@ public final class Automation {
         if (adFamilyLabelView != null) {
             return;
         }
+        if (overlayPauseActive || stopped(ctx)) {
+            adFamilyLabelRequested = false;
+            adFamilyLabelFamily = "";
+            adFamilyLabelType = "";
+            return;
+        }
         try {
             float density = ctx.getResources().getDisplayMetrics().density;
             int outerPadH = Math.round(8f * density);
@@ -12647,14 +12653,33 @@ public final class Automation {
                 overlayStopDialog = null;
                 overlayPauseActive = false;
                 overlayPauseResumeUntil = 0L;
+                pausedOverlayService = null;
+                pausedOverlayFamily = "";
+                pausedOverlayType = "";
                 dialog.dismiss();
+                hideAdFamilyLabel();
                 android.util.Log.i("TBHelper", "event ad_overlay_pause_confirmed {}");
                 try {
+                    interruptPreparation();
                     RewardAccessibilityService.z(a);
+                    clearRunRequestedPrefs(a);
+                    killHostInBackground(a);
                 } catch (RuntimeException ignored) {
                     // Fallback ignored.
                 }
+                a.updateRunButton();
                 updateHome(a);
+                new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(
+                        new Runnable() {
+                            @Override
+                            public void run() {
+                                hideAdFamilyLabel();
+                                if (!a.isFinishing()) {
+                                    a.updateRunButton();
+                                    updateHome(a);
+                                }
+                            }
+                        }, 350L);
             }
         });
         card.addView(row);
@@ -12671,6 +12696,29 @@ public final class Automation {
         }
         dialog.show();
     }
+
+    private static void clearRunRequestedPrefs(Context ctx) {
+        SharedPreferences p = a.g.s(ctx);
+        if (p != null) {
+            p.edit().putBoolean("run_requested", false)
+                    .putInt("active_run_remaining", 0)
+                    .apply();
+        }
+    }
+
+    private static void killHostInBackground(Context ctx) {
+        try {
+            android.app.ActivityManager am =
+                    (android.app.ActivityManager) ctx.getSystemService(Context.ACTIVITY_SERVICE);
+            if (am != null) {
+                am.killBackgroundProcesses("com.dubox.drive");
+                android.util.Log.i("TBHelper", "event host_background_killed {}");
+            }
+        } catch (RuntimeException ignored) {
+            // Best effort.
+        }
+    }
+
     public static void styleRunButton(MainActivity a, android.widget.TextView button) {
         android.widget.ImageView icon = (android.widget.ImageView) a.findViewByName("runIcon");
         boolean running = button.getText().toString().contains("중지");
