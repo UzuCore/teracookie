@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 12721
+    .line 12735
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$dialog:Landroid/app/Dialog;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$24;->val$a:Lcom/dualcore/teracookie/MainActivity;
@@ -49,78 +49,78 @@
 
     const/4 p1, 0x0
 
-    .line 12723
+    .line 12737
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1702(Landroid/app/Dialog;)Landroid/app/Dialog;
 
     const/4 v0, 0x0
 
-    .line 12724
+    .line 12738
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$1602(Z)Z
 
     const-wide/16 v0, 0x0
 
-    .line 12725
+    .line 12739
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->access$1802(J)J
 
-    .line 12726
+    .line 12740
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1302(Lcom/dualcore/teracookie/RewardAccessibilityService;)Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 12727
+    .line 12741
     const-string p1, ""
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1402(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 12728
+    .line 12742
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1502(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 12729
+    .line 12743
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$dialog:Landroid/app/Dialog;
 
     invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
-    .line 12730
+    .line 12744
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 
-    .line 12731
+    .line 12745
     const-string p1, "TBHelper"
 
     const-string v0, "event ad_overlay_pause_confirmed {}"
 
     invoke-static {p1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 12733
+    .line 12747
     :try_start_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->interruptPreparation()V
 
-    .line 12734
+    .line 12748
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->z(Landroid/content/Context;)V
 
-    .line 12735
+    .line 12749
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1900(Landroid/content/Context;)V
 
-    .line 12736
+    .line 12750
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$2000(Landroid/content/Context;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 12740
+    .line 12754
     :catch_0
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {p1}, Lcom/dualcore/teracookie/MainActivity;->updateRunButton()V
 
-    .line 12741
+    .line 12755
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$24;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->updateHome(Ljava/lang/Object;)V
 
-    .line 12742
+    .line 12756
     new-instance p1, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;

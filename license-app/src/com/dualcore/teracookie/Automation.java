@@ -2382,9 +2382,20 @@ public final class Automation {
      * above the load-failure blips (217ms and 337ms in that same log). The watch
      * loop is still bounded by its own budget, so this only delays the verdict.
      */
+    public static boolean isOverlayPaused() {
+        return overlayPauseActive;
+    }
+
     public static boolean isAdTooYoungToReturn() {
-        if (isOverlayPauseProtected()) {
-            sleepBriefly(250L);
+        if (overlayPauseActive) {
+            RewardAccessibilityService svc = pausedOverlayService;
+            while (overlayPauseActive && (svc == null || !stopped(svc))) {
+                sleepBriefly(200L);
+            }
+            return true;
+        }
+        if (android.os.SystemClock.uptimeMillis() < overlayPauseResumeUntil) {
+            sleepBriefly(200L);
             return true;
         }
         if (lastAdStartMs <= 0L) {
@@ -4421,6 +4432,9 @@ public final class Automation {
     private static final long END_CARD_MIN_WATCH_MS = 30000L;
 
     public static boolean tapKnownCloseControl(Object service) {
+        if (overlayPauseActive) {
+            return false;
+        }
         if (!(service instanceof RewardAccessibilityService)) {
             return false;
         }

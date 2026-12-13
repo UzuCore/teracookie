@@ -10129,6 +10129,13 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 .method private final requestExternalStoreReturn(Ljava/lang/String;Lorg/json/JSONObject;)Z
     .locals 5
 
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->isOverlayPaused()Z
+    move-result v0
+    if-eqz v0, :external_store_return_not_paused
+    const/4 v0, 0x0
+    return v0
+
+    :external_store_return_not_paused
     invoke-static {p1}, La/t;->isExternalStorePackage(Ljava/lang/String;)Z
     move-result v0
     if-nez v0, :external_return_package_allowed
