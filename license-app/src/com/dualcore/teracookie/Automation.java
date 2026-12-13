@@ -1735,8 +1735,7 @@ public final class Automation {
                 return false;
             }
             String fgPkg = s.o == null ? "" : s.o;
-            if (!relaunchedFromLauncher
-                    && fgPkg.toLowerCase(java.util.Locale.ROOT).contains("launcher")) {
+            if (!relaunchedFromLauncher && isHomeLauncherPackage(fgPkg)) {
                 relaunchedFromLauncher = true;
                 boolean relaunched = launchHostCleanTask(s);
                 android.util.Log.i("TBHelper",
@@ -2027,6 +2026,9 @@ public final class Automation {
         a.A closeNode = null;
         int minCloseX = screenW * 70 / 100;
         int maxCloseX = screenW * 96 / 100;
+        int minSide = Math.max(12, dp(s, 8));
+        int maxSide = Math.max(80, dp(s, 56));
+        int maxAbove = Math.max(120, dp(s, 96));
         for (a.A node : nodes) {
             if (node == null || !node.h || !"com.dubox.drive".equals(node.a)) {
                 continue;
@@ -2036,13 +2038,13 @@ public final class Automation {
             }
             int w = node.k - node.i;
             int h = node.l - node.j;
-            if (w < 24 || w > 160 || h < 24 || h > 160) {
+            if (w < minSide || w > maxSide || h < minSide || h > maxSide) {
                 continue;
             }
             int cx = node.a();
             int cy = node.b();
             if (cx >= minCloseX && cx <= maxCloseX
-                    && cy >= title.j - 260 && cy <= title.j) {
+                    && cy >= title.j - maxAbove && cy <= title.j) {
                 if (closeNode == null || cx > closeNode.a()) {
                     closeNode = node;
                 }
@@ -2055,7 +2057,7 @@ public final class Automation {
             y = closeNode.b();
         } else {
             x = Math.max(1, screenW * 855 / 1000);
-            y = Math.max(1, title.j - Math.max(60, screenW * 85 / 1000));
+            y = Math.max(1, title.j - Math.max(dp(s, 20), screenW * 85 / 1000));
         }
         boolean ok = s.tapBlind(x, y);
         android.util.Log.i("TBHelper",
@@ -4185,9 +4187,12 @@ public final class Automation {
             case "com.google.android.apps.nexuslauncher":
             case "com.android.launcher3":
             case "com.miui.home":
+            case "com.mi.android.globallauncher":
             case "com.huawei.android.launcher":
+            case "com.hihonor.android.launcher":
             case "com.bbk.launcher2":
             case "com.oppo.launcher":
+            case "net.oneplus.launcher":
             case "com.transsion.XOSLauncher":
                 return true;
             default:
@@ -12013,7 +12018,7 @@ public final class Automation {
     }
 
     /** dp to pixels, for the rows that are built in code. */
-    private static int dp(MainActivity a, int value) {
+    private static int dp(Context a, int value) {
         return Math.round(android.util.TypedValue.applyDimension(
                 android.util.TypedValue.COMPLEX_UNIT_DIP, value,
                 a.getResources().getDisplayMetrics()));
