@@ -1759,6 +1759,9 @@ public final class Automation {
             if (dismissAttendanceRewardPopup(s, nodes, screenW)) {
                 continue;
             }
+            if (dismissEventImagePopup(s, nodes)) {
+                continue;
+            }
             if (!giftTapped) {
                 a.A gift = null;
                 for (a.A node : nodes) {
@@ -2030,6 +2033,33 @@ public final class Automation {
                         + ",\"dispatchAccepted\":" + ok + "}");
         sleepBriefly(800L);
         return true;
+    }
+
+    /**
+     * Dismisses TeraBox's full-screen event/promo image popup (ivActivityImg + ivClose)
+     * immediately inside openBenefitFromGiftCard instead of waiting for a 45s retry.
+     */
+    private static boolean dismissEventImagePopup(
+            RewardAccessibilityService s, List<a.A> nodes) {
+        if (isDailyBenefitPanel(nodes)) {
+            return false;
+        }
+        for (a.A node : nodes) {
+            if (node == null || !node.h || !"com.dubox.drive".equals(node.a)) {
+                continue;
+            }
+            String rid = node.c == null ? "" : node.c;
+            if (rid.endsWith("/ivClose")) {
+                boolean ok = tapNodeOrBlind(s, node);
+                android.util.Log.i("TBHelper",
+                        "event gift_card_event_popup_closed {\"id\":\"ivClose\",\"x\":"
+                                + node.a() + ",\"y\":" + node.b()
+                                + ",\"dispatchAccepted\":" + ok + "}");
+                sleepBriefly(1000L);
+                return ok;
+            }
+        }
+        return false;
     }
 
     /**
