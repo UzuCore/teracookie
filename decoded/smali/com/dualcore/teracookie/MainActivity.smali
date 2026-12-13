@@ -246,10 +246,10 @@
 
     const-string v7, "rounds"
 
-    # Default to the full 300-round preset. A fresh install or a cleared
+    # Default to the full 200-round preset. A fresh install or a cleared
     # preference used to default to 1, which looked like the run stopping after
     # one ad. The user's rule is to keep going until the daily target.
-    const/16 v8, 0x12c
+    const/16 v8, 0xc8
 
     invoke-interface {v6, v7, v8}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
 
@@ -276,12 +276,12 @@
     move-result-object v1
 
     :cond_4
-    # The MAX chip carries text, not a number: match it against 300.
+    # The MAX chip carries text, not a number: match it against 200.
     const-string v9, "MAX"
     invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v9
     if-eqz v9, :preset_max_text_done
-    const-string v1, "300"
+    const-string v1, "200"
     :preset_max_text_done
     invoke-virtual {v1, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

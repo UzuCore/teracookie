@@ -123,7 +123,7 @@
 
 .field private static final MAX_RETRIES:I = 0x3
 
-.field private static final MAX_ROUNDS:I = 0x12c
+.field private static final MAX_ROUNDS:I = 0xc8
 
 .field private static final MAX_STALL_TAPS_PER_ROUND:I = 0x4
 
@@ -33580,7 +33580,7 @@
     :cond_0
     const-string v2, "rounds"
 
-    const/16 v3, 0x12c
+    const/16 v3, 0xc8
 
     invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
 
@@ -33605,15 +33605,15 @@
 
     move-result p0
 
-    rsub-int p0, p0, 0xc8
+    sub-int/2addr v3, p0
 
-    if-gtz p0, :cond_1
+    if-gtz v3, :cond_1
 
     return v0
 
     .line 647
     :cond_1
-    invoke-static {v1, p0}, Ljava/lang/Math;->min(II)I
+    invoke-static {v1, v3}, Ljava/lang/Math;->min(II)I
 
     move-result p0
     :try_end_0

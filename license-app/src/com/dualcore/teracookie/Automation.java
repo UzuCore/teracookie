@@ -22,7 +22,7 @@ public final class Automation {
     private static final int MIN_CLAIMED_TIERS = 3;
 
     /** Upper bound the app already applies to a batch. */
-    private static final int MAX_ROUNDS = 300;
+    private static final int MAX_ROUNDS = 200;
 
     /** Progress text such as "6/10" stored by the event logger. */
     private static final Pattern PROGRESS = Pattern.compile("(\\d+)\\s*/\\s*(\\d+)");

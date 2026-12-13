@@ -172,7 +172,7 @@
 
     iput-boolean p2, p0, La/t;->b:Z
 
-    const/16 p1, 0x12c
+    const/16 p1, 0xc8
 
     invoke-static {p1, p3}, Ljava/lang/Math;->min(II)I
 
@@ -5893,6 +5893,8 @@
     :goto_5
     iget v5, v0, La/t;->c:I
 
+    iget v12, v0, La/t;->e:I
+
     const-string v7, "run_cancelled"
 
     const-string v10, "completedRounds"
@@ -5903,7 +5905,9 @@
 
     const-string v14, "round"
 
-    if-gt v15, v5, :cond_5a
+    # Count only rewarded rounds (La/t;->e) against the target (La/t;->c),
+    # so failed rounds do not consume the 200-round budget.
+    if-ge v12, v5, :cond_5a
 
     iget-object v5, v0, La/t;->a:La/r;
 

@@ -289,7 +289,7 @@
                             android:textSize="14dp"
                             android:textStyle="normal"
                             android:textColor="@color/tj_text"
-                            android:text="300회"
+                            android:text="200회"
                             android:tag="glassPill"
                             android:paddingHorizontal="13dp"
                             android:paddingVertical="6dp" />
@@ -325,7 +325,7 @@
                             android:layout_weight="1"
                             android:contentDescription="보상 횟수"
                             android:min="1"
-                            android:max="300"
+                            android:max="200"
                             android:paddingHorizontal="20dp"
                             android:background="@null"
                             android:saveEnabled="false" />
