@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 12853
+    .line 12856
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$dialog:Landroid/app/Dialog;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,7 +43,7 @@
 .method public onClick(Landroid/view/View;)V
     .locals 0
 
-    .line 12854
+    .line 12857
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$dialog:Landroid/app/Dialog;
 
     invoke-virtual {p1}, Landroid/app/Dialog;->cancel()V

@@ -12082,15 +12082,18 @@ public final class Automation {
             int done = accountRounds(a, id);
             StringBuilder sb = new StringBuilder();
             sb.append(accountLabel(a, id));
-            sb.append("\n").append(done).append(" / ").append(DAILY_TARGET);
+            sb.append("\n").append(done).append("/").append(DAILY_TARGET);
             doneAll += done;
             targetAll += DAILY_TARGET;
-            sb.append("  \u00b7 Gold ").append(gold.isEmpty() ? "\u2014" : gold);
+            sb.append(" \u00b7 Gold ").append(gold.isEmpty() ? "\u2014" : gold);
             if (live) {
-                sb.append("  \u00b7 \ud604\uc7ac");
+                sb.append(" \u00b7 \ud604\uc7ac");
             }
             android.widget.TextView row = asText(container.getChildAt(i * 2));
             if (row != null) {
+                row.setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 13.5f);
+                row.setMaxLines(2);
+                row.setEllipsize(android.text.TextUtils.TruncateAt.END);
                 row.setText(sb.toString());
                 row.setTextColor(text(a));
                 row.setCompoundDrawablesRelativeWithIntrinsicBounds(
