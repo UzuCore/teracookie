@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 12568
+    .line 12584
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,7 +43,7 @@
 .method public run()V
     .locals 2
 
-    .line 12572
+    .line 12588
     :try_start_0
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
@@ -61,10 +61,10 @@
 
     const/high16 v1, 0x10020000
 
-    .line 12574
+    .line 12590
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 12576
+    .line 12592
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v1, v0}, Lcom/dualcore/teracookie/MainActivity;->startActivity(Landroid/content/Intent;)V

@@ -2383,6 +2383,10 @@ public final class Automation {
      * loop is still bounded by its own budget, so this only delays the verdict.
      */
     public static boolean isAdTooYoungToReturn() {
+        if (isOverlayPauseProtected()) {
+            sleepBriefly(250L);
+            return true;
+        }
         if (lastAdStartMs <= 0L) {
             android.util.Log.i("TBHelper",
                     "event ad_return_guard {\"verdict\":\"no_start_time\"}");
@@ -2724,7 +2728,14 @@ public final class Automation {
     private static volatile String adFamilyLabelFamily = "";
     private static volatile String adFamilyLabelType = "";
     private static volatile boolean pendingOverlayStopPrompt;
+    private static volatile boolean overlayPauseActive;
+    private static volatile long overlayPauseResumeUntil;
     private static volatile android.app.Dialog overlayStopDialog;
+
+    private static boolean isOverlayPauseProtected() {
+        return overlayPauseActive
+                || android.os.SystemClock.uptimeMillis() < overlayPauseResumeUntil;
+    }
 
     /**
      * Shows or updates the ad-family chip.
@@ -2737,6 +2748,9 @@ public final class Automation {
         String safeType = type == null ? "" : type;
         if (family == null || family.isEmpty()) {
             hideAdFamilyLabel();
+            return;
+        }
+        if (overlayPauseActive) {
             return;
         }
         if (family.equals(adFamilyLabelFamily)
@@ -2999,6 +3013,7 @@ public final class Automation {
     /** Called when the user taps the "일시정지" button on the ad monitoring bar. */
     private static void onAdOverlayPauseTapped(RewardAccessibilityService ctx) {
         try {
+            overlayPauseActive = true;
             pendingOverlayStopPrompt = true;
             android.util.Log.i("TBHelper", "event ad_overlay_pause_tapped {}");
             hideAdFamilyLabel();
@@ -3008,6 +3023,7 @@ public final class Automation {
                     | Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
             ctx.startActivity(intent);
         } catch (RuntimeException ignored) {
+            overlayPauseActive = false;
             pendingOverlayStopPrompt = false;
         }
     }
@@ -12583,6 +12599,8 @@ public final class Automation {
         cancel.setOnClickListener(new android.view.View.OnClickListener() {
             public void onClick(android.view.View v) {
                 overlayStopDialog = null;
+                overlayPauseResumeUntil = android.os.SystemClock.uptimeMillis() + 2000L;
+                overlayPauseActive = false;
                 dialog.dismiss();
                 android.util.Log.i("TBHelper", "event ad_overlay_pause_cancelled {}");
                 resumeHost.run();
@@ -12592,6 +12610,8 @@ public final class Automation {
             @Override
             public void onCancel(android.content.DialogInterface d) {
                 overlayStopDialog = null;
+                overlayPauseResumeUntil = android.os.SystemClock.uptimeMillis() + 2000L;
+                overlayPauseActive = false;
                 android.util.Log.i("TBHelper", "event ad_overlay_pause_cancelled {}");
                 resumeHost.run();
             }
@@ -12599,6 +12619,8 @@ public final class Automation {
         ok.setOnClickListener(new android.view.View.OnClickListener() {
             public void onClick(android.view.View v) {
                 overlayStopDialog = null;
+                overlayPauseActive = false;
+                overlayPauseResumeUntil = 0L;
                 dialog.dismiss();
                 android.util.Log.i("TBHelper", "event ad_overlay_pause_confirmed {}");
                 try {
