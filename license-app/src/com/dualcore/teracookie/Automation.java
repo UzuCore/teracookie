@@ -716,6 +716,29 @@ public final class Automation {
      * @param completedRounds rounds completed by the run that just ended
      * @return true when a follow-up or retry was booked
      */
+    /**
+     * Brings the helper app's MainActivity back to the foreground once a run finishes
+     * its configured rounds so the user immediately sees the completion status instead
+     * of a motionless TeraBox screen.
+     */
+    public static void returnToHelperHome(Object service) {
+        if (!(service instanceof Context)) {
+            return;
+        }
+        Context context = (Context) service;
+        try {
+            android.content.Intent home = new android.content.Intent(context, MainActivity.class);
+            home.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK
+                    | android.content.Intent.FLAG_ACTIVITY_CLEAR_TOP
+                    | android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP
+                    | android.content.Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
+            context.startActivity(home);
+            android.util.Log.i("TBHelper", "event run_complete_return_home {}");
+        } catch (RuntimeException error) {
+            android.util.Log.w("TBHelper", "run_complete_return_failed", error);
+        }
+    }
+
     public static boolean onRunFinished(Context context, int completedRounds) {
         if (context instanceof RewardAccessibilityService && stopped((RewardAccessibilityService) context)) {
             android.util.Log.i("TBHelper", "event stopped_run_no_followup {}");

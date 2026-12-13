@@ -9589,6 +9589,10 @@ invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     invoke-virtual {v0, v2, v1}, La/t;->d(Ljava/lang/String;Lorg/json/JSONObject;)V
 
+    iget-object v1, v0, La/t;->a:La/r;
+
+    invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->returnToHelperHome(Ljava/lang/Object;)V
+
     return-void
 
     :goto_31

@@ -42,7 +42,7 @@
         }
     .end annotation
 
-    .line 3284
+    .line 3307
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$4;->val$view:Landroid/view/View;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$4;->val$ctx:Lcom/dualcore/teracookie/RewardAccessibilityService;
@@ -69,7 +69,7 @@
 
     const-string v0, "event ad_family_label_tick {\"seconds\":"
 
-    .line 3287
+    .line 3310
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$300()Landroid/view/View;
 
     move-result-object v1
@@ -83,7 +83,7 @@
     :cond_0
     const/4 v1, 0x1
 
-    .line 3292
+    .line 3315
     :try_start_0
     iget-object v2, p0, Lcom/dualcore/teracookie/Automation$4;->val$ctx:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
@@ -99,7 +99,7 @@
 
     xor-int/2addr v1, v2
 
-    .line 3296
+    .line 3319
     :catch_0
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
@@ -119,13 +119,13 @@
 
     goto :goto_0
 
-    .line 3301
+    .line 3324
     :cond_1
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$000()I
 
     move-result v1
 
-    .line 3302
+    .line 3325
     iget-object v2, p0, Lcom/dualcore/teracookie/Automation$4;->val$lastSecond:[I
 
     const/4 v3, 0x0
@@ -138,36 +138,36 @@
 
     if-eqz v4, :cond_2
 
-    .line 3303
+    .line 3326
     aput v1, v2, v3
 
-    .line 3306
+    .line 3329
     :try_start_1
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$400()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 3307
+    .line 3330
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$700()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 3306
+    .line 3329
     invoke-static {v2, v3, v1}, Lcom/dualcore/teracookie/Automation;->adFamilyChipText(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 3305
+    .line 3328
     invoke-virtual {v4, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     if-lez v1, :cond_2
 
-    .line 3308
+    .line 3331
     rem-int/lit8 v2, v1, 0xa
 
     if-nez v2, :cond_2
 
-    .line 3309
+    .line 3332
     const-string v2, "TBHelper"
 
     new-instance v3, Ljava/lang/StringBuilder;
@@ -188,7 +188,7 @@
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
 
-    .line 3316
+    .line 3339
     :catch_1
     :cond_2
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$4;->val$handler:Landroid/os/Handler;
@@ -199,7 +199,7 @@
 
     return-void
 
-    .line 3298
+    .line 3321
     :cond_3
     :goto_0
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$4;->val$wm:Landroid/view/WindowManager;
