@@ -37582,6 +37582,10 @@
 
     if-eqz p0, :cond_1
 
+    const/4 p0, 0x3
+
+    if-ge p6, p0, :cond_1
+
     return p5
 
     :cond_1

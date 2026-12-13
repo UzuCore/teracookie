@@ -124,11 +124,11 @@ public final class Automation {
         if (!multiAccountOn) {
             return false;
         }
-        if ("not_spent".equals(reason)) {
-            // Strict mode (user request 2026-12-13): never abandon an account
-            // while daily rewards remain, even if entryFailures >= ENTRY_FAILURE_LIMIT.
-            // Only switch when the account is proven spent (daily_reward_done,
-            // claimed_tiers, or zero_progress); otherwise keep retrying this account.
+        if ("not_spent".equals(reason) && entryFailures < ENTRY_FAILURE_LIMIT) {
+            // Stay on the account for reward failures or < 3 entry failures.
+            // After 3 consecutive benefit-entry failures (e.g. TeraBox withheld
+            // the chest/watch entry on this account), move on to the next account
+            // without marking this one spent/200.
             return false;
         }
         if (allSpent || cyclesDone >= maxCycles) {

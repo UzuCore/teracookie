@@ -229,8 +229,8 @@ public final class ScreenClassifierTest {
                 Automation.shouldSwitchAccountOnEnd("not_spent", true, 0, 12, false, 1), false);
         check("handover: three reward failures keep the account",
                 Automation.shouldSwitchAccountOnEnd("not_spent", true, 0, 12, false, 3), false);
-        check("handover: three entry failures keep unspent account",
-                Automation.shouldSwitchAccountOnEnd("not_spent", true, 0, 12, false, 3, 3), false);
+        check("handover: three entry failures switch to next account",
+                Automation.shouldSwitchAccountOnEnd("not_spent", true, 0, 12, false, 3, 3), true);
 
         // Masked-address matching, 2026-11-28: TeraBox shows a masked address while
         // Google's picker shows the full one, so an exact compare missed and the
