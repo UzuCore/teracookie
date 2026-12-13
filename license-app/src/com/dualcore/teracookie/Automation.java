@@ -12591,11 +12591,17 @@ public final class Automation {
             @Override
             public void run() {
                 try {
-                    Intent host = a.getPackageManager().getLaunchIntentForPackage("com.dubox.drive");
-                    if (host != null) {
-                        host.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
-                                | Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
-                        a.startActivity(host);
+                    // Move our own task back instead of sending a LAUNCHER intent
+                    // to TeraBox, which can reset/interrupt the active ad activity
+                    // and leave TeraBox stuck on a "Loading" dialog.
+                    boolean moved = a.moveTaskToBack(true);
+                    if (!moved) {
+                        Intent host = a.getPackageManager().getLaunchIntentForPackage("com.dubox.drive");
+                        if (host != null) {
+                            host.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                                    | Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
+                            a.startActivity(host);
+                        }
                     }
                     final RewardAccessibilityService svc = pausedOverlayService;
                     final String fam = pausedOverlayFamily;

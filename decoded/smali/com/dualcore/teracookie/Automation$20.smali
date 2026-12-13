@@ -43,8 +43,19 @@
 .method public run()V
     .locals 5
 
-    .line 12594
+    .line 12597
     :try_start_0
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/MainActivity;->moveTaskToBack(Z)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    .line 12599
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->getPackageManager()Landroid/content/pm/PackageManager;
@@ -61,26 +72,26 @@
 
     const/high16 v1, 0x10020000
 
-    .line 12596
+    .line 12601
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 12598
+    .line 12603
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v1, v0}, Lcom/dualcore/teracookie/MainActivity;->startActivity(Landroid/content/Intent;)V
 
-    .line 12600
+    .line 12606
     :cond_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1200()Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     move-result-object v0
 
-    .line 12601
+    .line 12607
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1300()Ljava/lang/String;
 
     move-result-object v1
 
-    .line 12602
+    .line 12608
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1400()Ljava/lang/String;
 
     move-result-object v2
@@ -89,14 +100,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 12603
+    .line 12609
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
 
     if-nez v3, :cond_1
 
-    .line 12604
+    .line 12610
     new-instance v3, Landroid/os/Handler;
 
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
