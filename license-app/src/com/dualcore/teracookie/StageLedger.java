@@ -59,6 +59,10 @@ final class StageLedger {
      * so seeing e.g. 72/100 proves at least 5+10+15+70+72 = 172 rewards were already credited
      * even if this app missed earlier stages.
      */
+    static boolean isKnownStageTotal(int total) {
+        return total == 5 || total == 10 || total == 15 || total == 70 || total == 100;
+    }
+
     static int cumulativeFloorFromReading(int value, int total) {
         if (value < 0 || total <= 0 || value > total) return 0;
         int prior;

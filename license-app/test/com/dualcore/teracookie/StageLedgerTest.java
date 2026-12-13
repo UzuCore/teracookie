@@ -51,6 +51,10 @@ public final class StageLedgerTest {
         check("cumulative 100/100", 200, StageLedger.cumulativeFloorFromReading(100, 100));
         check("cumulative unknown total", 0, StageLedger.cumulativeFloorFromReading(5, 200));
         check("cumulative invalid", 0, StageLedger.cumulativeFloorFromReading(-1, 100));
+        check("known stage 5", true, StageLedger.isKnownStageTotal(5));
+        check("known stage 70", true, StageLedger.isKnownStageTotal(70));
+        check("known stage 100", true, StageLedger.isKnownStageTotal(100));
+        check("unknown stage 200", false, StageLedger.isKnownStageTotal(200));
 
         if (failed == 0) {
             System.out.println("STAGE_LEDGER_OK");

@@ -1968,6 +1968,9 @@ public final class Automation {
             // Return true so the worker reads progress_before and starts the ad
             // through STARTING_AD -> WATCHING_AD properly.
             if (watchById != null) {
+                if (needsDailyBenefitScroll(nodes, screenH, dp(s, 28))) {
+                    scrollDailyBenefitDown(s, screenW, screenH);
+                }
                 int x = watchById.a();
                 int y = watchById.b();
                 android.util.Log.i("TBHelper",
@@ -1976,6 +1979,10 @@ public final class Automation {
                                 + ",\"resourceId\":\""
                                 + (watchById.c == null ? "" : watchById.c) + "\"}");
                 return true;
+            }
+            if (needsDailyBenefitScroll(nodes, screenH, dp(s, 28))) {
+                scrollDailyBenefitDown(s, screenW, screenH);
+                continue;
             }
             if (caption != null && (giftTapped || onGoldCentreTab)) {
                 // Measured on 1080x2340: caption centre (150,1035), leftmost
@@ -7727,11 +7734,13 @@ public final class Automation {
                             "event round_count_synced_on_start {\"account\":\"" + current
                                     + "\",\"progress\":\"claimed_5\",\"from\":" + before
                                     + ",\"to\":" + DAILY_TARGET + "}");
+                } else {
+                    // On large-font / high-density devices, 혜택 5's id/watch button can be
+                    // pushed completely below the ScrollView fold so progress reads empty.
+                    ensureDailyBenefitWatchVisible(s);
                 }
                 return;
             }
-            recordStageProgress(s, current, progress);
-            calibrateCountToStages(s, current);
             Matcher m = PROGRESS.matcher(progress);
             if (!m.find()) {
                 return;
@@ -7739,6 +7748,26 @@ public final class Automation {
             int value = Integer.parseInt(m.group(1));
             int total = Integer.parseInt(m.group(2));
             int floor = StageLedger.cumulativeFloorFromReading(value, total);
+            int beforeRaw = accountRounds(s, current);
+            if (StageLedger.isKnownStageTotal(total) && value >= 0 && value < total
+                    && floor >= 0 && floor < DAILY_TARGET && beforeRaw >= DAILY_TARGET) {
+                // TeraBox's live UI explicitly shows an active unspent stage (e.g. 17/70 = 47/200),
+                // so a stored 200/200 + done flag is provably stale/mis-attributed. Reset ledger
+                // first so calibrateCountToStages does not pull it back up to 200.
+                SharedPreferences prefs = a.g.s(s);
+                if (prefs != null) {
+                    prefs.edit().remove(stageLedgerKey(current)).apply();
+                }
+                setAccountRounds(s, current, floor);
+                clearAccountDone(s, current);
+                android.util.Log.i("TBHelper",
+                        "event round_count_corrected_on_start {\"account\":\"" + current
+                                + "\",\"progress\":\"" + progress
+                                + "\",\"from\":" + beforeRaw
+                                + ",\"to\":" + floor + "}");
+            }
+            recordStageProgress(s, current, progress);
+            calibrateCountToStages(s, current);
             int before = accountRounds(s, current);
             if (floor > before) {
                 setAccountRounds(s, current, floor);
@@ -7748,9 +7777,103 @@ public final class Automation {
                                 + "\",\"from\":" + before
                                 + ",\"to\":" + floor + "}");
             }
+            ensureDailyBenefitWatchVisible(s);
         } catch (RuntimeException ignored) {
             // Bookkeeping only; never disturb the run.
         }
+    }
+
+    /**
+     * Pure check: returns true when TeraBox's "일일 혜택 제공" dialog is open with
+     * remaining unspent rewards, and its id/watch button is either pushed completely
+     * below the ScrollView fold (absent) or clipped to a thin sliver at the bottom
+     * edge (common on large-font / enlarged-display devices like Motorola Edge 30).
+     */
+    static boolean needsDailyBenefitScroll(
+            List<a.A> nodes, int screenH, int minButtonHeightPx) {
+        if (nodes == null || nodes.isEmpty() || screenH <= 0) {
+            return false;
+        }
+        boolean hasDailyTitle = false;
+        a.A watch = null;
+        for (a.A node : nodes) {
+            if (node == null || !node.h || !"com.dubox.drive".equals(node.a)) {
+                continue;
+            }
+            String rid = node.c == null ? "" : node.c;
+            String label = text(node);
+            if (label.contains("\uc77c\uc77c \ud61c\ud0dd \uc81c\uacf5")) {
+                hasDailyTitle = true;
+            }
+            if (rid.endsWith("/watch") || rid.endsWith(":id/watch")
+                    || rid.contains("watch_process")) {
+                watch = node;
+            }
+        }
+        if (!hasDailyTitle && !isDailyBenefitPanel(nodes)) {
+            return false;
+        }
+        if (dailyRewardUsedUp(nodes)) {
+            return false;
+        }
+        if (watch == null) {
+            return true;
+        }
+        int height = watch.l - watch.j;
+        int centerY = watch.b();
+        return height < Math.max(1, minButtonHeightPx) || centerY >= screenH * 92 / 100;
+    }
+
+    /**
+     * Scrolls TeraBox's "일일 혜택 제공" ScrollView down once when id/watch is
+     * missing or clipped at the bottom edge of the screen.
+     */
+    private static void ensureDailyBenefitWatchVisible(RewardAccessibilityService s) {
+        if (s == null) {
+            return;
+        }
+        android.util.DisplayMetrics dm = s.getResources().getDisplayMetrics();
+        int screenW = Math.max(1, dm.widthPixels);
+        int screenH = Math.max(1, dm.heightPixels);
+        List<a.A> nodes = s.F();
+        if (needsDailyBenefitScroll(nodes, screenH, dp(s, 28))) {
+            scrollDailyBenefitDown(s, screenW, screenH);
+        }
+    }
+
+    private static boolean scrollDailyBenefitDown(
+            RewardAccessibilityService s, int screenW, int screenH) {
+        if (s == null || Build.VERSION.SDK_INT < 24) {
+            return false;
+        }
+        int x = screenW / 2;
+        int startY = screenH * 72 / 100;
+        int endY = screenH * 36 / 100;
+        boolean dispatched = false;
+        try {
+            android.graphics.Path path = new android.graphics.Path();
+            path.moveTo(x, startY);
+            path.lineTo(x, endY);
+            android.accessibilityservice.GestureDescription.StrokeDescription stroke =
+                    new android.accessibilityservice.GestureDescription.StrokeDescription(
+                            path, 0L, 260L);
+            android.accessibilityservice.GestureDescription gesture =
+                    new android.accessibilityservice.GestureDescription.Builder()
+                            .addStroke(stroke)
+                            .build();
+            dispatched = s.dispatchGesture(gesture, null, null);
+        } catch (RuntimeException ignored) {
+            dispatched = false;
+        }
+        android.util.Log.i("TBHelper",
+                "event daily_benefit_scrolled {\"x\":" + x
+                        + ",\"startY\":" + startY
+                        + ",\"endY\":" + endY
+                        + ",\"dispatched\":" + dispatched + "}");
+        if (dispatched) {
+            sleepBriefly(450L);
+        }
+        return dispatched;
     }
 
     /** Records an observed "current/total" reading into today's ledger. */

@@ -263,6 +263,22 @@ public final class ScreenClassifierTest {
         check("email: masked without domain rejects a different account",
                 Automation.emailMatches("accountC@example.com", "a****ntB"), false);
 
+        // Edge 30 large-font (1.5x, 492dpi) daily benefit scroll detection:
+        a.A tbTitle = a.A.of("com.dubox.drive", "TextView", "com.dubox.drive:id/title",
+                "일일 혜택 제공", false, true, 74, 402, 926, 477);
+        a.A tbGold = a.A.of("com.dubox.drive", "TextView", "com.dubox.drive:id/my_gold",
+                "나의 Gold", false, true, 74, 629, 237, 679);
+        a.A clippedWatch = a.A.of("com.dubox.drive", "FrameLayout", "com.dubox.drive:id/watch",
+                "", true, true, 98, 2317, 982, 2326);
+        a.A visibleWatch = a.A.of("com.dubox.drive", "FrameLayout", "com.dubox.drive:id/watch",
+                "", true, true, 98, 1800, 982, 1940);
+        check("benefit scroll: clipped 9px watch button needs scroll",
+                Automation.needsDailyBenefitScroll(Arrays.asList(tbTitle, tbGold, clippedWatch), 2400, 84), true);
+        check("benefit scroll: off-screen watch button (tier 5) needs scroll",
+                Automation.needsDailyBenefitScroll(Arrays.asList(tbTitle, tbGold), 2400, 84), true);
+        check("benefit scroll: comfortably visible watch button needs no scroll",
+                Automation.needsDailyBenefitScroll(Arrays.asList(tbTitle, tbGold, visibleWatch), 2400, 84), false);
+
         System.out.println("SCREEN_CLASSIFIER_OK cases=" + count);
     }
 }

@@ -75,7 +75,7 @@
 
     add-int/2addr v0, p0
 
-    .line 71
+    .line 75
     invoke-static {p1, v0}, Ljava/lang/Math;->min(II)I
 
     move-result p0
@@ -217,34 +217,72 @@
     return p0
 .end method
 
+.method static isKnownStageTotal(I)Z
+    .locals 1
+
+    const/4 v0, 0x5
+
+    if-eq p0, v0, :cond_1
+
+    const/16 v0, 0xa
+
+    if-eq p0, v0, :cond_1
+
+    const/16 v0, 0xf
+
+    if-eq p0, v0, :cond_1
+
+    const/16 v0, 0x46
+
+    if-eq p0, v0, :cond_1
+
+    const/16 v0, 0x64
+
+    if-ne p0, v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    :goto_1
+    return p0
+.end method
+
 .method static merge(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .locals 2
 
-    .line 84
+    .line 88
     new-instance v0, Ljava/util/TreeMap;
 
     invoke-direct {v0}, Ljava/util/TreeMap;-><init>()V
 
-    .line 85
+    .line 89
     invoke-static {p0}, Lcom/dualcore/teracookie/StageLedger;->parse(Ljava/lang/String;)Ljava/util/LinkedHashMap;
 
     move-result-object p0
 
     invoke-static {v0, p0}, Lcom/dualcore/teracookie/StageLedger;->mergeInto(Ljava/util/TreeMap;Ljava/util/Map;)V
 
-    .line 86
+    .line 90
     invoke-static {p1}, Lcom/dualcore/teracookie/StageLedger;->parse(Ljava/lang/String;)Ljava/util/LinkedHashMap;
 
     move-result-object p0
 
     invoke-static {v0, p0}, Lcom/dualcore/teracookie/StageLedger;->mergeInto(Ljava/util/TreeMap;Ljava/util/Map;)V
 
-    .line 87
+    .line 91
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 88
+    .line 92
     invoke-virtual {v0}, Ljava/util/TreeMap;->entrySet()Ljava/util/Set;
 
     move-result-object p1
@@ -266,7 +304,7 @@
 
     check-cast v0, Ljava/util/Map$Entry;
 
-    .line 89
+    .line 93
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->length()I
 
     move-result v1
@@ -277,7 +315,7 @@
 
     invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 90
+    .line 94
     :cond_0
     invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
@@ -297,7 +335,7 @@
 
     goto :goto_0
 
-    .line 92
+    .line 96
     :cond_1
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -322,7 +360,7 @@
         }
     .end annotation
 
-    .line 96
+    .line 100
     invoke-interface {p1}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
     move-result-object p1
@@ -345,7 +383,7 @@
 
     check-cast v0, Ljava/util/Map$Entry;
 
-    .line 97
+    .line 101
     invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     move-result-object v1
@@ -358,7 +396,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 98
+    .line 102
     invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v2
@@ -375,7 +413,7 @@
 
     if-le v2, v1, :cond_0
 
-    .line 99
+    .line 103
     :cond_1
     invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
@@ -541,12 +579,12 @@
 .method static topOneShort(Ljava/lang/String;)Z
     .locals 5
 
-    .line 75
+    .line 79
     invoke-static {p0}, Lcom/dualcore/teracookie/StageLedger;->parse(Ljava/lang/String;)Ljava/util/LinkedHashMap;
 
     move-result-object p0
 
-    .line 77
+    .line 81
     invoke-interface {p0}, Ljava/util/Map;->keySet()Ljava/util/Set;
 
     move-result-object v0
@@ -573,7 +611,7 @@
 
     check-cast v3, Ljava/lang/Integer;
 
-    .line 78
+    .line 82
     invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
 
     move-result v4
@@ -589,7 +627,7 @@
     :cond_1
     if-lez v2, :cond_2
 
-    .line 80
+    .line 84
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
