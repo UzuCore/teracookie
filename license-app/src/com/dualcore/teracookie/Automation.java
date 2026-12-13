@@ -3154,8 +3154,8 @@ public final class Automation {
             int dot = p.lastIndexOf('.');
             raw = dot >= 0 ? p.substring(dot + 1) : p;
         }
-        if (raw.length() > 20) {
-            raw = raw.substring(0, 20);
+        if (raw.length() > 14) {
+            raw = raw.substring(0, 14);
         }
         return raw;
     }
@@ -3177,7 +3177,7 @@ public final class Automation {
     static String adFamilyChipText(String family, String type, int seconds, String unknownHint) {
         String name = adFamilyDisplayName(family);
         if ("미식별 광고".equals(name) && unknownHint != null && !unknownHint.isEmpty()) {
-            name = name + "(" + unknownHint + ")";
+            name = "미식별(" + unknownHint + ")";
         }
         String typeName = adTypeDisplayName(type);
         String base = "알 수 없음".equals(typeName) ? name : name + " · " + typeName;
