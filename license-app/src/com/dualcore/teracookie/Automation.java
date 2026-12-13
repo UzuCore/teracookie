@@ -11797,7 +11797,17 @@ public final class Automation {
             fillAccountsHeading(a, 0, 0);
             return;
         }
-        String current = pref(a, KEY_ACCOUNT_ID, "");
+        final String current = pref(a, KEY_ACCOUNT_ID, "");
+        final MainActivity act = a;
+        java.util.Arrays.sort(ids, new java.util.Comparator<String>() {
+            @Override
+            public int compare(String x, String y) {
+                int rx = accountDisplayRank(act, x, current);
+                int ry = accountDisplayRank(act, y, current);
+                if (rx != ry) return rx - ry;
+                return accountRounds(act, y) - accountRounds(act, x);
+            }
+        });
         int doneAll = 0;
         int targetAll = 0;
         for (int i = 0; i < ids.length; i++) {
@@ -11971,6 +11981,20 @@ public final class Automation {
         new android.app.AlertDialog.Builder(a)
                 .setTitle(accountLabel(a,id)).setMessage(detail)
                 .setPositiveButton("닫기",null).show();
+    }
+
+    /**
+     * Display sort priority for the home account list:
+     * 0 = currently active account, 1 = completed today (200/200), 2 = pending.
+     */
+    private static int accountDisplayRank(Context ctx, String id, String current) {
+        if (id != null && id.equals(current)) {
+            return 0;
+        }
+        if (accountDoneToday(ctx, id) || accountRounds(ctx, id) >= DAILY_TARGET) {
+            return 1;
+        }
+        return 2;
     }
 
     /** Heading above the account card, carrying today's combined total. */

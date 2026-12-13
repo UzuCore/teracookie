@@ -3,12 +3,12 @@
 .source "Automation.java"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/view/View$OnClickListener;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation;->fillAccountBarIn(Landroid/view/View;IIZLcom/dualcore/teracookie/MainActivity;)V
+    value = Lcom/dualcore/teracookie/Automation;->fillAccounts(Lcom/dualcore/teracookie/MainActivity;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,15 +18,13 @@
 
 
 # instance fields
-.field final synthetic val$fill:Landroid/view/View;
+.field final synthetic val$a:Lcom/dualcore/teracookie/MainActivity;
 
-.field final synthetic val$ratio:F
-
-.field final synthetic val$track:Landroid/view/ViewGroup;
+.field final synthetic val$id:Ljava/lang/String;
 
 
 # direct methods
-.method constructor <init>(Landroid/view/ViewGroup;Landroid/view/View;F)V
+.method constructor <init>(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -34,12 +32,10 @@
         }
     .end annotation
 
-    .line 11945
-    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$17;->val$track:Landroid/view/ViewGroup;
+    .line 11834
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$17;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
-    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$17;->val$fill:Landroid/view/View;
-
-    iput p3, p0, Lcom/dualcore/teracookie/Automation$17;->val$ratio:F
+    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$17;->val$id:Ljava/lang/String;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -48,61 +44,15 @@
 
 
 # virtual methods
-.method public run()V
-    .locals 4
+.method public onClick(Landroid/view/View;)V
+    .locals 1
 
-    .line 11948
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$17;->val$track:Landroid/view/ViewGroup;
+    .line 11836
+    iget-object p1, p0, Lcom/dualcore/teracookie/Automation$17;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
-    invoke-virtual {v0}, Landroid/view/ViewGroup;->getWidth()I
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$17;->val$id:Ljava/lang/String;
 
-    move-result v0
-
-    if-gtz v0, :cond_0
-
-    return-void
-
-    .line 11952
-    :cond_0
-    iget-object v1, p0, Lcom/dualcore/teracookie/Automation$17;->val$fill:Landroid/view/View;
-
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v1
-
-    .line 11953
-    iget v2, p0, Lcom/dualcore/teracookie/Automation$17;->val$ratio:F
-
-    const/4 v3, 0x0
-
-    cmpl-float v3, v2, v3
-
-    if-lez v3, :cond_1
-
-    const/4 v3, 0x2
-
-    goto :goto_0
-
-    :cond_1
-    const/4 v3, 0x0
-
-    :goto_0
-    int-to-float v0, v0
-
-    mul-float/2addr v0, v2
-
-    float-to-int v0, v0
-
-    invoke-static {v3, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    iput v0, v1, Landroid/view/ViewGroup$LayoutParams;->width:I
-
-    .line 11954
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$17;->val$fill:Landroid/view/View;
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-static {p1, v0}, Lcom/dualcore/teracookie/Automation;->access$1200(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
 
     return-void
 .end method

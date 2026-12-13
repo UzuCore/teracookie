@@ -1,4 +1,4 @@
-.class Lcom/dualcore/teracookie/Automation$20$1;
+.class Lcom/dualcore/teracookie/Automation$21$1;
 .super Ljava/lang/Object;
 .source "Automation.java"
 
@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation$20;->run()V
+    value = Lcom/dualcore/teracookie/Automation$21;->run()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field final synthetic this$0:Lcom/dualcore/teracookie/Automation$20;
+.field final synthetic this$0:Lcom/dualcore/teracookie/Automation$21;
 
 .field final synthetic val$fam:Ljava/lang/String;
 
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method constructor <init>(Lcom/dualcore/teracookie/Automation$20;Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)V
+.method constructor <init>(Lcom/dualcore/teracookie/Automation$21;Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,14 +51,14 @@
         }
     .end annotation
 
-    .line 12663
-    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$20$1;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
+    .line 12687
+    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$21$1;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iput-object p3, p0, Lcom/dualcore/teracookie/Automation$20$1;->val$fam:Ljava/lang/String;
+    iput-object p3, p0, Lcom/dualcore/teracookie/Automation$21$1;->val$fam:Ljava/lang/String;
 
-    iput-object p4, p0, Lcom/dualcore/teracookie/Automation$20$1;->val$typ:Ljava/lang/String;
+    iput-object p4, p0, Lcom/dualcore/teracookie/Automation$21$1;->val$typ:Ljava/lang/String;
 
-    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$20$1;->this$0:Lcom/dualcore/teracookie/Automation$20;
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$21$1;->this$0:Lcom/dualcore/teracookie/Automation$21;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -70,14 +70,14 @@
 .method public run()V
     .locals 3
 
-    .line 12666
-    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1500()Z
+    .line 12690
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$1600()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$20$1;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$21$1;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->access$1000(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -85,12 +85,12 @@
 
     if-nez v0, :cond_0
 
-    .line 12667
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$20$1;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
+    .line 12691
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$21$1;->val$svc:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    iget-object v1, p0, Lcom/dualcore/teracookie/Automation$20$1;->val$fam:Ljava/lang/String;
+    iget-object v1, p0, Lcom/dualcore/teracookie/Automation$21$1;->val$fam:Ljava/lang/String;
 
-    iget-object v2, p0, Lcom/dualcore/teracookie/Automation$20$1;->val$typ:Ljava/lang/String;
+    iget-object v2, p0, Lcom/dualcore/teracookie/Automation$21$1;->val$typ:Ljava/lang/String;
 
     invoke-static {v0, v1, v2}, Lcom/dualcore/teracookie/Automation;->showAdFamilyLabel(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
