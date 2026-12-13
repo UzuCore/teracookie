@@ -2383,13 +2383,30 @@ public final class Automation {
      * loop is still bounded by its own budget, so this only delays the verdict.
      */
     public static boolean isOverlayPaused() {
-        return overlayPauseActive;
+        if (!overlayPauseActive) {
+            return false;
+        }
+        RewardAccessibilityService svc = pausedOverlayService;
+        long elapsed = android.os.SystemClock.uptimeMillis() - overlayPauseTappedAt;
+        // If 3s passed since the pause tap and our app is NOT in the foreground,
+        // auto-clear the stale pause flag so the worker can never freeze on the claim screen.
+        if (elapsed > 3000L && svc != null && !"com.dualcore.teracookie".equals(svc.o)) {
+            overlayPauseActive = false;
+            pendingOverlayStopPrompt = false;
+            return false;
+        }
+        if (elapsed > 120000L) {
+            overlayPauseActive = false;
+            pendingOverlayStopPrompt = false;
+            return false;
+        }
+        return true;
     }
 
     public static boolean isAdTooYoungToReturn() {
-        if (overlayPauseActive) {
+        if (isOverlayPaused()) {
             RewardAccessibilityService svc = pausedOverlayService;
-            while (overlayPauseActive && (svc == null || !stopped(svc))) {
+            while (isOverlayPaused() && (svc == null || !stopped(svc))) {
                 sleepBriefly(200L);
             }
             return true;
@@ -2740,6 +2757,7 @@ public final class Automation {
     private static volatile String adFamilyLabelType = "";
     private static volatile boolean pendingOverlayStopPrompt;
     private static volatile boolean overlayPauseActive;
+    private static volatile long overlayPauseTappedAt;
     private static volatile long overlayPauseResumeUntil;
     private static volatile RewardAccessibilityService pausedOverlayService;
     private static volatile String pausedOverlayFamily = "";
@@ -3034,6 +3052,7 @@ public final class Automation {
     private static void onAdOverlayPauseTapped(RewardAccessibilityService ctx) {
         try {
             overlayPauseActive = true;
+            overlayPauseTappedAt = android.os.SystemClock.uptimeMillis();
             pendingOverlayStopPrompt = true;
             pausedOverlayService = ctx;
             pausedOverlayFamily = adFamilyLabelFamily;
@@ -3290,6 +3309,9 @@ public final class Automation {
      * that one more ad began in this round.
      */
     public static void noteAdStarting() {
+        overlayPauseActive = false;
+        pendingOverlayStopPrompt = false;
+        overlayPauseResumeUntil = 0L;
         adsThisRound++;
         // An ad actually started. The handover counts CONSECUTIVE rounds that
         // never entered an ad, so a successful entry breaks the streak even when
@@ -12730,6 +12752,15 @@ public final class Automation {
                 overlayPauseActive = false;
                 android.util.Log.i("TBHelper", "event ad_overlay_pause_cancelled {}");
                 resumeHost.run();
+            }
+        });
+        dialog.setOnDismissListener(new android.content.DialogInterface.OnDismissListener() {
+            @Override
+            public void onDismiss(android.content.DialogInterface d) {
+                if (overlayStopDialog == d) {
+                    overlayStopDialog = null;
+                }
+                overlayPauseActive = false;
             }
         });
         ok.setOnClickListener(new android.view.View.OnClickListener() {

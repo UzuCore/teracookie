@@ -1,4 +1,4 @@
-.class Lcom/dualcore/teracookie/Automation$24$1;
+.class Lcom/dualcore/teracookie/Automation$25$1;
 .super Ljava/lang/Object;
 .source "Automation.java"
 
@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/dualcore/teracookie/Automation$24;->onClick(Landroid/view/View;)V
+    value = Lcom/dualcore/teracookie/Automation$25;->onClick(Landroid/view/View;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field final synthetic this$0:Lcom/dualcore/teracookie/Automation$24;
+.field final synthetic this$0:Lcom/dualcore/teracookie/Automation$25;
 
 .field final synthetic val$a:Lcom/dualcore/teracookie/MainActivity;
 
 
 # direct methods
-.method constructor <init>(Lcom/dualcore/teracookie/Automation$24;Lcom/dualcore/teracookie/MainActivity;)V
+.method constructor <init>(Lcom/dualcore/teracookie/Automation$25;Lcom/dualcore/teracookie/MainActivity;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -43,10 +43,10 @@
         }
     .end annotation
 
-    .line 12757
-    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$24$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
+    .line 12788
+    iput-object p2, p0, Lcom/dualcore/teracookie/Automation$25$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
-    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$24$1;->this$0:Lcom/dualcore/teracookie/Automation$24;
+    iput-object p1, p0, Lcom/dualcore/teracookie/Automation$25$1;->this$0:Lcom/dualcore/teracookie/Automation$25;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -58,11 +58,11 @@
 .method public run()V
     .locals 1
 
-    .line 12760
+    .line 12791
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 
-    .line 12761
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$24$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
+    .line 12792
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$25$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->isFinishing()Z
 
@@ -70,13 +70,13 @@
 
     if-nez v0, :cond_0
 
-    .line 12762
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$24$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
+    .line 12793
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$25$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/MainActivity;->updateRunButton()V
 
-    .line 12763
-    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$24$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
+    .line 12794
+    iget-object v0, p0, Lcom/dualcore/teracookie/Automation$25$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->updateHome(Ljava/lang/Object;)V
 

@@ -36,7 +36,7 @@
         }
     .end annotation
 
-    .line 11525
+    .line 11547
     iput p1, p0, Lcom/dualcore/teracookie/Automation$15;->val$baseLeft:I
 
     iput p2, p0, Lcom/dualcore/teracookie/Automation$15;->val$baseTop:I
@@ -57,19 +57,19 @@
 
     if-eqz p2, :cond_1
 
-    .line 11531
+    .line 11553
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v1, 0x1e
 
     if-lt v0, v1, :cond_0
 
-    .line 11533
+    .line 11555
     invoke-static {}, Landroid/view/WindowInsets$Type;->navigationBars()I
 
     move-result v0
 
-    .line 11532
+    .line 11554
     invoke-virtual {p2, v0}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
 
     move-result-object v0
@@ -78,7 +78,7 @@
 
     goto :goto_0
 
-    .line 11535
+    .line 11557
     :cond_0
     invoke-virtual {p2}, Landroid/view/WindowInsets;->getSystemWindowInsetBottom()I
 
@@ -89,7 +89,7 @@
     :cond_1
     const/4 v0, 0x0
 
-    .line 11538
+    .line 11560
     :goto_0
     iget v1, p0, Lcom/dualcore/teracookie/Automation$15;->val$baseLeft:I
 
