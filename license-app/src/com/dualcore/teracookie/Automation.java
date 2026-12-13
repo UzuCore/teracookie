@@ -2893,7 +2893,10 @@ public final class Automation {
             android.widget.TextView header = new android.widget.TextView(ctx);
             header.setText("테라쫀쿠 모니터링");
             header.setTextColor(0xCCFFFFFF);
-            header.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 9f);
+            header.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 7f);
+            header.setMaxLines(1);
+            header.setSingleLine(true);
+            header.setEllipsize(android.text.TextUtils.TruncateAt.END);
             header.setIncludeFontPadding(false);
 
             android.widget.TextView text = new android.widget.TextView(ctx);
@@ -2901,11 +2904,21 @@ public final class Automation {
             text.setTextColor(0xFFFFFFFF);
             text.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 12f);
             text.setTypeface(text.getTypeface(), android.graphics.Typeface.BOLD);
+            text.setMaxLines(1);
+            text.setEllipsize(android.text.TextUtils.TruncateAt.END);
             text.setIncludeFontPadding(false);
             text.setPadding(0, Math.round(2f * density), 0, 0);
+            if (android.os.Build.VERSION.SDK_INT >= 26) {
+                text.setAutoSizeTextTypeUniformWithConfiguration(
+                        8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
+            }
 
-            leftCol.addView(header);
-            leftCol.addView(text);
+            leftCol.addView(header, new android.widget.LinearLayout.LayoutParams(
+                    android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                    android.view.ViewGroup.LayoutParams.WRAP_CONTENT));
+            leftCol.addView(text, new android.widget.LinearLayout.LayoutParams(
+                    android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                    android.view.ViewGroup.LayoutParams.WRAP_CONTENT));
 
             android.widget.LinearLayout.LayoutParams leftLp =
                     new android.widget.LinearLayout.LayoutParams(
@@ -2917,6 +2930,8 @@ public final class Automation {
             pauseBtn.setTextColor(0xFFFFFFFF);
             pauseBtn.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 11f);
             pauseBtn.setTypeface(pauseBtn.getTypeface(), android.graphics.Typeface.BOLD);
+            pauseBtn.setMaxLines(1);
+            pauseBtn.setSingleLine(true);
             pauseBtn.setGravity(android.view.Gravity.CENTER);
             pauseBtn.setPadding(Math.round(11f * density), Math.round(5f * density),
                     Math.round(11f * density), Math.round(5f * density));

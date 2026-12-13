@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 12584
+    .line 12599
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$23;->val$dialog:Landroid/app/Dialog;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$23;->val$a:Lcom/dualcore/teracookie/MainActivity;
@@ -49,22 +49,22 @@
 
     const/4 p1, 0x0
 
-    .line 12586
+    .line 12601
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1202(Landroid/app/Dialog;)Landroid/app/Dialog;
 
-    .line 12587
+    .line 12602
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$23;->val$dialog:Landroid/app/Dialog;
 
     invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
-    .line 12588
+    .line 12603
     const-string p1, "TBHelper"
 
     const-string v0, "event ad_overlay_pause_confirmed {}"
 
     invoke-static {p1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 12590
+    .line 12605
     :try_start_0
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$23;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
@@ -72,7 +72,7 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 12594
+    .line 12609
     :catch_0
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$23;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
