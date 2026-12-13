@@ -2388,9 +2388,10 @@ public final class Automation {
         }
         RewardAccessibilityService svc = pausedOverlayService;
         long elapsed = android.os.SystemClock.uptimeMillis() - overlayPauseTappedAt;
-        // If 3s passed since the pause tap and our app is NOT in the foreground,
-        // auto-clear the stale pause flag so the worker can never freeze on the claim screen.
-        if (elapsed > 3000L && svc != null && !"com.dualcore.teracookie".equals(svc.o)) {
+        // If 3s passed since the pause tap and our app is NOT in the foreground
+        // (or the service reference is missing), auto-clear the stale pause flag
+        // so the worker can never freeze on the claim screen.
+        if (elapsed > 3000L && (svc == null || !"com.dualcore.teracookie".equals(svc.o))) {
             overlayPauseActive = false;
             pendingOverlayStopPrompt = false;
             return false;
@@ -2915,7 +2916,7 @@ public final class Automation {
         if (adFamilyLabelView != null) {
             return;
         }
-        if (overlayPauseActive || stopped(ctx)) {
+        if (!adFamilyLabelRequested || overlayPauseActive || stopped(ctx)) {
             adFamilyLabelRequested = false;
             adFamilyLabelFamily = "";
             adFamilyLabelType = "";
@@ -9228,6 +9229,9 @@ public final class Automation {
             throws InterruptedException {
         long deadline = System.currentTimeMillis() + timeoutMs;
         while (System.currentTimeMillis() < deadline) {
+            if (stopped(s)) {
+                return false;
+            }
             s.F();
             if (pkg.equals(s.o)) {
                 return true;
@@ -11032,6 +11036,9 @@ public final class Automation {
             throws InterruptedException {
         long deadline = System.currentTimeMillis() + timeoutMs;
         while (System.currentTimeMillis() < deadline) {
+            if (stopped(s)) {
+                return false;
+            }
             if (hasForeignExact(s, pkg, needle)) {
                 return true;
             }
@@ -12651,7 +12658,11 @@ public final class Automation {
             return;
         }
         pendingOverlayStopPrompt = false;
-        if (a.isFinishing()) {
+        RewardAccessibilityService pausedSvc = pausedOverlayService;
+        if (a.isFinishing()
+                || (android.os.Build.VERSION.SDK_INT >= 17 && a.isDestroyed())
+                || (pausedSvc != null && stopped(pausedSvc))) {
+            overlayPauseActive = false;
             return;
         }
         try {
@@ -12723,7 +12734,8 @@ public final class Automation {
                                 new Runnable() {
                                     @Override
                                     public void run() {
-                                        if (!overlayPauseActive && !stopped(svc)) {
+                                        if (!overlayPauseActive && !stopped(svc)
+                                                && adLabelScreenOn(svc, fam)) {
                                             showAdFamilyLabel(svc, fam, typ);
                                         }
                                     }

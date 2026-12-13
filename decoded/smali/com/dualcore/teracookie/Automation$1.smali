@@ -38,7 +38,7 @@
         }
     .end annotation
 
-    .line 2813
+    .line 2814
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existing:Landroid/widget/TextView;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$1;->val$family:Ljava/lang/String;
@@ -61,7 +61,7 @@
 
     const-string v0, "event ad_family_label_updated {\"family\":\""
 
-    .line 2817
+    .line 2818
     :try_start_0
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existing:Landroid/widget/TextView;
 
@@ -69,7 +69,7 @@
 
     iget-object v3, p0, Lcom/dualcore/teracookie/Automation$1;->val$safeType:Ljava/lang/String;
 
-    .line 2818
+    .line 2819
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$000()I
 
     move-result v4
@@ -78,25 +78,25 @@
 
     move-result-object v2
 
-    .line 2817
+    .line 2818
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 2819
+    .line 2820
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existingCard:Landroid/view/View;
 
     if-eqz v1, :cond_1
 
-    .line 2820
+    .line 2821
     invoke-virtual {v1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
     move-result-object v1
 
-    .line 2821
+    .line 2822
     instance-of v2, v1, Landroid/graphics/drawable/GradientDrawable;
 
     if-eqz v2, :cond_0
 
-    .line 2822
+    .line 2823
     check-cast v1, Landroid/graphics/drawable/GradientDrawable;
 
     iget v2, p0, Lcom/dualcore/teracookie/Automation$1;->val$color:I
@@ -105,7 +105,7 @@
 
     goto :goto_0
 
-    .line 2824
+    .line 2825
     :cond_0
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$1;->val$existingCard:Landroid/view/View;
 
@@ -113,7 +113,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setBackgroundColor(I)V
 
-    .line 2827
+    .line 2828
     :cond_1
     :goto_0
     const-string v1, "TBHelper"
