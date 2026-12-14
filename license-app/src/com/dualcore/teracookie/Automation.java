@@ -10405,9 +10405,10 @@ public final class Automation {
                     diag.append(' ').append(label).append("=excluded");
                     continue;
                 }
-                if (allowedNames != null && !allowedNames.isEmpty()) {
+                if (accountOfEmail(s, label).isEmpty()
+                        && allowedNames != null && !allowedNames.isEmpty()) {
                     String disp = pickerDisplayNames.get(label);
-                    if (disp != null && !disp.isEmpty() && !allowedNames.contains(disp)) {
+                    if (!isRegisteredPickerName(disp, allowedNames)) {
                         diag.append(' ').append(label).append("=unregistered");
                         continue;
                     }
@@ -10493,9 +10494,10 @@ public final class Automation {
                 if (isAccountExcluded(s, label)) {
                     continue;
                 }
-                if (allowedNames != null && !allowedNames.isEmpty()) {
+                if (accountOfEmail(s, label).isEmpty()
+                        && allowedNames != null && !allowedNames.isEmpty()) {
                     String disp = pickerDisplayNames.get(label);
-                    if (disp != null && !disp.isEmpty() && !allowedNames.contains(disp)) {
+                    if (!isRegisteredPickerName(disp, allowedNames)) {
                         continue;
                     }
                 }
@@ -12585,6 +12587,27 @@ public final class Automation {
             names.add(t.toLowerCase(java.util.Locale.ROOT));
         }
         return names;
+    }
+
+    /**
+     * Matches a Google picker display name (e.g. "수틀림(듀얼코어)") against TeraBox's
+     * registered switch-account nicknames (e.g. "수틀림") using exact or substring match.
+     */
+    static boolean isRegisteredPickerName(String disp, java.util.Set<String> allowedNames) {
+        if (allowedNames == null || allowedNames.isEmpty()
+                || disp == null || disp.trim().isEmpty()) {
+            return true;
+        }
+        String d = disp.toLowerCase(java.util.Locale.ROOT).trim();
+        for (String reg : allowedNames) {
+            if (reg == null || reg.isEmpty()) {
+                continue;
+            }
+            if (d.equals(reg) || d.contains(reg) || reg.contains(d)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     static boolean isAccountExcluded(Context context, String accountIdOrEmail) {

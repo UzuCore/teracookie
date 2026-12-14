@@ -287,6 +287,10 @@ public final class ScreenClassifierTest {
         check("registered switch names: includes 수틀림", regNames.contains("수틀림"), true);
         check("registered switch names: excludes 계정 추가", regNames.contains("계정 추가"), false);
         check("registered switch names: size 2", regNames.size() == 2, true);
+        check("registered picker name: substring matches 수틀림(듀얼코어)",
+                Automation.isRegisteredPickerName("수틀림(듀얼코어)", regNames), true);
+        check("registered picker name: rejects unrelated name",
+                Automation.isRegisteredPickerName("other user", regNames), false);
 
         System.out.println("SCREEN_CLASSIFIER_OK cases=" + count);
     }
