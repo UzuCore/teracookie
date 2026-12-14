@@ -413,13 +413,16 @@ public final class Automation {
             // so the account was never tested and it must be retried once its pool
             // refills. `entryUnusable` therefore blocks the write-off even when the
             // counter happens to read 0/200.
-            boolean provenSpent = !entryUnusable && !"not_spent".equals(reason);
+            boolean provenSpent = !entryUnusable && !"not_spent".equals(reason)
+                    && (claimedOnScreen >= 5 || accountRounds(s, current) >= DAILY_TARGET - 1);
             if (provenSpent) {
                 markAccountDone(s, current);
             } else {
                 android.util.Log.i("TBHelper",
                         "event account_not_written_off {\"reason\":\"" + reason
-                                + "\",\"account\":\"" + current + "\"}");
+                                + "\",\"claimed\":" + claimedOnScreen
+                                + ",\"rounds\":" + accountRounds(s, current)
+                                + ",\"account\":\"" + current + "\"}");
             }
             recordStageProgress(s, current, progressForToday(s));
             calibrateCountToStages(s, current);
@@ -10477,7 +10480,7 @@ public final class Automation {
         // offered address is marked spent the helper now drops one mark and tries that
         // account: at worst it costs a round to rediscover that the account really is
         // spent, instead of writing off every remaining round of the day.
-        if (emails > 0 && spent >= emails) {
+        if (emails > 0 && skipped >= emails) {
             String revived = null;
             for (a.A node : nodes) {
                 if (node == null || !node.h) {
@@ -10487,8 +10490,17 @@ public final class Automation {
                 if (!label.contains("@") || label.contains(" ")) {
                     continue;
                 }
+                if (isAccountExcluded(s, label)) {
+                    continue;
+                }
+                if (allowedNames != null && !allowedNames.isEmpty()) {
+                    String disp = pickerDisplayNames.get(label);
+                    if (disp != null && !disp.isEmpty() && !allowedNames.contains(disp)) {
+                        continue;
+                    }
+                }
                 String id = accountOfEmail(s, label);
-                if (id.isEmpty() || !accountDoneToday(s, id)) {
+                if (id.isEmpty()) {
                     continue;
                 }
                 if (sameAccountEmail(label, pref(s, KEY_ACCOUNT_ID, ""), s)) {
@@ -10498,17 +10510,26 @@ public final class Automation {
                 }
                 if (accountRounds(s, id) >= DAILY_TARGET) {
                     // Never revive an account that genuinely reached 200/200 today;
-                    // revival is only for suspicious 0/200 false write-offs.
+                    // revival is only for incomplete (< 200/200) accounts.
                     continue;
                 }
                 clearAccountDone(s, id);
+                emailsTriedThisRun.remove(label);
                 revived = label;
                 android.util.Log.i("TBHelper",
                         "event picker_revive_account {\"email\":\"" + label
-                                + "\",\"account\":\"" + id + "\"}");
+                                + "\",\"account\":\"" + id
+                                + "\",\"rounds\":" + accountRounds(s, id) + "}");
+                if (node.a() > 0 && node.b() > 0 && s.tapBlind(node.a(), node.b())) {
+                    lastPickedEmail = label;
+                    android.util.Log.i("TBHelper",
+                            "event account_picker_pick {\"picked\":\"" + label
+                                    + "\",\"revived\":true,\"emails\":" + emails + "}");
+                    return label;
+                }
                 break;
             }
-            if (revived == null) {
+            if (revived == null && emails > 0 && spent >= emails) {
                 markAllAccountsSpent(s);
             }
         }
