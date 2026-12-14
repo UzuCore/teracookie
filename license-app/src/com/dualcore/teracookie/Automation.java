@@ -10328,12 +10328,49 @@ public final class Automation {
         return count;
     }
 
+    private static boolean scrollPickerDown(RewardAccessibilityService s) {
+        if (s == null || Build.VERSION.SDK_INT < 24) {
+            return false;
+        }
+        int screenW = deviceScreenWidth(s);
+        int screenH = deviceScreenHeight(s);
+        int x = screenW / 2;
+        int startY = screenH * 66 / 100;
+        int endY = screenH * 34 / 100;
+        boolean dispatched = false;
+        try {
+            android.graphics.Path path = new android.graphics.Path();
+            path.moveTo(x, startY);
+            path.lineTo(x, endY);
+            android.accessibilityservice.GestureDescription.StrokeDescription stroke =
+                    new android.accessibilityservice.GestureDescription.StrokeDescription(
+                            path, 0L, 280L);
+            android.accessibilityservice.GestureDescription gesture =
+                    new android.accessibilityservice.GestureDescription.Builder()
+                            .addStroke(stroke)
+                            .build();
+            dispatched = s.dispatchGesture(gesture, null, null);
+        } catch (RuntimeException ignored) {
+            dispatched = false;
+        }
+        android.util.Log.i("TBHelper",
+                "event account_picker_scrolled {\"x\":" + x
+                        + ",\"startY\":" + startY
+                        + ",\"endY\":" + endY
+                        + ",\"dispatched\":" + dispatched + "}");
+        if (dispatched) {
+            sleepBriefly(550L);
+        }
+        return dispatched;
+    }
+
     private static String tapUntriedEmail(RewardAccessibilityService s) {
         List<a.A> nodes = readPickerFully(s);
         int seen = 0;
         int emails = 0;
         int skipped = 0;
         int spent = 0;
+        java.util.HashSet<String> scannedEmails = new java.util.HashSet<>();
         // Every address the picker shows, and why each one was or was not tapped.
         // MEASURED 2026-12-09: the picker displays four accounts
         // (accountB, accountA, accountC, accountD) but the switch always
@@ -10402,6 +10439,7 @@ public final class Automation {
                     continue;
                 }
                 if (isAccountExcluded(s, label)) {
+                    scannedEmails.add(label);
                     diag.append(' ').append(label).append("=excluded");
                     continue;
                 }
@@ -10409,10 +10447,12 @@ public final class Automation {
                         && allowedNames != null && !allowedNames.isEmpty()) {
                     String disp = pickerDisplayNames.get(label);
                     if (!isRegisteredPickerName(disp, allowedNames)) {
+                        scannedEmails.add(label);
                         diag.append(' ').append(label).append("=unregistered");
                         continue;
                     }
                 }
+                scannedEmails.add(label);
                 emails++;
                 if (emailTried(s, label)) {
                     skipped++;
@@ -10460,6 +10500,85 @@ public final class Automation {
                                     + diag.toString().trim() + "\"}");
                     return label;
                 }
+            }
+        }
+        // When there are more accounts than fit on one screen (e.g. 6+ Google
+        // accounts with large font scaling), scroll the picker down up to 2 pages
+        // to reveal hidden rows below the fold before declaring all accounts spent.
+        for (int page = 0; page < 2; page++) {
+            if (!scrollPickerDown(s)) {
+                break;
+            }
+            List<a.A> more = s.readForeignWindow("com.google.android.gms");
+            if (more == null || more.isEmpty()) {
+                break;
+            }
+            rememberPickerRoster(more);
+            learnPickerNames(s, more);
+            java.util.HashMap<String, String> moreNames = new java.util.HashMap<>();
+            String curDisp2 = "";
+            for (a.A n : more) {
+                if (n == null || !n.h) continue;
+                String t = text(n).trim();
+                if (t.isEmpty()) continue;
+                if (t.contains("@") && !t.contains(" ")) {
+                    if (!curDisp2.isEmpty()) {
+                        moreNames.put(t, curDisp2.toLowerCase(java.util.Locale.ROOT));
+                    }
+                    curDisp2 = "";
+                } else if (t.length() <= 30) {
+                    curDisp2 = t;
+                }
+            }
+            boolean sawNewEmail = false;
+            for (a.A node : more) {
+                if (node == null || !node.h) {
+                    continue;
+                }
+                String label = text(node);
+                if (!label.contains("@") || label.contains(" ")) {
+                    if (!label.trim().isEmpty() && label.length() <= 30) {
+                        lastPickerLabel = label.trim();
+                    }
+                    continue;
+                }
+                if (!scannedEmails.add(label)) {
+                    continue;
+                }
+                sawNewEmail = true;
+                if (isAccountExcluded(s, label)) {
+                    diag.append(' ').append(label).append("=excluded");
+                    continue;
+                }
+                if (accountOfEmail(s, label).isEmpty()
+                        && allowedNames != null && !allowedNames.isEmpty()) {
+                    String disp = moreNames.get(label);
+                    if (!isRegisteredPickerName(disp, allowedNames)) {
+                        diag.append(' ').append(label).append("=unregistered");
+                        continue;
+                    }
+                }
+                emails++;
+                if (emailTried(s, label)) {
+                    skipped++;
+                    if (emailAccountSpent(s, label)) {
+                        spent++;
+                    }
+                    continue;
+                }
+                if (node.a() > 0 && node.b() > 0 && s.tapBlind(node.a(), node.b())) {
+                    pickedDisplayName = lastPickerLabel;
+                    lastPickedEmail = label;
+                    android.util.Log.i("TBHelper",
+                            "event account_picker_pick {\"picked\":\"" + label
+                                    + "\",\"scrolledPage\":" + (page + 1)
+                                    + ",\"emails\":" + emails + ",\"skipped\":\""
+                                    + diag.toString().trim() + "\"}");
+                    return label;
+                }
+            }
+            if (!sawNewEmail) {
+                break;
             }
         }
         // Distinguishes "picker unreadable" from "no accounts" from "all used today".
