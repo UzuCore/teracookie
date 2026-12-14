@@ -12173,6 +12173,7 @@ public final class Automation {
             fillPill(a);
             fillTimeline(a);
             fillAccounts(a);
+            bindExcludedAccountsResetRow(a);
             maybeShowOverlayStopPrompt(a);
         } catch (RuntimeException ignored) {
             // the screen is display-only; never let it break the run
@@ -12790,6 +12791,127 @@ public final class Automation {
         } catch (RuntimeException ignored) {
             // bookkeeping only
         }
+    }
+
+    private static final Object EXCLUDED_RESET_TAG = new Object();
+
+    public static java.util.List<String> excludedAccountLabels(Context context) {
+        java.util.ArrayList<String> out = new java.util.ArrayList<>();
+        if (context == null) {
+            return out;
+        }
+        try {
+            String raw = a.g.s(context).getString(KEY_EXCLUDED_ACCOUNTS, "");
+            if (raw == null || raw.isEmpty()) {
+                return out;
+            }
+            java.util.LinkedHashSet<String> emails = new java.util.LinkedHashSet<>();
+            java.util.LinkedHashSet<String> others = new java.util.LinkedHashSet<>();
+            for (String token : raw.split("\\|")) {
+                String t = token == null ? "" : token.trim();
+                if (t.isEmpty()) continue;
+                int colon = t.indexOf(':');
+                if (colon > 0 && colon + 1 < t.length()) {
+                    t = t.substring(colon + 1);
+                }
+                if (t.contains("@")) {
+                    emails.add(t);
+                } else {
+                    others.add(t);
+                }
+            }
+            if (!emails.isEmpty()) {
+                out.addAll(emails);
+            } else {
+                out.addAll(others);
+            }
+        } catch (RuntimeException ignored) {
+            // display only
+        }
+        return out;
+    }
+
+    public static void clearExcludedAccounts(Context context) {
+        if (context == null) {
+            return;
+        }
+        try {
+            a.g.s(context).edit().remove(KEY_EXCLUDED_ACCOUNTS).apply();
+            android.util.Log.i("TBHelper", "event excluded_accounts_cleared {}");
+        } catch (RuntimeException ignored) {
+            // bookkeeping only
+        }
+    }
+
+    private static void bindExcludedAccountsResetRow(final MainActivity a) {
+        android.view.View anchor = a.findViewByName("aliCheckin");
+        if (anchor == null || !(anchor.getParent() instanceof android.view.ViewGroup)) {
+            return;
+        }
+        android.view.ViewGroup parent = (android.view.ViewGroup) anchor.getParent();
+        android.widget.Button btn = null;
+        for (int i = 0; i < parent.getChildCount(); i++) {
+            android.view.View child = parent.getChildAt(i);
+            if (child instanceof android.widget.Button && EXCLUDED_RESET_TAG.equals(child.getTag())) {
+                btn = (android.widget.Button) child;
+                break;
+            }
+        }
+        if (btn == null) {
+            btn = new android.widget.Button(a);
+            btn.setTag(EXCLUDED_RESET_TAG);
+            btn.setAllCaps(false);
+            btn.setElevation(0);
+            btn.setBackgroundTintList(null);
+            btn.setGravity(android.view.Gravity.START | android.view.Gravity.CENTER_VERTICAL);
+            btn.setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 14f);
+            btn.setPadding(dp(a, 16), dp(a, 12), dp(a, 16), dp(a, 12));
+            btn.setMinHeight(dp(a, 52));
+            GlassSurface.apply(btn, "glassCard");
+            btn.setTextColor(text(a));
+            android.widget.LinearLayout.LayoutParams lp = new android.widget.LinearLayout.LayoutParams(
+                    android.view.ViewGroup.LayoutParams.MATCH_PARENT,
+                    android.view.ViewGroup.LayoutParams.WRAP_CONTENT);
+            lp.topMargin = dp(a, 10);
+            int idx = parent.indexOfChild(anchor);
+            parent.addView(btn, idx >= 0 ? idx + 1 : parent.getChildCount(), lp);
+        }
+        final java.util.List<String> excluded = excludedAccountLabels(a);
+        btn.setText(excluded.isEmpty()
+                ? "제외 계정 초기화  ·  제외된 계정 없음"
+                : "제외 계정 초기화  ·  " + excluded.size() + "개 제외됨");
+        btn.setOnClickListener(new android.view.View.OnClickListener() {
+            @Override
+            public void onClick(android.view.View v) {
+                java.util.List<String> cur = excludedAccountLabels(a);
+                if (cur.isEmpty()) {
+                    android.widget.Toast.makeText(a, "제외된 계정이 없습니다.",
+                            android.widget.Toast.LENGTH_SHORT).show();
+                    return;
+                }
+                StringBuilder msg = new StringBuilder("아래 계정의 자동 전환 제외를 해제할까요?\n\n");
+                for (String s : cur) {
+                    msg.append("• ").append(s).append('\n');
+                }
+                new android.app.AlertDialog.Builder(a)
+                        .setTitle("제외 계정 초기화")
+                        .setMessage(msg.toString().trim())
+                        .setNegativeButton("취소", null)
+                        .setPositiveButton("초기화", new android.content.DialogInterface.OnClickListener() {
+                            @Override
+                            public void onClick(android.content.DialogInterface d, int w) {
+                                clearExcludedAccounts(a);
+                                fillRing(a);
+                                fillPill(a);
+                                fillAccounts(a);
+                                bindExcludedAccountsResetRow(a);
+                                android.widget.Toast.makeText(a, "제외 계정이 초기화되었습니다.",
+                                        android.widget.Toast.LENGTH_SHORT).show();
+                            }
+                        })
+                        .show();
+            }
+        });
     }
 
     private static void showAccountDetails(final MainActivity a, final String id) {

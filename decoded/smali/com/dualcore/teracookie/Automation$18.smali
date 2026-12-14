@@ -34,7 +34,7 @@
         }
     .end annotation
 
-    .line 12665
+    .line 12666
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$18;->val$track:Landroid/view/ViewGroup;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$18;->val$fill:Landroid/view/View;
@@ -51,7 +51,7 @@
 .method public run()V
     .locals 4
 
-    .line 12668
+    .line 12669
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$18;->val$track:Landroid/view/ViewGroup;
 
     invoke-virtual {v0}, Landroid/view/ViewGroup;->getWidth()I
@@ -62,7 +62,7 @@
 
     return-void
 
-    .line 12672
+    .line 12673
     :cond_0
     iget-object v1, p0, Lcom/dualcore/teracookie/Automation$18;->val$fill:Landroid/view/View;
 
@@ -70,7 +70,7 @@
 
     move-result-object v1
 
-    .line 12673
+    .line 12674
     iget v2, p0, Lcom/dualcore/teracookie/Automation$18;->val$ratio:F
 
     const/4 v3, 0x0
@@ -99,7 +99,7 @@
 
     iput v0, v1, Landroid/view/ViewGroup$LayoutParams;->width:I
 
-    .line 12674
+    .line 12675
     iget-object v0, p0, Lcom/dualcore/teracookie/Automation$18;->val$fill:Landroid/view/View;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
