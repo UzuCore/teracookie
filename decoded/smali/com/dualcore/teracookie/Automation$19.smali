@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 12883
+    .line 12889
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,21 +43,21 @@
 .method public onClick(Landroid/view/View;)V
     .locals 3
 
-    .line 12886
+    .line 12892
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->excludedAccountLabels(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object p1
 
-    .line 12887
+    .line 12893
     invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    .line 12888
+    .line 12894
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     const-string v0, "\uc81c\uc678\ub41c \uacc4\uc815\uc774 \uc5c6\uc2b5\ub2c8\ub2e4."
@@ -68,12 +68,12 @@
 
     move-result-object p1
 
-    .line 12889
+    .line 12895
     invoke-virtual {p1}, Landroid/widget/Toast;->show()V
 
     return-void
 
-    .line 12892
+    .line 12898
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -81,7 +81,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 12893
+    .line 12899
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p1
@@ -99,7 +99,7 @@
 
     check-cast v1, Ljava/lang/String;
 
-    .line 12894
+    .line 12900
     const-string v2, "\u2022 "
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -112,7 +112,7 @@
 
     goto :goto_0
 
-    .line 12896
+    .line 12902
     :cond_1
     new-instance p1, Landroid/app/AlertDialog$Builder;
 
@@ -122,12 +122,12 @@
 
     const-string v1, "\uc81c\uc678 \uacc4\uc815 \ucd08\uae30\ud654"
 
-    .line 12897
+    .line 12903
     invoke-virtual {p1, v1}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
 
     move-result-object p1
 
-    .line 12898
+    .line 12904
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -144,7 +144,7 @@
 
     const/4 v1, 0x0
 
-    .line 12899
+    .line 12905
     invoke-virtual {p1, v0, v1}, Landroid/app/AlertDialog$Builder;->setNegativeButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     move-result-object p1
@@ -155,14 +155,14 @@
 
     invoke-direct {v0, p0, v1}, Lcom/dualcore/teracookie/Automation$19$1;-><init>(Lcom/dualcore/teracookie/Automation$19;Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12900
+    .line 12906
     const-string v1, "\ucd08\uae30\ud654"
 
     invoke-virtual {p1, v1, v0}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     move-result-object p1
 
-    .line 12912
+    .line 12918
     invoke-virtual {p1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
 
     return-void

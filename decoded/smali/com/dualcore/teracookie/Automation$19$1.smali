@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    .line 12900
+    .line 12906
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$19$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$19$1;->this$0:Lcom/dualcore/teracookie/Automation$19;
@@ -58,32 +58,32 @@
 .method public onClick(Landroid/content/DialogInterface;I)V
     .locals 1
 
-    .line 12903
+    .line 12909
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->clearExcludedAccounts(Landroid/content/Context;)V
 
-    .line 12904
+    .line 12910
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1400(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12905
+    .line 12911
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1500(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12906
+    .line 12912
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1600(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12907
+    .line 12913
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1700(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12908
+    .line 12914
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19$1;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     const-string p2, "\uc81c\uc678 \uacc4\uc815\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
@@ -94,7 +94,7 @@
 
     move-result-object p1
 
-    .line 12909
+    .line 12915
     invoke-virtual {p1}, Landroid/widget/Toast;->show()V
 
     return-void

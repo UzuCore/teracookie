@@ -209,6 +209,10 @@ public final class Automation {
         if (adsThisRound > 0) {
             return;
         }
+        if (lastService instanceof RewardAccessibilityService
+                && stopped((RewardAccessibilityService) lastService)) {
+            return;
+        }
         consecutiveEntryFailures++;
     }
 
@@ -8620,6 +8624,7 @@ public final class Automation {
     }
 
     public static synchronized void interruptPreparation() {
+        resetBenefitEntryFailures();
         Thread worker = preparationWorker;
         preparationWorker = null;
         if (worker != null) worker.interrupt();
@@ -8668,6 +8673,7 @@ public final class Automation {
         RewardAccessibilityService s = (RewardAccessibilityService) service;
         if (!beginPreparation(s)) return;
         try {
+            resetBenefitEntryFailures();
             identifyAccount(s);
             if (stopped(s)) return;
             resetEmailsTried();

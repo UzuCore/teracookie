@@ -390,80 +390,80 @@
     .line 195
     sput v0, Lcom/dualcore/teracookie/Automation;->consecutiveEntryFailures:I
 
-    .line 615
+    .line 619
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCatalogueSeenThisRound:Z
 
     const-wide/16 v1, 0x0
 
-    .line 1176
+    .line 1180
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastAdvanceDiagnosticAt:J
 
-    .line 1191
+    .line 1195
     sput v0, Lcom/dualcore/teracookie/Automation;->advancePageTaps:I
 
-    .line 1257
+    .line 1261
     sput v0, Lcom/dualcore/teracookie/Automation;->mediaAdvanceTaps:I
 
-    .line 1392
+    .line 1396
     const-string v3, ""
 
     sput-object v3, Lcom/dualcore/teracookie/Automation;->stallSignature:Ljava/lang/String;
 
-    .line 1393
+    .line 1397
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->stallSince:J
 
-    .line 1394
+    .line 1398
     sput v0, Lcom/dualcore/teracookie/Automation;->stallTaps:I
 
-    .line 1445
+    .line 1449
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->pangleAdSeenAt:J
 
-    .line 1446
+    .line 1450
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->vungleAdSeenAt:J
 
-    .line 1447
+    .line 1451
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->vungleCloseSeenAt:J
 
-    .line 1639
+    .line 1643
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->wrongPageEscaped:Z
 
-    .line 1640
+    .line 1644
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->giftCardFallbackCooldown:Z
 
-    .line 2582
+    .line 2586
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastCloseTapAt:J
 
-    .line 2583
+    .line 2587
     sput v0, Lcom/dualcore/teracookie/Automation;->lastCloseTapX:I
 
-    .line 2584
+    .line 2588
     sput v0, Lcom/dualcore/teracookie/Automation;->lastCloseTapY:I
 
-    .line 2693
+    .line 2697
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->adStartForLoadCheck:J
 
-    .line 2778
+    .line 2782
     new-instance v4, Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-direct {v4}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->loadRetryCountThisRound:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    .line 2790
+    .line 2794
     new-instance v4, Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-direct {v4}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->loadRetries:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    .line 2810
+    .line 2814
     new-instance v4, Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-direct {v4}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->promoCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    .line 2907
+    .line 2911
     new-instance v4, Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-direct {v4}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
@@ -472,65 +472,65 @@
 
     const/4 v4, -0x1
 
-    .line 2911
+    .line 2915
     sput v4, Lcom/dualcore/teracookie/Automation;->promoRoundSeen:I
 
-    .line 2912
+    .line 2916
     sput v4, Lcom/dualcore/teracookie/Automation;->promoAttemptSeen:I
 
-    .line 3012
+    .line 3016
     sput-object v3, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3013
+    .line 3017
     sput-object v3, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
-    .line 3014
+    .line 3018
     sput-object v3, Lcom/dualcore/teracookie/Automation;->adFamilyLabelHint:Ljava/lang/String;
 
-    .line 3020
+    .line 3024
     sput-object v3, Lcom/dualcore/teracookie/Automation;->pausedOverlayFamily:Ljava/lang/String;
 
-    .line 3021
+    .line 3025
     sput-object v3, Lcom/dualcore/teracookie/Automation;->pausedOverlayType:Ljava/lang/String;
 
-    .line 3606
+    .line 3610
     sput v0, Lcom/dualcore/teracookie/Automation;->adsThisRound:I
 
-    .line 3609
+    .line 3613
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->usedFallbackCloseLastAd:Z
 
-    .line 3844
+    .line 3848
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->slowStartUntilMs:J
 
-    .line 3869
+    .line 3873
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->watchRequestedAtMs:J
 
-    .line 4022
+    .line 4026
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastRewardCountdownSampleAt:J
 
-    .line 4031
+    .line 4035
     new-instance v4, Lcom/dualcore/teracookie/ServiceHandle;
 
     invoke-direct {v4}, Lcom/dualcore/teracookie/ServiceHandle;-><init>()V
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->activeService:Lcom/dualcore/teracookie/ServiceHandle;
 
-    .line 4271
+    .line 4275
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->storeKilledAtMs:J
 
-    .line 4470
+    .line 4474
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastHostedStoreEscapeAt:J
 
-    .line 4517
+    .line 4521
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
-    .line 4527
+    .line 4531
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->badgeAdStartMs:J
 
-    .line 5345
+    .line 5349
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->countdownSeenAt:J
 
-    .line 5795
+    .line 5799
     const-string v9, "com.vivo.permissionmanager"
 
     const-string v10, "com.iqoo.secure"
@@ -549,7 +549,7 @@
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->SETTINGS_PACKAGES:[Ljava/lang/String;
 
-    .line 5877
+    .line 5881
     const-string v9, "force stop"
 
     const-string v10, "force-stop"
@@ -568,7 +568,7 @@
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->FORCE_STOP_LABELS:[Ljava/lang/String;
 
-    .line 5884
+    .line 5888
     const-string v10, "\uac15\uc81c\uc885\ub8cc"
 
     const-string v11, "force stop"
@@ -589,7 +589,7 @@
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->CONFIRM_LABELS:[Ljava/lang/String;
 
-    .line 5897
+    .line 5901
     const-string v11, "\uc0ac\uc6a9 \uc911\uc9c0"
 
     const-string v12, "\uc0ac\uc6a9\uc911\uc9c0"
@@ -612,42 +612,42 @@
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->FORBIDDEN_LABELS:[Ljava/lang/String;
 
-    .line 6530
+    .line 6534
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastOwnWindowLogAt:J
 
-    .line 6585
+    .line 6589
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastProbeAt:J
 
-    .line 6626
+    .line 6630
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCentreTried:Z
 
-    .line 6636
+    .line 6640
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldMenuOpenedThisRound:Z
 
-    .line 6832
+    .line 6836
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->chestTappedThisRound:Z
 
-    .line 7169
+    .line 7173
     const-string v4, "(\\d+(?:\\.\\d+)?)\\s*(MB|GB|TB)\\s*/\\s*(\\d+(?:\\.\\d+)?)\\s*(MB|GB|TB)"
 
-    .line 7170
+    .line 7174
     invoke-static {v4}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
     move-result-object v4
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->STORAGE:Ljava/util/regex/Pattern;
 
-    .line 7326
+    .line 7330
     sput-object v3, Lcom/dualcore/teracookie/Automation;->pickerDay:Ljava/lang/String;
 
-    .line 7327
+    .line 7331
     new-instance v4, Ljava/util/HashSet;
 
     invoke-direct {v4}, Ljava/util/HashSet;-><init>()V
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->pickerRoster:Ljava/util/Set;
 
-    .line 7495
+    .line 7499
     const-string v4, "^\\s*([\\d,]{1,9})\\s*$"
 
     invoke-static {v4}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
@@ -656,24 +656,24 @@
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->GOLD_NUM:Ljava/util/regex/Pattern;
 
-    .line 7574
+    .line 7578
     sput v0, Lcom/dualcore/teracookie/Automation;->adStartFailures:I
 
-    .line 7577
+    .line 7581
     sput-object v3, Lcom/dualcore/teracookie/Automation;->lastStuckSignature:Ljava/lang/String;
 
-    .line 7578
+    .line 7582
     sput v0, Lcom/dualcore/teracookie/Automation;->stuckRepeats:I
 
-    .line 8182
+    .line 8186
     sput-object v3, Lcom/dualcore/teracookie/Automation;->verifiedAccount:Ljava/lang/String;
 
     const-wide/16 v4, -0x1
 
-    .line 8611
+    .line 8615
     sput-wide v4, Lcom/dualcore/teracookie/Automation;->unreadableRun:J
 
-    .line 9207
+    .line 9213
     const-string v4, "\ub300\uae30"
 
     const-string v5, "wait"
@@ -684,7 +684,7 @@
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->WAIT_LABELS:[Ljava/lang/String;
 
-    .line 9216
+    .line 9222
     const-string v4, "close app"
 
     const-string v5, "close"
@@ -701,55 +701,55 @@
 
     sput-object v4, Lcom/dualcore/teracookie/Automation;->CLOSE_LABELS:[Ljava/lang/String;
 
-    .line 10057
+    .line 10063
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastInertEscapeAt:J
 
-    .line 10801
+    .line 10807
     new-instance v1, Ljava/util/HashSet;
 
     invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
 
-    .line 10802
+    .line 10808
     invoke-static {v1}, Ljava/util/Collections;->synchronizedSet(Ljava/util/Set;)Ljava/util/Set;
 
     move-result-object v1
 
     sput-object v1, Lcom/dualcore/teracookie/Automation;->emailsTriedThisRun:Ljava/util/Set;
 
-    .line 10837
+    .line 10843
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCatchupDone:Z
 
-    .line 12185
+    .line 12191
     new-instance v1, Ljava/lang/Object;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     sput-object v1, Lcom/dualcore/teracookie/Automation;->NAV_INSET_TAG:Ljava/lang/Object;
 
-    .line 12684
+    .line 12690
     new-instance v1, Ljava/util/HashSet;
 
     invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
 
     sput-object v1, Lcom/dualcore/teracookie/Automation;->registeredSwitchNames:Ljava/util/Set;
 
-    .line 12796
+    .line 12802
     new-instance v1, Ljava/lang/Object;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     sput-object v1, Lcom/dualcore/teracookie/Automation;->EXCLUDED_RESET_TAG:Ljava/lang/Object;
 
-    .line 12979
+    .line 12985
     sput-object v3, Lcom/dualcore/teracookie/Automation;->pickedDisplayName:Ljava/lang/String;
 
-    .line 12987
+    .line 12993
     sput-object v3, Lcom/dualcore/teracookie/Automation;->lastPickedEmail:Ljava/lang/String;
 
-    .line 12990
+    .line 12996
     sput-object v3, Lcom/dualcore/teracookie/Automation;->lastPickerLabel:Ljava/lang/String;
 
-    .line 13152
+    .line 13158
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->pairingsBackfilled:Z
 
     return-void
@@ -767,7 +767,7 @@
 .method public static accent(Landroid/content/Context;)I
     .locals 2
 
-    .line 12142
+    .line 12148
     const-string v0, "tj_accent"
 
     const v1, -0x657901
@@ -1075,7 +1075,7 @@
 
     if-eqz p1, :cond_0
 
-    .line 12945
+    .line 12951
     invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p2
@@ -1086,7 +1086,7 @@
 
     return p0
 
-    .line 12948
+    .line 12954
     :cond_0
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
 
@@ -1119,7 +1119,7 @@
 .method public static accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
     .locals 5
 
-    .line 7239
+    .line 7243
     const-string v0, ""
 
     .line 0
@@ -1129,7 +1129,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 7239
+    .line 7243
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -1138,14 +1138,14 @@
 
     goto :goto_0
 
-    .line 7243
+    .line 7247
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 7244
+    .line 7248
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v3
@@ -1164,7 +1164,7 @@
 
     return v2
 
-    .line 7247
+    .line 7251
     :cond_1
     const-string v3, "accounts_done_today"
 
@@ -1210,14 +1210,14 @@
         }
     .end annotation
 
-    .line 13295
+    .line 13301
     const-string v0, ""
 
     if-nez p0, :cond_0
 
     return-object v0
 
-    .line 13298
+    .line 13304
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -1239,20 +1239,20 @@
 
     if-eqz v1, :cond_1
 
-    .line 13299
+    .line 13305
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 13302
+    .line 13308
     :cond_2
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 13303
+    .line 13309
     iget-object v3, v1, La/A;->c:Ljava/lang/String;
 
     if-eqz v3, :cond_3
@@ -1273,7 +1273,7 @@
 
     if-nez v1, :cond_3
 
-    .line 13304
+    .line 13310
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
@@ -1283,7 +1283,7 @@
     :cond_3
     const/16 v1, 0x40
 
-    .line 13306
+    .line 13312
     invoke-virtual {v2, v1}, Ljava/lang/String;->indexOf(I)I
 
     move-result v1
@@ -1300,14 +1300,14 @@
 
     const/16 v1, 0x2a
 
-    .line 13307
+    .line 13313
     invoke-virtual {v2, v1}, Ljava/lang/String;->indexOf(I)I
 
     move-result v1
 
     if-ltz v1, :cond_1
 
-    .line 13308
+    .line 13314
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
@@ -1325,7 +1325,7 @@
 
     const-string v1, "gold_"
 
-    .line 11962
+    .line 11968
     const-string v2, ""
 
     if-eqz p0, :cond_1
@@ -1340,14 +1340,14 @@
 
     goto :goto_0
 
-    .line 11966
+    .line 11972
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 11967
+    .line 11973
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -1374,12 +1374,12 @@
 
     const-wide/16 v3, 0x0
 
-    .line 11968
+    .line 11974
     invoke-interface {p0, p1, v3, v4}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
 
     move-result-wide p0
 
-    .line 11967
+    .line 11973
     invoke-static {v1, p0, p1}, Lcom/dualcore/teracookie/Automation;->displayGold(Ljava/lang/String;J)Ljava/lang/String;
 
     move-result-object p0
@@ -1397,7 +1397,7 @@
 .method private static accountIdForEmailAndStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .locals 4
 
-    .line 10746
+    .line 10752
     const-string v0, ""
 
     if-eqz p2, :cond_3
@@ -1410,7 +1410,7 @@
 
     goto :goto_0
 
-    .line 10749
+    .line 10755
     :cond_0
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -1418,7 +1418,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 10750
+    .line 10756
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -1441,7 +1441,7 @@
 
     return-object v1
 
-    .line 10755
+    .line 10761
     :cond_1
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -1459,7 +1459,7 @@
 
     move-result-object v0
 
-    .line 10756
+    .line 10762
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -1474,13 +1474,13 @@
 
     return-object p2
 
-    .line 10759
+    .line 10765
     :cond_2
     invoke-static {p0, p2, p1}, Lcom/dualcore/teracookie/Automation;->isStorageSharedWithOtherEmail(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p0
 
-    .line 10760
+    .line 10766
     invoke-static {p2, p1, p0}, Lcom/dualcore/teracookie/Automation;->sharedStorageAccountId(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p0
@@ -1504,14 +1504,14 @@
         }
     .end annotation
 
-    .line 7144
+    .line 7148
     const-string v0, ""
 
     if-nez p0, :cond_0
 
     return-object v0
 
-    .line 7147
+    .line 7151
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -1533,20 +1533,20 @@
 
     if-eqz v1, :cond_1
 
-    .line 7148
+    .line 7152
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 7151
+    .line 7155
     :cond_2
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 7152
+    .line 7156
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -1563,7 +1563,7 @@
 
     goto :goto_0
 
-    .line 7155
+    .line 7159
     :cond_3
     sget-object v2, Lcom/dualcore/teracookie/Automation;->STORAGE:Ljava/util/regex/Pattern;
 
@@ -1571,14 +1571,14 @@
 
     move-result-object v1
 
-    .line 7156
+    .line 7160
     invoke-virtual {v1}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v2
 
     if-eqz v2, :cond_1
 
-    .line 7162
+    .line 7166
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1614,7 +1614,7 @@
 
     if-eqz p1, :cond_1
 
-    .line 13061
+    .line 13067
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -1623,13 +1623,13 @@
 
     goto :goto_0
 
-    .line 13064
+    .line 13070
     :cond_0
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 13065
+    .line 13071
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->storedAccountName(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
@@ -1638,14 +1638,14 @@
 
     move-result-object p1
 
-    .line 13064
+    .line 13070
     invoke-static {v0, p0, p1}, Lcom/dualcore/teracookie/Automation;->accountLabel(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 
-    .line 13062
+    .line 13068
     :cond_1
     :goto_0
     const-string p0, ""
@@ -1658,7 +1658,7 @@
 
     if-eqz p0, :cond_0
 
-    .line 13073
+    .line 13079
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v0
@@ -1669,7 +1669,7 @@
 
     if-nez v0, :cond_0
 
-    .line 13074
+    .line 13080
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
@@ -1679,7 +1679,7 @@
     :cond_0
     if-eqz p1, :cond_1
 
-    .line 13076
+    .line 13082
     invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
@@ -1690,7 +1690,7 @@
 
     if-nez p0, :cond_1
 
-    .line 13077
+    .line 13083
     invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
@@ -1700,7 +1700,7 @@
     :cond_1
     if-nez p2, :cond_2
 
-    .line 13079
+    .line 13085
     const-string p2, ""
 
     :cond_2
@@ -1710,13 +1710,13 @@
 .method private static accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
     .locals 3
 
-    .line 11049
+    .line 11055
     const-string v0, ""
 
     .line 0
     const-string v1, "acct_of_"
 
-    .line 11049
+    .line 11055
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -1757,7 +1757,7 @@
 
     if-eqz p1, :cond_3
 
-    .line 7769
+    .line 7773
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -1766,14 +1766,14 @@
 
     goto :goto_0
 
-    .line 7773
+    .line 7777
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 7774
+    .line 7778
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v3
@@ -1802,7 +1802,7 @@
 
     return v2
 
-    .line 7777
+    .line 7781
     :cond_1
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -1825,7 +1825,7 @@
     :cond_2
     const/16 p1, 0xc8
 
-    .line 7781
+    .line 7785
     invoke-static {p1, p0}, Ljava/lang/Math;->min(II)I
 
     move-result p0
@@ -1859,7 +1859,7 @@
 .method static adFamilyChipText(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
     .locals 1
 
-    .line 3194
+    .line 3198
     const-string v0, ""
 
     invoke-static {p0, p1, p2, v0}, Lcom/dualcore/teracookie/Automation;->adFamilyChipText(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
@@ -1872,12 +1872,12 @@
 .method static adFamilyChipText(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
     .locals 1
 
-    .line 3198
+    .line 3202
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->adFamilyDisplayName(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 3199
+    .line 3203
     const-string v0, "\ubbf8\uc2dd\ubcc4 \uad11\uace0"
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -1894,7 +1894,7 @@
 
     if-nez v0, :cond_0
 
-    .line 3200
+    .line 3204
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v0, "\ubbf8\uc2dd\ubcc4("
@@ -1911,13 +1911,13 @@
 
     move-result-object p0
 
-    .line 3202
+    .line 3206
     :cond_0
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->adTypeDisplayName(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    .line 3203
+    .line 3207
     const-string p3, "\uc54c \uc218 \uc5c6\uc74c"
 
     invoke-virtual {p3, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -1948,7 +1948,7 @@
     :goto_0
     if-ltz p2, :cond_2
 
-    .line 3205
+    .line 3209
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -1974,7 +1974,7 @@
 .method static adFamilyColor(Ljava/lang/String;)I
     .locals 1
 
-    .line 3212
+    .line 3216
     const-string v0, "applovin"
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -1987,7 +1987,7 @@
 
     return p0
 
-    .line 3213
+    .line 3217
     :cond_0
     const-string v0, "vungle"
 
@@ -2001,7 +2001,7 @@
 
     return p0
 
-    .line 3214
+    .line 3218
     :cond_1
     const-string v0, "mbridge"
 
@@ -2015,7 +2015,7 @@
 
     return p0
 
-    .line 3215
+    .line 3219
     :cond_2
     const-string v0, "pangle"
 
@@ -2029,7 +2029,7 @@
 
     return p0
 
-    .line 3216
+    .line 3220
     :cond_3
     const-string v0, "unity"
 
@@ -2052,7 +2052,7 @@
 .method static adFamilyDisplayName(Ljava/lang/String;)Ljava/lang/String;
     .locals 1
 
-    .line 3135
+    .line 3139
     const-string v0, "applovin"
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -2065,7 +2065,7 @@
 
     return-object p0
 
-    .line 3136
+    .line 3140
     :cond_0
     const-string v0, "vungle"
 
@@ -2079,7 +2079,7 @@
 
     return-object p0
 
-    .line 3137
+    .line 3141
     :cond_1
     const-string v0, "mbridge"
 
@@ -2093,7 +2093,7 @@
 
     return-object p0
 
-    .line 3138
+    .line 3142
     :cond_2
     const-string v0, "pangle"
 
@@ -2107,7 +2107,7 @@
 
     return-object p0
 
-    .line 3139
+    .line 3143
     :cond_3
     const-string v0, "unity"
 
@@ -2121,7 +2121,7 @@
 
     return-object p0
 
-    .line 3140
+    .line 3144
     :cond_4
     const-string p0, "\ubbf8\uc2dd\ubcc4 \uad11\uace0"
 
@@ -2137,13 +2137,13 @@
 
     return p1
 
-    .line 2944
+    .line 2948
     :cond_0
     iget-object v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     if-eqz v0, :cond_8
 
-    .line 2945
+    .line 2949
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -2152,7 +2152,7 @@
 
     goto/16 :goto_2
 
-    .line 2948
+    .line 2952
     :cond_1
     const-string v1, "com.dualcore.teracookie"
 
@@ -2170,7 +2170,7 @@
 
     goto/16 :goto_2
 
-    .line 2951
+    .line 2955
     :cond_2
     const-string v1, "com.dubox.drive"
 
@@ -2184,7 +2184,7 @@
 
     return v1
 
-    .line 2955
+    .line 2959
     :cond_3
     iget-object v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
@@ -2203,7 +2203,7 @@
 
     move-result-object p0
 
-    .line 2956
+    .line 2960
     :goto_0
     const-string v0, "applovin"
 
@@ -2231,7 +2231,7 @@
 
     const-string v0, "ttfull"
 
-    .line 2957
+    .line 2961
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -2248,7 +2248,7 @@
 
     const-string v0, "playable"
 
-    .line 2958
+    .line 2962
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -2265,7 +2265,7 @@
 
     const-string v0, "dialog"
 
-    .line 2959
+    .line 2963
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -2282,7 +2282,7 @@
 
     const-string v0, "adactivity"
 
-    .line 2960
+    .line 2964
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -2299,7 +2299,7 @@
 
     const-string v0, "interstitial"
 
-    .line 2961
+    .line 2965
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -2316,7 +2316,7 @@
 
     const-string v0, "unity"
 
-    .line 2962
+    .line 2966
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -2333,7 +2333,7 @@
 
     const-string v0, "moloco"
 
-    .line 2963
+    .line 2967
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -2350,7 +2350,7 @@
 
     goto :goto_1
 
-    .line 2969
+    .line 2973
     :cond_5
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
@@ -2379,12 +2379,12 @@
 .method public static adLoadingWindowMs()J
     .locals 6
 
-    .line 3811
+    .line 3815
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
-    .line 3812
+    .line 3816
     sget-wide v2, Lcom/dualcore/teracookie/Automation;->slowStartUntilMs:J
 
     const-wide/16 v4, 0x0
@@ -2410,7 +2410,7 @@
 .method public static adStartForCloseGate()J
     .locals 2
 
-    .line 3898
+    .line 3902
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
     return-wide v0
@@ -2419,7 +2419,7 @@
 .method public static adTooYoungToTimeOut(J)Z
     .locals 2
 
-    .line 5448
+    .line 5452
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -2434,7 +2434,7 @@
 .method static adTypeDisplayName(Ljava/lang/String;)Ljava/lang/String;
     .locals 1
 
-    .line 3185
+    .line 3189
     const-string v0, "playable"
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -2447,7 +2447,7 @@
 
     return-object p0
 
-    .line 3186
+    .line 3190
     :cond_0
     const-string v0, "endcard"
 
@@ -2461,7 +2461,7 @@
 
     return-object p0
 
-    .line 3187
+    .line 3191
     :cond_1
     const-string v0, "interstitial"
 
@@ -2475,7 +2475,7 @@
 
     return-object p0
 
-    .line 3188
+    .line 3192
     :cond_2
     const-string v0, "video"
 
@@ -2489,7 +2489,7 @@
 
     return-object p0
 
-    .line 3189
+    .line 3193
     :cond_3
     const-string p0, "\uc54c \uc218 \uc5c6\uc74c"
 
@@ -2571,18 +2571,18 @@
 
     if-eq p0, v0, :cond_0
 
-    .line 2927
+    .line 2931
     const-string p0, "fail"
 
     return-object p0
 
-    .line 2925
+    .line 2929
     :cond_0
     const-string p0, "miss"
 
     return-object p0
 
-    .line 2923
+    .line 2927
     :cond_1
     const-string p0, "good"
 
@@ -2592,7 +2592,7 @@
 .method public static adWatchCapMs(I)J
     .locals 2
 
-    .line 5491
+    .line 5495
     invoke-static {}, Lcom/dualcore/teracookie/AdTimingPolicy;->watchPollSliceMs()J
 
     move-result-wide v0
@@ -2613,14 +2613,14 @@
 
     const-string v4, "event ad_family_label_shown {\"family\":\""
 
-    .line 3223
+    .line 3227
     sget-object v5, Lcom/dualcore/teracookie/Automation;->adFamilyLabelView:Landroid/view/View;
 
     if-eqz v5, :cond_0
 
     return-void
 
-    .line 3226
+    .line 3230
     :cond_0
     sget-boolean v5, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
@@ -2642,7 +2642,7 @@
 
     goto/16 :goto_2
 
-    .line 3233
+    .line 3237
     :cond_1
     :try_start_0
     invoke-virtual/range {p1 .. p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getResources()Landroid/content/res/Resources;
@@ -2659,37 +2659,37 @@
 
     mul-float/2addr v8, v5
 
-    .line 3234
+    .line 3238
     invoke-static {v8}, Ljava/lang/Math;->round(F)I
 
     move-result v9
 
-    .line 3236
+    .line 3240
     new-instance v10, Landroid/widget/FrameLayout;
 
     invoke-direct {v10, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    .line 3237
+    .line 3241
     invoke-virtual {v10, v9, v7, v9, v7}, Landroid/widget/FrameLayout;->setPadding(IIII)V
 
-    .line 3239
+    .line 3243
     new-instance v9, Landroid/widget/LinearLayout;
 
     invoke-direct {v9, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 3240
+    .line 3244
     invoke-virtual {v9, v7}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     const/16 v11, 0x10
 
-    .line 3241
+    .line 3245
     invoke-virtual {v9, v11}, Landroid/widget/LinearLayout;->setGravity(I)V
 
     const/high16 v11, 0x41400000    # 12.0f
 
     mul-float v12, v5, v11
 
-    .line 3242
+    .line 3246
     invoke-static {v12}, Ljava/lang/Math;->round(F)I
 
     move-result v12
@@ -2702,7 +2702,7 @@
 
     move-result v14
 
-    .line 3243
+    .line 3247
     invoke-static {v8}, Ljava/lang/Math;->round(F)I
 
     move-result v15
@@ -2711,76 +2711,76 @@
 
     move-result v13
 
-    .line 3242
+    .line 3246
     invoke-virtual {v9, v12, v14, v15, v13}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 3244
+    .line 3248
     new-instance v12, Landroid/graphics/drawable/GradientDrawable;
 
     invoke-direct {v12}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
     move/from16 v13, p5
 
-    .line 3246
+    .line 3250
     invoke-virtual {v12, v13}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
 
     const/high16 v13, 0x41200000    # 10.0f
 
     mul-float/2addr v13, v5
 
-    .line 3247
+    .line 3251
     invoke-virtual {v12, v13}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
 
-    .line 3248
+    .line 3252
     invoke-virtual {v9, v12}, Landroid/widget/LinearLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 3250
+    .line 3254
     new-instance v12, Landroid/widget/LinearLayout;
 
     invoke-direct {v12, v1}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
     const/4 v13, 0x1
 
-    .line 3251
+    .line 3255
     invoke-virtual {v12, v13}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    .line 3253
+    .line 3257
     new-instance v14, Landroid/widget/TextView;
 
     invoke-direct {v14, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 3254
+    .line 3258
     const-string v15, "\ud14c\ub77c\ucac0\ucfe0 \ubaa8\ub2c8\ud130\ub9c1"
 
     invoke-virtual {v14, v15}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     const v15, -0x33000001    # -1.3421772E8f
 
-    .line 3255
+    .line 3259
     invoke-virtual {v14, v15}, Landroid/widget/TextView;->setTextColor(I)V
 
     const/high16 v15, 0x40e00000    # 7.0f
 
     const/4 v11, 0x2
 
-    .line 3256
+    .line 3260
     invoke-virtual {v14, v11, v15}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 3257
+    .line 3261
     invoke-virtual {v14, v13}, Landroid/widget/TextView;->setMaxLines(I)V
 
-    .line 3258
+    .line 3262
     invoke-virtual {v14, v13}, Landroid/widget/TextView;->setSingleLine(Z)V
 
-    .line 3259
+    .line 3263
     sget-object v15, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     invoke-virtual {v14, v15}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
-    .line 3260
+    .line 3264
     invoke-virtual {v14, v7}, Landroid/widget/TextView;->setIncludeFontPadding(Z)V
 
-    .line 3262
+    .line 3266
     new-instance v15, Landroid/widget/TextView;
 
     invoke-direct {v15, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
@@ -2789,31 +2789,31 @@
 
     move-object/from16 v7, p4
 
-    .line 3263
+    .line 3267
     :try_start_1
     invoke-virtual {v15, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     const/4 v7, -0x1
 
-    .line 3264
+    .line 3268
     invoke-virtual {v15, v7}, Landroid/widget/TextView;->setTextColor(I)V
 
     const/high16 v7, 0x41400000    # 12.0f
 
-    .line 3265
+    .line 3269
     invoke-virtual {v15, v11, v7}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 3266
+    .line 3270
     invoke-virtual {v15}, Landroid/widget/TextView;->getTypeface()Landroid/graphics/Typeface;
 
     move-result-object v7
 
     invoke-virtual {v15, v7, v13}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
 
-    .line 3267
+    .line 3271
     invoke-virtual {v15, v13}, Landroid/widget/TextView;->setMaxLines(I)V
 
-    .line 3268
+    .line 3272
     sget-object v7, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     invoke-virtual {v15, v7}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
@@ -2822,7 +2822,7 @@
 
     const/4 v7, 0x0
 
-    .line 3269
+    .line 3273
     :try_start_2
     invoke-virtual {v15, v7}, Landroid/widget/TextView;->setIncludeFontPadding(Z)V
 
@@ -2830,7 +2830,7 @@
 
     mul-float v16, v16, v5
 
-    .line 3270
+    .line 3274
     invoke-static/range {v16 .. v16}, Ljava/lang/Math;->round(F)I
 
     move-result v11
@@ -2847,11 +2847,11 @@
 
     const/4 v6, 0x2
 
-    .line 3272
+    .line 3276
     :try_start_3
     invoke-virtual {v15, v7, v11, v13, v6}, Landroid/widget/TextView;->setAutoSizeTextTypeUniformWithConfiguration(IIII)V
 
-    .line 3276
+    .line 3280
     new-instance v6, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v7, -0x2
@@ -2862,14 +2862,14 @@
 
     invoke-virtual {v12, v14, v6}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 3279
+    .line 3283
     new-instance v6, Landroid/widget/LinearLayout$LayoutParams;
 
     invoke-direct {v6, v11, v7}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
     invoke-virtual {v12, v15, v6}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 3283
+    .line 3287
     new-instance v6, Landroid/widget/LinearLayout$LayoutParams;
     :try_end_3
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_3
@@ -2883,53 +2883,53 @@
     :try_end_4
     .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_1
 
-    .line 3286
+    .line 3290
     :try_start_5
     invoke-virtual {v9, v12, v6}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 3288
+    .line 3292
     new-instance v6, Landroid/widget/TextView;
 
     invoke-direct {v6, v1}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 3289
+    .line 3293
     const-string v12, "\uc77c\uc2dc\uc815\uc9c0"
 
     invoke-virtual {v6, v12}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     const/4 v12, -0x1
 
-    .line 3290
+    .line 3294
     invoke-virtual {v6, v12}, Landroid/widget/TextView;->setTextColor(I)V
 
     const/high16 v12, 0x41300000    # 11.0f
 
     const/4 v14, 0x2
 
-    .line 3291
+    .line 3295
     invoke-virtual {v6, v14, v12}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 3292
+    .line 3296
     invoke-virtual {v6}, Landroid/widget/TextView;->getTypeface()Landroid/graphics/Typeface;
 
     move-result-object v14
 
     invoke-virtual {v6, v14, v13}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
 
-    .line 3293
+    .line 3297
     invoke-virtual {v6, v13}, Landroid/widget/TextView;->setMaxLines(I)V
 
-    .line 3294
+    .line 3298
     invoke-virtual {v6, v13}, Landroid/widget/TextView;->setSingleLine(Z)V
 
     const/16 v14, 0x11
 
-    .line 3295
+    .line 3299
     invoke-virtual {v6, v14}, Landroid/widget/TextView;->setGravity(I)V
 
     mul-float/2addr v12, v5
 
-    .line 3296
+    .line 3300
     invoke-static {v12}, Ljava/lang/Math;->round(F)I
 
     move-result v14
@@ -2942,7 +2942,7 @@
 
     move-result v7
 
-    .line 3297
+    .line 3301
     invoke-static {v12}, Ljava/lang/Math;->round(F)I
 
     move-result v12
@@ -2951,25 +2951,25 @@
 
     move-result v13
 
-    .line 3296
+    .line 3300
     invoke-virtual {v6, v14, v7, v12, v13}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 3298
+    .line 3302
     new-instance v7, Landroid/graphics/drawable/GradientDrawable;
 
     invoke-direct {v7}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
     const/high16 v12, 0x38000000
 
-    .line 3300
+    .line 3304
     invoke-virtual {v7, v12}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
 
-    .line 3301
+    .line 3305
     invoke-virtual {v7, v8}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
 
     mul-float/2addr v11, v5
 
-    .line 3302
+    .line 3306
     invoke-static {v11}, Ljava/lang/Math;->round(F)I
 
     move-result v11
@@ -2984,37 +2984,37 @@
 
     invoke-virtual {v7, v11, v13}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
 
-    .line 3303
+    .line 3307
     invoke-virtual {v6, v7}, Landroid/widget/TextView;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 3304
+    .line 3308
     invoke-virtual {v6, v12}, Landroid/widget/TextView;->setClickable(Z)V
 
-    .line 3305
+    .line 3309
     new-instance v7, Lcom/dualcore/teracookie/Automation$3;
 
     invoke-direct {v7, v1}, Lcom/dualcore/teracookie/Automation$3;-><init>(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     invoke-virtual {v6, v7}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 3312
+    .line 3316
     new-instance v7, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v11, -0x2
 
     invoke-direct {v7, v11, v11}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
 
-    .line 3316
+    .line 3320
     invoke-static {v8}, Ljava/lang/Math;->round(F)I
 
     move-result v8
 
     invoke-virtual {v7, v8}, Landroid/widget/LinearLayout$LayoutParams;->setMarginStart(I)V
 
-    .line 3317
+    .line 3321
     invoke-virtual {v9, v6, v7}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 3319
+    .line 3323
     new-instance v6, Landroid/widget/FrameLayout$LayoutParams;
 
     const/4 v7, -0x1
@@ -3023,7 +3023,7 @@
 
     invoke-virtual {v10, v9, v6}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 3323
+    .line 3327
     new-instance v6, Landroid/view/WindowManager$LayoutParams;
 
     const/16 v21, 0x308
@@ -3042,14 +3042,14 @@
 
     const/16 v7, 0x33
 
-    .line 3332
+    .line 3336
     iput v7, v6, Landroid/view/WindowManager$LayoutParams;->gravity:I
     :try_end_5
     .catch Ljava/lang/RuntimeException; {:try_start_5 .. :try_end_5} :catch_3
 
     const/4 v7, 0x0
 
-    .line 3333
+    .line 3337
     :try_start_6
     iput v7, v6, Landroid/view/WindowManager$LayoutParams;->x:I
     :try_end_6
@@ -3059,7 +3059,7 @@
 
     mul-float/2addr v5, v7
 
-    .line 3335
+    .line 3339
     :try_start_7
     invoke-static {v5}, Ljava/lang/Math;->round(F)I
 
@@ -3067,30 +3067,30 @@
 
     iput v5, v6, Landroid/view/WindowManager$LayoutParams;->y:I
 
-    .line 3337
+    .line 3341
     invoke-interface {v0, v10, v6}, Landroid/view/WindowManager;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 3338
+    .line 3342
     sput-object v10, Lcom/dualcore/teracookie/Automation;->adFamilyLabelView:Landroid/view/View;
 
-    .line 3339
+    .line 3343
     sput-object v15, Lcom/dualcore/teracookie/Automation;->adFamilyLabelText:Landroid/widget/TextView;
 
-    .line 3340
+    .line 3344
     sput-object v9, Lcom/dualcore/teracookie/Automation;->adFamilyLabelCard:Landroid/view/View;
 
-    .line 3341
+    .line 3345
     sput-object v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelWindow:Landroid/view/WindowManager;
 
-    .line 3342
+    .line 3346
     sput-object v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3343
+    .line 3347
     sput-object v3, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
     :try_end_7
     .catch Ljava/lang/RuntimeException; {:try_start_7 .. :try_end_7} :catch_3
 
-    .line 3345
+    .line 3349
     :try_start_8
     const-string v5, "TBHelper"
 
@@ -3118,7 +3118,7 @@
     :try_end_8
     .catch Ljava/lang/RuntimeException; {:try_start_8 .. :try_end_8} :catch_0
 
-    .line 3351
+    .line 3355
     :catch_0
     :try_start_9
     invoke-static {v0, v10, v15, v1}, Lcom/dualcore/teracookie/Automation;->startAdFamilyLabelLifetime(Landroid/view/WindowManager;Landroid/view/View;Landroid/widget/TextView;Lcom/dualcore/teracookie/RewardAccessibilityService;)V
@@ -3146,14 +3146,14 @@
     :catch_5
     move v0, v7
 
-    .line 3353
+    .line 3357
     :goto_0
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
-    .line 3354
+    .line 3358
     sput-object v16, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3355
+    .line 3359
     sput-object v16, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
     :goto_1
@@ -3165,13 +3165,13 @@
 
     move v0, v7
 
-    .line 3227
+    .line 3231
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
-    .line 3228
+    .line 3232
     sput-object v16, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3229
+    .line 3233
     sput-object v16, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
     return-void
@@ -3180,7 +3180,7 @@
 .method public static advancePageBudgetLeft()Z
     .locals 2
 
-    .line 1201
+    .line 1205
     sget v0, Lcom/dualcore/teracookie/Automation;->advancePageTaps:I
 
     const/4 v1, 0x6
@@ -3201,7 +3201,7 @@
 .method private static aliDoneToday(Landroid/content/Context;)Z
     .locals 3
 
-    .line 11387
+    .line 11393
     :try_start_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
@@ -3236,7 +3236,7 @@
 .method public static allAccountsSpentToday(Landroid/content/Context;)Z
     .locals 5
 
-    .line 7400
+    .line 7404
     const-string v0, "all_accounts_spent_day"
 
     const/4 v1, 0x0
@@ -3258,7 +3258,7 @@
 
     return p0
 
-    .line 7401
+    .line 7405
     :cond_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
@@ -3282,7 +3282,7 @@
 
     return v1
 
-    .line 7421
+    .line 7425
     :cond_1
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -3298,7 +3298,7 @@
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 7422
+    .line 7426
     const-string p0, "TBHelper"
 
     const-string v0, "event all_accounts_spent_cleared {\"reason\":\"never trusted\"}"
@@ -3314,7 +3314,7 @@
 .method private static allowanceDoneToday(Landroid/content/Context;)Z
     .locals 3
 
-    .line 6337
+    .line 6341
     :try_start_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
@@ -3353,7 +3353,7 @@
 
     const-string v1, "audit_"
 
-    .line 8863
+    .line 8869
     instance-of v2, p0, Landroid/content/Context;
 
     if-eqz v2, :cond_2
@@ -3364,7 +3364,7 @@
 
     goto :goto_0
 
-    .line 8867
+    .line 8873
     :cond_0
     :try_start_0
     check-cast p0, Landroid/content/Context;
@@ -3395,7 +3395,7 @@
 
     if-eqz p0, :cond_2
 
-    .line 8868
+    .line 8874
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -3404,7 +3404,7 @@
 
     goto :goto_0
 
-    .line 8871
+    .line 8877
     :cond_1
     check-cast p1, Landroid/widget/TextView;
 
@@ -3433,7 +3433,7 @@
 .method private static applyBottomNavigationInsets(Lcom/dualcore/teracookie/MainActivity;)V
     .locals 5
 
-    .line 12193
+    .line 12199
     const-string v0, "bottomNavigation"
 
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
@@ -3444,7 +3444,7 @@
 
     return-void
 
-    .line 12197
+    .line 12203
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
@@ -3456,16 +3456,16 @@
 
     return-void
 
-    .line 12200
+    .line 12206
     :cond_1
     invoke-virtual {v0, v2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    .line 12202
+    .line 12208
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->getWindow()Landroid/view/Window;
 
     move-result-object v1
 
-    .line 12203
+    .line 12209
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->bg(Landroid/content/Context;)I
 
     move-result p0
@@ -3487,7 +3487,7 @@
     :cond_2
     move p0, v3
 
-    .line 12204
+    .line 12210
     :goto_0
     sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
 
@@ -3501,7 +3501,7 @@
 
     if-eqz v2, :cond_4
 
-    .line 12207
+    .line 12213
     invoke-virtual {v1}, Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController;
 
     move-result-object v1
@@ -3517,13 +3517,13 @@
 
     goto :goto_2
 
-    .line 12209
+    .line 12215
     :cond_4
     invoke-virtual {v1}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
     move-result-object v1
 
-    .line 12212
+    .line 12218
     invoke-virtual {v1}, Landroid/view/View;->getSystemUiVisibility()I
 
     move-result v2
@@ -3537,39 +3537,39 @@
     :cond_5
     and-int/lit16 p0, v2, -0x2011
 
-    .line 12213
+    .line 12219
     :goto_1
     invoke-virtual {v1, p0}, Landroid/view/View;->setSystemUiVisibility(I)V
 
-    .line 12215
+    .line 12221
     :goto_2
     invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result p0
 
-    .line 12216
+    .line 12222
     invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v1
 
-    .line 12217
+    .line 12223
     invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v2
 
-    .line 12218
+    .line 12224
     invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v3
 
-    .line 12219
+    .line 12225
     new-instance v4, Lcom/dualcore/teracookie/Automation$15;
 
     invoke-direct {v4, p0, v1, v2, v3}, Lcom/dualcore/teracookie/Automation$15;-><init>(IIII)V
 
     invoke-virtual {v0, v4}, Landroid/view/View;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
 
-    .line 12236
+    .line 12242
     invoke-virtual {v0}, Landroid/view/View;->requestApplyInsets()V
 
     return-void
@@ -3578,7 +3578,7 @@
 .method public static applyScheduledRounds(Landroid/content/Context;)I
     .locals 0
 
-    .line 701
+    .line 705
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->scheduledRounds(Landroid/content/Context;)I
 
     move-result p0
@@ -3589,7 +3589,7 @@
 .method private static asText(Landroid/view/View;)Landroid/widget/TextView;
     .locals 1
 
-    .line 12571
+    .line 12577
     instance-of v0, p0, Landroid/widget/TextView;
 
     if-eqz v0, :cond_0
@@ -3610,7 +3610,7 @@
 
     const-string v0, "audit_"
 
-    .line 8826
+    .line 8832
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -3620,7 +3620,7 @@
 
     return-void
 
-    .line 8830
+    .line 8836
     :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -3636,14 +3636,14 @@
 
     move-result-object v0
 
-    .line 8831
+    .line 8837
     const-string v1, ""
 
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 8832
+    .line 8838
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -3668,14 +3668,14 @@
 
     move-result-object p1
 
-    .line 8833
+    .line 8839
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
 
     if-eqz v2, :cond_1
 
-    .line 8834
+    .line 8840
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -3688,7 +3688,7 @@
 
     return-void
 
-    .line 8837
+    .line 8843
     :cond_1
     const-string v2, "\n"
 
@@ -3696,12 +3696,12 @@
 
     move-result-object v1
 
-    .line 8838
+    .line 8844
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 8839
+    .line 8845
     array-length v3, v1
 
     add-int/lit8 v3, v3, -0x4f
@@ -3712,7 +3712,7 @@
 
     move-result v3
 
-    .line 8840
+    .line 8846
     :goto_0
     array-length v4, v1
 
@@ -3720,17 +3720,17 @@
 
     if-ge v3, v4, :cond_3
 
-    .line 8841
+    .line 8847
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->length()I
 
     move-result v4
 
     if-lez v4, :cond_2
 
-    .line 8842
+    .line 8848
     invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 8844
+    .line 8850
     :cond_2
     aget-object v4, v1, v3
 
@@ -3740,13 +3740,13 @@
 
     goto :goto_0
 
-    .line 8846
+    .line 8852
     :cond_3
     invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 8847
+    .line 8853
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -3775,14 +3775,14 @@
         }
     .end annotation
 
-    .line 9315
+    .line 9321
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     add-long/2addr v0, p1
 
-    .line 9316
+    .line 9322
     :goto_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -3798,7 +3798,7 @@
 
     if-gez p1, :cond_1
 
-    .line 9317
+    .line 9323
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object p1
@@ -3820,7 +3820,7 @@
     :cond_0
     const-wide/16 p1, 0x320
 
-    .line 9320
+    .line 9326
     invoke-static {p1, p2}, Ljava/lang/Thread;->sleep(J)V
 
     goto :goto_0
@@ -3834,7 +3834,7 @@
 .method public static awaitBenefitsTree(J)Z
     .locals 4
 
-    .line 6557
+    .line 6561
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -3847,7 +3847,7 @@
 
     add-long/2addr v0, p0
 
-    .line 6558
+    .line 6562
     :goto_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -3861,21 +3861,21 @@
 
     if-gez p0, :cond_1
 
-    .line 6559
+    .line 6563
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentNodes()Ljava/util/List;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    .line 6560
+    .line 6564
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result p0
 
     if-nez p0, :cond_0
 
-    .line 6561
+    .line 6565
     const-string p0, "event benefits_tree_recovered {}"
 
     invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -3887,7 +3887,7 @@
     :cond_0
     const-wide/16 v2, 0xfa
 
-    .line 6566
+    .line 6570
     :try_start_0
     invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
@@ -3895,7 +3895,7 @@
 
     goto :goto_0
 
-    .line 6568
+    .line 6572
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -3905,7 +3905,7 @@
 
     return p1
 
-    .line 6572
+    .line 6576
     :cond_1
     const-string p0, "event benefits_tree_still_empty {}"
 
@@ -3922,14 +3922,14 @@
         }
     .end annotation
 
-    .line 5852
+    .line 5856
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     add-long/2addr v0, p0
 
-    .line 5854
+    .line 5858
     :goto_0
     invoke-interface {p4}, Lcom/dualcore/teracookie/Automation$Condition;->holds()Z
 
@@ -3941,7 +3941,7 @@
 
     return p0
 
-    .line 5857
+    .line 5861
     :cond_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -3955,7 +3955,7 @@
 
     return p0
 
-    .line 5860
+    .line 5864
     :cond_1
     invoke-static {p2, p3}, Ljava/lang/Thread;->sleep(J)V
 
@@ -3970,14 +3970,14 @@
         }
     .end annotation
 
-    .line 11697
+    .line 11703
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     add-long/2addr v0, p3
 
-    .line 11698
+    .line 11704
     :goto_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -3987,7 +3987,7 @@
 
     if-gez p3, :cond_2
 
-    .line 11699
+    .line 11705
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p3
@@ -3998,7 +3998,7 @@
 
     return p0
 
-    .line 11702
+    .line 11708
     :cond_0
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->hasForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
 
@@ -4013,12 +4013,12 @@
     :cond_1
     const-wide/16 p3, 0x320
 
-    .line 11705
+    .line 11711
     invoke-static {p3, p4}, Ljava/lang/Thread;->sleep(J)V
 
     goto :goto_0
 
-    .line 11707
+    .line 11713
     :cond_2
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->hasForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
 
@@ -4035,14 +4035,14 @@
         }
     .end annotation
 
-    .line 9608
+    .line 9614
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     add-long/2addr v0, p3
 
-    .line 9609
+    .line 9615
     :goto_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -4058,7 +4058,7 @@
 
     if-gez p3, :cond_1
 
-    .line 9610
+    .line 9616
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->hasForeignLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p3
@@ -4072,12 +4072,12 @@
     :cond_0
     const-wide/16 p3, 0x320
 
-    .line 9613
+    .line 9619
     invoke-static {p3, p4}, Ljava/lang/Thread;->sleep(J)V
 
     goto :goto_0
 
-    .line 9615
+    .line 9621
     :cond_1
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->hasForeignLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
 
@@ -4094,14 +4094,14 @@
         }
     .end annotation
 
-    .line 9594
+    .line 9600
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     add-long/2addr v0, p2
 
-    .line 9595
+    .line 9601
     :goto_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -4119,7 +4119,7 @@
 
     if-gez p2, :cond_1
 
-    .line 9596
+    .line 9602
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->findLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
 
     move-result-object p2
@@ -4131,12 +4131,12 @@
     :cond_0
     const-wide/16 p2, 0x320
 
-    .line 9599
+    .line 9605
     invoke-static {p2, p3}, Ljava/lang/Thread;->sleep(J)V
 
     goto :goto_0
 
-    .line 9601
+    .line 9607
     :cond_1
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->findLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
 
@@ -4161,14 +4161,14 @@
         }
     .end annotation
 
-    .line 9722
+    .line 9728
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     add-long/2addr v0, p2
 
-    .line 9723
+    .line 9729
     :goto_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -4178,7 +4178,7 @@
 
     if-gez p2, :cond_2
 
-    .line 9724
+    .line 9730
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p2
@@ -4189,11 +4189,11 @@
 
     return p0
 
-    .line 9727
+    .line 9733
     :cond_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
-    .line 9728
+    .line 9734
     iget-object p2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -4209,16 +4209,16 @@
     :cond_1
     const-wide/16 p2, 0x3e8
 
-    .line 9731
+    .line 9737
     invoke-static {p2, p3}, Ljava/lang/Thread;->sleep(J)V
 
     goto :goto_0
 
-    .line 9733
+    .line 9739
     :cond_2
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
-    .line 9734
+    .line 9740
     iget-object p0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     invoke-virtual {p1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -4236,14 +4236,14 @@
         }
     .end annotation
 
-    .line 9581
+    .line 9587
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     add-long/2addr v0, p2
 
-    .line 9582
+    .line 9588
     :goto_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -4261,7 +4261,7 @@
 
     if-gez p2, :cond_1
 
-    .line 9583
+    .line 9589
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->findResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
 
     move-result-object p2
@@ -4273,12 +4273,12 @@
     :cond_0
     const-wide/16 p2, 0x320
 
-    .line 9586
+    .line 9592
     invoke-static {p2, p3}, Ljava/lang/Thread;->sleep(J)V
 
     goto :goto_0
 
-    .line 9588
+    .line 9594
     :cond_1
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->findResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
 
@@ -4303,7 +4303,7 @@
         }
     .end annotation
 
-    .line 5832
+    .line 5836
     new-instance v0, Lcom/dualcore/teracookie/Automation$14;
 
     invoke-direct {v0, p0}, Lcom/dualcore/teracookie/Automation$14;-><init>(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
@@ -4316,7 +4316,7 @@
 
     if-eqz p1, :cond_0
 
-    .line 5836
+    .line 5840
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p0
@@ -4337,7 +4337,7 @@
 .method private static backfillAccountPairings(Landroid/content/Context;)V
     .locals 12
 
-    .line 13103
+    .line 13109
     const-string v0, "storage_of_"
 
     const-string v1, ""
@@ -4357,10 +4357,10 @@
     :cond_0
     const/4 v4, 0x1
 
-    .line 13106
+    .line 13112
     sput-boolean v4, Lcom/dualcore/teracookie/Automation;->pairingsBackfilled:Z
 
-    .line 13108
+    .line 13114
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -4368,7 +4368,7 @@
 
     const/4 v5, 0x0
 
-    .line 13109
+    .line 13115
     invoke-interface {p0, v3, v5}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v6
@@ -4379,7 +4379,7 @@
 
     if-eqz v6, :cond_1
 
-    .line 13110
+    .line 13116
     :try_start_1
     const-string p0, "event account_pairings_backfilled {\"count\":0,\"reason\":\"already_done\"}"
 
@@ -4387,18 +4387,18 @@
 
     return-void
 
-    .line 13114
+    .line 13120
     :cond_1
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v6
 
-    .line 13115
+    .line 13121
     invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
 
     move-result-object v8
 
-    .line 13117
+    .line 13123
     invoke-interface {v8}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
     move-result-object v8
@@ -4421,7 +4421,7 @@
 
     check-cast v9, Ljava/util/Map$Entry;
 
-    .line 13118
+    .line 13124
     invoke-interface {v9}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     move-result-object v10
@@ -4430,7 +4430,7 @@
 
     if-eqz v10, :cond_2
 
-    .line 13119
+    .line 13125
     const-string v11, "email_of_"
 
     invoke-virtual {v10, v11}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -4441,20 +4441,20 @@
 
     goto :goto_0
 
-    .line 13122
+    .line 13128
     :cond_3
     invoke-interface {v9}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v9
 
-    .line 13123
+    .line 13129
     instance-of v11, v9, Ljava/lang/String;
 
     if-nez v11, :cond_4
 
     goto :goto_0
 
-    .line 13126
+    .line 13132
     :cond_4
     check-cast v9, Ljava/lang/String;
 
@@ -4464,12 +4464,12 @@
 
     const/16 v11, 0x9
 
-    .line 13127
+    .line 13133
     invoke-virtual {v10, v11}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v10
 
-    .line 13128
+    .line 13134
     invoke-virtual {v9}, Ljava/lang/String;->isEmpty()Z
 
     move-result v11
@@ -4484,7 +4484,7 @@
 
     goto :goto_0
 
-    .line 13133
+    .line 13139
     :cond_5
     new-instance v11, Ljava/lang/StringBuilder;
 
@@ -4508,7 +4508,7 @@
 
     if-eqz v11, :cond_6
 
-    .line 13134
+    .line 13140
     new-instance v11, Ljava/lang/StringBuilder;
 
     invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
@@ -4523,7 +4523,7 @@
 
     invoke-interface {v6, v11, v9}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 13136
+    .line 13142
     :cond_6
     new-instance v11, Ljava/lang/StringBuilder;
 
@@ -4547,7 +4547,7 @@
 
     if-eqz v11, :cond_7
 
-    .line 13137
+    .line 13143
     new-instance v11, Ljava/lang/StringBuilder;
 
     invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
@@ -4567,7 +4567,7 @@
 
     goto/16 :goto_0
 
-    .line 13141
+    .line 13147
     :cond_8
     invoke-interface {v6, v3, v4}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
 
@@ -4577,7 +4577,7 @@
 
     if-lez v5, :cond_9
 
-    .line 13143
+    .line 13149
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
@@ -4609,7 +4609,7 @@
 .method private static badgeElapsedMs()J
     .locals 9
 
-    .line 2995
+    .line 2999
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->badgeAdStartMs:J
 
     const-wide/16 v2, 0x0
@@ -4622,7 +4622,7 @@
 
     return-wide v5
 
-    .line 2999
+    .line 3003
     :cond_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -4657,7 +4657,7 @@
 
     monitor-enter v0
 
-    .line 8657
+    .line 8662
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -4671,7 +4671,7 @@
 
     goto :goto_0
 
-    .line 8658
+    .line 8663
     :cond_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -4681,14 +4681,14 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 8659
+    .line 8664
     monitor-exit v0
 
     const/4 p0, 0x1
 
     return p0
 
-    .line 8657
+    .line 8662
     :cond_1
     :goto_0
     monitor-exit v0
@@ -4708,7 +4708,7 @@
 .method public static benefitEntryFailures()I
     .locals 1
 
-    .line 235
+    .line 239
     sget v0, Lcom/dualcore/teracookie/Automation;->consecutiveEntryFailures:I
 
     return v0
@@ -4731,7 +4731,7 @@
 
     return v0
 
-    .line 6922
+    .line 6926
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -4753,20 +4753,20 @@
 
     if-eqz v1, :cond_1
 
-    .line 6923
+    .line 6927
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 6926
+    .line 6930
     :cond_2
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 6927
+    .line 6931
     const-string v3, "\uc601\uc0c1 \uc2dc\uccad"
 
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -4779,7 +4779,7 @@
 
     const-string v3, "\uc601\uc0c1\uc2dc\uccad"
 
-    .line 6928
+    .line 6932
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -4788,7 +4788,7 @@
 
     const-string v3, "\uc77c\uc77c \ud61c\ud0dd"
 
-    .line 6929
+    .line 6933
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -4797,7 +4797,7 @@
 
     const-string v3, "Claimed"
 
-    .line 6930
+    .line 6934
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v2
@@ -4806,7 +4806,7 @@
 
     goto :goto_1
 
-    .line 6933
+    .line 6937
     :cond_3
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
@@ -4826,7 +4826,7 @@
 
     const-string v2, "watch_process"
 
-    .line 6934
+    .line 6938
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v1
@@ -4844,7 +4844,7 @@
 .method public static bg(Landroid/content/Context;)I
     .locals 2
 
-    .line 12132
+    .line 12138
     const-string v0, "tj_bg"
 
     const v1, -0xf2eee9
@@ -4859,7 +4859,7 @@
 .method private static bindExcludedAccountsResetRow(Lcom/dualcore/teracookie/MainActivity;)V
     .locals 8
 
-    .line 12847
+    .line 12853
     const-string v0, "aliCheckin"
 
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
@@ -4868,7 +4868,7 @@
 
     if-eqz v0, :cond_6
 
-    .line 12848
+    .line 12854
     invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v1
@@ -4879,7 +4879,7 @@
 
     goto/16 :goto_4
 
-    .line 12851
+    .line 12857
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
@@ -4891,7 +4891,7 @@
 
     move v3, v2
 
-    .line 12853
+    .line 12859
     :goto_0
     invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
 
@@ -4901,12 +4901,12 @@
 
     if-ge v3, v4, :cond_2
 
-    .line 12854
+    .line 12860
     invoke-virtual {v1, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v4
 
-    .line 12855
+    .line 12861
     instance-of v6, v4, Landroid/widget/Button;
 
     if-eqz v6, :cond_1
@@ -4923,7 +4923,7 @@
 
     if-eqz v6, :cond_1
 
-    .line 12856
+    .line 12862
     check-cast v4, Landroid/widget/Button;
 
     goto :goto_1
@@ -4939,42 +4939,42 @@
     :goto_1
     if-nez v4, :cond_4
 
-    .line 12861
+    .line 12867
     new-instance v4, Landroid/widget/Button;
 
     invoke-direct {v4, p0}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
 
-    .line 12862
+    .line 12868
     sget-object v3, Lcom/dualcore/teracookie/Automation;->EXCLUDED_RESET_TAG:Ljava/lang/Object;
 
     invoke-virtual {v4, v3}, Landroid/widget/Button;->setTag(Ljava/lang/Object;)V
 
-    .line 12863
+    .line 12869
     invoke-virtual {v4, v2}, Landroid/widget/Button;->setAllCaps(Z)V
 
     const/4 v2, 0x0
 
-    .line 12864
+    .line 12870
     invoke-virtual {v4, v2}, Landroid/widget/Button;->setElevation(F)V
 
-    .line 12865
+    .line 12871
     invoke-virtual {v4, v5}, Landroid/widget/Button;->setBackgroundTintList(Landroid/content/res/ColorStateList;)V
 
     const v2, 0x800013
 
-    .line 12866
+    .line 12872
     invoke-virtual {v4, v2}, Landroid/widget/Button;->setGravity(I)V
 
     const/high16 v2, 0x41600000    # 14.0f
 
     const/4 v3, 0x1
 
-    .line 12867
+    .line 12873
     invoke-virtual {v4, v3, v2}, Landroid/widget/Button;->setTextSize(IF)V
 
     const/16 v2, 0x10
 
-    .line 12868
+    .line 12874
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v5
@@ -4997,26 +4997,26 @@
 
     const/16 v2, 0x34
 
-    .line 12869
+    .line 12875
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v2
 
     invoke-virtual {v4, v2}, Landroid/widget/Button;->setMinHeight(I)V
 
-    .line 12870
+    .line 12876
     const-string v2, "glassCard"
 
     invoke-static {v4, v2}, Lcom/dualcore/teracookie/GlassSurface;->apply(Landroid/view/View;Ljava/lang/String;)V
 
-    .line 12871
+    .line 12877
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->text(Landroid/content/Context;)I
 
     move-result v2
 
     invoke-virtual {v4, v2}, Landroid/widget/Button;->setTextColor(I)V
 
-    .line 12872
+    .line 12878
     new-instance v2, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v5, -0x1
@@ -5027,14 +5027,14 @@
 
     const/16 v5, 0xa
 
-    .line 12875
+    .line 12881
     invoke-static {p0, v5}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v5
 
     iput v5, v2, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    .line 12876
+    .line 12882
     invoke-virtual {v1, v0}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
 
     move-result v0
@@ -5045,7 +5045,7 @@
 
     goto :goto_2
 
-    .line 12877
+    .line 12883
     :cond_3
     invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
 
@@ -5054,25 +5054,25 @@
     :goto_2
     invoke-virtual {v1, v4, v0, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
-    .line 12879
+    .line 12885
     :cond_4
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->excludedAccountLabels(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object v0
 
-    .line 12880
+    .line 12886
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
 
     if-eqz v1, :cond_5
 
-    .line 12881
+    .line 12887
     const-string v0, "\uc81c\uc678 \uacc4\uc815 \ucd08\uae30\ud654  \u00b7  \uc81c\uc678\ub41c \uacc4\uc815 \uc5c6\uc74c"
 
     goto :goto_3
 
-    .line 12882
+    .line 12888
     :cond_5
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -5094,11 +5094,11 @@
 
     move-result-object v0
 
-    .line 12880
+    .line 12886
     :goto_3
     invoke-virtual {v4, v0}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12883
+    .line 12889
     new-instance v0, Lcom/dualcore/teracookie/Automation$19;
 
     invoke-direct {v0, p0}, Lcom/dualcore/teracookie/Automation$19;-><init>(Lcom/dualcore/teracookie/MainActivity;)V
@@ -5124,18 +5124,18 @@
 
     if-nez p0, :cond_0
 
-    .line 2335
+    .line 2339
     const-string p0, "null"
 
     return-object p0
 
-    .line 2343
+    .line 2347
     :cond_0
     new-instance v0, Ljava/util/LinkedHashSet;
 
     invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
 
-    .line 2344
+    .line 2348
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -5168,7 +5168,7 @@
 
     if-eqz v7, :cond_1
 
-    .line 2345
+    .line 2349
     iget-boolean v8, v7, La/A;->h:Z
 
     if-nez v8, :cond_2
@@ -5178,7 +5178,7 @@
     :cond_2
     add-int/lit8 v1, v1, 0x1
 
-    .line 2349
+    .line 2353
     iget-object v8, v7, La/A;->c:Ljava/lang/String;
 
     if-eqz v8, :cond_3
@@ -5193,7 +5193,7 @@
 
     add-int/lit8 v2, v2, 0x1
 
-    .line 2352
+    .line 2356
     :cond_3
     iget-object v8, v7, La/A;->d:Ljava/lang/String;
 
@@ -5216,7 +5216,7 @@
 
     goto :goto_2
 
-    .line 2354
+    .line 2358
     :cond_4
     iget-object v8, v7, La/A;->e:Ljava/lang/String;
 
@@ -5236,7 +5236,7 @@
 
     goto :goto_1
 
-    .line 2357
+    .line 2361
     :cond_5
     :goto_2
     iget-boolean v8, v7, La/A;->f:Z
@@ -5245,7 +5245,7 @@
 
     add-int/lit8 v4, v4, 0x1
 
-    .line 2360
+    .line 2364
     :cond_6
     iget-object v8, v7, La/A;->b:Ljava/lang/String;
 
@@ -5258,7 +5258,7 @@
     :cond_7
     iget-object v8, v7, La/A;->b:Ljava/lang/String;
 
-    .line 2361
+    .line 2365
     :goto_3
     const-string v9, "WebView"
 
@@ -5270,7 +5270,7 @@
 
     add-int/lit8 v5, v5, 0x1
 
-    .line 2364
+    .line 2368
     :cond_8
     iget-object v8, v7, La/A;->a:Ljava/lang/String;
 
@@ -5290,7 +5290,7 @@
 
     iget-object v9, v7, La/A;->a:Ljava/lang/String;
 
-    .line 2365
+    .line 2369
     invoke-virtual {v8, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v8
@@ -5299,7 +5299,7 @@
 
     add-int/lit8 v6, v6, 0x1
 
-    .line 2367
+    .line 2371
     invoke-virtual {v0}, Ljava/util/LinkedHashSet;->size()I
 
     move-result v8
@@ -5308,14 +5308,14 @@
 
     if-ge v8, v9, :cond_1
 
-    .line 2368
+    .line 2372
     iget-object v7, v7, La/A;->a:Ljava/lang/String;
 
     invoke-virtual {v0, v7}, Ljava/util/LinkedHashSet;->add(Ljava/lang/Object;)Z
 
     goto/16 :goto_0
 
-    .line 2372
+    .line 2376
     :cond_9
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -5375,7 +5375,7 @@
 
     move/from16 v1, p1
 
-    .line 904
+    .line 908
     const-string v2, "account_cycle_pending"
 
     const-string v3, "owed_runs_day"
@@ -5387,7 +5387,7 @@
 
     const/4 v6, 0x0
 
-    .line 904
+    .line 908
     :try_start_0
     invoke-static/range {p0 .. p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -5397,7 +5397,7 @@
 
     return v6
 
-    .line 922
+    .line 926
     :cond_0
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
@@ -5420,13 +5420,13 @@
 
     return v6
 
-    .line 930
+    .line 934
     :cond_2
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v8
 
-    .line 932
+    .line 936
     const-string v10, ""
 
     invoke-interface {v7, v3, v10}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -5443,7 +5443,7 @@
 
     if-eqz v10, :cond_3
 
-    .line 933
+    .line 937
     :try_start_1
     invoke-interface {v7, v15, v6}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
 
@@ -5456,23 +5456,23 @@
     :cond_3
     move/from16 v16, v6
 
-    .line 950
+    .line 954
     :goto_0
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->allowanceDoneToday(Landroid/content/Context;)Z
 
     move-result v17
 
-    .line 952
+    .line 956
     invoke-interface {v7, v2, v6}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v11
 
-    .line 953
+    .line 957
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
 
     move-result v14
 
-    .line 954
+    .line 958
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v10
@@ -5491,14 +5491,14 @@
 
     move/from16 v15, v18
 
-    .line 951
+    .line 955
     invoke-static/range {v10 .. v15}, Lcom/dualcore/teracookie/Automation;->owedBookingSkipReason(IZIZZZ)Ljava/lang/String;
 
     move-result-object v10
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 955
+    .line 959
     const-string v11, ",\"completed\":"
 
     const-string v12, "TBHelper"
@@ -5507,7 +5507,7 @@
 
     if-eqz v17, :cond_4
 
-    .line 959
+    .line 963
     :try_start_2
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
@@ -5515,7 +5515,7 @@
 
     invoke-static {v0, v2}, Lcom/dualcore/teracookie/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
 
-    .line 961
+    .line 965
     :cond_4
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -5545,7 +5545,7 @@
 
     return v6
 
-    .line 966
+    .line 970
     :cond_5
     const-string v5, "alarm"
 
@@ -5555,7 +5555,7 @@
 
     check-cast v5, Landroid/app/AlarmManager;
 
-    .line 967
+    .line 971
     invoke-static {v0, v6}, La/g;->q(Landroid/content/Context;I)Landroid/app/PendingIntent;
 
     move-result-object v0
@@ -5566,7 +5566,7 @@
 
     goto :goto_1
 
-    .line 973
+    .line 977
     :cond_6
     invoke-interface {v7}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -5580,7 +5580,7 @@
 
     const-string v7, "account_cycle_booked_at"
 
-    .line 974
+    .line 978
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v13
@@ -5589,7 +5589,7 @@
 
     move-result-object v2
 
-    .line 975
+    .line 979
     invoke-interface {v2, v3, v8}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v2
@@ -5598,15 +5598,15 @@
 
     move-object/from16 v7, v19
 
-    .line 976
+    .line 980
     invoke-interface {v2, v7, v3}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v2
 
-    .line 977
+    .line 981
     invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 978
+    .line 982
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v7
@@ -5617,7 +5617,7 @@
 
     invoke-static {v5, v7, v8, v0}, Lcom/dualcore/teracookie/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
 
-    .line 979
+    .line 983
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -5657,7 +5657,7 @@
 .method public static bringHostToFront(Ljava/lang/Object;)Z
     .locals 4
 
-    .line 4447
+    .line 4451
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x0
@@ -5666,11 +5666,11 @@
 
     return v1
 
-    .line 4450
+    .line 4454
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 4452
+    .line 4456
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getPackageManager()Landroid/content/pm/PackageManager;
 
@@ -5678,7 +5678,7 @@
 
     const-string v2, "com.dubox.drive"
 
-    .line 4453
+    .line 4457
     invoke-virtual {v0, v2}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
 
     move-result-object v0
@@ -5690,20 +5690,20 @@
     :cond_1
     const/high16 v2, 0x10000000
 
-    .line 4457
+    .line 4461
     invoke-virtual {v0, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
     const/high16 v2, 0x200000
 
-    .line 4458
+    .line 4462
     invoke-virtual {v0, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 4459
+    .line 4463
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
 
     const-wide/16 v2, 0x384
 
-    .line 4460
+    .line 4464
     invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
@@ -5716,7 +5716,7 @@
     :catch_0
     return v1
 
-    .line 4463
+    .line 4467
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -5730,7 +5730,7 @@
 .method private static buildAccountRowChild(Lcom/dualcore/teracookie/MainActivity;Landroid/view/ViewGroup;I)Landroid/view/View;
     .locals 5
 
-    .line 12583
+    .line 12589
     rem-int/lit8 p1, p2, 0x2
 
     const/4 v0, 0x1
@@ -5761,12 +5761,12 @@
 
     if-eqz p1, :cond_4
 
-    .line 12586
+    .line 12592
     new-instance p1, Landroid/widget/TextView;
 
     invoke-direct {p1, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 12587
+    .line 12593
     new-instance v3, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v4, -0x2
@@ -5777,35 +5777,35 @@
 
     const/16 v2, 0x9
 
-    .line 12591
+    .line 12597
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v2
 
     iput v2, v3, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    .line 12593
+    .line 12599
     :cond_2
     invoke-virtual {p1, v3}, Landroid/widget/TextView;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     const/high16 v2, 0x41600000    # 14.0f
 
-    .line 12594
+    .line 12600
     invoke-virtual {p1, v0, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    .line 12595
+    .line 12601
     const-string v0, "glassCard"
 
     invoke-static {p1, v0}, Lcom/dualcore/teracookie/GlassSurface;->apply(Landroid/view/View;Ljava/lang/String;)V
 
     const v0, 0x800013
 
-    .line 12596
+    .line 12602
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setGravity(I)V
 
     const/16 v0, 0x10
 
-    .line 12597
+    .line 12603
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v2
@@ -5824,7 +5824,7 @@
 
     invoke-virtual {p1, v2, v3, v4, v0}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 12599
+    .line 12605
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
@@ -5841,12 +5841,12 @@
 
     move-result v0
 
-    .line 12598
+    .line 12604
     invoke-virtual {p1, v0, v1, v1, v1}, Landroid/widget/TextView;->setCompoundDrawablesRelativeWithIntrinsicBounds(IIII)V
 
     const/16 v0, 0xc
 
-    .line 12600
+    .line 12606
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v0
@@ -5855,7 +5855,7 @@
 
     if-eqz p2, :cond_3
 
-    .line 12601
+    .line 12607
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->dim(Landroid/content/Context;)I
 
     move-result p0
@@ -5872,18 +5872,18 @@
 
     return-object p1
 
-    .line 12604
+    .line 12610
     :cond_4
     new-instance p1, Landroid/widget/FrameLayout;
 
     invoke-direct {p1, p0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    .line 12605
+    .line 12611
     new-instance p2, Landroid/widget/LinearLayout$LayoutParams;
 
     const/4 v0, 0x2
 
-    .line 12606
+    .line 12612
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v0
@@ -5892,7 +5892,7 @@
 
     const/16 v0, 0x12
 
-    .line 12607
+    .line 12613
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v0
@@ -5903,17 +5903,17 @@
 
     const/4 v0, 0x3
 
-    .line 12608
+    .line 12614
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v0
 
     iput v0, p2, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    .line 12609
+    .line 12615
     invoke-virtual {p1, p2}, Landroid/widget/FrameLayout;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 12610
+    .line 12616
     const-string p2, "tj_track"
 
     invoke-static {p0, p2}, Lcom/dualcore/teracookie/Automation;->colorOf(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)I
@@ -5924,23 +5924,23 @@
 
     const/16 p2, 0x8
 
-    .line 12611
+    .line 12617
     invoke-virtual {p1, p2}, Landroid/widget/FrameLayout;->setVisibility(I)V
 
-    .line 12612
+    .line 12618
     new-instance p2, Landroid/view/View;
 
     invoke-direct {p2, p0}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
-    .line 12613
+    .line 12619
     new-instance v0, Landroid/widget/FrameLayout$LayoutParams;
 
     invoke-direct {v0, v1, v2}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
-    .line 12615
+    .line 12621
     invoke-virtual {p2, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    .line 12616
+    .line 12622
     const-string v0, "tj_accent"
 
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->colorOf(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)I
@@ -5949,7 +5949,7 @@
 
     invoke-virtual {p2, p0}, Landroid/view/View;->setBackgroundColor(I)V
 
-    .line 12617
+    .line 12623
     invoke-virtual {p1, p2}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;)V
 
     return-object p1
@@ -5962,7 +5962,7 @@
 
     return-void
 
-    .line 8165
+    .line 8169
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
 
@@ -5977,7 +5977,7 @@
 
     aget-object v3, v0, v2
 
-    .line 8166
+    .line 8170
     invoke-static {p0, v3}, Lcom/dualcore/teracookie/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
 
     add-int/lit8 v2, v2, 0x1
@@ -5991,7 +5991,7 @@
 .method private static calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
     .locals 11
 
-    .line 8106
+    .line 8110
     const-string v0, ""
 
     .line 0
@@ -6005,7 +6005,7 @@
 
     if-eqz p1, :cond_a
 
-    .line 8106
+    .line 8110
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -6014,7 +6014,7 @@
 
     goto/16 :goto_1
 
-    .line 8110
+    .line 8114
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -6025,13 +6025,13 @@
 
     return-void
 
-    .line 8114
+    .line 8118
     :cond_1
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->stageImpliedTotal(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v6
 
-    .line 8115
+    .line 8119
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -6042,7 +6042,7 @@
 
     move-result-object v4
 
-    .line 8116
+    .line 8120
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -6053,7 +6053,7 @@
 
     move-result-object v3
 
-    .line 8117
+    .line 8121
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v7
@@ -6084,7 +6084,7 @@
 
     if-ne v6, v9, :cond_3
 
-    .line 8123
+    .line 8127
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->finalStageCredit(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v10
@@ -6094,7 +6094,7 @@
     :cond_3
     if-ne v7, v9, :cond_5
 
-    .line 8124
+    .line 8128
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v9
@@ -6120,7 +6120,7 @@
 
     move v6, v9
 
-    .line 8128
+    .line 8132
     :cond_7
     invoke-static {v9, v6}, Ljava/lang/Math;->min(II)I
 
@@ -6128,7 +6128,7 @@
 
     if-le v7, v9, :cond_8
 
-    .line 8130
+    .line 8134
     invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -6152,7 +6152,7 @@
     :cond_8
     if-ge v7, v6, :cond_a
 
-    .line 8132
+    .line 8136
     invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v5
@@ -6171,7 +6171,7 @@
 
     invoke-interface {v3}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 8133
+    .line 8137
     const-string v3, "TBHelper"
 
     new-instance v4, Ljava/lang/StringBuilder;
@@ -6208,7 +6208,7 @@
 
     invoke-static {v3, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 8136
+    .line 8140
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -6229,7 +6229,7 @@
 
     if-eqz v8, :cond_9
 
-    .line 8137
+    .line 8141
     const-string v0, " final"
 
     :cond_9
@@ -6239,7 +6239,7 @@
 
     move-result-object p1
 
-    .line 8136
+    .line 8140
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -6253,7 +6253,7 @@
 .method public static catchMissedSchedule(Landroid/content/Context;)Z
     .locals 9
 
-    .line 11762
+    .line 11768
     const-string v0, "account_cycle_pending"
 
     const/4 v1, 0x0
@@ -6262,7 +6262,7 @@
 
     return v1
 
-    .line 11766
+    .line 11772
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -6271,7 +6271,7 @@
 
     if-eqz v2, :cond_6
 
-    .line 11767
+    .line 11773
     const-string v3, "schedule_enabled"
 
     invoke-interface {v2, v3, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
@@ -6282,7 +6282,7 @@
 
     goto :goto_0
 
-    .line 11771
+    .line 11777
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
 
@@ -6298,7 +6298,7 @@
 
     goto :goto_0
 
-    .line 11776
+    .line 11782
     :cond_2
     const-string v3, "run_requested"
 
@@ -6308,7 +6308,7 @@
 
     if-nez v3, :cond_6
 
-    .line 11777
+    .line 11783
     invoke-interface {v2, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v3
@@ -6317,7 +6317,7 @@
 
     goto :goto_0
 
-    .line 11781
+    .line 11787
     :cond_3
     invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
 
@@ -6325,7 +6325,7 @@
 
     const/16 v4, 0xb
 
-    .line 11782
+    .line 11788
     invoke-virtual {v3, v4}, Ljava/util/Calendar;->get(I)I
 
     move-result v4
@@ -6334,7 +6334,7 @@
 
     const/16 v5, 0xc
 
-    .line 11783
+    .line 11789
     invoke-virtual {v3, v5}, Ljava/util/Calendar;->get(I)I
 
     move-result v3
@@ -6347,7 +6347,7 @@
 
     return v1
 
-    .line 11787
+    .line 11793
     :cond_4
     const-string v3, "alarm"
 
@@ -6357,7 +6357,7 @@
 
     check-cast v3, Landroid/app/AlarmManager;
 
-    .line 11788
+    .line 11794
     invoke-static {p0, v1}, La/g;->q(Landroid/content/Context;I)Landroid/app/PendingIntent;
 
     move-result-object p0
@@ -6368,7 +6368,7 @@
 
     goto :goto_0
 
-    .line 11792
+    .line 11798
     :cond_5
     invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -6382,7 +6382,7 @@
 
     const-string v2, "account_cycle_booked_at"
 
-    .line 11793
+    .line 11799
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v5
@@ -6393,7 +6393,7 @@
 
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 11794
+    .line 11800
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v5
@@ -6404,7 +6404,7 @@
 
     invoke-static {v3, v5, v6, p0}, Lcom/dualcore/teracookie/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
 
-    .line 11795
+    .line 11801
     const-string p0, "TBHelper"
 
     const-string v0, "event schedule_missed_catchup_booked {}"
@@ -6424,7 +6424,7 @@
 .method private static chipElapsedSeconds()I
     .locals 5
 
-    .line 2978
+    .line 2982
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
     move-result-wide v0
@@ -6435,7 +6435,7 @@
 
     if-gez v4, :cond_0
 
-    .line 2980
+    .line 2984
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->badgeElapsedMs()J
 
     move-result-wide v0
@@ -6452,7 +6452,7 @@
     :cond_1
     const-wide/16 v2, 0x3e8
 
-    .line 2985
+    .line 2989
     div-long/2addr v0, v2
 
     long-to-int v0, v0
@@ -6463,7 +6463,7 @@
 .method public static clearAccountDone(Landroid/content/Context;Ljava/lang/String;)V
     .locals 6
 
-    .line 7275
+    .line 7279
     const-string v0, "accounts_done_today"
 
     .line 0
@@ -6473,7 +6473,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 7275
+    .line 7279
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -6482,21 +6482,21 @@
 
     goto :goto_0
 
-    .line 7279
+    .line 7283
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 7280
+    .line 7284
     const-string v3, ""
 
     invoke-interface {p0, v0, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 7281
+    .line 7285
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -6509,7 +6509,7 @@
 
     move-result-object v4
 
-    .line 7282
+    .line 7286
     invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v5
@@ -6518,13 +6518,13 @@
 
     return-void
 
-    .line 7285
+    .line 7289
     :cond_1
     invoke-virtual {v3, v4, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 7286
+    .line 7290
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -6535,7 +6535,7 @@
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 7287
+    .line 7291
     const-string p0, "TBHelper"
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -6565,17 +6565,17 @@
 .method public static clearAdStart()V
     .locals 2
 
-    .line 4580
+    .line 4584
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 
     const-wide/16 v0, 0x0
 
-    .line 4581
+    .line 4585
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
     const/4 v0, 0x0
 
-    .line 4582
+    .line 4586
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->mbridgePlayableSkipSeenThisAd:Z
 
     return-void
@@ -6586,7 +6586,7 @@
 
     const/4 v0, 0x0
 
-    .line 217
+    .line 221
     sput v0, Lcom/dualcore/teracookie/Automation;->consecutiveEntryFailures:I
 
     return-void
@@ -6599,7 +6599,7 @@
 
     return-void
 
-    .line 12839
+    .line 12845
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -6618,7 +6618,7 @@
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 12840
+    .line 12846
     const-string p0, "TBHelper"
 
     const-string v0, "event excluded_accounts_cleared {}"
@@ -6634,7 +6634,7 @@
 .method public static clearHostAfterAdStartFailures(Ljava/lang/Object;)Z
     .locals 5
 
-    .line 7642
+    .line 7646
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x0
@@ -6643,7 +6643,7 @@
 
     return v1
 
-    .line 7645
+    .line 7649
     :cond_0
     sget v0, Lcom/dualcore/teracookie/Automation;->adStartFailures:I
 
@@ -6659,14 +6659,14 @@
 
     return v1
 
-    .line 7649
+    .line 7653
     :cond_1
     sput v1, Lcom/dualcore/teracookie/Automation;->adStartFailures:I
 
-    .line 7650
+    .line 7654
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 7652
+    .line 7656
     :try_start_0
     const-string v0, "TBHelper"
 
@@ -6674,20 +6674,20 @@
 
     invoke-static {v0, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 7653
+    .line 7657
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->forceStopHost(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    .line 7654
+    .line 7658
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->resetHostTask(Ljava/lang/Object;)Z
 
     :cond_2
     const-wide/16 v3, 0x9c4
 
-    .line 7656
+    .line 7660
     invoke-static {v3, v4}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
@@ -6698,7 +6698,7 @@
     :catch_0
     return v1
 
-    .line 7659
+    .line 7663
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -6714,7 +6714,7 @@
 
     const-wide/16 v0, 0x0
 
-    .line 4593
+    .line 4597
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->adStartForLoadCheck:J
 
     return-void
@@ -6723,15 +6723,15 @@
 .method public static clearNotResponding(Ljava/lang/Object;)V
     .locals 1
 
-    .line 8884
+    .line 8890
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-eqz v0, :cond_0
 
-    .line 8885
+    .line 8891
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberService(Ljava/lang/Object;)V
 
-    .line 8886
+    .line 8892
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->dismissNotRespondingDialog(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
@@ -6743,7 +6743,7 @@
 .method public static clearRetries(Landroid/content/Context;)V
     .locals 2
 
-    .line 13792
+    .line 13798
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -6751,7 +6751,7 @@
 
     if-eqz p0, :cond_0
 
-    .line 13794
+    .line 13800
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -6776,14 +6776,14 @@
 .method private static clearRunRequestedPrefs(Landroid/content/Context;)V
     .locals 2
 
-    .line 13739
+    .line 13745
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    .line 13741
+    .line 13747
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -6798,12 +6798,12 @@
 
     const-string v0, "active_run_remaining"
 
-    .line 13742
+    .line 13748
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
 
-    .line 13743
+    .line 13749
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
     :cond_0
@@ -6815,7 +6815,7 @@
 
     const-wide/16 v0, 0x0
 
-    .line 4283
+    .line 4287
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->storeKilledAtMs:J
 
     return-void
@@ -6826,7 +6826,7 @@
 
     const-wide/16 v0, 0x0
 
-    .line 3882
+    .line 3886
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->watchRequestedAtMs:J
 
     return-void
@@ -6837,25 +6837,25 @@
 
     const-string v0, "event ad_landing_page_closed {\"foreground\":\""
 
-    .line 4148
+    .line 4152
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v1, :cond_0
 
     return-void
 
-    .line 4151
+    .line 4155
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 4155
+    .line 4159
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "event landing_page_check {\"foreground\":\""
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 4156
+    .line 4160
     iget-object v2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     const-string v3, ""
@@ -6876,7 +6876,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4157
+    .line 4161
     iget-object v2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     if-nez v2, :cond_2
@@ -6895,7 +6895,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4158
+    .line 4162
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->storeWasJustKilled()Z
 
     move-result v2
@@ -6910,12 +6910,12 @@
 
     move-result-object v1
 
-    .line 4155
+    .line 4159
     const-string v2, "TBHelper"
 
     invoke-static {v2, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 4160
+    .line 4164
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->closeStoreIfForeground()Z
 
@@ -6923,12 +6923,12 @@
 
     if-nez v1, :cond_3
 
-    .line 4166
+    .line 4170
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->escapeHostedStorePage(Ljava/lang/Object;)Z
 
     return-void
 
-    .line 4169
+    .line 4173
     :cond_3
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->storeSettleMs()J
 
@@ -6936,12 +6936,12 @@
 
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 4170
+    .line 4174
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 4172
+    .line 4176
     iget-object v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     if-nez v0, :cond_4
@@ -6962,17 +6962,17 @@
 
     move-result-object v0
 
-    .line 4170
+    .line 4174
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 4178
+    .line 4182
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isHostedStorePage(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-eqz v0, :cond_5
 
-    .line 4179
+    .line 4183
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->escapeHostedStorePage(Ljava/lang/Object;)Z
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
@@ -6980,7 +6980,7 @@
 
     goto :goto_3
 
-    .line 4182
+    .line 4186
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -6997,7 +6997,7 @@
 .method private static closeAliPoplayer(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
     .locals 5
 
-    .line 11654
+    .line 11660
     const-string v0, "com.alibaba.aliexpresshd"
 
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
@@ -7010,7 +7010,7 @@
 
     return v1
 
-    .line 11658
+    .line 11664
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -7032,7 +7032,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 11659
+    .line 11665
     iget-boolean v3, v2, La/A;->h:Z
 
     if-eqz v3, :cond_1
@@ -7043,7 +7043,7 @@
 
     goto :goto_0
 
-    .line 11662
+    .line 11668
     :cond_2
     iget-object v3, v2, La/A;->c:Ljava/lang/String;
 
@@ -7057,13 +7057,13 @@
 
     goto :goto_0
 
-    .line 11665
+    .line 11671
     :cond_3
     invoke-virtual {v2}, La/A;->a()I
 
     move-result v3
 
-    .line 11666
+    .line 11672
     invoke-virtual {v2}, La/A;->b()I
 
     move-result v4
@@ -7074,7 +7074,7 @@
 
     goto :goto_0
 
-    .line 11670
+    .line 11676
     :cond_4
     invoke-virtual {p0, v3, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
@@ -7082,7 +7082,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 11671
+    .line 11677
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v0, "event ali_poplayer_closed {\"resourceId\":\""
@@ -7141,10 +7141,10 @@
     :cond_0
     mul-int/lit8 p3, p3, 0x3
 
-    .line 6848
+    .line 6852
     div-int/lit8 p3, p3, 0xa
 
-    .line 6849
+    .line 6853
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -7165,14 +7165,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 6850
+    .line 6854
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 6853
+    .line 6857
     :cond_2
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
@@ -7186,7 +7186,7 @@
 
     goto :goto_0
 
-    .line 6856
+    .line 6860
     :cond_3
     invoke-virtual {v1}, La/A;->a()I
 
@@ -7198,7 +7198,7 @@
 
     move-result v2
 
-    .line 6857
+    .line 6861
     invoke-virtual {v1}, La/A;->b()I
 
     move-result v1
@@ -7230,7 +7230,7 @@
 
     goto :goto_0
 
-    .line 12121
+    .line 12127
     :cond_0
     :try_start_0
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -7251,7 +7251,7 @@
 
     return p2
 
-    .line 12125
+    .line 12131
     :cond_1
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -7278,13 +7278,13 @@
 .method private static colorOf(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)I
     .locals 3
 
-    .line 12631
+    .line 12637
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    .line 12632
+    .line 12638
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
@@ -7299,7 +7299,7 @@
 
     move-result p0
 
-    .line 12631
+    .line 12637
     invoke-virtual {v0, p0}, Landroid/content/res/Resources;->getColor(I)I
 
     move-result p0
@@ -7325,14 +7325,14 @@
 
     if-ne p2, p1, :cond_3
 
-    .line 7344
+    .line 7348
     array-length p0, p3
 
     if-eq p0, p1, :cond_0
 
     goto :goto_1
 
-    .line 7345
+    .line 7349
     :cond_0
     array-length p0, p3
 
@@ -7377,7 +7377,7 @@
         }
     .end annotation
 
-    .line 1355
+    .line 1359
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -7400,20 +7400,20 @@
 
     if-eq v0, p1, :cond_0
 
-    .line 1356
+    .line 1360
     iget-boolean v1, v0, La/A;->h:Z
 
     if-nez v1, :cond_1
 
     goto :goto_0
 
-    .line 1359
+    .line 1363
     :cond_1
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 1360
+    .line 1364
     invoke-static {v1}, La/m;->ak(Ljava/lang/String;)Z
 
     move-result v1
@@ -7422,18 +7422,18 @@
 
     goto :goto_0
 
-    .line 1363
+    .line 1367
     :cond_2
     invoke-virtual {v0}, La/A;->a()I
 
     move-result v1
 
-    .line 1364
+    .line 1368
     invoke-virtual {v0}, La/A;->b()I
 
     move-result v0
 
-    .line 1365
+    .line 1369
     iget v2, p1, La/A;->i:I
 
     if-lt v1, v2, :cond_0
@@ -7469,7 +7469,7 @@
 
     goto :goto_0
 
-    .line 530
+    .line 534
     :cond_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -7480,7 +7480,7 @@
 
     if-eqz p0, :cond_4
 
-    .line 531
+    .line 535
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -7489,7 +7489,7 @@
 
     goto :goto_2
 
-    .line 535
+    .line 539
     :cond_1
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -7511,7 +7511,7 @@
 
     if-eqz v1, :cond_2
 
-    .line 536
+    .line 540
     iget-boolean v2, v1, La/A;->h:Z
 
     if-eqz v2, :cond_2
@@ -7528,7 +7528,7 @@
 
     iget-object v2, v1, La/A;->d:Ljava/lang/String;
 
-    .line 537
+    .line 541
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->isClaimedLabel(Ljava/lang/String;)Z
 
     move-result v2
@@ -7570,7 +7570,7 @@
 
     return v0
 
-    .line 10319
+    .line 10325
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -7592,14 +7592,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 10320
+    .line 10326
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 10323
+    .line 10329
     :cond_2
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -7607,7 +7607,7 @@
 
     const/16 v2, 0x40
 
-    .line 10324
+    .line 10330
     invoke-virtual {v1, v2}, Ljava/lang/String;->indexOf(I)I
 
     move-result v2
@@ -7633,7 +7633,7 @@
 .method private static countRound(Landroid/content/Context;)V
     .locals 6
 
-    .line 7748
+    .line 7752
     const-string v0, ""
 
     .line 0
@@ -7641,20 +7641,20 @@
 
     const-string v2, "rounds_"
 
-    .line 7748
+    .line 7752
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v3
 
-    .line 7749
+    .line 7753
     const-string v4, "account_id"
 
     invoke-interface {v3, v4, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 7750
+    .line 7754
     invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -7663,7 +7663,7 @@
 
     return-void
 
-    .line 7753
+    .line 7757
     :cond_0
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -7675,7 +7675,7 @@
 
     move-result-object v2
 
-    .line 7754
+    .line 7758
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -7686,7 +7686,7 @@
 
     move-result-object v1
 
-    .line 7755
+    .line 7759
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v5
@@ -7712,7 +7712,7 @@
     :cond_1
     move v0, v5
 
-    .line 7756
+    .line 7760
     :goto_0
     invoke-static {v5, v0}, Ljava/lang/Math;->max(II)I
 
@@ -7726,7 +7726,7 @@
 
     move-result v0
 
-    .line 7757
+    .line 7761
     invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v3
@@ -7745,14 +7745,14 @@
 
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 7760
+    .line 7764
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-static {p0, v4, v0}, Lcom/dualcore/teracookie/Automation;->recordStageProgress(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 7761
+    .line 7765
     invoke-static {p0, v4}, Lcom/dualcore/teracookie/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -7764,7 +7764,7 @@
 .method private static creditGoldEarnedWhileAway(Lcom/dualcore/teracookie/RewardAccessibilityService;J)V
     .locals 11
 
-    .line 10855
+    .line 10861
     sget-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCatchupDone:Z
 
     if-eqz v0, :cond_0
@@ -7774,7 +7774,7 @@
     :cond_0
     const/4 v0, 0x1
 
-    .line 10858
+    .line 10864
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCatchupDone:Z
 
     const-wide/16 v0, 0x0
@@ -7785,7 +7785,7 @@
 
     return-void
 
-    .line 10862
+    .line 10868
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->storedGold(Landroid/content/Context;)J
 
@@ -7804,7 +7804,7 @@
 
     cmp-long v4, v0, v4
 
-    .line 10872
+    .line 10878
     const-string v5, "}"
 
     const-string v6, ",\"gain\":"
@@ -7823,14 +7823,14 @@
 
     goto :goto_0
 
-    .line 10884
+    .line 10890
     :cond_3
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->countRound(Landroid/content/Context;)V
 
-    .line 10885
+    .line 10891
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->storeGold(Landroid/content/Context;J)V
 
-    .line 10886
+    .line 10892
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v4, "event round_credited_after_restart {\"goldBefore\":"
@@ -7857,12 +7857,12 @@
 
     return-void
 
-    .line 10877
+    .line 10883
     :cond_4
     :goto_0
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->storeGold(Landroid/content/Context;J)V
 
-    .line 10878
+    .line 10884
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v4, "event round_credit_skipped {\"goldBefore\":"
@@ -7893,7 +7893,7 @@
 .method public static currentAdElapsedMs()J
     .locals 6
 
-    .line 4538
+    .line 4542
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
     const-wide/16 v2, 0x0
@@ -7906,7 +7906,7 @@
 
     goto :goto_0
 
-    .line 4539
+    .line 4543
     :cond_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -7927,7 +7927,7 @@
 
     const/4 v0, 0x1
 
-    .line 3700
+    .line 3704
     sget v1, Lcom/dualcore/teracookie/Automation;->adsThisRound:I
 
     invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
@@ -7940,7 +7940,7 @@
 .method private static currentBadgeService()Ljava/lang/Object;
     .locals 1
 
-    .line 3662
+    .line 3666
     sget-object v0, Lcom/dualcore/teracookie/Automation;->lastService:Ljava/lang/Object;
 
     return-object v0
@@ -7957,7 +7957,7 @@
         }
     .end annotation
 
-    .line 6540
+    .line 6544
     sget-object v0, Lcom/dualcore/teracookie/Automation;->activeService:Lcom/dualcore/teracookie/ServiceHandle;
 
     invoke-virtual {v0}, Lcom/dualcore/teracookie/ServiceHandle;->get()Ljava/lang/Object;
@@ -7972,7 +7972,7 @@
 
     return-object v1
 
-    .line 6545
+    .line 6549
     :cond_0
     :try_start_0
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
@@ -7992,13 +7992,13 @@
 
     const/4 v0, 0x0
 
-    .line 11249
+    .line 11255
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 11252
+    .line 11258
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v1
@@ -8019,7 +8019,7 @@
 
     return v0
 
-    .line 11255
+    .line 11261
     :cond_0
     const-string v1, "account_cycle_count"
 
@@ -8038,7 +8038,7 @@
 .method private static cycleRunPending(Landroid/content/Context;)Z
     .locals 10
 
-    .line 850
+    .line 854
     const-string v0, "account_cycle_booked_at"
 
     const-string v1, "account_cycle_pending"
@@ -8048,7 +8048,7 @@
 
     const/4 v3, 0x0
 
-    .line 850
+    .line 854
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -8056,7 +8056,7 @@
 
     if-eqz p0, :cond_2
 
-    .line 851
+    .line 855
     invoke-interface {p0, v1, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v4
@@ -8068,12 +8068,12 @@
     :cond_0
     const-wide/16 v4, 0x0
 
-    .line 854
+    .line 858
     invoke-interface {p0, v0, v4, v5}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
 
     move-result-wide v6
 
-    .line 855
+    .line 859
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v8
@@ -8094,7 +8094,7 @@
 
     if-lez v4, :cond_1
 
-    .line 858
+    .line 862
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -8103,14 +8103,14 @@
 
     move-result-object p0
 
-    .line 859
+    .line 863
     invoke-interface {p0, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 860
+    .line 864
     const-string p0, "TBHelper"
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -8151,13 +8151,13 @@
 
     monitor-enter v0
 
-    .line 7352
+    .line 7356
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 7353
+    .line 7357
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isMultiAccountEnabled(Landroid/content/Context;)Z
 
     move-result v2
@@ -8166,7 +8166,7 @@
 
     if-nez v2, :cond_2
 
-    .line 7354
+    .line 7358
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->allowanceDoneToday(Landroid/content/Context;)Z
 
     move-result v2
@@ -8191,7 +8191,7 @@
 
     return v3
 
-    .line 7356
+    .line 7360
     :cond_2
     :try_start_1
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
@@ -8216,13 +8216,13 @@
 
     goto/16 :goto_2
 
-    .line 7357
+    .line 7361
     :cond_3
     new-instance v4, Ljava/util/HashSet;
 
     invoke-direct {v4}, Ljava/util/HashSet;-><init>()V
 
-    .line 7358
+    .line 7362
     invoke-interface {v2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
     move-result-object v2
@@ -8240,12 +8240,12 @@
 
     check-cast v5, Ljava/lang/String;
 
-    .line 7359
+    .line 7363
     invoke-static {p0, v5}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
-    .line 7360
+    .line 7364
     invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
 
     move-result v6
@@ -8265,7 +8265,7 @@
 
     return v3
 
-    .line 7362
+    .line 7366
     :cond_6
     :try_start_2
     invoke-interface {v4, v1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
@@ -8280,7 +8280,7 @@
 
     return v3
 
-    .line 7363
+    .line 7367
     :cond_7
     :try_start_3
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
@@ -8296,7 +8296,7 @@
 
     aget-object v6, v1, v5
 
-    .line 7364
+    .line 7368
     invoke-interface {v4, v6}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
 
     move-result v6
@@ -8314,7 +8314,7 @@
 
     goto :goto_0
 
-    .line 7366
+    .line 7370
     :cond_9
     :try_start_4
     invoke-interface {v4}, Ljava/util/Set;->size()I
@@ -8323,7 +8323,7 @@
 
     new-array v1, v1, [I
 
-    .line 7368
+    .line 7372
     invoke-interface {v4}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
     move-result-object v2
@@ -8353,7 +8353,7 @@
 
     goto :goto_1
 
-    .line 7369
+    .line 7373
     :cond_a
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
@@ -8385,7 +8385,7 @@
 
     return p0
 
-    .line 7356
+    .line 7360
     :cond_b
     :goto_2
     monitor-exit v0
@@ -8415,7 +8415,7 @@
 
     if-eqz p0, :cond_c
 
-    .line 476
+    .line 480
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -8424,7 +8424,7 @@
 
     goto/16 :goto_1
 
-    .line 482
+    .line 486
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -8454,14 +8454,14 @@
 
     if-eqz v4, :cond_1
 
-    .line 483
+    .line 487
     iget-boolean v6, v4, La/A;->h:Z
 
     if-nez v6, :cond_2
 
     goto :goto_0
 
-    .line 486
+    .line 490
     :cond_2
     iget-object v6, v4, La/A;->d:Ljava/lang/String;
 
@@ -8482,7 +8482,7 @@
     :cond_3
     add-int/lit8 v3, v3, 0x1
 
-    .line 489
+    .line 493
     :cond_4
     iget-object v6, v4, La/A;->c:Ljava/lang/String;
 
@@ -8502,7 +8502,7 @@
 
     const-string v7, "/watch"
 
-    .line 490
+    .line 494
     invoke-virtual {v6, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v6
@@ -8513,7 +8513,7 @@
 
     const-string v7, ":id/watch"
 
-    .line 491
+    .line 495
     invoke-virtual {v6, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v6
@@ -8523,13 +8523,13 @@
     :cond_5
     move v1, v5
 
-    .line 494
+    .line 498
     :cond_6
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 495
+    .line 499
     const-string v6, "\uc601\uc0c1 \uc2dc\uccad"
 
     invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -8540,7 +8540,7 @@
 
     const-string v6, "\uc601\uc0c1\uc2dc\uccad"
 
-    .line 496
+    .line 500
     invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v6
@@ -8553,7 +8553,7 @@
     :cond_8
     if-nez v2, :cond_1
 
-    .line 499
+    .line 503
     sget-object v6, Lcom/dualcore/teracookie/Automation;->PROGRESS:Ljava/util/regex/Pattern;
 
     invoke-virtual {v6, v4}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
@@ -8595,22 +8595,22 @@
 .method private static dayKeyAt(J)Ljava/lang/String;
     .locals 1
 
-    .line 7451
+    .line 7455
     invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
 
     move-result-object v0
 
-    .line 7452
+    .line 7456
     invoke-virtual {v0, p0, p1}, Ljava/util/Calendar;->setTimeInMillis(J)V
 
     const/16 p0, 0xb
 
     const/4 p1, -0x1
 
-    .line 7453
+    .line 7457
     invoke-virtual {v0, p0, p1}, Ljava/util/Calendar;->add(II)V
 
-    .line 7454
+    .line 7458
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
@@ -8645,21 +8645,21 @@
 .method private static deviceScreenHeight(Landroid/content/Context;)I
     .locals 2
 
-    .line 5233
+    .line 5237
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->displaySize(Landroid/content/Context;)[I
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    .line 5234
+    .line 5238
     aget v0, v0, v1
 
     if-lez v0, :cond_0
 
     return v0
 
-    .line 5238
+    .line 5242
     :cond_0
     :try_start_0
     invoke-static {p0}, La/d;->b(Landroid/content/Context;)La/d;
@@ -8668,12 +8668,12 @@
 
     if-eqz v0, :cond_1
 
-    .line 5239
+    .line 5243
     invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 5246
+    .line 5250
     :catch_0
     :cond_1
     :try_start_1
@@ -8687,12 +8687,12 @@
 
     if-eqz p0, :cond_2
 
-    .line 5247
+    .line 5251
     iget v0, p0, Landroid/util/DisplayMetrics;->heightPixels:I
 
     if-lez v0, :cond_2
 
-    .line 5248
+    .line 5252
     iget p0, p0, Landroid/util/DisplayMetrics;->heightPixels:I
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
@@ -8707,21 +8707,21 @@
 .method private static deviceScreenWidth(Landroid/content/Context;)I
     .locals 2
 
-    .line 5204
+    .line 5208
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->displaySize(Landroid/content/Context;)[I
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    .line 5205
+    .line 5209
     aget v0, v0, v1
 
     if-lez v0, :cond_0
 
     return v0
 
-    .line 5209
+    .line 5213
     :cond_0
     :try_start_0
     invoke-static {p0}, La/d;->b(Landroid/content/Context;)La/d;
@@ -8730,12 +8730,12 @@
 
     if-eqz v0, :cond_1
 
-    .line 5210
+    .line 5214
     invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 5221
+    .line 5225
     :catch_0
     :cond_1
     :try_start_1
@@ -8749,12 +8749,12 @@
 
     if-eqz p0, :cond_2
 
-    .line 5222
+    .line 5226
     iget v0, p0, Landroid/util/DisplayMetrics;->widthPixels:I
 
     if-lez v0, :cond_2
 
-    .line 5223
+    .line 5227
     iget p0, p0, Landroid/util/DisplayMetrics;->widthPixels:I
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
@@ -8771,7 +8771,7 @@
 .method public static dim(Landroid/content/Context;)I
     .locals 2
 
-    .line 12138
+    .line 12144
     const-string v0, "tj_dim"
 
     const v1, -0x675d4c
@@ -8786,7 +8786,7 @@
 .method public static dim2(Landroid/content/Context;)I
     .locals 2
 
-    .line 12140
+    .line 12146
     const-string v0, "tj_dim2"
 
     const v1, -0x837865
@@ -8808,7 +8808,7 @@
 
     if-ge v0, v1, :cond_0
 
-    .line 10774
+    .line 10780
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -8818,23 +8818,23 @@
 
     const/4 v1, 0x1
 
-    .line 10775
+    .line 10781
     invoke-virtual {p0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
     const-wide/16 v1, 0x4b0
 
-    .line 10777
+    .line 10783
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
 
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
-    .line 10779
+    .line 10785
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 10780
+    .line 10786
     const-string v0, "picker_dismissed"
 
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -8844,7 +8844,7 @@
 
     goto :goto_1
 
-    .line 10782
+    .line 10788
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -8873,7 +8873,7 @@
 
     move/from16 v1, p2
 
-    .line 2119
+    .line 2123
     invoke-interface/range {p1 .. p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v2
@@ -8908,7 +8908,7 @@
 
     if-eqz v8, :cond_0
 
-    .line 2120
+    .line 2124
     iget-boolean v11, v8, La/A;->h:Z
 
     if-eqz v11, :cond_0
@@ -8923,7 +8923,7 @@
 
     goto :goto_0
 
-    .line 2123
+    .line 2127
     :cond_1
     invoke-static {v8}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -8933,7 +8933,7 @@
 
     move-result-object v9
 
-    .line 2124
+    .line 2128
     invoke-virtual {v9}, Ljava/lang/String;->isEmpty()Z
 
     move-result v11
@@ -8942,7 +8942,7 @@
 
     goto :goto_0
 
-    .line 2127
+    .line 2131
     :cond_2
     const-string v11, "\uc5f0\uc18d \ucd9c\uc11d\uccb4\ud06c \ubcf4\uc0c1 \ud68d\ub4dd"
 
@@ -8954,7 +8954,7 @@
 
     const-string v11, "\uc5f0\uc18d \ucd9c\uc11d \ubcf4\uc0c1"
 
-    .line 2128
+    .line 2132
     invoke-virtual {v9, v11}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v11
@@ -8963,7 +8963,7 @@
 
     const-string v11, "\ucd9c\uc11d\uccb4\ud06c \uc131\uacf5"
 
-    .line 2129
+    .line 2133
     invoke-virtual {v9, v11}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v11
@@ -8972,7 +8972,7 @@
 
     goto :goto_1
 
-    .line 2131
+    .line 2135
     :cond_3
     const-string v11, "\ub2e4\uc74c"
 
@@ -8984,7 +8984,7 @@
 
     const-string v11, "\ucd9c\uc11d\uccb4\ud06c \ubcf4\uc0c1"
 
-    .line 2132
+    .line 2136
     invoke-virtual {v9, v11}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v11
@@ -9010,7 +9010,7 @@
     :goto_1
     move-object v5, v8
 
-    .line 2135
+    .line 2139
     :cond_6
     :goto_2
     const-string v8, "Gold \ub354\ube14\ub9c1"
@@ -9057,17 +9057,17 @@
     :cond_b
     mul-int/lit8 v2, v1, 0x46
 
-    .line 2144
+    .line 2148
     div-int/lit8 v2, v2, 0x64
 
     mul-int/lit8 v6, v1, 0x60
 
-    .line 2145
+    .line 2149
     div-int/lit8 v6, v6, 0x64
 
     const/16 v7, 0x8
 
-    .line 2146
+    .line 2150
     invoke-static {v0, v7}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v7
@@ -9080,7 +9080,7 @@
 
     const/16 v8, 0x38
 
-    .line 2147
+    .line 2151
     invoke-static {v0, v8}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v8
@@ -9095,7 +9095,7 @@
 
     const/16 v12, 0x60
 
-    .line 2148
+    .line 2152
     invoke-static {v0, v12}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v12
@@ -9104,7 +9104,7 @@
 
     move-result v11
 
-    .line 2149
+    .line 2153
     invoke-interface/range {p1 .. p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v12
@@ -9124,7 +9124,7 @@
 
     if-eqz v13, :cond_10
 
-    .line 2150
+    .line 2154
     iget-boolean v14, v13, La/A;->h:Z
 
     if-eqz v14, :cond_10
@@ -9139,7 +9139,7 @@
 
     goto :goto_5
 
-    .line 2153
+    .line 2157
     :cond_c
     invoke-static {v13}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -9157,7 +9157,7 @@
 
     goto :goto_5
 
-    .line 2156
+    .line 2160
     :cond_d
     iget v14, v13, La/A;->k:I
 
@@ -9165,7 +9165,7 @@
 
     sub-int/2addr v14, v15
 
-    .line 2157
+    .line 2161
     iget v15, v13, La/A;->l:I
 
     iget v4, v13, La/A;->j:I
@@ -9182,13 +9182,13 @@
 
     goto :goto_5
 
-    .line 2161
+    .line 2165
     :cond_e
     invoke-virtual {v13}, La/A;->a()I
 
     move-result v4
 
-    .line 2162
+    .line 2166
     invoke-virtual {v13}, La/A;->b()I
 
     move-result v14
@@ -9197,7 +9197,7 @@
 
     if-gt v4, v6, :cond_10
 
-    .line 2163
+    .line 2167
     iget v15, v5, La/A;->j:I
 
     sub-int/2addr v15, v11
@@ -9210,7 +9210,7 @@
 
     if-eqz v3, :cond_f
 
-    .line 2165
+    .line 2169
     invoke-virtual {v3}, La/A;->a()I
 
     move-result v14
@@ -9229,12 +9229,12 @@
     :cond_11
     if-eqz v3, :cond_12
 
-    .line 2173
+    .line 2177
     invoke-virtual {v3}, La/A;->a()I
 
     move-result v1
 
-    .line 2174
+    .line 2178
     invoke-virtual {v3}, La/A;->b()I
 
     move-result v2
@@ -9244,14 +9244,14 @@
     :cond_12
     mul-int/lit16 v2, v1, 0x357
 
-    .line 2176
+    .line 2180
     div-int/lit16 v2, v2, 0x3e8
 
     invoke-static {v10, v2}, Ljava/lang/Math;->max(II)I
 
     move-result v2
 
-    .line 2177
+    .line 2181
     iget v4, v5, La/A;->j:I
 
     const/16 v5, 0x14
@@ -9280,13 +9280,13 @@
 
     move/from16 v1, v16
 
-    .line 2179
+    .line 2183
     :goto_6
     invoke-virtual {v0, v1, v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
     move-result v0
 
-    .line 2180
+    .line 2184
     new-instance v4, Ljava/lang/StringBuilder;
 
     const-string v5, "event attendance_popup_closed {\"x\":"
@@ -9337,7 +9337,7 @@
 
     const-wide/16 v0, 0x320
 
-    .line 2185
+    .line 2189
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     return v10
@@ -9357,7 +9357,7 @@
 
     move-object/from16 v0, p0
 
-    .line 2196
+    .line 2200
     invoke-static/range {p1 .. p1}, Lcom/dualcore/teracookie/Automation;->isDailyBenefitPanel(Ljava/util/List;)Z
 
     move-result v1
@@ -9368,7 +9368,7 @@
 
     return v2
 
-    .line 2203
+    .line 2207
     :cond_0
     invoke-interface/range {p1 .. p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -9408,7 +9408,7 @@
 
     if-eqz v7, :cond_1
 
-    .line 2204
+    .line 2208
     iget-boolean v14, v7, La/A;->h:Z
 
     if-eqz v14, :cond_1
@@ -9425,7 +9425,7 @@
 
     goto :goto_0
 
-    .line 2207
+    .line 2211
     :cond_2
     iget-object v14, v7, La/A;->c:Ljava/lang/String;
 
@@ -9438,7 +9438,7 @@
     :cond_3
     iget-object v14, v7, La/A;->c:Ljava/lang/String;
 
-    .line 2208
+    .line 2212
     :goto_1
     const-string v15, "/ivClose"
 
@@ -9448,19 +9448,19 @@
 
     if-eqz v15, :cond_4
 
-    .line 2209
+    .line 2213
     invoke-static {v0, v7}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v0
 
-    .line 2210
+    .line 2214
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "event gift_card_event_popup_closed {\"id\":\"ivClose\",\"x\":"
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 2212
+    .line 2216
     invoke-virtual {v7}, La/A;->a()I
 
     move-result v2
@@ -9485,17 +9485,17 @@
 
     move-result-object v1
 
-    .line 2210
+    .line 2214
     invoke-static {v13, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const-wide/16 v1, 0x3e8
 
-    .line 2214
+    .line 2218
     invoke-static {v1, v2}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     return v0
 
-    .line 2217
+    .line 2221
     :cond_4
     const-string v15, "/tv_cancel"
 
@@ -9511,7 +9511,7 @@
 
     goto :goto_2
 
-    .line 2219
+    .line 2223
     :cond_5
     const-string v15, "/tv_tera_box"
 
@@ -9523,7 +9523,7 @@
 
     move/from16 v5, v16
 
-    .line 2222
+    .line 2226
     :cond_6
     :goto_2
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
@@ -9534,7 +9534,7 @@
 
     move-result-object v14
 
-    .line 2223
+    .line 2227
     const-string v15, "\ubc31\uc5c5 \uc7a0\uc2dc \ubcf4\ub958"
 
     invoke-virtual {v14, v15}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -9543,19 +9543,19 @@
 
     if-eqz v15, :cond_7
 
-    .line 2224
+    .line 2228
     invoke-static {v0, v7}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v0
 
-    .line 2225
+    .line 2229
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "event gift_card_event_popup_closed {\"label\":\"\ubc31\uc5c5 \uc7a0\uc2dc \ubcf4\ub958\",\"x\":"
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 2227
+    .line 2231
     invoke-virtual {v7}, La/A;->a()I
 
     move-result v2
@@ -9580,15 +9580,15 @@
 
     move-result-object v1
 
-    .line 2225
+    .line 2229
     invoke-static {v13, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2229
+    .line 2233
     invoke-static {v8, v9}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     return v0
 
-    .line 2232
+    .line 2236
     :cond_7
     const-string v8, "\ud3ec\uae30\ud558\uae30"
 
@@ -9602,7 +9602,7 @@
 
     goto/16 :goto_0
 
-    .line 2234
+    .line 2238
     :cond_8
     const-string v7, "\uc5f4\uc5b4\ubcf4\uc2dc\uace0 \ub354 \ub9ce\uc740"
 
@@ -9622,7 +9622,7 @@
 
     goto :goto_3
 
-    .line 2236
+    .line 2240
     :cond_9
     const-string v7, "\uc989\uc2dc \uc5c5\ub370\uc774\ud2b8"
 
@@ -9656,19 +9656,19 @@
 
     if-eqz v5, :cond_d
 
-    .line 2241
+    .line 2245
     invoke-static {v0, v3}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v0
 
-    .line 2242
+    .line 2246
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "event gift_card_event_popup_closed {\"id\":\"tv_cancel\",\"x\":"
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 2244
+    .line 2248
     invoke-virtual {v3}, La/A;->a()I
 
     move-result v2
@@ -9693,10 +9693,10 @@
 
     move-result-object v1
 
-    .line 2242
+    .line 2246
     invoke-static {v13, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2246
+    .line 2250
     invoke-static {v8, v9}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     return v0
@@ -9706,19 +9706,19 @@
 
     if-eqz v6, :cond_e
 
-    .line 2250
+    .line 2254
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v0
 
-    .line 2251
+    .line 2255
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "event gift_card_event_popup_closed {\"label\":\"\ud3ec\uae30\ud558\uae30\",\"x\":"
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 2253
+    .line 2257
     invoke-virtual {v4}, La/A;->a()I
 
     move-result v2
@@ -9743,10 +9743,10 @@
 
     move-result-object v1
 
-    .line 2251
+    .line 2255
     invoke-static {v13, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 2255
+    .line 2259
     invoke-static {v8, v9}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     return v0
@@ -9758,7 +9758,7 @@
 .method private static dismissGiftCardInterstitial(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
     .locals 6
 
-    .line 2266
+    .line 2270
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -9767,7 +9767,7 @@
 
     add-long/2addr v0, v2
 
-    .line 2267
+    .line 2271
     :goto_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -9779,7 +9779,7 @@
 
     if-gez v2, :cond_3
 
-    .line 2268
+    .line 2272
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v2
@@ -9788,7 +9788,7 @@
 
     return v3
 
-    .line 2271
+    .line 2275
     :cond_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -9798,7 +9798,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 2272
+    .line 2276
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->isActiveAdScreenForGiftCard(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/util/List;)Z
 
     move-result v2
@@ -9807,7 +9807,7 @@
 
     return v3
 
-    .line 2275
+    .line 2279
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->tapKnownCloseControl(Ljava/lang/Object;)Z
 
@@ -9817,17 +9817,17 @@
 
     const-wide/16 v4, 0x3e8
 
-    .line 2276
+    .line 2280
     invoke-static {v4, v5}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
-    .line 2277
+    .line 2281
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v2
 
     if-eqz v2, :cond_2
 
-    .line 2278
+    .line 2282
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->isActiveAdScreenForGiftCard(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/util/List;)Z
 
     move-result v2
@@ -9839,7 +9839,7 @@
     :cond_2
     const-wide/16 v2, 0x1f4
 
-    .line 2282
+    .line 2286
     invoke-static {v2, v3}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     goto :goto_0
@@ -9853,7 +9853,7 @@
 
     const-string v0, "event anr_dialog_host_relaunched {\"clear\":"
 
-    .line 9173
+    .line 9179
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->notRespondingShowing(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -9863,7 +9863,7 @@
 
     return-void
 
-    .line 9176
+    .line 9182
     :cond_0
     sget-object v1, Lcom/dualcore/teracookie/Automation;->WAIT_LABELS:[Ljava/lang/String;
 
@@ -9882,25 +9882,25 @@
 
     if-eqz v1, :cond_1
 
-    .line 9177
+    .line 9183
     :try_start_1
     invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 9178
+    .line 9184
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->notRespondingShowing(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v1
 
     if-nez v1, :cond_1
 
-    .line 9179
+    .line 9185
     const-string p0, "event anr_dialog_cleared_by_wait {}"
 
     invoke-static {v4, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return-void
 
-    .line 9185
+    .line 9191
     :cond_1
     sget-object v1, Lcom/dualcore/teracookie/Automation;->CLOSE_LABELS:[Ljava/lang/String;
 
@@ -9914,21 +9914,21 @@
 
     if-eqz v1, :cond_2
 
-    .line 9186
+    .line 9192
     invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 9187
+    .line 9193
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 9188
+    .line 9194
     invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 9189
+    .line 9195
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 9190
+    .line 9196
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->notRespondingShowing(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p0
@@ -9945,7 +9945,7 @@
 
     move-result-object p0
 
-    .line 9189
+    .line 9195
     invoke-static {v4, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return-void
@@ -9953,13 +9953,13 @@
     :cond_2
     const/4 v0, 0x2
 
-    .line 9195
+    .line 9201
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
-    .line 9197
+    .line 9203
     invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 9198
+    .line 9204
     const-string p0, "event anr_dialog_home {}"
 
     invoke-static {v4, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -9969,7 +9969,7 @@
 
     goto :goto_0
 
-    .line 9200
+    .line 9206
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -9987,7 +9987,7 @@
 
     move-object/from16 v0, p0
 
-    .line 8989
+    .line 8995
     instance-of v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v2, 0x0
@@ -9996,11 +9996,11 @@
 
     return v2
 
-    .line 8992
+    .line 8998
     :cond_0
     check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 8994
+    .line 9000
     :try_start_0
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -10008,7 +10008,7 @@
 
     if-eqz v1, :cond_11
 
-    .line 8995
+    .line 9001
     invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
 
     move-result v3
@@ -10017,7 +10017,7 @@
 
     goto/16 :goto_2
 
-    .line 9000
+    .line 9006
     :cond_1
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->isDailyBenefitPanel(Ljava/util/List;)Z
 
@@ -10027,11 +10027,11 @@
 
     return v2
 
-    .line 9003
+    .line 9009
     :cond_2
     const-string v3, ""
 
-    .line 9004
+    .line 9010
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v4
@@ -10051,7 +10051,7 @@
 
     if-eqz v5, :cond_3
 
-    .line 9005
+    .line 9011
     iget-object v6, v5, La/A;->a:Ljava/lang/String;
 
     if-eqz v6, :cond_3
@@ -10064,10 +10064,10 @@
 
     if-nez v6, :cond_3
 
-    .line 9006
+    .line 9012
     iget-object v3, v5, La/A;->a:Ljava/lang/String;
 
-    .line 9010
+    .line 9016
     :cond_4
     const-string v4, "com.dubox.drive"
 
@@ -10075,7 +10075,7 @@
 
     move-result v3
 
-    .line 9011
+    .line 9017
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v4
@@ -10110,7 +10110,7 @@
 
     if-eqz v5, :cond_5
 
-    .line 9012
+    .line 9018
     iget-boolean v13, v5, La/A;->h:Z
 
     if-eqz v13, :cond_5
@@ -10121,11 +10121,11 @@
 
     goto :goto_0
 
-    .line 9015
+    .line 9021
     :cond_6
     iget-object v13, v5, La/A;->c:Ljava/lang/String;
 
-    .line 9017
+    .line 9023
     const-string v14, "/tv_back"
 
     invoke-virtual {v13, v14}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
@@ -10134,7 +10134,7 @@
 
     if-eqz v14, :cond_7
 
-    .line 9018
+    .line 9024
     invoke-virtual {v5}, La/A;->a()I
 
     move-result v14
@@ -10147,7 +10147,7 @@
 
     move-result v14
 
-    .line 9019
+    .line 9025
     new-instance v15, Ljava/lang/StringBuilder;
 
     invoke-direct {v15}, Ljava/lang/StringBuilder;-><init>()V
@@ -10172,12 +10172,12 @@
 
     if-eqz v14, :cond_7
 
-    .line 9023
+    .line 9029
     invoke-static {v8, v9}, Ljava/lang/Thread;->sleep(J)V
 
     return v10
 
-    .line 9033
+    .line 9039
     :cond_7
     const-string v2, "/ivClose"
 
@@ -10187,7 +10187,7 @@
 
     if-eqz v2, :cond_8
 
-    .line 9034
+    .line 9040
     invoke-virtual {v5}, La/A;->a()I
 
     move-result v2
@@ -10200,7 +10200,7 @@
 
     move-result v2
 
-    .line 9035
+    .line 9041
     new-instance v14, Ljava/lang/StringBuilder;
 
     invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
@@ -10221,7 +10221,7 @@
 
     if-eqz v2, :cond_8
 
-    .line 9039
+    .line 9045
     invoke-static {v8, v9}, Ljava/lang/Thread;->sleep(J)V
 
     return v10
@@ -10229,7 +10229,7 @@
     :cond_8
     if-eqz v3, :cond_9
 
-    .line 9043
+    .line 9049
     const-string v2, "/img_close"
 
     invoke-virtual {v13, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
@@ -10238,12 +10238,12 @@
 
     if-eqz v2, :cond_9
 
-    .line 9044
+    .line 9050
     invoke-static {v0, v5}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v2
 
-    .line 9045
+    .line 9051
     new-instance v14, Ljava/lang/StringBuilder;
 
     invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
@@ -10264,7 +10264,7 @@
 
     if-eqz v2, :cond_9
 
-    .line 9049
+    .line 9055
     invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
 
     return v10
@@ -10272,7 +10272,7 @@
     :cond_9
     if-eqz v3, :cond_a
 
-    .line 9053
+    .line 9059
     const-string v2, "/tv_cancel"
 
     invoke-virtual {v13, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
@@ -10281,12 +10281,12 @@
 
     if-eqz v2, :cond_a
 
-    .line 9054
+    .line 9060
     invoke-static {v0, v5}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v2
 
-    .line 9055
+    .line 9061
     new-instance v14, Ljava/lang/StringBuilder;
 
     invoke-direct {v14}, Ljava/lang/StringBuilder;-><init>()V
@@ -10307,7 +10307,7 @@
 
     if-eqz v2, :cond_a
 
-    .line 9059
+    .line 9065
     invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
 
     return v10
@@ -10315,7 +10315,7 @@
     :cond_a
     if-eqz v3, :cond_b
 
-    .line 9063
+    .line 9069
     const-string v2, "/left_button"
 
     invoke-virtual {v13, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
@@ -10324,7 +10324,7 @@
 
     if-eqz v2, :cond_b
 
-    .line 9064
+    .line 9070
     invoke-virtual {v5}, La/A;->a()I
 
     move-result v2
@@ -10337,7 +10337,7 @@
 
     move-result v2
 
-    .line 9065
+    .line 9071
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -10358,7 +10358,7 @@
 
     if-eqz v2, :cond_b
 
-    .line 9069
+    .line 9075
     invoke-static {v8, v9}, Ljava/lang/Thread;->sleep(J)V
 
     return v10
@@ -10371,7 +10371,7 @@
     :cond_c
     if-eqz v3, :cond_f
 
-    .line 9075
+    .line 9081
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v2
@@ -10392,14 +10392,14 @@
 
     if-eqz v3, :cond_d
 
-    .line 9076
+    .line 9082
     iget-boolean v4, v3, La/A;->h:Z
 
     if-nez v4, :cond_e
 
     goto :goto_1
 
-    .line 9079
+    .line 9085
     :cond_e
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -10409,7 +10409,7 @@
 
     move-result-object v4
 
-    .line 9080
+    .line 9086
     const-string v5, "\ubc31\uc5c5 \uc7a0\uc2dc \ubcf4\ub958"
 
     invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -10418,12 +10418,12 @@
 
     if-eqz v4, :cond_d
 
-    .line 9081
+    .line 9087
     invoke-static {v0, v3}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v3
 
-    .line 9082
+    .line 9088
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
@@ -10444,12 +10444,12 @@
 
     if-eqz v3, :cond_d
 
-    .line 9086
+    .line 9092
     invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
 
     return v10
 
-    .line 9099
+    .line 9105
     :cond_f
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->isPromoDialogShowing(Ljava/util/List;)Z
 
@@ -10457,24 +10457,24 @@
 
     if-eqz v2, :cond_10
 
-    .line 9100
+    .line 9106
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v2
 
-    .line 9101
+    .line 9107
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v3
 
-    .line 9100
+    .line 9106
     invoke-static {v1, v2, v3}, Lcom/dualcore/teracookie/Automation;->findPromoDialogClose(Ljava/util/List;II)La/A;
 
     move-result-object v1
 
     if-eqz v1, :cond_10
 
-    .line 9103
+    .line 9109
     invoke-virtual {v1}, La/A;->a()I
 
     move-result v2
@@ -10487,7 +10487,7 @@
 
     move-result v0
 
-    .line 9104
+    .line 9110
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -10502,7 +10502,7 @@
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 9106
+    .line 9112
     invoke-virtual {v1}, La/A;->a()I
 
     move-result v3
@@ -10525,12 +10525,12 @@
 
     move-result-object v1
 
-    .line 9104
+    .line 9110
     invoke-static {v12, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-eqz v0, :cond_10
 
-    .line 9108
+    .line 9114
     invoke-static {v8, v9}, Ljava/lang/Thread;->sleep(J)V
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_1
@@ -10568,7 +10568,7 @@
     :catch_3
     move v0, v2
 
-    .line 9115
+    .line 9121
     :goto_4
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -10582,7 +10582,7 @@
 .method static displayGold(Ljava/lang/String;J)Ljava/lang/String;
     .locals 4
 
-    .line 11954
+    .line 11960
     const-string v0, "0"
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -10593,7 +10593,7 @@
 
     return-object v0
 
-    .line 11955
+    .line 11961
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->parseGold(Ljava/lang/String;)J
 
@@ -10615,7 +10615,7 @@
 
     if-lez p0, :cond_2
 
-    .line 11957
+    .line 11963
     sget-object p0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
     invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
@@ -10646,11 +10646,11 @@
 
     const/4 v0, 0x0
 
-    .line 5273
+    .line 5277
     :try_start_0
     const-string v1, "window"
 
-    .line 5274
+    .line 5278
     invoke-virtual {p0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p0
@@ -10659,28 +10659,28 @@
 
     if-eqz p0, :cond_2
 
-    .line 5276
+    .line 5280
     sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v2, 0x1e
 
     if-lt v1, v2, :cond_0
 
-    .line 5277
+    .line 5281
     invoke-interface {p0}, Landroid/view/WindowManager;->getMaximumWindowMetrics()Landroid/view/WindowMetrics;
 
     move-result-object v1
 
     if-eqz v1, :cond_0
 
-    .line 5279
+    .line 5283
     invoke-virtual {v1}, Landroid/view/WindowMetrics;->getBounds()Landroid/graphics/Rect;
 
     move-result-object v1
 
     if-eqz v1, :cond_0
 
-    .line 5280
+    .line 5284
     invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
     move-result v2
@@ -10693,14 +10693,14 @@
 
     if-lez v2, :cond_0
 
-    .line 5281
+    .line 5285
     invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
     move-result v2
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
 
-    .line 5282
+    .line 5286
     :try_start_1
     invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
 
@@ -10729,24 +10729,24 @@
 
     if-gtz v1, :cond_3
 
-    .line 5287
+    .line 5291
     :cond_1
     :try_start_2
     new-instance v2, Landroid/util/DisplayMetrics;
 
     invoke-direct {v2}, Landroid/util/DisplayMetrics;-><init>()V
 
-    .line 5288
+    .line 5292
     invoke-interface {p0}, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
 
     move-result-object p0
 
     if-eqz p0, :cond_3
 
-    .line 5290
+    .line 5294
     invoke-virtual {p0, v2}, Landroid/view/Display;->getRealMetrics(Landroid/util/DisplayMetrics;)V
 
-    .line 5291
+    .line 5295
     iget p0, v2, Landroid/util/DisplayMetrics;->widthPixels:I
 
     if-lez p0, :cond_3
@@ -10755,10 +10755,10 @@
 
     if-lez p0, :cond_3
 
-    .line 5292
+    .line 5296
     iget v0, v2, Landroid/util/DisplayMetrics;->widthPixels:I
 
-    .line 5293
+    .line 5297
     iget p0, v2, Landroid/util/DisplayMetrics;->heightPixels:I
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_2
@@ -10794,7 +10794,7 @@
 
     move p0, v3
 
-    .line 5306
+    .line 5310
     :goto_3
     filled-new-array {p0, v0}, [I
 
@@ -10808,7 +10808,7 @@
 
     int-to-float p1, p1
 
-    .line 12625
+    .line 12631
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p0
@@ -10819,7 +10819,7 @@
 
     const/4 v0, 0x1
 
-    .line 12623
+    .line 12629
     invoke-static {v0, p1, p0}, Landroid/util/TypedValue;->applyDimension(IFLandroid/util/DisplayMetrics;)F
 
     move-result p0
@@ -10834,12 +10834,12 @@
 .method private static emailAccountSpent(Landroid/content/Context;Ljava/lang/String;)Z
     .locals 4
 
-    .line 10667
+    .line 10673
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 10668
+    .line 10674
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -10859,7 +10859,7 @@
     :cond_0
     const/16 v1, 0x3a
 
-    .line 10674
+    .line 10680
     invoke-virtual {v0, v1}, Ljava/lang/String;->indexOf(I)I
 
     move-result v1
@@ -10872,7 +10872,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 10675
+    .line 10681
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v3, "email_of_"
@@ -10891,7 +10891,7 @@
 
     move-result-object p0
 
-    .line 10676
+    .line 10682
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -10927,7 +10927,7 @@
 
     goto/16 :goto_3
 
-    .line 11131
+    .line 11137
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -10939,7 +10939,7 @@
 
     move-result-object p0
 
-    .line 11132
+    .line 11138
     invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p1
@@ -10950,7 +10950,7 @@
 
     move-result-object p1
 
-    .line 11133
+    .line 11139
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -10965,7 +10965,7 @@
 
     goto :goto_3
 
-    .line 11136
+    .line 11142
     :cond_1
     invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -10980,7 +10980,7 @@
     :cond_2
     const/16 v1, 0x2a
 
-    .line 11139
+    .line 11145
     invoke-virtual {p0, v1}, Ljava/lang/String;->indexOf(I)I
 
     move-result v3
@@ -10994,7 +10994,7 @@
     :cond_3
     move v3, v0
 
-    .line 11140
+    .line 11146
     :goto_0
     invoke-virtual {p1, v1}, Ljava/lang/String;->indexOf(I)I
 
@@ -11014,17 +11014,17 @@
 
     if-nez v1, :cond_6
 
-    .line 11144
+    .line 11150
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->localPart(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 11145
+    .line 11151
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->localPart(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    .line 11146
+    .line 11152
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -11045,7 +11045,7 @@
     :cond_6
     if-eqz v1, :cond_7
 
-    .line 11149
+    .line 11155
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->wildcardMatches(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p0
@@ -11068,7 +11068,7 @@
 .method private static emailTried(Landroid/content/Context;Ljava/lang/String;)Z
     .locals 3
 
-    .line 11056
+    .line 11062
     sget-object v0, Lcom/dualcore/teracookie/Automation;->emailsTriedThisRun:Ljava/util/Set;
 
     invoke-interface {v0, p1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
@@ -11081,13 +11081,13 @@
 
     return v1
 
-    .line 11062
+    .line 11068
     :cond_0
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 11063
+    .line 11069
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -11102,7 +11102,7 @@
 
     return v1
 
-    .line 11080
+    .line 11086
     :cond_1
     const-string v0, "account_id"
 
@@ -11134,7 +11134,7 @@
 
     monitor-enter v0
 
-    .line 8663
+    .line 8668
     :try_start_0
     sget-object v1, Lcom/dualcore/teracookie/Automation;->preparationWorker:Ljava/lang/Thread;
 
@@ -11150,7 +11150,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 8664
+    .line 8669
     :cond_0
     monitor-exit v0
 
@@ -11175,7 +11175,7 @@
 
     if-eqz p1, :cond_6
 
-    .line 13190
+    .line 13196
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -11184,7 +11184,7 @@
 
     goto/16 :goto_6
 
-    .line 13193
+    .line 13199
     :cond_0
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->storedAccountName(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -11194,7 +11194,7 @@
 
     move-result v3
 
-    .line 13194
+    .line 13200
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
@@ -11212,7 +11212,7 @@
     :cond_1
     const-wide/16 v5, 0x7d0
 
-    .line 13199
+    .line 13205
     :try_start_0
     const-string v7, "iv_avatar"
 
@@ -11232,7 +11232,7 @@
 
     if-nez v7, :cond_2
 
-    .line 13200
+    .line 13206
     :try_start_1
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -11266,10 +11266,10 @@
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 13227
+    .line 13233
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 13229
+    .line 13235
     :try_start_2
     invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
     :try_end_2
@@ -11277,7 +11277,7 @@
 
     goto :goto_0
 
-    .line 13231
+    .line 13237
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -11291,18 +11291,18 @@
     :cond_2
     const-wide/16 v9, 0x320
 
-    .line 13205
+    .line 13211
     :try_start_3
     invoke-static {v9, v10}, Ljava/lang/Thread;->sleep(J)V
 
     if-eqz v3, :cond_4
 
-    .line 13207
+    .line 13213
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->nameAboveSwitchAccount(Lcom/dualcore/teracookie/RewardAccessibilityService;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 13208
+    .line 13214
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -11315,11 +11315,11 @@
 
     if-nez v3, :cond_3
 
-    .line 13209
+    .line 13215
     :try_start_4
     invoke-static {p0, p1, v2}, Lcom/dualcore/teracookie/Automation;->rememberAccountName(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 13210
+    .line 13216
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -11342,7 +11342,7 @@
 
     goto :goto_1
 
-    .line 13213
+    .line 13219
     :cond_3
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -11362,14 +11362,14 @@
     :goto_1
     if-eqz v4, :cond_5
 
-    .line 13218
+    .line 13224
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->readAndRememberEmail(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
     :try_end_4
     .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_3
     .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_1
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    .line 13227
+    .line 13233
     :cond_5
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
@@ -11383,7 +11383,7 @@
     :catch_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 13229
+    .line 13235
     :goto_2
     :try_start_5
     invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
@@ -11392,7 +11392,7 @@
 
     goto :goto_3
 
-    .line 13231
+    .line 13237
     :catch_2
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -11402,7 +11402,7 @@
 
     goto :goto_3
 
-    .line 13221
+    .line 13227
     :catch_3
     :try_start_6
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
@@ -11413,7 +11413,7 @@
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
-    .line 13227
+    .line 13233
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     goto :goto_2
@@ -11424,7 +11424,7 @@
     :goto_4
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 13229
+    .line 13235
     :try_start_7
     invoke-static {v5, v6}, Ljava/lang/Thread;->sleep(J)V
     :try_end_7
@@ -11432,7 +11432,7 @@
 
     goto :goto_5
 
-    .line 13231
+    .line 13237
     :catch_4
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -11440,7 +11440,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
 
-    .line 13233
+    .line 13239
     :goto_5
     throw p1
 
@@ -11456,7 +11456,7 @@
 
     return-void
 
-    .line 7950
+    .line 7954
     :cond_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getResources()Landroid/content/res/Resources;
 
@@ -11466,7 +11466,7 @@
 
     move-result-object v0
 
-    .line 7951
+    .line 7955
     iget v1, v0, Landroid/util/DisplayMetrics;->widthPixels:I
 
     const/4 v2, 0x1
@@ -11475,21 +11475,21 @@
 
     move-result v1
 
-    .line 7952
+    .line 7956
     iget v0, v0, Landroid/util/DisplayMetrics;->heightPixels:I
 
     invoke-static {v2, v0}, Ljava/lang/Math;->max(II)I
 
     move-result v0
 
-    .line 7953
+    .line 7957
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v2
 
     const/16 v3, 0x1c
 
-    .line 7954
+    .line 7958
     invoke-static {p0, v3}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v3
@@ -11500,7 +11500,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 7955
+    .line 7959
     invoke-static {p0, v1, v0}, Lcom/dualcore/teracookie/Automation;->scrollDailyBenefitDown(Lcom/dualcore/teracookie/RewardAccessibilityService;II)Z
 
     :cond_1
@@ -11533,7 +11533,7 @@
 
     const-string v0, "event gold_centre_video_entry_tapped {\"dispatchAccepted\":"
 
-    .line 7001
+    .line 7005
     sget-boolean v1, Lcom/dualcore/teracookie/Automation;->goldCentreTried:Z
 
     const/4 v2, 0x0
@@ -11546,11 +11546,11 @@
 
     goto :goto_0
 
-    .line 7004
+    .line 7008
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 7005
+    .line 7009
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
@@ -11566,17 +11566,17 @@
     :cond_1
     const/4 v1, 0x1
 
-    .line 7008
+    .line 7012
     sput-boolean v1, Lcom/dualcore/teracookie/Automation;->goldCentreTried:Z
 
-    .line 7009
+    .line 7013
     const-string v1, "event gold_centre_recovery_start {}"
 
     const-string v3, "TBHelper"
 
     invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 7011
+    .line 7015
     :try_start_0
     const-string v1, "\uc218\ub839"
 
@@ -11586,17 +11586,17 @@
 
     if-eqz v1, :cond_2
 
-    .line 7012
+    .line 7016
     const-string v1, "event gold_centre_checkin_claimed {}"
 
     invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const-wide/16 v4, 0x9c4
 
-    .line 7013
+    .line 7017
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 7014
+    .line 7018
     const-string v1, "\uc54c\uaca0\uc2b5\ub2c8\ub2e4"
 
     invoke-static {p0, v1, v2}, Lcom/dualcore/teracookie/Automation;->tapLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;I)Z
@@ -11605,17 +11605,17 @@
 
     if-eqz v1, :cond_2
 
-    .line 7015
+    .line 7019
     const-string v1, "event gold_centre_dialog_dismissed {}"
 
     invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const-wide/16 v4, 0x5dc
 
-    .line 7016
+    .line 7020
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 7020
+    .line 7024
     :cond_2
     const-string v1, "\uc601\uc0c1 \uc2dc\uccad"
 
@@ -11625,7 +11625,7 @@
 
     move-result p0
 
-    .line 7021
+    .line 7025
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -11646,7 +11646,7 @@
 
     const-wide/16 v0, 0xbb8
 
-    .line 7024
+    .line 7028
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
@@ -11658,7 +11658,7 @@
     :catch_0
     return v2
 
-    .line 7028
+    .line 7032
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -11676,7 +11676,7 @@
 
     const-string v0, "event hosted_store_page_escape {\"backDispatched\":"
 
-    .line 4300
+    .line 4304
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v2, 0x0
@@ -11685,7 +11685,7 @@
 
     return v2
 
-    .line 4303
+    .line 4307
     :cond_0
     sget-wide v3, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
@@ -11697,13 +11697,13 @@
 
     return v2
 
-    .line 4306
+    .line 4310
     :cond_1
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v3
 
-    .line 4307
+    .line 4311
     sget-wide v5, Lcom/dualcore/teracookie/Automation;->lastHostedStoreEscapeAt:J
 
     sub-long v5, v3, v5
@@ -11716,24 +11716,24 @@
 
     return v2
 
-    .line 4310
+    .line 4314
     :cond_2
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 4312
+    .line 4316
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
-    .line 4317
+    .line 4321
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isHostedStorePage(Ljava/lang/Object;)Z
 
     move-result v5
 
     if-nez v5, :cond_4
 
-    .line 4318
+    .line 4322
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->isStorePageInsideHost(Ljava/util/List;)Z
 
     move-result v5
@@ -11745,19 +11745,19 @@
     :cond_3
     return v2
 
-    .line 4322
+    .line 4326
     :cond_4
     :goto_0
     sput-wide v3, Lcom/dualcore/teracookie/Automation;->lastHostedStoreEscapeAt:J
 
     const/4 v3, 0x1
 
-    .line 4323
+    .line 4327
     invoke-virtual {p0, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
     move-result p0
 
-    .line 4325
+    .line 4329
     const-string v3, "TBHelper"
 
     new-instance v4, Ljava/lang/StringBuilder;
@@ -11776,7 +11776,7 @@
 
     goto :goto_1
 
-    .line 4327
+    .line 4331
     :cond_5
     invoke-interface {v1}, Ljava/util/List;->size()I
 
@@ -11793,19 +11793,19 @@
 
     move-result-object v0
 
-    .line 4325
+    .line 4329
     invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-eqz p0, :cond_6
 
     const-wide/16 v0, 0x0
 
-    .line 4331
+    .line 4335
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->storeKilledAtMs:J
 
     const-wide/16 v0, 0x4b0
 
-    .line 4332
+    .line 4336
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
@@ -11817,7 +11817,7 @@
     :catch_0
     return v2
 
-    .line 4336
+    .line 4340
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -11833,7 +11833,7 @@
 
     const-string v0, "event untagged_surface_back {\"dispatchAccepted\":"
 
-    .line 9768
+    .line 9774
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v2, 0x0
@@ -11842,7 +11842,7 @@
 
     return v2
 
-    .line 9772
+    .line 9778
     :cond_0
     sget-wide v3, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
@@ -11854,17 +11854,17 @@
 
     return v2
 
-    .line 9775
+    .line 9781
     :cond_1
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 9777
+    .line 9783
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
-    .line 9778
+    .line 9784
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->isUntaggedSurface(Ljava/util/List;)Z
 
     move-result v1
@@ -11876,12 +11876,12 @@
     :cond_2
     const/4 v1, 0x1
 
-    .line 9781
+    .line 9787
     invoke-virtual {p0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
     move-result p0
 
-    .line 9783
+    .line 9789
     const-string v1, "TBHelper"
 
     new-instance v3, Ljava/lang/StringBuilder;
@@ -11904,7 +11904,7 @@
 
     const-wide/16 v0, 0x4b0
 
-    .line 9786
+    .line 9792
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
@@ -11916,7 +11916,7 @@
     :catch_0
     return v2
 
-    .line 9790
+    .line 9796
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -11932,7 +11932,7 @@
 
     move-object/from16 v0, p0
 
-    .line 10117
+    .line 10123
     instance-of v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v2, 0x0
@@ -11941,7 +11941,7 @@
 
     return v2
 
-    .line 10120
+    .line 10126
     :cond_0
     sget-wide v3, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
@@ -11953,13 +11953,13 @@
 
     return v2
 
-    .line 10126
+    .line 10132
     :cond_1
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v3
 
-    .line 10127
+    .line 10133
     sget-wide v5, Lcom/dualcore/teracookie/Automation;->lastInertEscapeAt:J
 
     sub-long v5, v3, v5
@@ -11972,27 +11972,27 @@
 
     return v2
 
-    .line 10130
+    .line 10136
     :cond_2
     check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 10132
+    .line 10138
     :try_start_0
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
-    .line 10133
+    .line 10139
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v5
 
-    .line 10134
+    .line 10140
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v6
 
-    .line 10135
+    .line 10141
     invoke-static {v1, v5, v6}, Lcom/dualcore/teracookie/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
 
     move-result-object v7
@@ -12001,11 +12001,11 @@
 
     return v2
 
-    .line 10139
+    .line 10145
     :cond_3
     sput-wide v3, Lcom/dualcore/teracookie/Automation;->lastInertEscapeAt:J
 
-    .line 10143
+    .line 10149
     const-string v3, "corner_x"
 
     invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -12035,21 +12035,21 @@
 
     mul-int/lit8 v1, v5, 0x47
 
-    .line 10148
+    .line 10154
     :try_start_1
     div-int/lit16 v1, v1, 0x3e8
 
     mul-int/lit8 v3, v6, 0x49
 
-    .line 10149
+    .line 10155
     div-int/lit16 v3, v3, 0x3e8
 
-    .line 10150
+    .line 10156
     invoke-virtual {v0, v1, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
     move-result v14
 
-    .line 10151
+    .line 10157
     new-instance v15, Ljava/lang/StringBuilder;
 
     invoke-direct {v15, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -12078,10 +12078,10 @@
 
     const-wide/16 v1, 0x4b0
 
-    .line 10154
+    .line 10160
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 10155
+    .line 10161
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
@@ -12099,10 +12099,10 @@
     :cond_4
     const/4 v1, 0x2
 
-    .line 10158
+    .line 10164
     invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
-    .line 10160
+    .line 10166
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -12119,17 +12119,17 @@
 
     const-wide/16 v1, 0x320
 
-    .line 10162
+    .line 10168
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 10168
+    .line 10174
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->relaunchHostAfterHome(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     return v0
 
-    .line 10170
+    .line 10176
     :cond_5
     const-string v3, "top_right_x"
 
@@ -12139,7 +12139,7 @@
 
     if-eqz v3, :cond_8
 
-    .line 10174
+    .line 10180
     invoke-static {v1, v5, v6}, Lcom/dualcore/teracookie/Automation;->topRightCloseCentre(Ljava/util/List;II)[I
 
     move-result-object v1
@@ -12156,7 +12156,7 @@
     :cond_6
     const/4 v3, 0x0
 
-    .line 10178
+    .line 10184
     :try_start_2
     aget v14, v1, v3
     :try_end_2
@@ -12172,7 +12172,7 @@
 
     move-result v3
 
-    .line 10179
+    .line 10185
     new-instance v14, Ljava/lang/StringBuilder;
 
     invoke-direct {v14, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -12217,10 +12217,10 @@
 
     const-wide/16 v1, 0x4b0
 
-    .line 10183
+    .line 10189
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 10184
+    .line 10190
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
@@ -12238,10 +12238,10 @@
     :cond_7
     const/4 v1, 0x2
 
-    .line 10187
+    .line 10193
     invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
-    .line 10189
+    .line 10195
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -12258,10 +12258,10 @@
 
     const-wide/16 v1, 0x320
 
-    .line 10191
+    .line 10197
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 10192
+    .line 10198
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->relaunchHostAfterHome(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -12291,12 +12291,12 @@
     :cond_8
     const/4 v1, 0x1
 
-    .line 10194
+    .line 10200
     invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
     move-result v3
 
-    .line 10196
+    .line 10202
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -12319,10 +12319,10 @@
 
     const-wide/16 v1, 0x4b0
 
-    .line 10198
+    .line 10204
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 10204
+    .line 10210
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
@@ -12340,10 +12340,10 @@
     :cond_9
     const/4 v1, 0x2
 
-    .line 10207
+    .line 10213
     invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
-    .line 10209
+    .line 10215
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -12362,10 +12362,10 @@
 
     const-wide/16 v1, 0x320
 
-    .line 10211
+    .line 10217
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 10213
+    .line 10219
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->relaunchHostAfterHome(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -12394,7 +12394,7 @@
     :catch_7
     move v0, v2
 
-    .line 10215
+    .line 10221
     :goto_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -12408,7 +12408,7 @@
 .method public static escapeWrongTeraPage(Ljava/lang/Object;)Z
     .locals 8
 
-    .line 1554
+    .line 1558
     const-string v0, "SafeBox"
 
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
@@ -12419,7 +12419,7 @@
 
     return v2
 
-    .line 1559
+    .line 1563
     :cond_0
     sget-boolean v1, Lcom/dualcore/teracookie/Automation;->wrongPageEscaped:Z
 
@@ -12427,11 +12427,11 @@
 
     return v2
 
-    .line 1562
+    .line 1566
     :cond_1
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 1564
+    .line 1568
     :try_start_0
     iget-object v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
@@ -12444,7 +12444,7 @@
     :cond_2
     iget-object v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
-    .line 1565
+    .line 1569
     :goto_0
     invoke-virtual {v1, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
@@ -12476,14 +12476,14 @@
     :goto_2
     if-nez v3, :cond_7
 
-    .line 1567
+    .line 1571
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v5
 
     if-eqz v5, :cond_7
 
-    .line 1569
+    .line 1573
     invoke-interface {v5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v5
@@ -12501,12 +12501,12 @@
 
     check-cast v6, La/A;
 
-    .line 1570
+    .line 1574
     invoke-static {v6}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v6
 
-    .line 1571
+    .line 1575
     const-string v7, "\ube44\ubc00\uacf5\uac04"
 
     invoke-virtual {v6, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -12523,7 +12523,7 @@
 
     const-string v7, "\ucf54\ud37c \uc5f4\uae30"
 
-    .line 1572
+    .line 1576
     invoke-virtual {v6, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v6
@@ -12538,11 +12538,11 @@
 
     return v2
 
-    .line 1582
+    .line 1586
     :cond_8
     sput-boolean v4, Lcom/dualcore/teracookie/Automation;->wrongPageEscaped:Z
 
-    .line 1583
+    .line 1587
     const-string v0, "TBHelper"
 
     new-instance v3, Ljava/lang/StringBuilder;
@@ -12565,26 +12565,26 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1587
+    .line 1591
     invoke-virtual {p0, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
     const-wide/16 v0, 0x4b0
 
-    .line 1589
+    .line 1593
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 1590
+    .line 1594
     invoke-virtual {p0, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
-    .line 1592
+    .line 1596
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 1593
+    .line 1597
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     const-wide/16 v0, 0x7d0
 
-    .line 1594
+    .line 1598
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
@@ -12595,7 +12595,7 @@
     :catch_0
     return v2
 
-    .line 1597
+    .line 1601
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -12633,7 +12633,7 @@
 
     div-double/2addr v0, p0
 
-    .line 13456
+    .line 13462
     invoke-static {v0, v1}, Ljava/lang/Math;->round(D)J
 
     move-result-wide p0
@@ -12658,7 +12658,7 @@
 
     const/4 v1, 0x0
 
-    .line 11851
+    .line 11857
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -12672,12 +12672,12 @@
 
     move-result-object p0
 
-    .line 11852
+    .line 11858
     sget-object v2, Lcom/dualcore/teracookie/Automation;->eventSnapshotCache:Lcom/dualcore/teracookie/Automation$EventSnapshot;
 
     if-eqz v2, :cond_0
 
-    .line 11853
+    .line 11859
     iget-object v3, v2, Lcom/dualcore/teracookie/Automation$EventSnapshot;->raw:Ljava/lang/String;
 
     invoke-virtual {v3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -12690,22 +12690,22 @@
 
     if-eqz v3, :cond_0
 
-    .line 11854
+    .line 11860
     monitor-exit v0
 
     return-object v2
 
-    .line 11856
+    .line 11862
     :cond_0
     :try_start_1
     const-string v2, ""
 
-    .line 11859
+    .line 11865
     new-instance v3, Lorg/json/JSONArray;
 
     invoke-direct {v3, p0}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
 
-    .line 11860
+    .line 11866
     invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
 
     move-result v4
@@ -12721,7 +12721,7 @@
     :goto_0
     if-ltz v4, :cond_7
 
-    .line 11861
+    .line 11867
     invoke-virtual {v3, v4}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
     move-result-object v8
@@ -12730,7 +12730,7 @@
 
     goto :goto_1
 
-    .line 11865
+    .line 11871
     :cond_1
     const-string v9, "details"
 
@@ -12745,7 +12745,7 @@
     :cond_2
     if-nez v6, :cond_3
 
-    .line 11869
+    .line 11875
     const-string v9, "round"
 
     invoke-virtual {v8, v9}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
@@ -12754,7 +12754,7 @@
 
     if-eqz v9, :cond_3
 
-    .line 11870
+    .line 11876
     const-string v6, "round"
 
     invoke-virtual {v8, v6, v1}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
@@ -12765,7 +12765,7 @@
 
     move v6, v5
 
-    .line 11873
+    .line 11879
     :cond_3
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
@@ -12773,7 +12773,7 @@
 
     if-eqz v9, :cond_5
 
-    .line 11874
+    .line 11880
     const-string v9, "progress_after"
 
     const-string v10, ""
@@ -12782,14 +12782,14 @@
 
     move-result-object v9
 
-    .line 11875
+    .line 11881
     invoke-virtual {v9}, Ljava/lang/String;->isEmpty()Z
 
     move-result v10
 
     if-eqz v10, :cond_4
 
-    .line 11876
+    .line 11882
     const-string v9, "progress"
 
     const-string v10, ""
@@ -12801,7 +12801,7 @@
     :cond_4
     const/16 v8, 0x2f
 
-    .line 11878
+    .line 11884
     invoke-virtual {v9, v8}, Ljava/lang/String;->indexOf(I)I
 
     move-result v8
@@ -12813,7 +12813,7 @@
     :cond_5
     if-eqz v6, :cond_6
 
-    .line 11882
+    .line 11888
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v8
@@ -12828,21 +12828,21 @@
 
     goto :goto_0
 
-    .line 11886
+    .line 11892
     :cond_7
     :goto_2
     new-instance v3, Lcom/dualcore/teracookie/Automation$EventSnapshot;
 
     invoke-direct {v3, p0, v2, v7}, Lcom/dualcore/teracookie/Automation$EventSnapshot;-><init>(Ljava/lang/String;Ljava/lang/String;I)V
 
-    .line 11887
+    .line 11893
     sput-object v3, Lcom/dualcore/teracookie/Automation;->eventSnapshotCache:Lcom/dualcore/teracookie/Automation$EventSnapshot;
     :try_end_1
     .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 11888
+    .line 11894
     monitor-exit v0
 
     return-object v3
@@ -12852,7 +12852,7 @@
 
     goto :goto_3
 
-    .line 11890
+    .line 11896
     :catch_0
     :try_start_2
     new-instance p0, Lcom/dualcore/teracookie/Automation$EventSnapshot;
@@ -12878,7 +12878,7 @@
 .method public static excludeAccount(Landroid/content/Context;Ljava/lang/String;)V
     .locals 9
 
-    .line 12766
+    .line 12772
     const-string v0, "excluded_accounts"
 
     .line 0
@@ -12888,7 +12888,7 @@
 
     if-eqz p1, :cond_6
 
-    .line 12766
+    .line 12772
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -12897,21 +12897,21 @@
 
     goto/16 :goto_0
 
-    .line 12770
+    .line 12776
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v2
 
-    .line 12771
+    .line 12777
     const-string v3, ""
 
     invoke-interface {v2, v0, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 12772
+    .line 12778
     new-instance v4, Ljava/lang/StringBuilder;
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -12933,7 +12933,7 @@
     :cond_2
     invoke-direct {v4, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 12773
+    .line 12779
     invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v3
@@ -12958,18 +12958,18 @@
 
     if-nez v3, :cond_3
 
-    .line 12774
+    .line 12780
     invoke-virtual {v4, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 12776
+    .line 12782
     :cond_3
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 12777
+    .line 12783
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -12998,7 +12998,7 @@
 
     if-nez v3, :cond_4
 
-    .line 12778
+    .line 12784
     invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
@@ -13006,7 +13006,7 @@
     :cond_4
     const/16 v3, 0x3a
 
-    .line 12780
+    .line 12786
     invoke-virtual {p1, v3}, Ljava/lang/String;->indexOf(I)I
 
     move-result v3
@@ -13015,19 +13015,19 @@
 
     add-int/lit8 v3, v3, 0x1
 
-    .line 12781
+    .line 12787
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
     move-result v7
 
     if-ge v3, v7, :cond_5
 
-    .line 12782
+    .line 12788
     invoke-virtual {p1, v3}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 12783
+    .line 12789
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v7
@@ -13056,12 +13056,12 @@
 
     if-nez v5, :cond_5
 
-    .line 12784
+    .line 12790
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 12787
+    .line 12793
     :cond_5
     invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -13077,7 +13077,7 @@
 
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 12788
+    .line 12794
     const-string v0, "TBHelper"
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -13123,7 +13123,7 @@
         }
     .end annotation
 
-    .line 12799
+    .line 12805
     const-string v0, ""
 
     new-instance v1, Ljava/util/ArrayList;
@@ -13134,7 +13134,7 @@
 
     return-object v1
 
-    .line 12804
+    .line 12810
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -13149,7 +13149,7 @@
 
     if-eqz p0, :cond_8
 
-    .line 12805
+    .line 12811
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -13158,18 +13158,18 @@
 
     goto :goto_3
 
-    .line 12808
+    .line 12814
     :cond_1
     new-instance v2, Ljava/util/LinkedHashSet;
 
     invoke-direct {v2}, Ljava/util/LinkedHashSet;-><init>()V
 
-    .line 12809
+    .line 12815
     new-instance v3, Ljava/util/LinkedHashSet;
 
     invoke-direct {v3}, Ljava/util/LinkedHashSet;-><init>()V
 
-    .line 12810
+    .line 12816
     const-string v4, "\\|"
 
     invoke-virtual {p0, v4}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
@@ -13191,13 +13191,13 @@
 
     goto :goto_1
 
-    .line 12811
+    .line 12817
     :cond_2
     invoke-virtual {v6}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v6
 
-    .line 12812
+    .line 12818
     :goto_1
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
@@ -13210,7 +13210,7 @@
     :cond_3
     const/16 v7, 0x3a
 
-    .line 12813
+    .line 12819
     invoke-virtual {v6, v7}, Ljava/lang/String;->indexOf(I)I
 
     move-result v7
@@ -13219,19 +13219,19 @@
 
     add-int/lit8 v7, v7, 0x1
 
-    .line 12814
+    .line 12820
     invoke-virtual {v6}, Ljava/lang/String;->length()I
 
     move-result v8
 
     if-ge v7, v8, :cond_4
 
-    .line 12815
+    .line 12821
     invoke-virtual {v6, v7}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v6
 
-    .line 12817
+    .line 12823
     :cond_4
     const-string v7, "@"
 
@@ -13241,12 +13241,12 @@
 
     if-eqz v7, :cond_5
 
-    .line 12818
+    .line 12824
     invoke-virtual {v2, v6}, Ljava/util/LinkedHashSet;->add(Ljava/lang/Object;)Z
 
     goto :goto_2
 
-    .line 12820
+    .line 12826
     :cond_5
     invoke-virtual {v3, v6}, Ljava/util/LinkedHashSet;->add(Ljava/lang/Object;)Z
 
@@ -13255,7 +13255,7 @@
 
     goto :goto_0
 
-    .line 12823
+    .line 12829
     :cond_6
     invoke-virtual {v2}, Ljava/util/LinkedHashSet;->isEmpty()Z
 
@@ -13263,12 +13263,12 @@
 
     if-nez p0, :cond_7
 
-    .line 12824
+    .line 12830
     invoke-virtual {v1, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
     goto :goto_3
 
-    .line 12826
+    .line 12832
     :cond_7
     invoke-virtual {v1, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
     :try_end_0
@@ -13296,7 +13296,7 @@
         }
     .end annotation
 
-    .line 12691
+    .line 12697
     new-instance v0, Ljava/util/HashSet;
 
     invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
@@ -13305,7 +13305,7 @@
 
     return-object v0
 
-    .line 12695
+    .line 12701
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -13327,7 +13327,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 12696
+    .line 12702
     iget-boolean v2, v1, La/A;->h:Z
 
     if-eqz v2, :cond_1
@@ -13338,7 +13338,7 @@
 
     goto :goto_0
 
-    .line 12699
+    .line 12705
     :cond_2
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
@@ -13352,7 +13352,7 @@
 
     goto :goto_0
 
-    .line 12702
+    .line 12708
     :cond_3
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -13362,7 +13362,7 @@
 
     move-result-object v1
 
-    .line 12703
+    .line 12709
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -13379,7 +13379,7 @@
 
     const-string v2, "add account"
 
-    .line 12704
+    .line 12710
     invoke-virtual {v1, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v2
@@ -13388,7 +13388,7 @@
 
     goto :goto_0
 
-    .line 12707
+    .line 12713
     :cond_4
     sget-object v2, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
@@ -13407,7 +13407,7 @@
 .method private static fillAccountBarIn(Landroid/view/View;IIZLcom/dualcore/teracookie/MainActivity;)V
     .locals 2
 
-    .line 12651
+    .line 12657
     :try_start_0
     instance-of v0, p0, Landroid/view/ViewGroup;
 
@@ -13415,11 +13415,11 @@
 
     return-void
 
-    .line 12654
+    .line 12660
     :cond_0
     check-cast p0, Landroid/view/ViewGroup;
 
-    .line 12655
+    .line 12661
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v0
@@ -13431,7 +13431,7 @@
     :cond_1
     const/4 v0, 0x0
 
-    .line 12658
+    .line 12664
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v1
@@ -13440,18 +13440,18 @@
 
     const/16 p1, 0x8
 
-    .line 12660
+    .line 12666
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->setVisibility(I)V
 
     return-void
 
-    .line 12663
+    .line 12669
     :cond_2
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->setVisibility(I)V
 
     if-eqz p3, :cond_3
 
-    .line 12664
+    .line 12670
     invoke-static {p4}, Lcom/dualcore/teracookie/Automation;->accent(Landroid/content/Context;)I
 
     move-result p3
@@ -13474,7 +13474,7 @@
 
     const/4 p2, 0x0
 
-    .line 12665
+    .line 12671
     invoke-static {p2, p1}, Ljava/lang/Math;->max(FF)F
 
     move-result p1
@@ -13485,7 +13485,7 @@
 
     move-result p1
 
-    .line 12666
+    .line 12672
     new-instance p2, Lcom/dualcore/teracookie/Automation$18;
 
     invoke-direct {p2, p0, v1, p1}, Lcom/dualcore/teracookie/Automation$18;-><init>(Landroid/view/ViewGroup;Landroid/view/View;F)V
@@ -13503,37 +13503,37 @@
 
     move-object/from16 v0, p0
 
-    .line 12476
+    .line 12482
     const-string v1, "accountsRows"
 
     invoke-virtual {v0, v1}, Lcom/dualcore/teracookie/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
 
     move-result-object v1
 
-    .line 12477
+    .line 12483
     instance-of v2, v1, Landroid/view/ViewGroup;
 
     if-nez v2, :cond_0
 
     return-void
 
-    .line 12480
+    .line 12486
     :cond_0
     check-cast v1, Landroid/view/ViewGroup;
 
-    .line 12481
+    .line 12487
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
 
     move-result-object v2
 
-    .line 12483
+    .line 12489
     array-length v3, v2
 
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->accountRowChildCount(I)I
 
     move-result v3
 
-    .line 12484
+    .line 12490
     :goto_0
     invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
 
@@ -13543,7 +13543,7 @@
 
     if-le v4, v3, :cond_1
 
-    .line 12485
+    .line 12491
     invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v4
@@ -13554,7 +13554,7 @@
 
     goto :goto_0
 
-    .line 12487
+    .line 12493
     :cond_1
     :goto_1
     invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
@@ -13563,7 +13563,7 @@
 
     if-ge v4, v3, :cond_3
 
-    .line 12488
+    .line 12494
     invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v4
@@ -13576,13 +13576,13 @@
 
     goto :goto_2
 
-    .line 12492
+    .line 12498
     :cond_2
     invoke-virtual {v1, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     goto :goto_1
 
-    .line 12494
+    .line 12500
     :cond_3
     :goto_2
     array-length v3, v2
@@ -13597,7 +13597,7 @@
 
     if-nez v3, :cond_5
 
-    .line 12495
+    .line 12501
     invoke-virtual {v1, v8}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v1
@@ -13610,13 +13610,13 @@
 
     const/4 v2, 0x0
 
-    .line 12497
+    .line 12503
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 12498
+    .line 12504
     invoke-virtual {v1, v8}, Landroid/widget/TextView;->setClickable(Z)V
 
-    .line 12500
+    .line 12506
     invoke-virtual/range {p0 .. p0}, Lcom/dualcore/teracookie/MainActivity;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
@@ -13629,31 +13629,31 @@
 
     move-result v2
 
-    .line 12499
+    .line 12505
     invoke-virtual {v1, v2, v8, v8, v8}, Landroid/widget/TextView;->setCompoundDrawablesRelativeWithIntrinsicBounds(IIII)V
 
-    .line 12501
+    .line 12507
     const-string v2, "\uccab \uc2dc\uccad \ud6c4 \uacc4\uc815\ubcc4 \ubcf4\uc0c1\uc744 \ubcfc \uc218 \uc788\uc5b4\uc694."
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12502
+    .line 12508
     invoke-static {v1, v4}, Lcom/dualcore/teracookie/GlassSurface;->apply(Landroid/view/View;Ljava/lang/String;)V
 
-    .line 12503
+    .line 12509
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->dim(Landroid/content/Context;)I
 
     move-result v2
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 12505
+    .line 12511
     :cond_4
     invoke-static {v0, v8, v8}, Lcom/dualcore/teracookie/Automation;->fillAccountsHeading(Lcom/dualcore/teracookie/MainActivity;II)V
 
     return-void
 
-    .line 12508
+    .line 12514
     :cond_5
     const-string v3, "account_id"
 
@@ -13663,7 +13663,7 @@
 
     move-result-object v3
 
-    .line 12510
+    .line 12516
     new-instance v9, Lcom/dualcore/teracookie/Automation$16;
 
     invoke-direct {v9, v0, v3}, Lcom/dualcore/teracookie/Automation$16;-><init>(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
@@ -13676,43 +13676,43 @@
 
     move v11, v10
 
-    .line 12521
+    .line 12527
     :goto_3
     array-length v12, v2
 
     if-ge v9, v12, :cond_a
 
-    .line 12522
+    .line 12528
     aget-object v12, v2, v9
 
-    .line 12523
+    .line 12529
     invoke-virtual {v12, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v13
 
-    .line 12524
+    .line 12530
     invoke-static {v0, v12}, Lcom/dualcore/teracookie/Automation;->accountGold(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v14
 
-    .line 12525
+    .line 12531
     invoke-static {v0, v12}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v15
 
-    .line 12526
+    .line 12532
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 12527
+    .line 12533
     invoke-static {v0, v12}, Lcom/dualcore/teracookie/Automation;->accountLabel(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
     invoke-virtual {v8, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 12528
+    .line 12534
     const-string v5, "\n"
 
     invoke-virtual {v8, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -13727,7 +13727,7 @@
 
     add-int/lit16 v11, v11, 0xc8
 
-    .line 12531
+    .line 12537
     invoke-virtual {v14}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -13741,7 +13741,7 @@
 
     if-eqz v13, :cond_7
 
-    .line 12533
+    .line 12539
     const-string v5, " \u00b7 \ud604\uc7ac"
 
     invoke-virtual {v8, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -13749,7 +13749,7 @@
     :cond_7
     mul-int/lit8 v5, v9, 0x2
 
-    .line 12535
+    .line 12541
     invoke-virtual {v1, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v14
@@ -13768,34 +13768,34 @@
 
     const/4 v3, 0x1
 
-    .line 12537
+    .line 12543
     invoke-virtual {v14, v3, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     const/4 v2, 0x2
 
-    .line 12538
+    .line 12544
     invoke-virtual {v14, v2}, Landroid/widget/TextView;->setMaxLines(I)V
 
-    .line 12539
+    .line 12545
     sget-object v2, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     invoke-virtual {v14, v2}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
-    .line 12540
+    .line 12546
     invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
     invoke-virtual {v14, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12541
+    .line 12547
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->text(Landroid/content/Context;)I
 
     move-result v2
 
     invoke-virtual {v14, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 12543
+    .line 12549
     invoke-virtual/range {p0 .. p0}, Lcom/dualcore/teracookie/MainActivity;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
@@ -13808,7 +13808,7 @@
 
     move-result v2
 
-    .line 12544
+    .line 12550
     invoke-virtual/range {p0 .. p0}, Lcom/dualcore/teracookie/MainActivity;->getResources()Landroid/content/res/Resources;
 
     move-result-object v8
@@ -13827,10 +13827,10 @@
 
     const/4 v4, 0x0
 
-    .line 12542
+    .line 12548
     invoke-virtual {v14, v2, v4, v3, v4}, Landroid/widget/TextView;->setCompoundDrawablesRelativeWithIntrinsicBounds(IIII)V
 
-    .line 12545
+    .line 12551
     new-instance v2, Lcom/dualcore/teracookie/Automation$17;
 
     invoke-direct {v2, v0, v12}, Lcom/dualcore/teracookie/Automation$17;-><init>(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
@@ -13839,7 +13839,7 @@
 
     if-eqz v13, :cond_8
 
-    .line 12550
+    .line 12556
     const-string v2, "glassCurrent"
 
     goto :goto_4
@@ -13850,7 +13850,7 @@
     :goto_4
     invoke-static {v14, v2}, Lcom/dualcore/teracookie/GlassSurface;->apply(Landroid/view/View;Ljava/lang/String;)V
 
-    .line 12551
+    .line 12557
     invoke-virtual {v14, v4}, Landroid/widget/TextView;->setVisibility(I)V
 
     goto :goto_5
@@ -13865,7 +13865,7 @@
     :goto_5
     add-int/lit8 v5, v5, 0x1
 
-    .line 12553
+    .line 12559
     invoke-virtual {v1, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v2
@@ -13888,7 +13888,7 @@
 
     goto/16 :goto_3
 
-    .line 12555
+    .line 12561
     :cond_a
     invoke-static {v0, v10, v11}, Lcom/dualcore/teracookie/Automation;->fillAccountsHeading(Lcom/dualcore/teracookie/MainActivity;II)V
 
@@ -13898,7 +13898,7 @@
 .method private static fillAccountsHeading(Lcom/dualcore/teracookie/MainActivity;II)V
     .locals 2
 
-    .line 12956
+    .line 12962
     const-string v0, "accountsHeading"
 
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
@@ -13912,7 +13912,7 @@
     :cond_0
     if-lez p2, :cond_1
 
-    .line 12962
+    .line 12968
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "\uacc4\uc815\ubcc4 \uc9c4\ud589  \u00b7  \uc624\ub298 \uc804\uccb4 "
@@ -13933,11 +13933,11 @@
 
     goto :goto_0
 
-    .line 12963
+    .line 12969
     :cond_1
     const-string p1, "\uacc4\uc815\ubcc4 \uc9c4\ud589"
 
-    .line 12961
+    .line 12967
     :goto_0
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -13947,7 +13947,7 @@
 .method private static fillPill(Lcom/dualcore/teracookie/MainActivity;)V
     .locals 6
 
-    .line 12326
+    .line 12332
     const-string v0, ""
 
     const-string v1, "runStatePill"
@@ -13963,7 +13963,7 @@
     :cond_0
     const/4 v2, 0x0
 
-    .line 12333
+    .line 12339
     :try_start_0
     new-instance v3, Lorg/json/JSONObject;
 
@@ -13977,14 +13977,14 @@
 
     invoke-direct {v3, v4}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
-    .line 12334
+    .line 12340
     const-string v4, "state"
 
     invoke-virtual {v3, v4, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 12335
+    .line 12341
     const-string v4, "round"
 
     invoke-virtual {v3, v4, v2}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
@@ -13993,7 +13993,7 @@
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 12343
+    .line 12349
     :catch_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->preparingRun()Z
 
@@ -14019,7 +14019,7 @@
 
     goto :goto_0
 
-    .line 12345
+    .line 12351
     :cond_1
     const-string v3, "WATCHING"
 
@@ -14029,12 +14029,12 @@
 
     if-eqz v3, :cond_2
 
-    .line 12346
+    .line 12352
     const-string v3, "\uc2dc\uce6d \uc911"
 
     goto :goto_1
 
-    .line 12347
+    .line 12353
     :cond_2
     const-string v3, "OPENING"
 
@@ -14044,12 +14044,12 @@
 
     if-eqz v3, :cond_3
 
-    .line 12348
+    .line 12354
     const-string v3, "\uad11\uace0 \uc5ec\ub294 \uc911"
 
     goto :goto_1
 
-    .line 12349
+    .line 12355
     :cond_3
     const-string v3, "READING"
 
@@ -14059,12 +14059,12 @@
 
     if-eqz v3, :cond_4
 
-    .line 12350
+    .line 12356
     const-string v3, "\uc9c4\ud589 \uc77d\ub294 \uc911"
 
     goto :goto_1
 
-    .line 12351
+    .line 12357
     :cond_4
     const-string v3, "RETURNING"
 
@@ -14074,12 +14074,12 @@
 
     if-eqz v3, :cond_5
 
-    .line 12352
+    .line 12358
     const-string v3, "\ub3cc\uc544\uc624\ub294 \uc911"
 
     goto :goto_1
 
-    .line 12353
+    .line 12359
     :cond_5
     const-string v3, "STARTING"
 
@@ -14089,7 +14089,7 @@
 
     if-eqz v3, :cond_6
 
-    .line 12354
+    .line 12360
     const-string v3, "\uc2dc\uc791 \uc911"
 
     goto :goto_1
@@ -14099,7 +14099,7 @@
 
     goto :goto_1
 
-    .line 12344
+    .line 12350
     :cond_7
     :goto_0
     const-string v3, "\uc900\ube44 \uc911"
@@ -14109,7 +14109,7 @@
 
     if-lez v2, :cond_8
 
-    .line 12357
+    .line 12363
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -14133,7 +14133,7 @@
     :cond_8
     invoke-virtual {v1, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12358
+    .line 12364
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->accent(Landroid/content/Context;)I
 
     move-result p0
@@ -14142,7 +14142,7 @@
 
     return-void
 
-    .line 12361
+    .line 12367
     :cond_9
     const-string v2, "COMPLETED"
 
@@ -14152,12 +14152,12 @@
 
     if-eqz v0, :cond_a
 
-    .line 12362
+    .line 12368
     const-string v0, "\uc624\ub298 \ubaa9\ud45c \uc644\ub8cc"
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12363
+    .line 12369
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->ok(Landroid/content/Context;)I
 
     move-result p0
@@ -14166,13 +14166,13 @@
 
     return-void
 
-    .line 12366
+    .line 12372
     :cond_a
     const-string v0, "\ub300\uae30 \uc911"
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12367
+    .line 12373
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->dim(Landroid/content/Context;)I
 
     move-result p0
@@ -14185,27 +14185,27 @@
 .method private static fillRing(Lcom/dualcore/teracookie/MainActivity;)V
     .locals 11
 
-    .line 12240
+    .line 12246
     const-string v0, "ringGauge"
 
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
 
     move-result-object v0
 
-    .line 12241
+    .line 12247
     instance-of v1, v0, Lcom/dualcore/teracookie/RewardWaveView;
 
     if-nez v1, :cond_0
 
     return-void
 
-    .line 12244
+    .line 12250
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
 
     move-result-object v1
 
-    .line 12245
+    .line 12251
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isMultiAccountEnabled(Landroid/content/Context;)Z
 
     move-result v2
@@ -14222,12 +14222,12 @@
 
     if-le v2, v5, :cond_3
 
-    .line 12251
+    .line 12257
     array-length v2, v1
 
     mul-int/2addr v2, v3
 
-    .line 12253
+    .line 12259
     array-length v6, v1
 
     move v7, v4
@@ -14239,14 +14239,14 @@
 
     aget-object v9, v1, v7
 
-    .line 12254
+    .line 12260
     invoke-static {p0, v9}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v10
 
     add-int/2addr v8, v10
 
-    .line 12256
+    .line 12262
     invoke-static {p0, v9}, Lcom/dualcore/teracookie/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v9
@@ -14267,7 +14267,7 @@
 
     goto :goto_2
 
-    .line 12265
+    .line 12271
     :cond_3
     const-string v1, "account_id"
 
@@ -14283,7 +14283,7 @@
 
     if-nez v6, :cond_4
 
-    .line 12272
+    .line 12278
     sget-object v7, Lcom/dualcore/teracookie/Automation;->PROGRESS:Ljava/util/regex/Pattern;
 
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
@@ -14294,14 +14294,14 @@
 
     move-result-object v7
 
-    .line 12273
+    .line 12279
     invoke-virtual {v7}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v8
 
     if-eqz v8, :cond_4
 
-    .line 12275
+    .line 12281
     :try_start_0
     invoke-virtual {v7, v5}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
@@ -14318,7 +14318,7 @@
     :cond_4
     move v4, v6
 
-    .line 12281
+    .line 12287
     :catch_0
     :goto_1
     invoke-static {p0, v1, v2}, Lcom/dualcore/teracookie/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -14336,11 +14336,11 @@
 
     move v8, v3
 
-    .line 12286
+    .line 12292
     :cond_5
     invoke-static {p0, v8, v3, v5}, Lcom/dualcore/teracookie/Automation;->fillRingLabels(Lcom/dualcore/teracookie/MainActivity;IIZ)V
 
-    .line 12287
+    .line 12293
     check-cast v0, Lcom/dualcore/teracookie/RewardWaveView;
 
     const-string v1, "rewardProgressCurrent"
@@ -14357,21 +14357,21 @@
 .method private static fillRingLabels(Lcom/dualcore/teracookie/MainActivity;IIZ)V
     .locals 6
 
-    .line 12297
+    .line 12303
     const-string v0, "rewardProgressCurrent"
 
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
 
     move-result-object v0
 
-    .line 12298
+    .line 12304
     const-string v1, "rewardProgressTotal"
 
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
 
     move-result-object v1
 
-    .line 12299
+    .line 12305
     const-string v2, "rewardProgressRemaining"
 
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
@@ -14380,7 +14380,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 12301
+    .line 12307
     invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object v3
@@ -14390,14 +14390,14 @@
     :cond_0
     if-eqz v1, :cond_3
 
-    .line 12304
+    .line 12310
     invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12305
+    .line 12311
     const-string v0, "goalPercent"
 
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
@@ -14410,7 +14410,7 @@
 
     mul-int/lit16 v1, p1, 0x3e8
 
-    .line 12307
+    .line 12313
     div-int/2addr v1, p2
 
     goto :goto_0
@@ -14418,7 +14418,7 @@
     :cond_1
     const/4 v1, 0x0
 
-    .line 12308
+    .line 12314
     :goto_0
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -14476,7 +14476,7 @@
 
     goto :goto_2
 
-    .line 12319
+    .line 12325
     :cond_5
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -14496,7 +14496,7 @@
 
     invoke-virtual {v2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12320
+    .line 12326
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->text(Landroid/content/Context;)I
 
     move-result p0
@@ -14505,14 +14505,14 @@
 
     goto :goto_3
 
-    .line 12316
+    .line 12322
     :cond_6
     :goto_2
     const-string p1, "\uc624\ub298 \ubcf4\uc0c1 \uc644\ub8cc"
 
     invoke-virtual {v2, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12317
+    .line 12323
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->ok(Landroid/content/Context;)I
 
     move-result p0
@@ -14528,21 +14528,21 @@
 
     move-object/from16 v0, p0
 
-    .line 12378
+    .line 12384
     const-string v1, "timeline1"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
 
     move-result-object v1
 
-    .line 12379
+    .line 12385
     const-string v2, "timeline2"
 
     invoke-static {v0, v2}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
 
     move-result-object v2
 
-    .line 12380
+    .line 12386
     const-string v3, "timeline3"
 
     invoke-static {v0, v3}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
@@ -14553,7 +14553,7 @@
 
     return-void
 
-    .line 12386
+    .line 12392
     :cond_0
     invoke-virtual {v1}, Landroid/widget/TextView;->getParent()Landroid/view/ViewParent;
 
@@ -14563,7 +14563,7 @@
 
     if-eqz v4, :cond_1
 
-    .line 12387
+    .line 12393
     invoke-virtual {v1}, Landroid/widget/TextView;->getParent()Landroid/view/ViewParent;
 
     move-result-object v4
@@ -14578,7 +14578,7 @@
     :goto_0
     if-eqz v4, :cond_f
 
-    .line 12388
+    .line 12394
     invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
 
     move-result v4
@@ -14590,18 +14590,18 @@
     :cond_2
     const/4 v4, 0x3
 
-    .line 12396
+    .line 12402
     new-array v5, v4, [I
 
-    .line 12397
+    .line 12403
     new-array v6, v4, [Z
 
-    .line 12398
+    .line 12404
     new-array v7, v4, [J
 
     const/4 v8, 0x0
 
-    .line 12403
+    .line 12409
     :try_start_0
     new-instance v11, Lorg/json/JSONArray;
 
@@ -14615,7 +14615,7 @@
 
     invoke-direct {v11, v12}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
 
-    .line 12404
+    .line 12410
     invoke-virtual {v11}, Lorg/json/JSONArray;->length()I
 
     move-result v12
@@ -14634,7 +14634,7 @@
 
     if-ge v14, v4, :cond_8
 
-    .line 12405
+    .line 12411
     :try_start_1
     invoke-virtual {v11, v12}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
@@ -14648,7 +14648,7 @@
 
     goto :goto_3
 
-    .line 12409
+    .line 12415
     :cond_4
     const-string v4, "type"
 
@@ -14658,14 +14658,14 @@
 
     move-result-object v4
 
-    .line 12410
+    .line 12416
     const-string v9, "round_complete"
 
     invoke-virtual {v9, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
 
-    .line 12411
+    .line 12417
     const-string v10, "round_failed"
 
     invoke-virtual {v10, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -14678,7 +14678,7 @@
 
     goto :goto_2
 
-    .line 12415
+    .line 12421
     :cond_5
     const-string v4, "details"
 
@@ -14690,7 +14690,7 @@
 
     goto :goto_2
 
-    .line 12419
+    .line 12425
     :cond_6
     const-string v10, "round"
 
@@ -14704,14 +14704,14 @@
 
     goto :goto_2
 
-    .line 12424
+    .line 12430
     :cond_7
     aput v4, v5, v14
 
-    .line 12425
+    .line 12431
     aput-boolean v9, v6, v14
 
-    .line 12426
+    .line 12432
     const-string v9, "timestampMs"
 
     move-object/from16 v18, v11
@@ -14747,27 +14747,27 @@
     :cond_8
     if-nez v14, :cond_9
 
-    .line 12433
+    .line 12439
     const-string v4, "\uc544\uc9c1 \uc2e4\ud589 \uae30\ub85d\uc774 \uc5c6\uc2b5\ub2c8\ub2e4"
 
     invoke-virtual {v1, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 12434
+    .line 12440
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->dim(Landroid/content/Context;)I
 
     move-result v0
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 12435
+    .line 12441
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->hide(Landroid/widget/TextView;)V
 
-    .line 12436
+    .line 12442
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->hide(Landroid/widget/TextView;)V
 
     return-void
 
-    .line 12441
+    .line 12447
     :cond_9
     filled-new-array {v1, v2, v3}, [Landroid/widget/TextView;
 
@@ -14778,12 +14778,12 @@
     :goto_4
     if-ltz v2, :cond_e
 
-    .line 12444
+    .line 12450
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 12445
+    .line 12451
     aget v4, v5, v2
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
@@ -14792,16 +14792,16 @@
 
     if-eqz v4, :cond_a
 
-    .line 12446
+    .line 12452
     const-string v4, "\ud68c\ucc28 \uc644\ub8cc"
 
     goto :goto_5
 
-    .line 12447
+    .line 12453
     :cond_a
     const-string v4, "\ud68c\ucc28 \uc2e4\ud328"
 
-    .line 12445
+    .line 12451
     :goto_5
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -14809,7 +14809,7 @@
 
     if-ge v4, v14, :cond_b
 
-    .line 12451
+    .line 12457
     aget-wide v9, v7, v2
 
     const-wide/16 v11, 0x0
@@ -14828,7 +14828,7 @@
 
     const-wide/16 v16, 0x3e8
 
-    .line 12452
+    .line 12458
     div-long v9, v9, v16
 
     cmp-long v4, v9, v11
@@ -14841,7 +14841,7 @@
 
     if-gez v4, :cond_c
 
-    .line 12454
+    .line 12460
     const-string v4, "  \u00b7  "
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -14857,7 +14857,7 @@
     :cond_b
     const-wide/16 v11, 0x0
 
-    .line 12457
+    .line 12463
     :cond_c
     :goto_6
     aget-object v4, v1, v8
@@ -14894,7 +14894,7 @@
     :goto_8
     if-ge v8, v0, :cond_f
 
-    .line 12461
+    .line 12467
     aget-object v2, v1, v8
 
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->hide(Landroid/widget/TextView;)V
@@ -14911,7 +14911,7 @@
 .method private static finalStageCredit(Landroid/content/Context;Ljava/lang/String;)Z
     .locals 2
 
-    .line 8150
+    .line 8154
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v0
@@ -14922,7 +14922,7 @@
 
     return v1
 
-    .line 8154
+    .line 8158
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -14969,7 +14969,7 @@
 
     if-eqz p0, :cond_f
 
-    .line 4610
+    .line 4614
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -14978,28 +14978,28 @@
 
     goto/16 :goto_4
 
-    .line 4613
+    .line 4617
     :cond_0
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v1
 
-    .line 4614
+    .line 4618
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result p1
 
     mul-int/lit8 v2, v1, 0x50
 
-    .line 4615
+    .line 4619
     div-int/lit8 v2, v2, 0x64
 
     mul-int/lit8 v3, p1, 0x14
 
-    .line 4616
+    .line 4620
     div-int/lit8 v3, v3, 0x64
 
-    .line 4624
+    .line 4628
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v4
@@ -15023,7 +15023,7 @@
 
     if-eqz v5, :cond_1
 
-    .line 4625
+    .line 4629
     iget-boolean v8, v5, La/A;->h:Z
 
     if-eqz v8, :cond_1
@@ -15036,7 +15036,7 @@
 
     const-string v8, "interactive-html-stage"
 
-    .line 4626
+    .line 4630
     invoke-virtual {v5, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v5
@@ -15050,7 +15050,7 @@
     :cond_2
     move v4, v7
 
-    .line 4640
+    .line 4644
     :goto_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -15071,7 +15071,7 @@
 
     if-eqz v8, :cond_3
 
-    .line 4641
+    .line 4645
     iget-boolean v8, v8, La/A;->h:Z
 
     if-eqz v8, :cond_3
@@ -15081,7 +15081,7 @@
     :cond_4
     move v6, v7
 
-    .line 4646
+    .line 4650
     :goto_1
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -15110,7 +15110,7 @@
     :cond_6
     if-eqz v6, :cond_7
 
-    .line 4654
+    .line 4658
     iget-boolean v8, v7, La/A;->h:Z
 
     if-nez v8, :cond_7
@@ -15120,7 +15120,7 @@
     :cond_7
     if-nez v6, :cond_8
 
-    .line 4657
+    .line 4661
     iget-boolean v8, v7, La/A;->g:Z
 
     if-eqz v8, :cond_5
@@ -15131,7 +15131,7 @@
 
     goto :goto_2
 
-    .line 4660
+    .line 4664
     :cond_8
     iget-boolean v8, v7, La/A;->f:Z
 
@@ -15141,7 +15141,7 @@
 
     goto :goto_2
 
-    .line 4663
+    .line 4667
     :cond_9
     iget-object v8, v7, La/A;->c:Ljava/lang/String;
 
@@ -15158,7 +15158,7 @@
 
     move-result-object v8
 
-    .line 4668
+    .line 4672
     :goto_3
     invoke-virtual {v8}, Ljava/lang/String;->isEmpty()Z
 
@@ -15176,7 +15176,7 @@
 
     goto :goto_2
 
-    .line 4671
+    .line 4675
     :cond_b
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -15194,7 +15194,7 @@
 
     goto :goto_2
 
-    .line 4674
+    .line 4678
     :cond_c
     iget v8, v7, La/A;->k:I
 
@@ -15202,7 +15202,7 @@
 
     sub-int/2addr v8, v9
 
-    .line 4675
+    .line 4679
     iget v9, v7, La/A;->l:I
 
     iget v10, v7, La/A;->j:I
@@ -15215,7 +15215,7 @@
 
     if-lt v9, v10, :cond_5
 
-    .line 4676
+    .line 4680
     div-int/lit8 v10, v1, 0x5
 
     if-gt v8, v10, :cond_5
@@ -15226,13 +15226,13 @@
 
     goto :goto_2
 
-    .line 4679
+    .line 4683
     :cond_d
     invoke-virtual {v7}, La/A;->a()I
 
     move-result v10
 
-    .line 4680
+    .line 4684
     invoke-virtual {v7}, La/A;->b()I
 
     move-result v11
@@ -15266,12 +15266,12 @@
 .method private static findForceStopButton(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
     .locals 5
 
-    .line 5965
+    .line 5969
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->settingsNodes(Lcom/dualcore/teracookie/RewardAccessibilityService;)Ljava/util/List;
 
     move-result-object p0
 
-    .line 5966
+    .line 5970
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -15292,7 +15292,7 @@
 
     if-eqz v1, :cond_0
 
-    .line 5967
+    .line 5971
     iget-boolean v2, v1, La/A;->h:Z
 
     if-eqz v2, :cond_0
@@ -15311,7 +15311,7 @@
 
     goto :goto_0
 
-    .line 5970
+    .line 5974
     :cond_1
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
@@ -15327,7 +15327,7 @@
 
     return-object v1
 
-    .line 5976
+    .line 5980
     :cond_2
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -15351,20 +15351,20 @@
 
     if-eqz v1, :cond_3
 
-    .line 5977
+    .line 5981
     iget-boolean v3, v1, La/A;->h:Z
 
     if-nez v3, :cond_4
 
     goto :goto_1
 
-    .line 5980
+    .line 5984
     :cond_4
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 5981
+    .line 5985
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->isForbiddenAppInfoLabel(Ljava/lang/String;)Z
 
     move-result v4
@@ -15373,7 +15373,7 @@
 
     goto :goto_1
 
-    .line 5984
+    .line 5988
     :cond_5
     sget-object v4, Lcom/dualcore/teracookie/Automation;->FORCE_STOP_LABELS:[Ljava/lang/String;
 
@@ -15393,7 +15393,7 @@
 
     return-object v2
 
-    .line 5992
+    .line 5996
     :cond_7
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->smallestClickableContainer(Ljava/util/List;La/A;)La/A;
 
@@ -15410,12 +15410,12 @@
 .method private static findForceStopConfirm(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
     .locals 8
 
-    .line 6034
+    .line 6038
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->settingsNodes(Lcom/dualcore/teracookie/RewardAccessibilityService;)Ljava/util/List;
 
     move-result-object p0
 
-    .line 6036
+    .line 6040
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -15440,14 +15440,14 @@
 
     if-eqz v1, :cond_0
 
-    .line 6037
+    .line 6041
     iget-object v4, v1, La/A;->c:Ljava/lang/String;
 
     if-nez v4, :cond_1
 
     goto :goto_0
 
-    .line 6040
+    .line 6044
     :cond_1
     iget-object v4, v1, La/A;->c:Ljava/lang/String;
 
@@ -15459,7 +15459,7 @@
 
     if-eqz v4, :cond_0
 
-    .line 6041
+    .line 6045
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v1
@@ -15482,7 +15482,7 @@
     :goto_1
     if-nez v0, :cond_a
 
-    .line 6051
+    .line 6055
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
@@ -15503,27 +15503,27 @@
 
     if-eqz v4, :cond_3
 
-    .line 6052
+    .line 6056
     iget-boolean v5, v4, La/A;->h:Z
 
     if-nez v5, :cond_4
 
     goto :goto_2
 
-    .line 6055
+    .line 6059
     :cond_4
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 6056
+    .line 6060
     sget-object v5, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
     invoke-virtual {v4, v5}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
 
     move-result-object v5
 
-    .line 6057
+    .line 6061
     const-string v6, "\uac15\uc81c"
 
     invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -15536,7 +15536,7 @@
 
     const-string v6, "\uc885\ub8cc"
 
-    .line 6058
+    .line 6062
     invoke-virtual {v4, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v6
@@ -15551,7 +15551,7 @@
 
     if-eqz v6, :cond_7
 
-    .line 6059
+    .line 6063
     :cond_5
     invoke-virtual {v4, v7}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
@@ -15583,7 +15583,7 @@
     :cond_7
     move v4, v3
 
-    .line 6060
+    .line 6064
     :goto_3
     const-string v6, "force stop"
 
@@ -15593,7 +15593,7 @@
 
     if-eqz v6, :cond_9
 
-    .line 6061
+    .line 6065
     invoke-virtual {v5, v7}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v6
@@ -15634,7 +15634,7 @@
 
     return-object v0
 
-    .line 6071
+    .line 6075
     :cond_c
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -15656,7 +15656,7 @@
 
     if-eqz v2, :cond_d
 
-    .line 6072
+    .line 6076
     iget-boolean v3, v2, La/A;->h:Z
 
     if-eqz v3, :cond_d
@@ -15675,13 +15675,13 @@
 
     goto :goto_6
 
-    .line 6075
+    .line 6079
     :cond_e
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 6078
+    .line 6082
     iget-object v4, v2, La/A;->c:Ljava/lang/String;
 
     if-eqz v4, :cond_f
@@ -15696,7 +15696,7 @@
 
     if-eqz v4, :cond_f
 
-    .line 6079
+    .line 6083
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->isForbiddenAppInfoLabel(Ljava/lang/String;)Z
 
     move-result v4
@@ -15705,7 +15705,7 @@
 
     sget-object v4, Lcom/dualcore/teracookie/Automation;->CONFIRM_LABELS:[Ljava/lang/String;
 
-    .line 6080
+    .line 6084
     invoke-static {v3, v4}, Lcom/dualcore/teracookie/Automation;->matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
 
     move-result v4
@@ -15714,7 +15714,7 @@
 
     return-object v2
 
-    .line 6085
+    .line 6089
     :cond_f
     sget-object v4, Lcom/dualcore/teracookie/Automation;->CONFIRM_LABELS:[Ljava/lang/String;
 
@@ -15724,21 +15724,21 @@
 
     if-eqz v4, :cond_d
 
-    .line 6086
+    .line 6090
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->isForbiddenAppInfoLabel(Ljava/lang/String;)Z
 
     move-result v3
 
     if-nez v3, :cond_d
 
-    .line 6087
+    .line 6091
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->smallestClickableContainer(Ljava/util/List;La/A;)La/A;
 
     move-result-object v0
 
     if-eqz v0, :cond_10
 
-    .line 6088
+    .line 6092
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->smallestClickableContainer(Ljava/util/List;La/A;)La/A;
 
     move-result-object v2
@@ -15753,7 +15753,7 @@
 .method private static findLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
     .locals 3
 
-    .line 9639
+    .line 9645
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object p0
@@ -15764,7 +15764,7 @@
 
     return-object v0
 
-    .line 9643
+    .line 9649
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -15786,14 +15786,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 9644
+    .line 9650
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 9647
+    .line 9653
     :cond_2
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -15841,7 +15841,7 @@
 
     return-object v0
 
-    .line 5168
+    .line 5172
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -15863,7 +15863,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 5169
+    .line 5173
     iget-boolean v2, v1, La/A;->h:Z
 
     if-eqz v2, :cond_1
@@ -15874,7 +15874,7 @@
 
     goto :goto_0
 
-    .line 5172
+    .line 5176
     :cond_2
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
@@ -15888,7 +15888,7 @@
 
     goto :goto_0
 
-    .line 5177
+    .line 5181
     :cond_3
     iget-boolean v2, v1, La/A;->f:Z
 
@@ -15899,7 +15899,7 @@
     :cond_4
     if-nez v0, :cond_1
 
-    .line 5180
+    .line 5184
     invoke-virtual {v1}, La/A;->a()I
 
     move-result v2
@@ -15945,7 +15945,7 @@
     :cond_0
     mul-int/lit8 v1, p1, 0x6e
 
-    .line 8936
+    .line 8942
     div-int/lit16 v1, v1, 0x3e8
 
     const/16 v2, 0x28
@@ -15954,7 +15954,7 @@
 
     move-result v1
 
-    .line 8939
+    .line 8945
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -15977,14 +15977,14 @@
 
     if-eqz v3, :cond_1
 
-    .line 8940
+    .line 8946
     iget-boolean v4, v3, La/A;->h:Z
 
     if-nez v4, :cond_2
 
     goto :goto_0
 
-    .line 8943
+    .line 8949
     :cond_2
     iget-object v4, v3, La/A;->b:Ljava/lang/String;
 
@@ -15997,7 +15997,7 @@
     :cond_3
     iget-object v4, v3, La/A;->b:Ljava/lang/String;
 
-    .line 8944
+    .line 8950
     :goto_1
     const-string v5, "Image"
 
@@ -16017,7 +16017,7 @@
 
     goto :goto_0
 
-    .line 8947
+    .line 8953
     :cond_4
     iget v4, v3, La/A;->k:I
 
@@ -16025,7 +16025,7 @@
 
     sub-int/2addr v4, v5
 
-    .line 8948
+    .line 8954
     iget v5, v3, La/A;->l:I
 
     iget v6, v3, La/A;->j:I
@@ -16042,18 +16042,18 @@
 
     goto :goto_0
 
-    .line 8952
+    .line 8958
     :cond_5
     invoke-virtual {v3}, La/A;->a()I
 
     move-result v6
 
-    .line 8953
+    .line 8959
     invoke-virtual {v3}, La/A;->b()I
 
     move-result v7
 
-    .line 8955
+    .line 8961
     div-int/lit8 v8, p1, 0x2
 
     sub-int/2addr v6, v8
@@ -16073,7 +16073,7 @@
     :cond_6
     mul-int/lit8 v6, p2, 0x37
 
-    .line 8958
+    .line 8964
     div-int/lit8 v6, v6, 0x64
 
     if-lt v7, v6, :cond_1
@@ -16105,7 +16105,7 @@
 .method private static findResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
     .locals 5
 
-    .line 9656
+    .line 9662
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object p0
@@ -16116,7 +16116,7 @@
 
     return-object v0
 
-    .line 9660
+    .line 9666
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -16138,7 +16138,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 9661
+    .line 9667
     iget-boolean v2, v1, La/A;->h:Z
 
     if-eqz v2, :cond_1
@@ -16149,7 +16149,7 @@
 
     goto :goto_0
 
-    .line 9664
+    .line 9670
     :cond_2
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
@@ -16201,7 +16201,7 @@
         }
     .end annotation
 
-    .line 2416
+    .line 2420
     const-string v0, ""
 
     const-wide/16 v1, 0x0
@@ -16222,7 +16222,7 @@
 
     goto/16 :goto_2
 
-    .line 2421
+    .line 2425
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->hasVerifiedMBridgePlayableSkip(Ljava/util/List;)Z
 
@@ -16230,15 +16230,15 @@
 
     if-eqz v4, :cond_1
 
-    .line 2424
+    .line 2428
     sput-object v0, Lcom/dualcore/teracookie/Automation;->stallSignature:Ljava/lang/String;
 
-    .line 2425
+    .line 2429
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->stallSince:J
 
     return-object v3
 
-    .line 2432
+    .line 2436
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->hasRewardCountdown(Ljava/util/List;)Z
 
@@ -16248,18 +16248,18 @@
 
     return-object v3
 
-    .line 2435
+    .line 2439
     :cond_2
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->layoutSignature(Ljava/util/List;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 2436
+    .line 2440
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v4
 
-    .line 2437
+    .line 2441
     sget-object v6, Lcom/dualcore/teracookie/Automation;->stallSignature:Ljava/lang/String;
 
     invoke-virtual {v0, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -16268,15 +16268,15 @@
 
     if-nez v6, :cond_3
 
-    .line 2438
+    .line 2442
     sput-object v0, Lcom/dualcore/teracookie/Automation;->stallSignature:Ljava/lang/String;
 
-    .line 2439
+    .line 2443
     sput-wide v4, Lcom/dualcore/teracookie/Automation;->stallSince:J
 
     return-object v3
 
-    .line 2442
+    .line 2446
     :cond_3
     sget-wide v6, Lcom/dualcore/teracookie/Automation;->stallSince:J
 
@@ -16284,7 +16284,7 @@
 
     if-nez v0, :cond_4
 
-    .line 2443
+    .line 2447
     sput-wide v4, Lcom/dualcore/teracookie/Automation;->stallSince:J
 
     return-object v3
@@ -16298,7 +16298,7 @@
 
     if-ltz v0, :cond_e
 
-    .line 2446
+    .line 2450
     sget v0, Lcom/dualcore/teracookie/Automation;->stallTaps:I
 
     const/4 v1, 0x4
@@ -16310,15 +16310,15 @@
     :cond_5
     mul-int/lit8 v0, p1, 0x1e
 
-    .line 2449
+    .line 2453
     div-int/lit8 v0, v0, 0x64
 
     mul-int/lit8 v2, p2, 0x14
 
-    .line 2450
+    .line 2454
     div-int/lit8 v2, v2, 0x64
 
-    .line 2453
+    .line 2457
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v6
@@ -16341,7 +16341,7 @@
 
     if-eqz v8, :cond_6
 
-    .line 2454
+    .line 2458
     iget-boolean v9, v8, La/A;->h:Z
 
     if-eqz v9, :cond_6
@@ -16352,7 +16352,7 @@
 
     goto :goto_0
 
-    .line 2457
+    .line 2461
     :cond_7
     iget v9, v8, La/A;->k:I
 
@@ -16360,7 +16360,7 @@
 
     sub-int/2addr v9, v10
 
-    .line 2458
+    .line 2462
     iget v10, v8, La/A;->l:I
 
     iget v11, v8, La/A;->j:I
@@ -16375,7 +16375,7 @@
 
     goto :goto_0
 
-    .line 2463
+    .line 2467
     :cond_8
     div-int/lit8 v12, p1, 0x4
 
@@ -16387,7 +16387,7 @@
 
     goto :goto_0
 
-    .line 2466
+    .line 2470
     :cond_9
     invoke-virtual {v8}, La/A;->a()I
 
@@ -16415,7 +16415,7 @@
 
     goto :goto_0
 
-    .line 2472
+    .line 2476
     :cond_a
     invoke-virtual {v8}, La/A;->d()Ljava/lang/String;
 
@@ -16450,26 +16450,26 @@
     :cond_d
     if-eqz v3, :cond_e
 
-    .line 2481
+    .line 2485
     sget p0, Lcom/dualcore/teracookie/Automation;->stallTaps:I
 
     add-int/lit8 p0, p0, 0x1
 
     sput p0, Lcom/dualcore/teracookie/Automation;->stallTaps:I
 
-    .line 2482
+    .line 2486
     sput-wide v4, Lcom/dualcore/teracookie/Automation;->stallSince:J
 
     :cond_e
     :goto_1
     return-object v3
 
-    .line 2417
+    .line 2421
     :cond_f
     :goto_2
     sput-object v0, Lcom/dualcore/teracookie/Automation;->stallSignature:Ljava/lang/String;
 
-    .line 2418
+    .line 2422
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->stallSince:J
 
     return-object v3
@@ -16491,7 +16491,7 @@
 
     if-eqz p0, :cond_d
 
-    .line 1280
+    .line 1284
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -16504,7 +16504,7 @@
 
     goto/16 :goto_2
 
-    .line 1283
+    .line 1287
     :cond_0
     sget v1, Lcom/dualcore/teracookie/Automation;->mediaAdvanceTaps:I
 
@@ -16514,7 +16514,7 @@
 
     return-object v0
 
-    .line 1290
+    .line 1294
     :cond_1
     sget-wide v3, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
@@ -16529,25 +16529,25 @@
     :cond_2
     mul-int/lit8 v1, p1, 0x5
 
-    .line 1299
+    .line 1303
     div-int/lit8 v1, v1, 0x64
 
     mul-int/lit8 p1, p1, 0xb
 
-    .line 1300
+    .line 1304
     div-int/lit8 p1, p1, 0x64
 
     mul-int/lit8 v3, p2, 0x4d
 
-    .line 1301
+    .line 1305
     div-int/lit16 v3, v3, 0x3e8
 
     mul-int/lit8 p2, p2, 0x9
 
-    .line 1302
+    .line 1306
     div-int/lit8 p2, p2, 0x64
 
-    .line 1305
+    .line 1309
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v4
@@ -16570,7 +16570,7 @@
 
     if-eqz v6, :cond_3
 
-    .line 1312
+    .line 1316
     iget-boolean v7, v6, La/A;->h:Z
 
     if-eqz v7, :cond_3
@@ -16581,7 +16581,7 @@
 
     goto :goto_0
 
-    .line 1315
+    .line 1319
     :cond_4
     iget v7, v6, La/A;->k:I
 
@@ -16589,7 +16589,7 @@
 
     sub-int/2addr v7, v8
 
-    .line 1316
+    .line 1320
     iget v8, v6, La/A;->l:I
 
     iget v9, v6, La/A;->j:I
@@ -16613,13 +16613,13 @@
 
     goto :goto_0
 
-    .line 1324
+    .line 1328
     :cond_6
     invoke-virtual {v6}, La/A;->a()I
 
     move-result v9
 
-    .line 1325
+    .line 1329
     invoke-virtual {v6}, La/A;->b()I
 
     move-result v10
@@ -16638,7 +16638,7 @@
 
     goto :goto_0
 
-    .line 1330
+    .line 1334
     :cond_7
     invoke-virtual {v6}, La/A;->e()Ljava/lang/String;
 
@@ -16659,7 +16659,7 @@
     :cond_8
     const-string v9, ""
 
-    .line 1331
+    .line 1335
     :goto_1
     const-string v10, "close"
 
@@ -16687,7 +16687,7 @@
 
     const-string v10, "exit"
 
-    .line 1332
+    .line 1336
     invoke-virtual {v9, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v10
@@ -16704,7 +16704,7 @@
 
     goto :goto_0
 
-    .line 1338
+    .line 1342
     :cond_9
     invoke-virtual {v6}, La/A;->d()Ljava/lang/String;
 
@@ -16741,7 +16741,7 @@
     :cond_c
     if-eqz v0, :cond_d
 
-    .line 1348
+    .line 1352
     sget p0, Lcom/dualcore/teracookie/Automation;->mediaAdvanceTaps:I
 
     add-int/2addr p0, v2
@@ -16769,7 +16769,7 @@
 
     if-eqz p0, :cond_8
 
-    .line 1031
+    .line 1035
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -16785,15 +16785,15 @@
     :cond_0
     mul-int/lit8 v1, p1, 0x2d
 
-    .line 1034
+    .line 1038
     div-int/lit8 v1, v1, 0x64
 
     mul-int/lit8 v2, p2, 0x16
 
-    .line 1035
+    .line 1039
     div-int/lit8 v2, v2, 0x64
 
-    .line 1037
+    .line 1041
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -16814,7 +16814,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 1038
+    .line 1042
     iget-boolean v4, v3, La/A;->h:Z
 
     if-eqz v4, :cond_1
@@ -16825,13 +16825,13 @@
 
     goto :goto_0
 
-    .line 1041
+    .line 1045
     :cond_2
     invoke-virtual {v3}, La/A;->a()I
 
     move-result v4
 
-    .line 1042
+    .line 1046
     invoke-virtual {v3}, La/A;->b()I
 
     move-result v5
@@ -16846,7 +16846,7 @@
 
     goto :goto_0
 
-    .line 1046
+    .line 1050
     :cond_3
     invoke-virtual {v3}, La/A;->f()I
 
@@ -16862,7 +16862,7 @@
 
     goto :goto_0
 
-    .line 1051
+    .line 1055
     :cond_4
     invoke-virtual {v3}, La/A;->f()I
 
@@ -16882,7 +16882,7 @@
 
     goto :goto_0
 
-    .line 1054
+    .line 1058
     :cond_5
     invoke-virtual {v3}, La/A;->d()Ljava/lang/String;
 
@@ -16899,7 +16899,7 @@
     :cond_6
     if-eqz v0, :cond_7
 
-    .line 1057
+    .line 1061
     invoke-virtual {v3}, La/A;->c()I
 
     move-result v4
@@ -16936,7 +16936,7 @@
 
     if-eqz p0, :cond_11
 
-    .line 1094
+    .line 1098
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -16949,7 +16949,7 @@
 
     goto/16 :goto_5
 
-    .line 1097
+    .line 1101
     :cond_0
     sget-wide v1, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
@@ -16961,7 +16961,7 @@
 
     return-object v0
 
-    .line 1100
+    .line 1104
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->hasPangleContainer(Ljava/util/List;)Z
 
@@ -16974,17 +16974,17 @@
     :cond_2
     mul-int/lit8 v1, p1, 0xc
 
-    .line 1103
+    .line 1107
     div-int/lit8 v1, v1, 0x64
 
     sub-int v1, p1, v1
 
     mul-int/lit8 v2, p2, 0xf
 
-    .line 1104
+    .line 1108
     div-int/lit8 v2, v2, 0x64
 
-    .line 1107
+    .line 1111
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v3
@@ -17009,14 +17009,14 @@
 
     if-eqz v5, :cond_3
 
-    .line 1108
+    .line 1112
     iget-boolean v7, v5, La/A;->h:Z
 
     if-nez v7, :cond_4
 
     goto :goto_0
 
-    .line 1111
+    .line 1115
     :cond_4
     iget-object v7, v5, La/A;->c:Ljava/lang/String;
 
@@ -17031,7 +17031,7 @@
 
     move-result-object v6
 
-    .line 1112
+    .line 1116
     :goto_1
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
@@ -17041,7 +17041,7 @@
 
     goto :goto_0
 
-    .line 1115
+    .line 1119
     :cond_6
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -17059,7 +17059,7 @@
 
     goto :goto_0
 
-    .line 1118
+    .line 1122
     :cond_7
     iget v6, v5, La/A;->k:I
 
@@ -17067,7 +17067,7 @@
 
     sub-int/2addr v6, v7
 
-    .line 1119
+    .line 1123
     iget v7, v5, La/A;->l:I
 
     iget v8, v5, La/A;->j:I
@@ -17076,7 +17076,7 @@
 
     mul-int/lit8 v8, p1, 0x32
 
-    .line 1124
+    .line 1128
     div-int/lit16 v8, v8, 0x3e8
 
     const/16 v9, 0xa
@@ -17089,7 +17089,7 @@
 
     if-lt v7, v8, :cond_3
 
-    .line 1125
+    .line 1129
     div-int/lit8 v8, p1, 0x4
 
     if-gt v6, v8, :cond_3
@@ -17102,13 +17102,13 @@
 
     goto :goto_0
 
-    .line 1129
+    .line 1133
     :cond_8
     invoke-virtual {v5}, La/A;->a()I
 
     move-result v8
 
-    .line 1130
+    .line 1134
     invoke-virtual {v5}, La/A;->b()I
 
     move-result v9
@@ -17137,19 +17137,19 @@
     :cond_a
     if-nez v0, :cond_11
 
-    .line 1145
+    .line 1149
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->pangleDiagnosticDue()Z
 
     move-result p1
 
     if-eqz p1, :cond_11
 
-    .line 1147
+    .line 1151
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 1148
+    .line 1152
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -17172,14 +17172,14 @@
 
     if-eqz v3, :cond_b
 
-    .line 1149
+    .line 1153
     iget-boolean v4, v3, La/A;->h:Z
 
     if-nez v4, :cond_c
 
     goto :goto_2
 
-    .line 1152
+    .line 1156
     :cond_c
     iget v4, v3, La/A;->k:I
 
@@ -17187,19 +17187,19 @@
 
     sub-int/2addr v4, v5
 
-    .line 1153
+    .line 1157
     iget v5, v3, La/A;->l:I
 
     iget v7, v3, La/A;->j:I
 
     sub-int/2addr v5, v7
 
-    .line 1154
+    .line 1158
     invoke-virtual {v3}, La/A;->a()I
 
     move-result v7
 
-    .line 1155
+    .line 1159
     invoke-virtual {v3}, La/A;->b()I
 
     move-result v8
@@ -17219,7 +17219,7 @@
     :cond_d
     add-int/lit8 p2, p2, 0x1
 
-    .line 1160
+    .line 1164
     invoke-virtual {p1}, Ljava/lang/StringBuilder;->length()I
 
     move-result v9
@@ -17228,7 +17228,7 @@
 
     if-ge v9, v10, :cond_b
 
-    .line 1161
+    .line 1165
     invoke-virtual {p1}, Ljava/lang/StringBuilder;->length()I
 
     move-result v9
@@ -17245,7 +17245,7 @@
     :goto_3
     invoke-virtual {p1, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1162
+    .line 1166
     invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     const-string v4, "x"
@@ -17256,7 +17256,7 @@
 
     const-string v4, "@"
 
-    .line 1163
+    .line 1167
     invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {p1, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
@@ -17269,7 +17269,7 @@
 
     const-string v4, " id="
 
-    .line 1164
+    .line 1168
     invoke-virtual {p1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     iget-object v4, v3, La/A;->c:Ljava/lang/String;
@@ -17288,7 +17288,7 @@
 
     goto :goto_2
 
-    .line 1167
+    .line 1171
     :cond_10
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -17304,7 +17304,7 @@
 
     sget-wide v1, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
-    .line 1169
+    .line 1173
     invoke-static {v1, v2}, Lcom/dualcore/teracookie/Automation;->mayCloseNow(J)Z
 
     move-result p2
@@ -17315,7 +17315,7 @@
 
     invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1170
+    .line 1174
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->advancePageBudgetLeft()Z
 
     move-result p2
@@ -17336,7 +17336,7 @@
 
     move-result-object p0
 
-    .line 1167
+    .line 1171
     const-string p1, "TBHelper"
 
     invoke-static {p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -17368,7 +17368,7 @@
 
     goto :goto_1
 
-    .line 1488
+    .line 1492
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->findPangleCloseNode(Ljava/util/List;)La/A;
 
@@ -17381,15 +17381,15 @@
     :cond_1
     mul-int/lit8 v1, p1, 0x4b
 
-    .line 1494
+    .line 1498
     div-int/lit8 v1, v1, 0x64
 
     mul-int/lit8 v2, p2, 0x19
 
-    .line 1495
+    .line 1499
     div-int/lit8 v2, v2, 0x64
 
-    .line 1496
+    .line 1500
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -17412,14 +17412,14 @@
 
     if-eqz v4, :cond_2
 
-    .line 1497
+    .line 1501
     iget-boolean v5, v4, La/A;->h:Z
 
     if-nez v5, :cond_3
 
     goto :goto_0
 
-    .line 1500
+    .line 1504
     :cond_3
     iget v5, v4, La/A;->i:I
 
@@ -17429,7 +17429,7 @@
 
     div-int/lit8 v5, v5, 0x2
 
-    .line 1501
+    .line 1505
     iget v6, v4, La/A;->j:I
 
     iget v7, v4, La/A;->l:I
@@ -17438,14 +17438,14 @@
 
     div-int/lit8 v6, v6, 0x2
 
-    .line 1502
+    .line 1506
     iget v7, v4, La/A;->k:I
 
     iget v8, v4, La/A;->i:I
 
     sub-int/2addr v7, v8
 
-    .line 1503
+    .line 1507
     iget v8, v4, La/A;->l:I
 
     iget v9, v4, La/A;->j:I
@@ -17454,7 +17454,7 @@
 
     mul-int/lit8 v9, p1, 0x23
 
-    .line 1507
+    .line 1511
     div-int/lit16 v9, v9, 0x3e8
 
     const/16 v10, 0xa
@@ -17471,7 +17471,7 @@
 
     if-lt v8, v9, :cond_2
 
-    .line 1508
+    .line 1512
     div-int/lit8 v5, p1, 0x2
 
     if-gt v7, v5, :cond_2
@@ -17501,7 +17501,7 @@
 .method public static forceStopHost(Ljava/lang/Object;)Z
     .locals 14
 
-    .line 5689
+    .line 5693
     const-string v0, "}"
 
     const-string v1, "host_force_stop_failed"
@@ -17513,7 +17513,7 @@
 
     const-string v4, "event host_force_stop_tapped {\"x\":"
 
-    .line 5689
+    .line 5693
     instance-of v5, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v6, 0x0
@@ -17522,11 +17522,11 @@
 
     return v6
 
-    .line 5692
+    .line 5696
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 5693
+    .line 5697
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v5
@@ -17535,7 +17535,7 @@
 
     return v6
 
-    .line 5697
+    .line 5701
     :cond_1
     :try_start_0
     new-instance v5, Landroid/content/Intent;
@@ -17544,7 +17544,7 @@
 
     const-string v8, "package:com.dubox.drive"
 
-    .line 5698
+    .line 5702
     invoke-static {v8}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     move-result-object v8
@@ -17553,27 +17553,27 @@
 
     const/high16 v7, 0x10000000
 
-    .line 5699
+    .line 5703
     invoke-virtual {v5, v7}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
     const v7, 0x8000
 
-    .line 5700
+    .line 5704
     invoke-virtual {v5, v7}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 5701
+    .line 5705
     invoke-virtual {p0, v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
 
     const-wide/16 v7, 0x3a98
 
-    .line 5702
+    .line 5706
     invoke-static {p0, v7, v8}, Lcom/dualcore/teracookie/Automation;->awaitSettingsOpen(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
     move-result v5
 
     if-nez v5, :cond_3
 
-    .line 5703
+    .line 5707
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p0
@@ -17582,7 +17582,7 @@
 
     return v6
 
-    .line 5706
+    .line 5710
     :cond_2
     const-string p0, "app info did not open"
 
@@ -17590,7 +17590,7 @@
 
     return v6
 
-    .line 5709
+    .line 5713
     :cond_3
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -17600,7 +17600,7 @@
 
     return v6
 
-    .line 5716
+    .line 5720
     :cond_4
     new-instance v5, Lcom/dualcore/teracookie/Automation$10;
 
@@ -17612,24 +17612,24 @@
 
     invoke-static {v9, v10, v7, v8, v5}, Lcom/dualcore/teracookie/Automation;->awaitCondition(JJLcom/dualcore/teracookie/Automation$Condition;)Z
 
-    .line 5722
+    .line 5726
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->findForceStopButton(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
     move-result-object v5
 
     if-nez v5, :cond_5
 
-    .line 5724
+    .line 5728
     const-string v0, "force stop button not found"
 
     invoke-static {v1, v0}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 5725
+    .line 5729
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->leaveSettings(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     return v6
 
-    .line 5729
+    .line 5733
     :cond_5
     iget-boolean v9, v5, La/A;->g:Z
     :try_end_0
@@ -17642,27 +17642,27 @@
 
     if-nez v9, :cond_6
 
-    .line 5730
+    .line 5734
     :try_start_1
     const-string v0, "event host_force_stop_not_needed {}"
 
     invoke-static {v11, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 5731
+    .line 5735
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->leaveSettings(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     return v10
 
-    .line 5734
+    .line 5738
     :cond_6
     invoke-static {p0, v5}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
-    .line 5735
+    .line 5739
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 5736
+    .line 5740
     invoke-virtual {v5}, La/A;->a()I
 
     move-result v4
@@ -17685,10 +17685,10 @@
 
     move-result-object v4
 
-    .line 5735
+    .line 5739
     invoke-static {v11, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 5740
+    .line 5744
     new-instance v4, Lcom/dualcore/teracookie/Automation$11;
 
     invoke-direct {v4, p0}, Lcom/dualcore/teracookie/Automation$11;-><init>(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
@@ -17697,28 +17697,28 @@
 
     invoke-static {v12, v13, v7, v8, v4}, Lcom/dualcore/teracookie/Automation;->awaitCondition(JJLcom/dualcore/teracookie/Automation$Condition;)Z
 
-    .line 5746
+    .line 5750
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->findForceStopConfirm(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
     move-result-object v4
 
     if-nez v4, :cond_7
 
-    .line 5748
+    .line 5752
     const-string v0, "confirm button not found"
 
     invoke-static {v1, v0}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 5749
+    .line 5753
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->leaveSettings(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     return v6
 
-    .line 5752
+    .line 5756
     :cond_7
     invoke-static {p0, v4}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
-    .line 5755
+    .line 5759
     new-instance v4, Lcom/dualcore/teracookie/Automation$12;
 
     invoke-direct {v4, p0}, Lcom/dualcore/teracookie/Automation$12;-><init>(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
@@ -17727,14 +17727,14 @@
 
     invoke-static {v12, v13, v7, v8, v4}, Lcom/dualcore/teracookie/Automation;->awaitCondition(JJLcom/dualcore/teracookie/Automation$Condition;)Z
 
-    .line 5763
+    .line 5767
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->findForceStopButton(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
     move-result-object v4
 
     if-eqz v4, :cond_8
 
-    .line 5764
+    .line 5768
     iget-boolean v4, v4, La/A;->g:Z
 
     if-nez v4, :cond_8
@@ -17746,7 +17746,7 @@
     :cond_8
     move v4, v6
 
-    .line 5765
+    .line 5769
     :goto_0
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -17762,20 +17762,20 @@
 
     invoke-static {v11, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 5767
+    .line 5771
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->leaveSettings(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
-    .line 5768
+    .line 5772
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     move-result v3
 
     if-nez v3, :cond_9
 
-    .line 5769
+    .line 5773
     invoke-static {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->s(Landroid/content/Context;)Z
 
-    .line 5774
+    .line 5778
     :cond_9
     new-instance v3, Lcom/dualcore/teracookie/Automation$13;
 
@@ -17787,12 +17787,12 @@
 
     const-wide/16 v7, 0x61a8
 
-    .line 5779
+    .line 5783
     invoke-static {p0, v7, v8}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
     move-result p0
 
-    .line 5780
+    .line 5784
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -17819,7 +17819,7 @@
     :cond_a
     return v6
 
-    .line 5787
+    .line 5791
     :catch_0
     const-string p0, "exception"
 
@@ -17827,7 +17827,7 @@
 
     return v6
 
-    .line 5784
+    .line 5788
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -17845,7 +17845,7 @@
 
     const-string v1, "package:"
 
-    .line 5619
+    .line 5623
     instance-of v2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v3, 0x0
@@ -17862,11 +17862,11 @@
 
     goto/16 :goto_1
 
-    .line 5622
+    .line 5626
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 5624
+    .line 5628
     :try_start_0
     new-instance v2, Landroid/content/Intent;
 
@@ -17882,7 +17882,7 @@
 
     move-result-object v1
 
-    .line 5625
+    .line 5629
     invoke-static {v1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     move-result-object v1
@@ -17891,20 +17891,20 @@
 
     const/high16 v1, 0x10000000
 
-    .line 5626
+    .line 5630
     invoke-virtual {v2, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
     const v1, 0x8000
 
-    .line 5627
+    .line 5631
     invoke-virtual {v2, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 5628
+    .line 5632
     invoke-virtual {p0, v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
 
     const-wide/16 v1, 0x2ee0
 
-    .line 5629
+    .line 5633
     invoke-static {p0, v1, v2}, Lcom/dualcore/teracookie/Automation;->awaitSettingsOpen(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
     move-result v1
@@ -17916,7 +17916,7 @@
 
     if-nez v1, :cond_1
 
-    .line 5630
+    .line 5634
     :try_start_1
     const-string p0, "app info did not open"
 
@@ -17924,7 +17924,7 @@
 
     return v3
 
-    .line 5636
+    .line 5640
     :cond_1
     new-instance v1, Lcom/dualcore/teracookie/Automation$7;
 
@@ -17936,24 +17936,24 @@
 
     invoke-static {v4, v5, v6, v7, v1}, Lcom/dualcore/teracookie/Automation;->awaitCondition(JJLcom/dualcore/teracookie/Automation$Condition;)Z
 
-    .line 5641
+    .line 5645
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->findForceStopButton(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
     move-result-object v1
 
     if-nez v1, :cond_2
 
-    .line 5643
+    .line 5647
     const-string p1, "force stop button not found"
 
     invoke-static {v2, p1}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 5644
+    .line 5648
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->leaveSettings(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     return v3
 
-    .line 5647
+    .line 5651
     :cond_2
     iget-boolean v2, v1, La/A;->g:Z
     :try_end_1
@@ -17966,39 +17966,39 @@
 
     if-nez v2, :cond_3
 
-    .line 5648
+    .line 5652
     :try_start_2
     const-string p1, "event store_force_stop_not_needed {}"
 
     invoke-static {v9, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 5649
+    .line 5653
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->leaveSettings(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     return v8
 
-    .line 5652
+    .line 5656
     :cond_3
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
-    .line 5653
+    .line 5657
     new-instance v1, Lcom/dualcore/teracookie/Automation$8;
 
     invoke-direct {v1, p0}, Lcom/dualcore/teracookie/Automation$8;-><init>(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     invoke-static {v4, v5, v6, v7, v1}, Lcom/dualcore/teracookie/Automation;->awaitCondition(JJLcom/dualcore/teracookie/Automation$Condition;)Z
 
-    .line 5658
+    .line 5662
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->findForceStopConfirm(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
     move-result-object v1
 
     if-eqz v1, :cond_4
 
-    .line 5660
+    .line 5664
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
-    .line 5661
+    .line 5665
     new-instance v1, Lcom/dualcore/teracookie/Automation$9;
 
     invoke-direct {v1, p0}, Lcom/dualcore/teracookie/Automation$9;-><init>(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
@@ -18007,7 +18007,7 @@
 
     invoke-static {v4, v5, v6, v7, v1}, Lcom/dualcore/teracookie/Automation;->awaitCondition(JJLcom/dualcore/teracookie/Automation$Condition;)Z
 
-    .line 5668
+    .line 5672
     :cond_4
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->findForceStopButton(Lcom/dualcore/teracookie/RewardAccessibilityService;)La/A;
 
@@ -18015,7 +18015,7 @@
 
     if-eqz v1, :cond_5
 
-    .line 5669
+    .line 5673
     iget-boolean v1, v1, La/A;->g:Z
 
     if-nez v1, :cond_5
@@ -18025,7 +18025,7 @@
     :cond_5
     move v8, v3
 
-    .line 5670
+    .line 5674
     :goto_0
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -18051,7 +18051,7 @@
 
     if-eqz v8, :cond_6
 
-    .line 5673
+    .line 5677
     const-string v0, "com.android.vending"
 
     invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -18060,10 +18060,10 @@
 
     if-eqz p1, :cond_6
 
-    .line 5676
+    .line 5680
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->noteStoreForceStopped()V
 
-    .line 5678
+    .line 5682
     :cond_6
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->leaveSettings(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_2
@@ -18075,7 +18075,7 @@
     :catch_0
     return v3
 
-    .line 5681
+    .line 5685
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -18091,7 +18091,7 @@
 .method public static forceStopPlayStore(Ljava/lang/Object;)Z
     .locals 1
 
-    .line 5604
+    .line 5608
     const-string v0, "com.android.vending"
 
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->forceStopPackage(Ljava/lang/Object;Ljava/lang/String;)Z
@@ -18104,7 +18104,7 @@
 .method private static fullEmailFor(Landroid/content/SharedPreferences;Ljava/lang/String;)Ljava/lang/String;
     .locals 2
 
-    .line 8337
+    .line 8341
     :try_start_0
     invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
 
@@ -18132,7 +18132,7 @@
 
     check-cast v0, Ljava/util/Map$Entry;
 
-    .line 8338
+    .line 8342
     invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     move-result-object v0
@@ -18141,7 +18141,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 8339
+    .line 8343
     const-string v1, "storage_of_"
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -18155,12 +18155,12 @@
     :cond_1
     const/16 v1, 0xb
 
-    .line 8342
+    .line 8346
     invoke-virtual {v0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 8343
+    .line 8347
     invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
@@ -18181,7 +18181,7 @@
 
     return-object v0
 
-    .line 8350
+    .line 8354
     :catch_0
     :cond_2
     const-string p0, ""
@@ -18192,7 +18192,7 @@
 .method public static glass(Landroid/content/Context;)I
     .locals 2
 
-    .line 12152
+    .line 12158
     const-string v0, "tj_panel"
 
     const v1, 0x73ffffff
@@ -18221,7 +18221,7 @@
 
     return-wide v0
 
-    .line 7681
+    .line 7685
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -18243,7 +18243,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 7682
+    .line 7686
     iget-boolean v3, v2, La/A;->h:Z
 
     if-eqz v3, :cond_1
@@ -18260,7 +18260,7 @@
 
     goto :goto_0
 
-    .line 7685
+    .line 7689
     :cond_2
     const-string v3, "my_gold_num"
 
@@ -18272,7 +18272,7 @@
 
     goto :goto_0
 
-    .line 7688
+    .line 7692
     :cond_3
     sget-object v3, Lcom/dualcore/teracookie/Automation;->GOLD_NUM:Ljava/util/regex/Pattern;
 
@@ -18284,7 +18284,7 @@
 
     move-result-object v2
 
-    .line 7689
+    .line 7693
     invoke-virtual {v2}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v3
@@ -18293,7 +18293,7 @@
 
     const/4 p0, 0x1
 
-    .line 7691
+    .line 7695
     :try_start_0
     invoke-virtual {v2, p0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
@@ -18321,12 +18321,12 @@
 .method private static goldKey(Landroid/content/Context;)Ljava/lang/String;
     .locals 2
 
-    .line 7502
+    .line 7506
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 7503
+    .line 7507
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -18369,7 +18369,7 @@
 
     if-eqz p0, :cond_8
 
-    .line 10023
+    .line 10029
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -18382,7 +18382,7 @@
 
     goto/16 :goto_2
 
-    .line 10028
+    .line 10034
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -18410,14 +18410,14 @@
 
     if-eqz v3, :cond_1
 
-    .line 10029
+    .line 10035
     iget-boolean v5, v3, La/A;->h:Z
 
     if-nez v5, :cond_2
 
     goto :goto_0
 
-    .line 10032
+    .line 10038
     :cond_2
     iget v5, v3, La/A;->k:I
 
@@ -18425,7 +18425,7 @@
 
     sub-int/2addr v5, v6
 
-    .line 10033
+    .line 10039
     iget v6, v3, La/A;->l:I
 
     iget v7, v3, La/A;->j:I
@@ -18438,7 +18438,7 @@
 
     goto :goto_0
 
-    .line 10037
+    .line 10043
     :cond_3
     iget v7, v3, La/A;->i:I
 
@@ -18448,7 +18448,7 @@
 
     div-int/lit8 v7, v7, 0x2
 
-    .line 10038
+    .line 10044
     iget v8, v3, La/A;->j:I
 
     iget v9, v3, La/A;->l:I
@@ -18459,7 +18459,7 @@
 
     mul-int/lit8 v9, p1, 0x13
 
-    .line 10040
+    .line 10046
     div-int/lit8 v9, v9, 0x64
 
     if-gt v7, v9, :cond_1
@@ -18472,7 +18472,7 @@
 
     goto :goto_0
 
-    .line 10043
+    .line 10049
     :cond_4
     iget-object v7, v3, La/A;->b:Ljava/lang/String;
 
@@ -18485,7 +18485,7 @@
     :cond_5
     iget-object v3, v3, La/A;->b:Ljava/lang/String;
 
-    .line 10045
+    .line 10051
     :goto_1
     const-string v7, "Image"
 
@@ -18511,7 +18511,7 @@
 
     goto :goto_0
 
-    .line 10049
+    .line 10055
     :cond_6
     const-string v7, "View"
 
@@ -18560,7 +18560,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 12087
+    .line 12093
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -18569,7 +18569,7 @@
 
     goto :goto_0
 
-    .line 12091
+    .line 12097
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -18601,7 +18601,7 @@
 
     check-cast v1, Ljava/util/Map$Entry;
 
-    .line 12092
+    .line 12098
     invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     move-result-object v2
@@ -18622,7 +18622,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 12093
+    .line 12099
     invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v1
@@ -18648,7 +18648,7 @@
 .method private static hasForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
     .locals 2
 
-    .line 11681
+    .line 11687
     invoke-virtual {p0, p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
 
     move-result-object p0
@@ -18659,7 +18659,7 @@
 
     return p1
 
-    .line 11685
+    .line 11691
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -18680,7 +18680,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 11686
+    .line 11692
     iget-boolean v1, v0, La/A;->h:Z
 
     if-eqz v1, :cond_1
@@ -18710,7 +18710,7 @@
 .method private static hasForeignLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
     .locals 2
 
-    .line 9625
+    .line 9631
     invoke-virtual {p0, p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
 
     move-result-object p0
@@ -18721,7 +18721,7 @@
 
     return p1
 
-    .line 9629
+    .line 9635
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -18742,7 +18742,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 9630
+    .line 9636
     iget-boolean v1, v0, La/A;->h:Z
 
     if-eqz v1, :cond_1
@@ -18774,7 +18774,7 @@
 
     goto :goto_0
 
-    .line 551
+    .line 555
     :cond_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -18785,7 +18785,7 @@
 
     if-eqz p0, :cond_5
 
-    .line 552
+    .line 556
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -18794,7 +18794,7 @@
 
     goto :goto_2
 
-    .line 555
+    .line 559
     :cond_1
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -18816,7 +18816,7 @@
 
     if-eqz v1, :cond_2
 
-    .line 556
+    .line 560
     iget-boolean v2, v1, La/A;->h:Z
 
     if-eqz v2, :cond_2
@@ -18833,13 +18833,13 @@
 
     goto :goto_1
 
-    .line 559
+    .line 563
     :cond_3
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 560
+    .line 564
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -18856,7 +18856,7 @@
 
     goto :goto_1
 
-    .line 563
+    .line 567
     :cond_4
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->parseProgress(Ljava/lang/String;)[I
 
@@ -18866,7 +18866,7 @@
 
     const/4 v2, 0x1
 
-    .line 564
+    .line 568
     aget v1, v1, v2
 
     if-lez v1, :cond_2
@@ -18899,7 +18899,7 @@
 
     return v0
 
-    .line 1525
+    .line 1529
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -18921,14 +18921,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 1526
+    .line 1530
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 1529
+    .line 1533
     :cond_2
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
@@ -18944,7 +18944,7 @@
 
     const-string v3, "tt_full_reward_video_loading"
 
-    .line 1530
+    .line 1534
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v2
@@ -18955,14 +18955,14 @@
 
     const-string v2, "tt_video_ad_close_layout"
 
-    .line 1531
+    .line 1535
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v1
 
     if-eqz v1, :cond_1
 
-    .line 1535
+    .line 1539
     :cond_3
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->markPangleAdSeen()V
 
@@ -18991,7 +18991,7 @@
 
     return v0
 
-    .line 2492
+    .line 2496
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -19013,14 +19013,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 2493
+    .line 2497
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 2496
+    .line 2500
     :cond_2
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -19028,7 +19028,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 2497
+    .line 2501
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -19037,13 +19037,13 @@
 
     goto :goto_0
 
-    .line 2500
+    .line 2504
     :cond_3
     invoke-virtual {v1}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 2501
+    .line 2505
     const-string v3, "left to be rewarded"
 
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -19056,7 +19056,7 @@
 
     const-string v3, "watch the entire video"
 
-    .line 2502
+    .line 2506
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -19065,7 +19065,7 @@
 
     const-string v3, "you will not be rewarded"
 
-    .line 2503
+    .line 2507
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -19074,7 +19074,7 @@
 
     const-string v3, "have been rewarded"
 
-    .line 2504
+    .line 2508
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v2
@@ -19083,25 +19083,25 @@
 
     goto :goto_1
 
-    .line 2527
+    .line 2531
     :cond_4
     invoke-virtual {v1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 2528
+    .line 2532
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->isNumericCountdown(Ljava/lang/String;)Z
 
     move-result v2
 
     if-eqz v2, :cond_5
 
-    .line 2531
+    .line 2535
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->markRewardCountdownSeen()V
 
     return v4
 
-    .line 2534
+    .line 2538
     :cond_5
     const-string v2, "\ucd08"
 
@@ -19119,12 +19119,12 @@
 
     if-gt v1, v2, :cond_1
 
-    .line 2535
+    .line 2539
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->markRewardCountdownSeen()V
 
     return v4
 
-    .line 2510
+    .line 2514
     :cond_6
     :goto_1
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->markRewardCountdownSeen()V
@@ -19146,7 +19146,7 @@
         }
     .end annotation
 
-    .line 6119
+    .line 6123
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -19166,7 +19166,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 6120
+    .line 6124
     iget-object v0, v0, La/A;->a:Ljava/lang/String;
 
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->isSettingsPackage(Ljava/lang/String;)Z
@@ -19200,7 +19200,7 @@
 
     if-eqz p0, :cond_8
 
-    .line 9933
+    .line 9939
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -19213,7 +19213,7 @@
 
     goto/16 :goto_2
 
-    .line 9938
+    .line 9944
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -19241,14 +19241,14 @@
 
     if-eqz v3, :cond_1
 
-    .line 9939
+    .line 9945
     iget-boolean v5, v3, La/A;->h:Z
 
     if-nez v5, :cond_2
 
     goto :goto_0
 
-    .line 9942
+    .line 9948
     :cond_2
     iget v5, v3, La/A;->k:I
 
@@ -19256,7 +19256,7 @@
 
     sub-int/2addr v5, v6
 
-    .line 9943
+    .line 9949
     iget v6, v3, La/A;->l:I
 
     iget v7, v3, La/A;->j:I
@@ -19269,7 +19269,7 @@
 
     goto :goto_0
 
-    .line 9947
+    .line 9953
     :cond_3
     iget v7, v3, La/A;->i:I
 
@@ -19279,7 +19279,7 @@
 
     div-int/lit8 v7, v7, 0x2
 
-    .line 9948
+    .line 9954
     iget v8, v3, La/A;->j:I
 
     iget v9, v3, La/A;->l:I
@@ -19290,7 +19290,7 @@
 
     mul-int/lit8 v9, p1, 0x51
 
-    .line 9950
+    .line 9956
     div-int/lit8 v9, v9, 0x64
 
     if-lt v7, v9, :cond_1
@@ -19305,7 +19305,7 @@
 
     goto :goto_0
 
-    .line 9953
+    .line 9959
     :cond_4
     iget-object v7, v3, La/A;->b:Ljava/lang/String;
 
@@ -19318,7 +19318,7 @@
     :cond_5
     iget-object v3, v3, La/A;->b:Ljava/lang/String;
 
-    .line 9954
+    .line 9960
     :goto_1
     const-string v7, "Image"
 
@@ -19338,7 +19338,7 @@
 
     goto :goto_0
 
-    .line 9956
+    .line 9962
     :cond_6
     const-string v7, "View"
 
@@ -19395,7 +19395,7 @@
 
     if-eqz p0, :cond_2
 
-    .line 2394
+    .line 2398
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -19415,7 +19415,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 2395
+    .line 2399
     iget-boolean v4, v3, La/A;->h:Z
 
     if-eqz v4, :cond_0
@@ -19434,19 +19434,19 @@
 
     iget-object v3, v3, La/A;->c:Ljava/lang/String;
 
-    .line 2396
+    .line 2400
     invoke-virtual {v4, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
     if-eqz v3, :cond_0
 
-    .line 2397
+    .line 2401
     sget-boolean p0, Lcom/dualcore/teracookie/Automation;->mbridgePlayableSkipSeenThisAd:Z
 
     if-nez p0, :cond_1
 
-    .line 2398
+    .line 2402
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
     move-result-wide v3
@@ -19455,7 +19455,7 @@
 
     if-ltz p0, :cond_1
 
-    .line 2400
+    .line 2404
     :try_start_0
     const-string p0, "TBHelper"
 
@@ -19467,7 +19467,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 2402
+    .line 2406
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
     move-result-wide v3
@@ -19482,19 +19482,19 @@
 
     move-result-object v0
 
-    .line 2400
+    .line 2404
     invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 2407
+    .line 2411
     :catch_0
     :cond_1
     sput-boolean v2, Lcom/dualcore/teracookie/Automation;->mbridgePlayableSkipSeenThisAd:Z
 
     return v2
 
-    .line 2412
+    .line 2416
     :cond_2
     sget-boolean p0, Lcom/dualcore/teracookie/Automation;->mbridgePlayableSkipSeenThisAd:Z
 
@@ -19520,29 +19520,29 @@
 .method private static hhmm(J)Ljava/lang/String;
     .locals 5
 
-    .line 8854
+    .line 8860
     invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
 
     move-result-object v0
 
-    .line 8855
+    .line 8861
     invoke-virtual {v0, p0, p1}, Ljava/util/Calendar;->setTimeInMillis(J)V
 
     const/16 p0, 0xb
 
-    .line 8856
+    .line 8862
     invoke-virtual {v0, p0}, Ljava/util/Calendar;->get(I)I
 
     move-result p0
 
     const/16 p1, 0xc
 
-    .line 8857
+    .line 8863
     invoke-virtual {v0, p1}, Ljava/util/Calendar;->get(I)I
 
     move-result p1
 
-    .line 8858
+    .line 8864
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -19611,7 +19611,7 @@
 
     const/16 v0, 0x8
 
-    .line 13399
+    .line 13405
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setVisibility(I)V
 
     :cond_0
@@ -19621,37 +19621,37 @@
 .method public static hideAdFamilyLabel()V
     .locals 4
 
-    .line 3456
+    .line 3460
     sget-object v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelView:Landroid/view/View;
 
-    .line 3457
+    .line 3461
     sget-object v1, Lcom/dualcore/teracookie/Automation;->adFamilyLabelWindow:Landroid/view/WindowManager;
 
     const/4 v2, 0x0
 
-    .line 3458
+    .line 3462
     sput-object v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelView:Landroid/view/View;
 
-    .line 3459
+    .line 3463
     sput-object v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelText:Landroid/widget/TextView;
 
-    .line 3460
+    .line 3464
     sput-object v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelCard:Landroid/view/View;
 
-    .line 3461
+    .line 3465
     sput-object v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelWindow:Landroid/view/WindowManager;
 
     const/4 v2, 0x0
 
-    .line 3462
+    .line 3466
     sput-boolean v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
-    .line 3463
+    .line 3467
     const-string v2, ""
 
     sput-object v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3464
+    .line 3468
     sput-object v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
     if-eqz v0, :cond_1
@@ -19660,7 +19660,7 @@
 
     goto :goto_0
 
-    .line 3469
+    .line 3473
     :cond_0
     :try_start_0
     new-instance v2, Landroid/os/Handler;
@@ -19688,7 +19688,7 @@
 .method public static hideTouchMarkerAfterDelay()V
     .locals 4
 
-    .line 3675
+    .line 3679
     :try_start_0
     new-instance v0, Landroid/os/Handler;
 
@@ -19729,7 +19729,7 @@
 
     return v0
 
-    .line 6952
+    .line 6956
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -19751,14 +19751,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 6953
+    .line 6957
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_2
 
     goto :goto_0
 
-    .line 6956
+    .line 6960
     :cond_2
     iget-object v2, v1, La/A;->c:Ljava/lang/String;
 
@@ -19780,7 +19780,7 @@
 
     const-string v4, "/tv_search_bar"
 
-    .line 6957
+    .line 6961
     invoke-virtual {v2, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v2
@@ -19790,13 +19790,13 @@
     :cond_3
     return v3
 
-    .line 6960
+    .line 6964
     :cond_4
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 6961
+    .line 6965
     const-string v2, "TeraBox \ub0b4"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -19823,28 +19823,28 @@
 .method public static identifyAccount(Ljava/lang/Object;)V
     .locals 1
 
-    .line 8185
+    .line 8189
     const-string v0, ""
 
     sput-object v0, Lcom/dualcore/teracookie/Automation;->verifiedAccount:Ljava/lang/String;
 
-    .line 8186
+    .line 8190
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 8189
+    .line 8193
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 8193
+    .line 8197
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->backfillAccountPairings(Landroid/content/Context;)V
 
     const/4 v0, 0x4
 
-    .line 8194
+    .line 8198
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->readAccountId(Lcom/dualcore/teracookie/RewardAccessibilityService;I)Z
 
     move-result v0
@@ -19859,13 +19859,13 @@
 
     goto :goto_0
 
-    .line 8201
+    .line 8205
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     const/16 v0, 0x8
 
-    .line 8202
+    .line 8206
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->readAccountId(Lcom/dualcore/teracookie/RewardAccessibilityService;I)Z
 
     move-result v0
@@ -19880,7 +19880,7 @@
 
     goto :goto_0
 
-    .line 8205
+    .line 8209
     :cond_2
     const-string p0, "TBHelper"
 
@@ -19909,7 +19909,7 @@
 
     const/16 v1, 0x960
 
-    .line 9839
+    .line 9845
     invoke-static {p0, v0, v1}, Lcom/dualcore/teracookie/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
 
     move-result-object p0
@@ -19933,7 +19933,7 @@
 
     if-eqz p0, :cond_10
 
-    .line 9844
+    .line 9850
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -19942,7 +19942,7 @@
 
     goto/16 :goto_6
 
-    .line 9852
+    .line 9858
     :cond_0
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->hasCornerCloseIcon(Ljava/util/List;II)Z
 
@@ -19950,12 +19950,12 @@
 
     if-eqz v1, :cond_1
 
-    .line 9853
+    .line 9859
     const-string p0, "corner_x"
 
     return-object p0
 
-    .line 9858
+    .line 9864
     :cond_1
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->hasTopRightCloseIcon(Ljava/util/List;II)Z
 
@@ -19963,12 +19963,12 @@
 
     if-eqz p1, :cond_2
 
-    .line 9859
+    .line 9865
     const-string p0, "top_right_x"
 
     return-object p0
 
-    .line 9863
+    .line 9869
     :cond_2
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -19998,14 +19998,14 @@
 
     if-eqz v2, :cond_3
 
-    .line 9864
+    .line 9870
     iget-boolean v4, v2, La/A;->h:Z
 
     if-nez v4, :cond_4
 
     goto :goto_0
 
-    .line 9867
+    .line 9873
     :cond_4
     iget-object v4, v2, La/A;->b:Ljava/lang/String;
 
@@ -20020,7 +20020,7 @@
     :cond_5
     iget-object v4, v2, La/A;->b:Ljava/lang/String;
 
-    .line 9868
+    .line 9874
     :goto_1
     iget-object v6, v2, La/A;->c:Ljava/lang/String;
 
@@ -20031,7 +20031,7 @@
     :cond_6
     iget-object v5, v2, La/A;->c:Ljava/lang/String;
 
-    .line 9870
+    .line 9876
     :goto_2
     const-string v6, "WebView"
 
@@ -20056,7 +20056,7 @@
     :cond_7
     move v6, p1
 
-    .line 9875
+    .line 9881
     :goto_3
     const-string v8, "mbridge_vfpv"
 
@@ -20064,14 +20064,14 @@
 
     move-result v8
 
-    .line 9879
+    .line 9885
     const-string v9, "tt_video_reward_container"
 
     invoke-virtual {v5, v9}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v9
 
-    .line 9885
+    .line 9891
     const-string v10, "mbridge_sound_switch"
 
     invoke-virtual {v5, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -20082,7 +20082,7 @@
 
     const-string v10, "mbridge_top_control"
 
-    .line 9886
+    .line 9892
     invoke-virtual {v5, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v10
@@ -20091,7 +20091,7 @@
 
     const-string v10, "TextView"
 
-    .line 9887
+    .line 9893
     invoke-virtual {v4, v10}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v10
@@ -20100,7 +20100,7 @@
 
     const-string v10, "ImageView"
 
-    .line 9888
+    .line 9894
     invoke-virtual {v4, v10}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v10
@@ -20109,7 +20109,7 @@
 
     const-string v10, "Image"
 
-    .line 9889
+    .line 9895
     invoke-virtual {v4, v10}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v4
@@ -20121,7 +20121,7 @@
     :cond_8
     move v7, p1
 
-    .line 9894
+    .line 9900
     :cond_9
     :goto_4
     const-string v4, "mlc_pre_loader"
@@ -20134,7 +20134,7 @@
 
     if-nez p2, :cond_a
 
-    .line 9896
+    .line 9902
     const-string p2, "webview"
 
     goto :goto_5
@@ -20144,7 +20144,7 @@
 
     if-nez p2, :cond_b
 
-    .line 9898
+    .line 9904
     const-string p2, "mbridge"
 
     goto :goto_5
@@ -20154,7 +20154,7 @@
 
     if-nez p2, :cond_c
 
-    .line 9900
+    .line 9906
     const-string p2, "pangle"
 
     goto :goto_5
@@ -20166,7 +20166,7 @@
 
     move-object p2, v3
 
-    .line 9904
+    .line 9910
     :cond_d
     :goto_5
     iget-boolean v2, v2, La/A;->f:Z
@@ -20185,7 +20185,7 @@
 
     return-object v0
 
-    .line 9914
+    .line 9920
     :cond_e
     invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -20212,23 +20212,26 @@
 
     monitor-enter v0
 
-    .line 8623
+    .line 8627
     :try_start_0
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetBenefitEntryFailures()V
+
+    .line 8628
     sget-object v1, Lcom/dualcore/teracookie/Automation;->preparationWorker:Ljava/lang/Thread;
 
     const/4 v2, 0x0
 
-    .line 8624
+    .line 8629
     sput-object v2, Lcom/dualcore/teracookie/Automation;->preparationWorker:Ljava/lang/Thread;
 
     if-eqz v1, :cond_0
 
-    .line 8625
+    .line 8630
     invoke-virtual {v1}, Ljava/lang/Thread;->interrupt()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 8626
+    .line 8631
     :cond_0
     monitor-exit v0
 
@@ -20245,7 +20248,7 @@
 .method static isAccountExcluded(Landroid/content/Context;Ljava/lang/String;)Z
     .locals 8
 
-    .line 12734
+    .line 12740
     const-string v0, ""
 
     const/4 v1, 0x0
@@ -20262,7 +20265,7 @@
 
     goto/16 :goto_3
 
-    .line 12738
+    .line 12744
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -20277,7 +20280,7 @@
 
     if-eqz v2, :cond_8
 
-    .line 12739
+    .line 12745
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -20286,7 +20289,7 @@
 
     goto :goto_3
 
-    .line 12742
+    .line 12748
     :cond_1
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -20294,7 +20297,7 @@
 
     const/16 v3, 0x3a
 
-    .line 12744
+    .line 12750
     invoke-virtual {p1, v3}, Ljava/lang/String;->indexOf(I)I
 
     move-result v3
@@ -20305,19 +20308,19 @@
 
     add-int/2addr v3, v4
 
-    .line 12745
+    .line 12751
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
     move-result v5
 
     if-ge v3, v5, :cond_2
 
-    .line 12746
+    .line 12752
     invoke-virtual {p1, v3}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 12748
+    .line 12754
     :cond_2
     const-string v3, "\\|"
 
@@ -20334,7 +20337,7 @@
 
     aget-object v6, v2, v5
 
-    .line 12749
+    .line 12755
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
     move-result v7
@@ -20343,7 +20346,7 @@
 
     goto :goto_1
 
-    .line 12752
+    .line 12758
     :cond_3
     invoke-virtual {v6, p1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -20351,7 +20354,7 @@
 
     if-nez v7, :cond_7
 
-    .line 12753
+    .line 12759
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v7
@@ -20364,7 +20367,7 @@
 
     if-nez v7, :cond_7
 
-    .line 12754
+    .line 12760
     :cond_4
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
@@ -20381,7 +20384,7 @@
     :cond_5
     const-string v7, "@"
 
-    .line 12755
+    .line 12761
     invoke-virtual {p1, v7}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v7
@@ -20421,7 +20424,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 10690
+    .line 10696
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -20430,7 +20433,7 @@
 
     goto :goto_0
 
-    .line 10693
+    .line 10699
     :cond_0
     invoke-virtual {p1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -20445,7 +20448,7 @@
     :cond_1
     if-eqz p2, :cond_2
 
-    .line 10696
+    .line 10702
     invoke-virtual {p2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
@@ -20477,7 +20480,7 @@
         }
     .end annotation
 
-    .line 2293
+    .line 2297
     iget-object v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     const-string v1, ""
@@ -20491,7 +20494,7 @@
     :cond_0
     iget-object p0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
-    .line 2294
+    .line 2298
     :goto_0
     const-string v0, "MBRewardVideoActivity"
 
@@ -20505,7 +20508,7 @@
 
     const-string v0, "AppLovinFullscreenActivity"
 
-    .line 2295
+    .line 2299
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -20514,7 +20517,7 @@
 
     const-string v0, "VungleActivity"
 
-    .line 2296
+    .line 2300
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -20523,7 +20526,7 @@
 
     const-string v0, "TTRewardVideoActivity"
 
-    .line 2297
+    .line 2301
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -20532,7 +20535,7 @@
 
     const-string v0, "UnityAds"
 
-    .line 2298
+    .line 2302
     invoke-virtual {p0, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result p0
@@ -20541,7 +20544,7 @@
 
     goto :goto_3
 
-    .line 2301
+    .line 2305
     :cond_1
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -20563,14 +20566,14 @@
 
     if-eqz p1, :cond_2
 
-    .line 2302
+    .line 2306
     iget-boolean v0, p1, La/A;->h:Z
 
     if-nez v0, :cond_3
 
     goto :goto_1
 
-    .line 2305
+    .line 2309
     :cond_3
     iget-object v0, p1, La/A;->c:Ljava/lang/String;
 
@@ -20583,7 +20586,7 @@
     :cond_4
     iget-object p1, p1, La/A;->c:Ljava/lang/String;
 
-    .line 2306
+    .line 2310
     :goto_2
     const-string v0, "mbridge_tv_count"
 
@@ -20603,7 +20606,7 @@
 
     const-string v0, "tt_video_ad_"
 
-    .line 2307
+    .line 2311
     invoke-virtual {p1, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result p1
@@ -20638,7 +20641,7 @@
 
     if-eqz p0, :cond_7
 
-    .line 4720
+    .line 4724
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -20647,7 +20650,7 @@
 
     goto :goto_1
 
-    .line 4724
+    .line 4728
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -20673,18 +20676,18 @@
 
     if-eqz v2, :cond_1
 
-    .line 4725
+    .line 4729
     iget-object v4, v2, La/A;->c:Ljava/lang/String;
 
     if-nez v4, :cond_2
 
     goto :goto_0
 
-    .line 4728
+    .line 4732
     :cond_2
     iget-object v2, v2, La/A;->c:Ljava/lang/String;
 
-    .line 4729
+    .line 4733
     const-string v4, "adxBox"
 
     invoke-virtual {v2, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -20703,7 +20706,7 @@
 
     const-string v4, "adxButton"
 
-    .line 4730
+    .line 4734
     invoke-virtual {v2, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v4
@@ -20716,7 +20719,7 @@
     :cond_4
     const/16 v4, 0x2f
 
-    .line 4734
+    .line 4738
     invoke-virtual {v2, v4}, Ljava/lang/String;->lastIndexOf(I)I
 
     move-result v4
@@ -20733,7 +20736,7 @@
 
     move-result-object v2
 
-    .line 4735
+    .line 4739
     const-string v3, "close"
 
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -20752,7 +20755,7 @@
 
     const-string v3, "skip"
 
-    .line 4736
+    .line 4740
     invoke-virtual {v2, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -20785,7 +20788,7 @@
 .method public static isAdTooYoungToReturn()Z
     .locals 8
 
-    .line 2660
+    .line 2664
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->isOverlayPaused()Z
 
     move-result v0
@@ -20796,10 +20799,10 @@
 
     if-eqz v0, :cond_2
 
-    .line 2661
+    .line 2665
     sget-object v0, Lcom/dualcore/teracookie/Automation;->pausedOverlayService:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 2662
+    .line 2666
     :goto_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->isOverlayPaused()Z
 
@@ -20815,7 +20818,7 @@
 
     if-nez v4, :cond_1
 
-    .line 2663
+    .line 2667
     :cond_0
     invoke-static {v2, v3}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
@@ -20824,7 +20827,7 @@
     :cond_1
     return v1
 
-    .line 2667
+    .line 2671
     :cond_2
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
@@ -20836,12 +20839,12 @@
 
     if-gez v0, :cond_3
 
-    .line 2668
+    .line 2672
     invoke-static {v2, v3}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     return v1
 
-    .line 2671
+    .line 2675
     :cond_3
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
@@ -20853,7 +20856,7 @@
 
     if-gtz v0, :cond_4
 
-    .line 2672
+    .line 2676
     const-string v0, "event ad_return_guard {\"verdict\":\"no_start_time\"}"
 
     invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -20862,25 +20865,25 @@
 
     return v0
 
-    .line 2676
+    .line 2680
     :cond_4
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
 
-    .line 2677
+    .line 2681
     sget-wide v4, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
     sub-long v6, v2, v4
 
-    .line 2678
+    .line 2682
     invoke-static {v4, v5, v2, v3}, Lcom/dualcore/teracookie/AdTimingPolicy;->tooYoungToReturn(JJ)Z
 
     move-result v0
 
     if-eqz v0, :cond_5
 
-    .line 2680
+    .line 2684
     new-instance v2, Ljava/lang/StringBuilder;
 
     const-string v3, "event ad_return_guard {\"verdict\":\"young\",\"watchedMs\":"
@@ -20908,7 +20911,7 @@
 
     const/4 v0, 0x0
 
-    .line 11371
+    .line 11377
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -20933,7 +20936,7 @@
 
     const/4 v0, 0x0
 
-    .line 11550
+    .line 11556
     :try_start_0
     const-string v1, "com.alibaba.aliexpresshd"
 
@@ -20943,7 +20946,7 @@
 
     if-eqz p0, :cond_7
 
-    .line 11551
+    .line 11557
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -20952,7 +20955,7 @@
 
     goto :goto_2
 
-    .line 11557
+    .line 11563
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -20980,14 +20983,14 @@
 
     if-eqz v4, :cond_1
 
-    .line 11558
+    .line 11564
     iget-boolean v5, v4, La/A;->h:Z
 
     if-nez v5, :cond_2
 
     goto :goto_0
 
-    .line 11561
+    .line 11567
     :cond_2
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -20997,7 +21000,7 @@
 
     move-result-object v4
 
-    .line 11562
+    .line 11568
     const-string v5, "\ub9e4\uc77c \ucf54\uc778"
 
     invoke-virtual {v5, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -21012,7 +21015,7 @@
 
     goto :goto_1
 
-    .line 11564
+    .line 11570
     :cond_3
     const-string v5, "\uc624\ub298"
 
@@ -21026,7 +21029,7 @@
 
     goto :goto_1
 
-    .line 11566
+    .line 11572
     :cond_4
     const-string v5, "\u2713"
 
@@ -21076,7 +21079,7 @@
         }
     .end annotation
 
-    .line 4598
+    .line 4602
     invoke-static {p0}, Lcom/dualcore/teracookie/ScreenClassifier;->blankWebView(Ljava/util/List;)Z
 
     move-result p0
@@ -21093,13 +21096,13 @@
 
     return v0
 
-    .line 638
+    .line 642
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 639
+    .line 643
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -21116,13 +21119,13 @@
 
     goto :goto_0
 
-    .line 642
+    .line 646
     :cond_1
     invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
     move-result-object v1
 
-    .line 643
+    .line 647
     const-string v2, "claimed"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -21133,7 +21136,7 @@
 
     const-string v2, "received"
 
-    .line 644
+    .line 648
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
@@ -21142,7 +21145,7 @@
 
     const-string v1, "\uc218\ub839\uc644\ub8cc"
 
-    .line 645
+    .line 649
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
@@ -21151,7 +21154,7 @@
 
     const-string v1, "\uc218\ub839 \uc644\ub8cc"
 
-    .line 646
+    .line 650
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
@@ -21160,7 +21163,7 @@
 
     const-string v1, "\ubc1b\uae30 \uc644\ub8cc"
 
-    .line 647
+    .line 651
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
@@ -21169,7 +21172,7 @@
 
     const-string v1, "\uc644\ub8cc"
 
-    .line 648
+    .line 652
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p0
@@ -21233,7 +21236,7 @@
 
     return v0
 
-    .line 9136
+    .line 9142
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -21263,7 +21266,7 @@
 
     goto :goto_0
 
-    .line 9140
+    .line 9146
     :cond_2
     iget-object v5, v3, La/A;->c:Ljava/lang/String;
 
@@ -21276,7 +21279,7 @@
     :cond_3
     iget-object v5, v3, La/A;->c:Ljava/lang/String;
 
-    .line 9141
+    .line 9147
     :goto_1
     const-string v6, "/watch"
 
@@ -21297,13 +21300,13 @@
     :cond_4
     move v1, v4
 
-    .line 9144
+    .line 9150
     :cond_5
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 9145
+    .line 9151
     const-string v5, "\uc77c\uc77c \ud61c\ud0dd \uc81c\uacf5"
 
     invoke-virtual {v3, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -21314,7 +21317,7 @@
 
     const-string v5, "\uc601\uc0c1 \uc2dc\uccad ("
 
-    .line 9146
+    .line 9152
     invoke-virtual {v3, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -21355,7 +21358,7 @@
 
     if-eqz p0, :cond_8
 
-    .line 4364
+    .line 4368
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -21364,7 +21367,7 @@
 
     goto/16 :goto_3
 
-    .line 4369
+    .line 4373
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -21392,14 +21395,14 @@
 
     if-eqz v3, :cond_1
 
-    .line 4370
+    .line 4374
     iget-boolean v5, v3, La/A;->h:Z
 
     if-nez v5, :cond_2
 
     goto :goto_0
 
-    .line 4373
+    .line 4377
     :cond_2
     iget-object v5, v3, La/A;->c:Ljava/lang/String;
 
@@ -21412,7 +21415,7 @@
     :cond_3
     iget-object v5, v3, La/A;->c:Ljava/lang/String;
 
-    .line 4374
+    .line 4378
     :goto_1
     const-string v6, "interactive-html-stage"
 
@@ -21424,7 +21427,7 @@
 
     move v1, v4
 
-    .line 4377
+    .line 4381
     :cond_4
     iget-boolean v5, v3, La/A;->f:Z
 
@@ -21446,7 +21449,7 @@
 
     goto :goto_2
 
-    .line 4381
+    .line 4385
     :cond_5
     iget v5, v3, La/A;->k:I
 
@@ -21454,7 +21457,7 @@
 
     sub-int/2addr v5, v6
 
-    .line 4382
+    .line 4386
     iget v6, v3, La/A;->l:I
 
     iget v7, v3, La/A;->j:I
@@ -21473,7 +21476,7 @@
 
     if-gt v6, v8, :cond_1
 
-    .line 4384
+    .line 4388
     invoke-virtual {v3}, La/A;->a()I
 
     move-result v5
@@ -21519,7 +21522,7 @@
 
     return v0
 
-    .line 5911
+    .line 5915
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -21529,7 +21532,7 @@
 
     move-result-object p0
 
-    .line 5912
+    .line 5916
     sget-object v1, Lcom/dualcore/teracookie/Automation;->FORBIDDEN_LABELS:[Ljava/lang/String;
 
     array-length v2, v1
@@ -21541,7 +21544,7 @@
 
     aget-object v4, v1, v3
 
-    .line 5913
+    .line 5917
     invoke-virtual {v4}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
     move-result-object v4
@@ -21572,7 +21575,7 @@
 
     if-eqz p0, :cond_2
 
-    .line 5929
+    .line 5933
     const-string v1, "/button4"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
@@ -21583,7 +21586,7 @@
 
     goto :goto_0
 
-    .line 5932
+    .line 5936
     :cond_0
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->isForbiddenAppInfoLabel(Ljava/lang/String;)Z
 
@@ -21593,7 +21596,7 @@
 
     return v0
 
-    .line 5935
+    .line 5939
     :cond_1
     sget-object p0, Lcom/dualcore/teracookie/Automation;->FORCE_STOP_LABELS:[Ljava/lang/String;
 
@@ -21619,7 +21622,7 @@
         }
     .end annotation
 
-    .line 6978
+    .line 6982
     invoke-static {p0}, Lcom/dualcore/teracookie/ScreenClassifier;->goldCentreCheckIn(Ljava/util/List;)Z
 
     move-result p0
@@ -21642,7 +21645,7 @@
 
     if-eqz p0, :cond_6
 
-    .line 590
+    .line 594
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -21651,7 +21654,7 @@
 
     goto :goto_1
 
-    .line 595
+    .line 599
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -21679,20 +21682,20 @@
 
     if-eqz v3, :cond_1
 
-    .line 596
+    .line 600
     iget-boolean v5, v3, La/A;->h:Z
 
     if-nez v5, :cond_2
 
     goto :goto_0
 
-    .line 599
+    .line 603
     :cond_2
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 600
+    .line 604
     const-string v5, "\uc0c1\ud488 \uad50\ud658"
 
     invoke-virtual {v3, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -21703,7 +21706,7 @@
 
     move v1, v4
 
-    .line 603
+    .line 607
     :cond_3
     const-string v5, "\ub098\uc758 Gold"
 
@@ -21747,7 +21750,7 @@
 
     return v0
 
-    .line 4417
+    .line 4421
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -21759,7 +21762,7 @@
 
     move-result-object p0
 
-    .line 4418
+    .line 4422
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -21768,7 +21771,7 @@
 
     return v0
 
-    .line 4421
+    .line 4425
     :cond_1
     const-string v1, "launcher"
 
@@ -21790,7 +21793,7 @@
 
     const-string v1, "launcher3"
 
-    .line 4422
+    .line 4426
     invoke-virtual {p0, v1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v1
@@ -21799,7 +21802,7 @@
 
     goto/16 :goto_1
 
-    .line 4426
+    .line 4430
     :cond_2
     invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
@@ -22081,7 +22084,7 @@
 
     if-eqz p0, :cond_c
 
-    .line 4097
+    .line 4101
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -22095,7 +22098,7 @@
 
     move v2, v1
 
-    .line 4106
+    .line 4110
     :goto_0
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -22103,7 +22106,7 @@
 
     if-ge v1, v3, :cond_a
 
-    .line 4107
+    .line 4111
     invoke-interface {p0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v3
@@ -22112,20 +22115,20 @@
 
     if-eqz v3, :cond_9
 
-    .line 4108
+    .line 4112
     iget-boolean v4, v3, La/A;->h:Z
 
     if-nez v4, :cond_1
 
     goto :goto_2
 
-    .line 4111
+    .line 4115
     :cond_1
     iget-object v3, v3, La/A;->c:Ljava/lang/String;
 
     if-eqz v3, :cond_9
 
-    .line 4112
+    .line 4116
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
@@ -22134,7 +22137,7 @@
 
     goto :goto_2
 
-    .line 4115
+    .line 4119
     :cond_2
     const-string v4, "bg_statusbar"
 
@@ -22149,7 +22152,7 @@
 
     goto :goto_2
 
-    .line 4117
+    .line 4121
     :cond_3
     const-string v4, "search_text_foreground"
 
@@ -22161,7 +22164,7 @@
 
     goto :goto_1
 
-    .line 4119
+    .line 4123
     :cond_4
     const-string v4, "photoDecorate"
 
@@ -22173,7 +22176,7 @@
 
     goto :goto_1
 
-    .line 4121
+    .line 4125
     :cond_5
     const-string v4, "rb_trans_btn"
 
@@ -22185,7 +22188,7 @@
 
     goto :goto_1
 
-    .line 4123
+    .line 4127
     :cond_6
     const-string v4, "ivPremiumDiscount"
 
@@ -22197,7 +22200,7 @@
 
     goto :goto_1
 
-    .line 4125
+    .line 4129
     :cond_7
     const-string v4, "layout_search"
 
@@ -22209,7 +22212,7 @@
 
     goto :goto_1
 
-    .line 4127
+    .line 4131
     :cond_8
     const-string v4, "search_background_id"
 
@@ -22234,7 +22237,7 @@
 
     const/4 v0, 0x1
 
-    .line 4134
+    .line 4138
     :cond_b
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -22248,7 +22251,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4135
+    .line 4139
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result p0
@@ -22269,7 +22272,7 @@
 
     move-result-object p0
 
-    .line 4134
+    .line 4138
     const-string v1, "TBHelper"
 
     invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -22290,7 +22293,7 @@
         }
     .end annotation
 
-    .line 5310
+    .line 5314
     invoke-static {p0}, Lcom/dualcore/teracookie/ScreenClassifier;->hostLoadingDialog(Ljava/util/List;)Z
 
     move-result p0
@@ -22301,7 +22304,7 @@
 .method public static isHostedStorePage(Ljava/lang/Object;)Z
     .locals 5
 
-    .line 4244
+    .line 4248
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x0
@@ -22310,11 +22313,11 @@
 
     return v1
 
-    .line 4247
+    .line 4251
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 4249
+    .line 4253
     const-string v0, "com.android.vending"
 
     iget-object v2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
@@ -22327,7 +22330,7 @@
 
     return v1
 
-    .line 4252
+    .line 4256
     :cond_1
     iget-object v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
@@ -22342,7 +22345,7 @@
     :cond_2
     iget-object v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
-    .line 4253
+    .line 4257
     :goto_0
     const-string v3, "com.dubox.drive."
 
@@ -22354,20 +22357,20 @@
 
     return v1
 
-    .line 4256
+    .line 4260
     :cond_3
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->storeWasJustKilled()Z
 
     move-result v1
 
-    .line 4264
+    .line 4268
     new-instance v3, Ljava/lang/StringBuilder;
 
     const-string v4, "event hosted_store_probe {\"foreground\":\""
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 4265
+    .line 4269
     iget-object v4, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     if-nez v4, :cond_4
@@ -22400,7 +22403,7 @@
 
     move-result-object p0
 
-    .line 4264
+    .line 4268
     const-string v0, "TBHelper"
 
     invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -22411,7 +22414,7 @@
 .method public static isManualCheckPromoLabel(Ljava/lang/String;)Z
     .locals 1
 
-    .line 2904
+    .line 2908
     const-string v0, "\ucde8\uc18c"
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -22426,7 +22429,7 @@
 
     const/4 v0, 0x0
 
-    .line 7114
+    .line 7118
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -22455,7 +22458,7 @@
 
     return v0
 
-    .line 9247
+    .line 9253
     :cond_0
     const-string v1, "\uc751\ub2f5\ud558\uc9c0 \uc54a\uc74c"
 
@@ -22467,7 +22470,7 @@
 
     const-string v1, "isn\'t responding"
 
-    .line 9248
+    .line 9254
     invoke-virtual {p0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v1
@@ -22476,7 +22479,7 @@
 
     const-string v1, "keeps stopping"
 
-    .line 9249
+    .line 9255
     invoke-virtual {p0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result p0
@@ -22499,13 +22502,13 @@
 
     return v0
 
-    .line 2547
+    .line 2551
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 2548
+    .line 2552
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
     move-result v1
@@ -22522,7 +22525,7 @@
 
     goto :goto_1
 
-    .line 2551
+    .line 2555
     :cond_1
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -22530,7 +22533,7 @@
 
     add-int/lit8 v2, v1, -0x1
 
-    .line 2552
+    .line 2556
     invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
 
     move-result v2
@@ -22565,7 +22568,7 @@
     :goto_0
     if-ge v2, v1, :cond_6
 
-    .line 2560
+    .line 2564
     invoke-virtual {p0, v2}, Ljava/lang/String;->charAt(I)C
 
     move-result v3
@@ -22596,12 +22599,12 @@
 .method private static isOverlayPauseProtected()Z
     .locals 4
 
-    .line 3025
+    .line 3029
     sget-boolean v0, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
     if-nez v0, :cond_1
 
-    .line 3026
+    .line 3030
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v0
@@ -22630,7 +22633,7 @@
 .method public static isOverlayPaused()Z
     .locals 6
 
-    .line 2638
+    .line 2642
     sget-boolean v0, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
     const/4 v1, 0x0
@@ -22639,11 +22642,11 @@
 
     return v1
 
-    .line 2641
+    .line 2645
     :cond_0
     sget-object v0, Lcom/dualcore/teracookie/Automation;->pausedOverlayService:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 2642
+    .line 2646
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v2
@@ -22660,7 +22663,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 2646
+    .line 2650
     const-string v4, "com.dualcore.teracookie"
 
     iget-object v0, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
@@ -22671,11 +22674,11 @@
 
     if-nez v0, :cond_2
 
-    .line 2647
+    .line 2651
     :cond_1
     sput-boolean v1, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
-    .line 2648
+    .line 2652
     sput-boolean v1, Lcom/dualcore/teracookie/Automation;->pendingOverlayStopPrompt:Z
 
     return v1
@@ -22687,10 +22690,10 @@
 
     if-lez v0, :cond_3
 
-    .line 2652
+    .line 2656
     sput-boolean v1, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
-    .line 2653
+    .line 2657
     sput-boolean v1, Lcom/dualcore/teracookie/Automation;->pendingOverlayStopPrompt:Z
 
     return v1
@@ -22716,7 +22719,7 @@
 
     if-eqz p0, :cond_7
 
-    .line 6464
+    .line 6468
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -22725,7 +22728,7 @@
 
     goto :goto_1
 
-    .line 6468
+    .line 6472
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -22749,7 +22752,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 6469
+    .line 6473
     iget-boolean v3, v2, La/A;->h:Z
 
     if-eqz v3, :cond_1
@@ -22760,7 +22763,7 @@
 
     goto :goto_0
 
-    .line 6472
+    .line 6476
     :cond_2
     const-string v1, "com.dualcore.teracookie"
 
@@ -22782,12 +22785,12 @@
     :cond_4
     if-eqz v1, :cond_6
 
-    .line 6483
+    .line 6487
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
 
-    .line 6484
+    .line 6488
     sget-wide v4, Lcom/dualcore/teracookie/Automation;->lastOwnWindowLogAt:J
 
     sub-long v4, v2, v4
@@ -22798,10 +22801,10 @@
 
     if-ltz p0, :cond_5
 
-    .line 6485
+    .line 6489
     sput-wide v2, Lcom/dualcore/teracookie/Automation;->lastOwnWindowLogAt:J
 
-    .line 6487
+    .line 6491
     :try_start_0
     const-string p0, "TBHelper"
 
@@ -22815,7 +22818,7 @@
     :cond_5
     const-wide/16 v2, 0x1770
 
-    .line 6503
+    .line 6507
     invoke-static {v2, v3}, Lcom/dualcore/teracookie/Automation;->waitForForeignWindow(J)V
 
     :cond_6
@@ -22829,7 +22832,7 @@
 .method public static isPangleAdRecent()Z
     .locals 4
 
-    .line 1475
+    .line 1479
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->pangleAdSeenAt:J
 
     const-wide/16 v2, 0x0
@@ -22838,7 +22841,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 1476
+    .line 1480
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -22875,7 +22878,7 @@
         }
     .end annotation
 
-    .line 4059
+    .line 4063
     invoke-static {p0}, Lcom/dualcore/teracookie/ScreenClassifier;->pangleLoading(Ljava/util/List;)Z
 
     move-result p0
@@ -22898,7 +22901,7 @@
 
     if-eqz p0, :cond_5
 
-    .line 8899
+    .line 8905
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -22907,7 +22910,7 @@
 
     goto :goto_1
 
-    .line 8902
+    .line 8908
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->homeMarkersVisible(Ljava/util/List;)Z
 
@@ -22917,7 +22920,7 @@
 
     return v0
 
-    .line 8906
+    .line 8912
     :cond_1
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -22939,20 +22942,20 @@
 
     if-eqz v1, :cond_2
 
-    .line 8907
+    .line 8913
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_3
 
     goto :goto_0
 
-    .line 8910
+    .line 8916
     :cond_3
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 8911
+    .line 8917
     const-string v2, "\uc9c0\uae08 \ubcf4\uae30"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -22963,7 +22966,7 @@
 
     const-string v2, "\ud655\uc778"
 
-    .line 8912
+    .line 8918
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v2
@@ -22972,7 +22975,7 @@
 
     const-string v2, "\uc9c0\uae08 \uc5f4\uae30"
 
-    .line 8913
+    .line 8919
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v1
@@ -23003,7 +23006,7 @@
 
     if-eqz p1, :cond_5
 
-    .line 12717
+    .line 12723
     invoke-interface {p1}, Ljava/util/Set;->isEmpty()Z
 
     move-result v1
@@ -23012,7 +23015,7 @@
 
     if-eqz p0, :cond_5
 
-    .line 12718
+    .line 12724
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v1
@@ -23025,7 +23028,7 @@
 
     goto :goto_1
 
-    .line 12721
+    .line 12727
     :cond_0
     sget-object v1, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
@@ -23037,7 +23040,7 @@
 
     move-result-object p0
 
-    .line 12722
+    .line 12728
     invoke-interface {p1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
     move-result-object p1
@@ -23058,7 +23061,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 12723
+    .line 12729
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -23067,7 +23070,7 @@
 
     goto :goto_0
 
-    .line 12726
+    .line 12732
     :cond_2
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -23111,7 +23114,7 @@
         }
     .end annotation
 
-    .line 9751
+    .line 9757
     invoke-static {p0}, Lcom/dualcore/teracookie/ScreenClassifier;->rewardConfirmed(Ljava/util/List;)Z
 
     move-result p0
@@ -23126,7 +23129,7 @@
 
     if-eqz p0, :cond_2
 
-    .line 5805
+    .line 5809
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -23135,7 +23138,7 @@
 
     goto :goto_1
 
-    .line 5808
+    .line 5812
     :cond_0
     sget-object v1, Lcom/dualcore/teracookie/Automation;->SETTINGS_PACKAGES:[Ljava/lang/String;
 
@@ -23148,7 +23151,7 @@
 
     aget-object v4, v1, v3
 
-    .line 5809
+    .line 5813
     invoke-virtual {v4, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -23172,7 +23175,7 @@
 .method private static isSideMenuChrome(Ljava/lang/String;)Z
     .locals 6
 
-    .line 13366
+    .line 13372
     const-string v4, "\uc0c1\uc704 \uacc4\uc815"
 
     const-string v5, "switch account"
@@ -23200,10 +23203,10 @@
 
     if-ge v2, v4, :cond_2
 
-    .line 13370
+    .line 13376
     aget-object v4, v0, v2
 
-    .line 13371
+    .line 13377
     invoke-virtual {p0, v4}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v5
@@ -23227,7 +23230,7 @@
     :goto_1
     return v3
 
-    .line 13376
+    .line 13382
     :cond_2
     sget-object v0, Lcom/dualcore/teracookie/Automation;->STORAGE:Ljava/util/regex/Pattern;
 
@@ -23259,7 +23262,7 @@
 .method private static isStorageSharedWithOtherEmail(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
     .locals 6
 
-    .line 10716
+    .line 10722
     const-string v0, ""
 
     .line 0
@@ -23273,7 +23276,7 @@
 
     if-eqz p1, :cond_4
 
-    .line 10716
+    .line 10722
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
@@ -23282,14 +23285,14 @@
 
     goto/16 :goto_0
 
-    .line 10720
+    .line 10726
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 10721
+    .line 10727
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -23308,7 +23311,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 10722
+    .line 10728
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -23323,7 +23326,7 @@
 
     return v4
 
-    .line 10725
+    .line 10731
     :cond_1
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -23341,7 +23344,7 @@
 
     if-eqz v0, :cond_2
 
-    .line 10726
+    .line 10732
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -23356,7 +23359,7 @@
 
     return v4
 
-    .line 10729
+    .line 10735
     :cond_2
     invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
 
@@ -23383,7 +23386,7 @@
 
     check-cast v0, Ljava/util/Map$Entry;
 
-    .line 10730
+    .line 10736
     invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     move-result-object v1
@@ -23392,7 +23395,7 @@
 
     if-eqz v1, :cond_3
 
-    .line 10731
+    .line 10737
     const-string v2, "acct_of_"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -23413,12 +23416,12 @@
 
     const/16 v0, 0x8
 
-    .line 10732
+    .line 10738
     invoke-virtual {v1, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 10733
+    .line 10739
     invoke-static {p2, v0}, Lcom/dualcore/teracookie/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v0
@@ -23450,7 +23453,7 @@
 
     if-eqz p0, :cond_5
 
-    .line 4215
+    .line 4219
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -23459,7 +23462,7 @@
 
     goto :goto_1
 
-    .line 4220
+    .line 4224
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -23487,7 +23490,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 4221
+    .line 4225
     iget-boolean v5, v3, La/A;->h:Z
 
     if-eqz v5, :cond_1
@@ -23498,7 +23501,7 @@
 
     goto :goto_0
 
-    .line 4224
+    .line 4228
     :cond_2
     const-string v5, "com.android.vending"
 
@@ -23514,7 +23517,7 @@
 
     goto :goto_0
 
-    .line 4226
+    .line 4230
     :cond_3
     const-string v5, "com.dubox.drive"
 
@@ -23545,7 +23548,7 @@
 .method public static isStuckOnSameScreen(Ljava/lang/Object;)Z
     .locals 5
 
-    .line 7591
+    .line 7595
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x0
@@ -23554,24 +23557,24 @@
 
     return v1
 
-    .line 7594
+    .line 7598
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 7596
+    .line 7600
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object p0
 
-    .line 7597
+    .line 7601
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
     if-eqz p0, :cond_3
 
-    .line 7599
+    .line 7603
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -23593,7 +23596,7 @@
 
     goto :goto_0
 
-    .line 7603
+    .line 7607
     :cond_1
     iget v3, v2, La/A;->i:I
 
@@ -23611,7 +23614,7 @@
 
     iget v4, v2, La/A;->k:I
 
-    .line 7604
+    .line 7608
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
@@ -23620,7 +23623,7 @@
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    .line 7605
+    .line 7609
     iget-object v3, v2, La/A;->c:Ljava/lang/String;
 
     if-nez v3, :cond_2
@@ -23641,13 +23644,13 @@
 
     goto :goto_0
 
-    .line 7608
+    .line 7612
     :cond_3
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 7609
+    .line 7613
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -23656,7 +23659,7 @@
 
     return v1
 
-    .line 7612
+    .line 7616
     :cond_4
     sget-object v0, Lcom/dualcore/teracookie/Automation;->lastStuckSignature:Ljava/lang/String;
 
@@ -23668,7 +23671,7 @@
 
     if-eqz v0, :cond_5
 
-    .line 7613
+    .line 7617
     sget p0, Lcom/dualcore/teracookie/Automation;->stuckRepeats:I
 
     add-int/2addr p0, v2
@@ -23677,14 +23680,14 @@
 
     goto :goto_2
 
-    .line 7615
+    .line 7619
     :cond_5
     sput-object p0, Lcom/dualcore/teracookie/Automation;->lastStuckSignature:Ljava/lang/String;
 
-    .line 7616
+    .line 7620
     sput v2, Lcom/dualcore/teracookie/Automation;->stuckRepeats:I
 
-    .line 7618
+    .line 7622
     :goto_2
     sget p0, Lcom/dualcore/teracookie/Automation;->stuckRepeats:I
     :try_end_0
@@ -23712,7 +23715,7 @@
         }
     .end annotation
 
-    .line 9805
+    .line 9811
     invoke-static {p0}, Lcom/dualcore/teracookie/ScreenClassifier;->untaggedSurface(Ljava/util/List;)Z
 
     move-result p0
@@ -23723,7 +23726,7 @@
 .method public static isVungleAdRecent()Z
     .locals 4
 
-    .line 1456
+    .line 1460
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->vungleAdSeenAt:J
 
     const-wide/16 v2, 0x0
@@ -23732,7 +23735,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 1457
+    .line 1461
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
@@ -23759,7 +23762,7 @@
 .method public static isVungleCloseRecent()Z
     .locals 4
 
-    .line 1466
+    .line 1470
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->vungleCloseSeenAt:J
 
     const-wide/16 v2, 0x0
@@ -23768,7 +23771,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 1467
+    .line 1471
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
@@ -23807,7 +23810,7 @@
 
     const/16 v1, 0x960
 
-    .line 9821
+    .line 9827
     invoke-static {p0, v0, v1}, Lcom/dualcore/teracookie/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
 
     move-result-object p0
@@ -23836,7 +23839,7 @@
         }
     .end annotation
 
-    .line 9826
+    .line 9832
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->inertSurfaceKind(Ljava/util/List;II)Ljava/lang/String;
 
     move-result-object p0
@@ -23880,11 +23883,11 @@
 .method private static killHostInBackground(Landroid/content/Context;)V
     .locals 1
 
-    .line 13749
+    .line 13755
     :try_start_0
     const-string v0, "activity"
 
-    .line 13750
+    .line 13756
     invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p0
@@ -23893,12 +23896,12 @@
 
     if-eqz p0, :cond_0
 
-    .line 13752
+    .line 13758
     const-string v0, "com.dubox.drive"
 
     invoke-virtual {p0, v0}, Landroid/app/ActivityManager;->killBackgroundProcesses(Ljava/lang/String;)V
 
-    .line 13753
+    .line 13759
     const-string p0, "TBHelper"
 
     const-string v0, "event host_background_killed {}"
@@ -23915,7 +23918,7 @@
 .method public static knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
     .locals 14
 
-    .line 11980
+    .line 11986
     const-string v0, "account_id"
 
     const-string v1, ""
@@ -23926,12 +23929,12 @@
 
     if-nez p0, :cond_0
 
-    .line 11981
+    .line 11987
     new-array p0, v3, [Ljava/lang/String;
 
     return-object p0
 
-    .line 11984
+    .line 11990
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -23942,7 +23945,7 @@
 
     move-result-object v4
 
-    .line 11985
+    .line 11991
     invoke-virtual {v4}, Ljava/lang/String;->length()I
 
     move-result v5
@@ -23951,23 +23954,23 @@
 
     if-ge v5, v6, :cond_1
 
-    .line 11986
+    .line 11992
     new-array p0, v3, [Ljava/lang/String;
 
     return-object p0
 
-    .line 11992
+    .line 11998
     :cond_1
     invoke-static {p0, v0, v1}, Lcom/dualcore/teracookie/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 11993
+    .line 11999
     new-instance v5, Ljava/util/ArrayList;
 
     invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
 
-    .line 11995
+    .line 12001
     const-string v6, "\\|"
 
     invoke-virtual {v4, v6}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
@@ -23987,7 +23990,7 @@
 
     aget-object v10, v4, v7
 
-    .line 11996
+    .line 12002
     invoke-virtual {v10}, Ljava/lang/String;->isEmpty()Z
 
     move-result v11
@@ -23999,7 +24002,7 @@
     :cond_2
     const/16 v11, 0x2f
 
-    .line 11999
+    .line 12005
     invoke-virtual {v10, v11}, Ljava/lang/String;->indexOf(I)I
 
     move-result v11
@@ -24014,7 +24017,7 @@
 
     goto :goto_1
 
-    .line 12015
+    .line 12021
     :cond_3
     invoke-static {p0, v10}, Lcom/dualcore/teracookie/Automation;->isAccountExcluded(Landroid/content/Context;Ljava/lang/String;)Z
 
@@ -24024,7 +24027,7 @@
 
     goto :goto_1
 
-    .line 12019
+    .line 12025
     :cond_4
     invoke-virtual {v10, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -24032,21 +24035,21 @@
 
     if-nez v11, :cond_5
 
-    .line 12020
+    .line 12026
     invoke-static {p0, v10}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v11
 
     if-nez v11, :cond_5
 
-    .line 12021
+    .line 12027
     invoke-static {p0, v10}, Lcom/dualcore/teracookie/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v11
 
     if-nez v11, :cond_5
 
-    .line 12022
+    .line 12028
     invoke-static {p0, v10}, Lcom/dualcore/teracookie/Automation;->stageImpliedTotal(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v11
@@ -24055,7 +24058,7 @@
 
     goto :goto_1
 
-    .line 12026
+    .line 12032
     :cond_5
     invoke-virtual {v5, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -24070,7 +24073,7 @@
 
     goto :goto_0
 
-    .line 12031
+    .line 12037
     :cond_7
     invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
 
@@ -24081,7 +24084,7 @@
     :goto_3
     if-ltz v4, :cond_e
 
-    .line 12032
+    .line 12038
     invoke-virtual {v5, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v6
@@ -24090,7 +24093,7 @@
 
     const/16 v7, 0x3a
 
-    .line 12033
+    .line 12039
     invoke-virtual {v6, v7}, Ljava/lang/String;->indexOf(I)I
 
     move-result v7
@@ -24099,7 +24102,7 @@
 
     goto :goto_4
 
-    .line 12037
+    .line 12043
     :cond_8
     invoke-virtual {v6, v3, v7}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
@@ -24107,12 +24110,12 @@
 
     add-int/lit8 v7, v7, 0x1
 
-    .line 12038
+    .line 12044
     invoke-virtual {v6, v7}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v7
 
-    .line 12039
+    .line 12045
     invoke-virtual {v5, v10}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
 
     move-result v11
@@ -24121,13 +24124,13 @@
 
     goto :goto_4
 
-    .line 12043
+    .line 12049
     :cond_9
     invoke-static {p0, v10}, Lcom/dualcore/teracookie/Automation;->storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v12
 
-    .line 12044
+    .line 12050
     invoke-virtual {v12}, Ljava/lang/String;->isEmpty()Z
 
     move-result v13
@@ -24140,32 +24143,32 @@
 
     if-eqz v7, :cond_d
 
-    .line 12045
+    .line 12051
     invoke-static {p0, v10}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v7
 
-    .line 12046
+    .line 12052
     invoke-static {p0, v6}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v8
 
-    .line 12045
+    .line 12051
     invoke-static {v7, v8}, Ljava/lang/Math;->max(II)I
 
     move-result v7
 
-    .line 12047
+    .line 12053
     invoke-static {p0, v6}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v8
 
     if-le v7, v8, :cond_a
 
-    .line 12048
+    .line 12054
     invoke-static {p0, v6, v7}, Lcom/dualcore/teracookie/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
 
-    .line 12050
+    .line 12056
     :cond_a
     invoke-static {p0, v10}, Lcom/dualcore/teracookie/Automation;->accountDoneToday(Landroid/content/Context;Ljava/lang/String;)Z
 
@@ -24173,10 +24176,10 @@
 
     if-eqz v7, :cond_b
 
-    .line 12051
+    .line 12057
     invoke-static {p0, v6}, Lcom/dualcore/teracookie/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
 
-    .line 12053
+    .line 12059
     :cond_b
     invoke-virtual {v10, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -24184,7 +24187,7 @@
 
     if-eqz v7, :cond_c
 
-    .line 12054
+    .line 12060
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v1
@@ -24201,7 +24204,7 @@
 
     move-object v1, v6
 
-    .line 12057
+    .line 12063
     :cond_c
     invoke-virtual {v5, v11}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
@@ -24216,12 +24219,12 @@
     :cond_e
     if-eqz v8, :cond_11
 
-    .line 12062
+    .line 12068
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 12063
+    .line 12069
     invoke-virtual {v5}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
@@ -24241,14 +24244,14 @@
 
     check-cast v4, Ljava/lang/String;
 
-    .line 12064
+    .line 12070
     invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     goto :goto_5
 
-    .line 12066
+    .line 12072
     :cond_f
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
 
@@ -24256,10 +24259,10 @@
 
     if-lez v1, :cond_10
 
-    .line 12067
+    .line 12073
     invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 12069
+    .line 12075
     :cond_10
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -24269,7 +24272,7 @@
 
     move-result-object p0
 
-    .line 12070
+    .line 12076
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -24280,7 +24283,7 @@
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 12072
+    .line 12078
     :cond_11
     new-array p0, v3, [Ljava/lang/String;
 
@@ -24294,7 +24297,7 @@
 
     return-object p0
 
-    .line 12074
+    .line 12080
     :catch_0
     new-array p0, v3, [Ljava/lang/String;
 
@@ -24304,14 +24307,14 @@
 .method public static lastBenefitsTreeWasEmpty()Z
     .locals 1
 
-    .line 6535
+    .line 6539
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentNodes()Ljava/util/List;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    .line 6536
+    .line 6540
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result v0
@@ -24336,7 +24339,7 @@
 .method private static lastRound(Landroid/content/Context;)I
     .locals 0
 
-    .line 13413
+    .line 13419
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->eventSnapshot(Landroid/content/Context;)Lcom/dualcore/teracookie/Automation$EventSnapshot;
 
     move-result-object p0
@@ -24349,7 +24352,7 @@
 .method public static lastWatchDurationMs()J
     .locals 4
 
-    .line 2707
+    .line 2711
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->adStartForLoadCheck:J
 
     const-wide/16 v2, 0x0
@@ -24362,7 +24365,7 @@
 
     return-wide v0
 
-    .line 2711
+    .line 2715
     :cond_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -24376,7 +24379,7 @@
 .method private static latestProgress(Landroid/content/Context;)Ljava/lang/String;
     .locals 0
 
-    .line 11948
+    .line 11954
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->eventSnapshot(Landroid/content/Context;)Lcom/dualcore/teracookie/Automation$EventSnapshot;
 
     move-result-object p0
@@ -24389,7 +24392,7 @@
 .method private static launchHostCleanTask(Landroid/content/Context;)Z
     .locals 4
 
-    .line 6277
+    .line 6281
     const-string v0, "TBHelper"
 
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
@@ -24410,7 +24413,7 @@
 
     return v2
 
-    .line 6279
+    .line 6283
     :cond_0
     :try_start_0
     invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
@@ -24419,14 +24422,14 @@
 
     const-string v3, "com.dubox.drive"
 
-    .line 6280
+    .line 6284
     invoke-virtual {v1, v3}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
 
     move-result-object v1
 
     if-nez v1, :cond_1
 
-    .line 6282
+    .line 6286
     const-string p0, "event host_clean_task_failed {\"detail\":\"no launch intent\"}"
 
     invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -24436,18 +24439,18 @@
     :cond_1
     const/high16 v3, 0x14200000
 
-    .line 6287
+    .line 6291
     invoke-virtual {v1, v3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
     const v3, 0x8000
 
-    .line 6288
+    .line 6292
     invoke-virtual {v1, v3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 6289
+    .line 6293
     invoke-virtual {p0, v1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
-    .line 6290
+    .line 6294
     const-string p0, "event host_relaunched_clean_task {}"
 
     invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -24458,7 +24461,7 @@
 
     return p0
 
-    .line 6293
+    .line 6297
     :catch_0
     const-string p0, "event host_clean_task_failed {\"detail\":\"rejected\"}"
 
@@ -24470,7 +24473,7 @@
 .method private static launchHostForeground(Landroid/content/Context;)Z
     .locals 4
 
-    .line 10099
+    .line 10105
     const-string v0, "TBHelper"
 
     const/4 v1, 0x0
@@ -24482,14 +24485,14 @@
 
     const-string v3, "com.dubox.drive"
 
-    .line 10100
+    .line 10106
     invoke-virtual {v2, v3}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
 
     move-result-object v2
 
     if-nez v2, :cond_0
 
-    .line 10102
+    .line 10108
     const-string p0, "event host_foreground_launch_failed {\"detail\":\"no launch intent\"}"
 
     invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -24499,10 +24502,10 @@
     :cond_0
     const/high16 v3, 0x10000000
 
-    .line 10106
+    .line 10112
     invoke-virtual {v2, v3}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 10107
+    .line 10113
     invoke-virtual {p0, v2}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -24511,7 +24514,7 @@
 
     return p0
 
-    .line 10110
+    .line 10116
     :catch_0
     const-string p0, "event host_foreground_launch_failed {\"detail\":\"rejected\"}"
 
@@ -24532,12 +24535,12 @@
         }
     .end annotation
 
-    .line 2569
+    .line 2573
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 2570
+    .line 2574
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result v1
@@ -24548,7 +24551,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 2571
+    .line 2575
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -24570,7 +24573,7 @@
 
     goto :goto_0
 
-    .line 2575
+    .line 2579
     :cond_0
     iget v2, v1, La/A;->i:I
 
@@ -24588,7 +24591,7 @@
 
     iget v3, v1, La/A;->k:I
 
-    .line 2576
+    .line 2580
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
@@ -24603,7 +24606,7 @@
 
     goto :goto_0
 
-    .line 2578
+    .line 2582
     :cond_1
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -24628,7 +24631,7 @@
 
     return-void
 
-    .line 13007
+    .line 13013
     :cond_0
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -24656,14 +24659,14 @@
 
     if-eqz v2, :cond_2
 
-    .line 13008
+    .line 13014
     iget-boolean v3, v2, La/A;->h:Z
 
     if-nez v3, :cond_3
 
     goto :goto_1
 
-    .line 13011
+    .line 13017
     :cond_3
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -24673,7 +24676,7 @@
 
     move-result-object v2
 
-    .line 13012
+    .line 13018
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -24682,7 +24685,7 @@
 
     goto :goto_1
 
-    .line 13015
+    .line 13021
     :cond_4
     const-string v3, "@"
 
@@ -24700,12 +24703,12 @@
 
     if-nez v3, :cond_5
 
-    .line 13016
+    .line 13022
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 13017
+    .line 13023
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -24718,12 +24721,12 @@
 
     if-nez v3, :cond_1
 
-    .line 13018
+    .line 13024
     invoke-static {p0, v2, v1}, Lcom/dualcore/teracookie/Automation;->rememberAccountName(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
-    .line 13021
+    .line 13027
     :cond_5
     invoke-virtual {v2}, Ljava/lang/String;->length()I
 
@@ -24751,7 +24754,7 @@
 
     if-ge v0, v1, :cond_0
 
-    .line 11634
+    .line 11640
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -24761,12 +24764,12 @@
 
     const/4 v1, 0x1
 
-    .line 11635
+    .line 11641
     invoke-virtual {p0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
     const-wide/16 v1, 0x4b0
 
-    .line 11637
+    .line 11643
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
@@ -24776,7 +24779,7 @@
 
     goto :goto_0
 
-    .line 11640
+    .line 11646
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -24799,12 +24802,12 @@
 
     const/4 v0, 0x1
 
-    .line 6130
+    .line 6134
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
     const-wide/16 v0, 0x4b0
 
-    .line 6132
+    .line 6136
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
 
     return-void
@@ -24813,7 +24816,7 @@
 .method public static line(Landroid/content/Context;)I
     .locals 2
 
-    .line 12134
+    .line 12140
     const-string v0, "tj_line"
 
     const v1, -0xcfc6b5
@@ -24836,7 +24839,7 @@
 .method public static loadRetryAllowedThisRound()Z
     .locals 3
 
-    .line 2766
+    .line 2770
     sget-object v0, Lcom/dualcore/teracookie/Automation;->loadRetryCountThisRound:Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
@@ -24851,7 +24854,7 @@
 
     return v0
 
-    .line 2769
+    .line 2773
     :cond_0
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
 
@@ -24863,7 +24866,7 @@
 .method public static loadRetryCount()I
     .locals 1
 
-    .line 2795
+    .line 2799
     sget-object v0, Lcom/dualcore/teracookie/Automation;->loadRetries:Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
@@ -24878,7 +24881,7 @@
 
     const/16 v0, 0x40
 
-    .line 11154
+    .line 11160
     invoke-virtual {p0, v0}, Ljava/lang/String;->indexOf(I)I
 
     move-result v0
@@ -24887,7 +24890,7 @@
 
     const/4 v1, 0x0
 
-    .line 11155
+    .line 11161
     invoke-virtual {p0, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object p0
@@ -24899,7 +24902,7 @@
 .method private static log(Ljava/lang/String;Ljava/lang/String;)V
     .locals 2
 
-    .line 9707
+    .line 9713
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "event "
@@ -24934,7 +24937,7 @@
 
     const-string v0, "event ad_load_failed_retrying {\"watchedMs\":"
 
-    .line 3738
+    .line 3742
     :try_start_0
     const-string v1, "TBHelper"
 
@@ -24963,7 +24966,7 @@
 .method private static logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
     .locals 8
 
-    .line 11586
+    .line 11592
     :try_start_0
     const-string v0, "com.alibaba.aliexpresshd"
 
@@ -24973,14 +24976,14 @@
 
     if-eqz v0, :cond_0
 
-    .line 11587
+    .line 11593
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
 
     if-eqz v1, :cond_1
 
-    .line 11588
+    .line 11594
     :cond_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -24995,13 +24998,13 @@
 
     goto :goto_0
 
-    .line 11590
+    .line 11596
     :cond_2
     invoke-interface {v0}, Ljava/util/List;->size()I
 
     move-result v2
 
-    .line 11591
+    .line 11597
     :goto_0
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -25009,7 +25012,7 @@
 
     if-eqz v0, :cond_a
 
-    .line 11594
+    .line 11600
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -25032,14 +25035,14 @@
 
     if-eqz v5, :cond_3
 
-    .line 11595
+    .line 11601
     iget-boolean v6, v5, La/A;->h:Z
 
     if-nez v6, :cond_4
 
     goto :goto_1
 
-    .line 11598
+    .line 11604
     :cond_4
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -25049,7 +25052,7 @@
 
     move-result-object v5
 
-    .line 11599
+    .line 11605
     invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
 
     move-result v6
@@ -25058,7 +25061,7 @@
 
     goto :goto_1
 
-    .line 11602
+    .line 11608
     :cond_5
     invoke-virtual {v5}, Ljava/lang/String;->length()I
 
@@ -25086,7 +25089,7 @@
 
     goto :goto_1
 
-    .line 11605
+    .line 11611
     :cond_6
     const-string v6, ".png_"
 
@@ -25106,7 +25109,7 @@
 
     goto :goto_1
 
-    .line 11608
+    .line 11614
     :cond_7
     invoke-virtual {v5}, Ljava/lang/String;->length()I
 
@@ -25116,7 +25119,7 @@
 
     if-le v6, v7, :cond_8
 
-    .line 11609
+    .line 11615
     invoke-virtual {v5, v1, v7}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v5
@@ -25124,7 +25127,7 @@
     :cond_8
     if-lez v4, :cond_9
 
-    .line 11612
+    .line 11618
     const-string v6, " | "
 
     invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -25134,7 +25137,7 @@
 
     const/16 v7, 0x27
 
-    .line 11614
+    .line 11620
     invoke-virtual {v5, v6, v7}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
 
     move-result-object v5
@@ -25161,7 +25164,7 @@
 
     if-lt v4, v5, :cond_3
 
-    .line 11621
+    .line 11627
     :cond_a
     iget-object v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
     :try_end_0
@@ -25179,7 +25182,7 @@
     :try_start_1
     iget-object v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
-    .line 11622
+    .line 11628
     :goto_2
     iget-object v4, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
@@ -25190,7 +25193,7 @@
     :cond_c
     iget-object v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
-    .line 11623
+    .line 11629
     :goto_3
     const-string p0, "TBHelper"
 
@@ -25247,7 +25250,7 @@
 .method public static logEarlyCloseProbe(JZ)V
     .locals 2
 
-    .line 6620
+    .line 6624
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "event ad_early_close_probe {\"elapsedMs\":"
@@ -25280,25 +25283,25 @@
 .method private static logSpentSnapshot(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
     .locals 7
 
-    .line 8778
+    .line 8784
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
 
-    .line 8779
+    .line 8785
     const-string v1, ""
 
     const/4 v2, 0x0
 
     if-eqz v0, :cond_5
 
-    .line 8783
+    .line 8789
     invoke-interface {v0}, Ljava/util/List;->size()I
 
     move-result v3
 
-    .line 8784
+    .line 8790
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -25319,7 +25322,7 @@
 
     if-eqz v4, :cond_0
 
-    .line 8785
+    .line 8791
     iget-boolean v5, v4, La/A;->h:Z
 
     if-eqz v5, :cond_0
@@ -25336,13 +25339,13 @@
 
     goto :goto_0
 
-    .line 8788
+    .line 8794
     :cond_1
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v5
 
-    .line 8789
+    .line 8795
     invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
 
     move-result v6
@@ -25351,7 +25354,7 @@
 
     goto :goto_0
 
-    .line 8792
+    .line 8798
     :cond_2
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
@@ -25359,21 +25362,21 @@
 
     if-eqz v6, :cond_3
 
-    .line 8793
+    .line 8799
     sget-object v6, Lcom/dualcore/teracookie/Automation;->PROGRESS:Ljava/util/regex/Pattern;
 
     invoke-virtual {v6, v5}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
     move-result-object v5
 
-    .line 8794
+    .line 8800
     invoke-virtual {v5}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v6
 
     if-eqz v6, :cond_3
 
-    .line 8795
+    .line 8801
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -25402,7 +25405,7 @@
 
     move-result-object v1
 
-    .line 8798
+    .line 8804
     :cond_3
     iget-object v5, v4, La/A;->d:Ljava/lang/String;
 
@@ -25428,7 +25431,7 @@
     :cond_5
     move v3, v2
 
-    .line 8803
+    .line 8809
     :cond_6
     const-string v0, "TBHelper"
 
@@ -25464,7 +25467,7 @@
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 8806
+    .line 8812
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v3
@@ -25479,10 +25482,10 @@
 
     move-result-object v3
 
-    .line 8803
+    .line 8809
     invoke-static {v0, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 8807
+    .line 8813
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -25497,7 +25500,7 @@
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 8808
+    .line 8814
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -25519,7 +25522,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 8809
+    .line 8815
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result p1
@@ -25530,7 +25533,7 @@
 
     move-result-object p1
 
-    .line 8807
+    .line 8813
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -25542,12 +25545,12 @@
 .method private static logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
     .locals 6
 
-    .line 9679
+    .line 9685
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 9681
+    .line 9687
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -25555,7 +25558,7 @@
 
     if-eqz v1, :cond_4
 
-    .line 9684
+    .line 9690
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
@@ -25578,7 +25581,7 @@
 
     if-eqz v3, :cond_0
 
-    .line 9685
+    .line 9691
     iget-boolean v4, v3, La/A;->h:Z
 
     if-eqz v4, :cond_0
@@ -25589,13 +25592,13 @@
 
     goto :goto_0
 
-    .line 9688
+    .line 9694
     :cond_1
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 9689
+    .line 9695
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
@@ -25612,7 +25615,7 @@
 
     goto :goto_0
 
-    .line 9692
+    .line 9698
     :cond_2
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->length()I
 
@@ -25620,12 +25623,12 @@
 
     if-lez v4, :cond_3
 
-    .line 9693
+    .line 9699
     const-string v4, " | "
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 9695
+    .line 9701
     :cond_3
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     :try_end_0
@@ -25635,7 +25638,7 @@
 
     goto :goto_0
 
-    .line 9702
+    .line 9708
     :catch_0
     :cond_4
     new-instance v1, Ljava/lang/StringBuilder;
@@ -25678,7 +25681,7 @@
 .method public static markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
     .locals 8
 
-    .line 7209
+    .line 7213
     const-string v0, "accounts_done_day"
 
     const-string v1, ""
@@ -25690,7 +25693,7 @@
 
     if-eqz p1, :cond_5
 
-    .line 7209
+    .line 7213
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
@@ -25699,19 +25702,19 @@
 
     goto :goto_0
 
-    .line 7213
+    .line 7217
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v4
 
-    .line 7214
+    .line 7218
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v5
 
-    .line 7215
+    .line 7219
     invoke-interface {v4, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
@@ -25726,7 +25729,7 @@
 
     if-nez v6, :cond_1
 
-    .line 7216
+    .line 7220
     :try_start_1
     invoke-interface {v4}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -25736,20 +25739,20 @@
 
     move-result-object v0
 
-    .line 7217
+    .line 7221
     invoke-interface {v0, v7, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v0
 
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 7219
+    .line 7223
     :cond_1
     invoke-interface {v4, v7, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 7220
+    .line 7224
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -25770,7 +25773,7 @@
 
     return v3
 
-    .line 7223
+    .line 7227
     :cond_2
     invoke-interface {v4}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -25780,7 +25783,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 7224
+    .line 7228
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -25800,15 +25803,15 @@
 
     move-result-object v0
 
-    .line 7223
+    .line 7227
     invoke-interface {v1, v7, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v0
 
-    .line 7224
+    .line 7228
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 7228
+    .line 7232
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v0
@@ -25819,7 +25822,7 @@
 
     const/16 v0, 0xc8
 
-    .line 7229
+    .line 7233
     invoke-static {p0, p1, v0}, Lcom/dualcore/teracookie/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_0
@@ -25838,7 +25841,7 @@
 .method public static markAdStarted()V
     .locals 6
 
-    .line 4547
+    .line 4551
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->watchRequestedAtMs:J
 
     const-wide/16 v2, 0x0
@@ -25847,7 +25850,7 @@
 
     if-eqz v4, :cond_0
 
-    .line 4549
+    .line 4553
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v4
@@ -25856,10 +25859,10 @@
 
     invoke-static {v4, v5}, Lcom/dualcore/teracookie/Automation;->noteAdStartLatency(J)V
 
-    .line 4550
+    .line 4554
     sput-wide v2, Lcom/dualcore/teracookie/Automation;->watchRequestedAtMs:J
 
-    .line 4552
+    .line 4556
     :cond_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -25867,15 +25870,15 @@
 
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
-    .line 4553
+    .line 4557
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->adStartForLoadCheck:J
 
-    .line 4559
+    .line 4563
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->badgeAdStartMs:J
 
     const/4 v0, 0x0
 
-    .line 4560
+    .line 4564
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->mbridgePlayableSkipSeenThisAd:Z
 
     return-void
@@ -25884,7 +25887,7 @@
 .method private static markAliDone(Landroid/content/Context;)V
     .locals 2
 
-    .line 11395
+    .line 11401
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -25917,24 +25920,24 @@
 
     const-string v0, "event all_accounts_spent {\"roundsToday\":"
 
-    .line 7309
+    .line 7313
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->roundsToday(Landroid/content/Context;)I
 
     move-result v1
 
-    .line 7310
+    .line 7314
     const-string v2, "TBHelper"
 
     if-gtz v1, :cond_0
 
-    .line 7311
+    .line 7315
     const-string p0, "event all_accounts_spent_not_recorded {\"reason\":\"no rounds yet today\"}"
 
     invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return-void
 
-    .line 7316
+    .line 7320
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -25957,7 +25960,7 @@
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 7317
+    .line 7321
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -25983,14 +25986,14 @@
 .method public static markDailyRewardComplete(Ljava/lang/Object;)V
     .locals 3
 
-    .line 6307
+    .line 6311
     instance-of v0, p0, Landroid/content/Context;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 6311
+    .line 6315
     :cond_0
     :try_start_0
     check-cast p0, Landroid/content/Context;
@@ -25999,7 +26002,7 @@
 
     move-result-object p0
 
-    .line 6312
+    .line 6316
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -26008,14 +26011,14 @@
 
     const-string v1, "200/200"
 
-    .line 6313
+    .line 6317
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
 
     const-string v0, "reward_progress_at"
 
-    .line 6314
+    .line 6318
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
@@ -26026,7 +26029,7 @@
 
     const-string v0, "allowance_done_day"
 
-    .line 6315
+    .line 6319
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v1
@@ -26035,7 +26038,7 @@
 
     move-result-object p0
 
-    .line 6316
+    .line 6320
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -26047,7 +26050,7 @@
 .method private static markEmailTried(Landroid/content/Context;Ljava/lang/String;)V
     .locals 0
 
-    .line 11244
+    .line 11250
     sget-object p0, Lcom/dualcore/teracookie/Automation;->emailsTriedThisRun:Ljava/util/Set;
 
     invoke-interface {p0, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
@@ -26058,7 +26061,7 @@
 .method public static markPangleAdSeen()V
     .locals 2
 
-    .line 1471
+    .line 1475
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -26071,7 +26074,7 @@
 .method public static markRewardCountdownSeen()V
     .locals 2
 
-    .line 5349
+    .line 5353
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -26084,7 +26087,7 @@
 .method public static markVungleAdSeen()V
     .locals 2
 
-    .line 1451
+    .line 1455
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -26097,7 +26100,7 @@
 .method public static markVungleCloseSeen()V
     .locals 2
 
-    .line 1462
+    .line 1466
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -26110,14 +26113,14 @@
 .method static maskEmail(Ljava/lang/String;)Ljava/lang/String;
     .locals 7
 
-    .line 8441
+    .line 8445
     const-string v0, ""
 
     if-nez p0, :cond_0
 
     return-object v0
 
-    .line 8444
+    .line 8448
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -26125,7 +26128,7 @@
 
     const/16 v1, 0x40
 
-    .line 8445
+    .line 8449
     invoke-virtual {p0, v1}, Ljava/lang/String;->indexOf(I)I
 
     move-result v1
@@ -26134,7 +26137,7 @@
 
     const/16 v2, 0x2a
 
-    .line 8446
+    .line 8450
     invoke-virtual {p0, v2}, Ljava/lang/String;->indexOf(I)I
 
     move-result v2
@@ -26146,17 +26149,17 @@
     :cond_1
     const/4 v2, 0x0
 
-    .line 8449
+    .line 8453
     invoke-virtual {p0, v2, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 8450
+    .line 8454
     invoke-virtual {p0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 8451
+    .line 8455
     invoke-virtual {v3}, Ljava/lang/String;->length()I
 
     move-result v1
@@ -26172,7 +26175,7 @@
 
     if-lt v1, v0, :cond_3
 
-    .line 8456
+    .line 8460
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -26208,12 +26211,12 @@
     :cond_3
     const/4 v0, 0x5
 
-    .line 8458
+    .line 8462
     const-string v5, "***"
 
     if-lt v1, v0, :cond_4
 
-    .line 8459
+    .line 8463
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -26249,7 +26252,7 @@
 
     if-ne v1, v0, :cond_5
 
-    .line 8462
+    .line 8466
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -26281,7 +26284,7 @@
     :cond_5
     if-ne v1, v4, :cond_6
 
-    .line 8467
+    .line 8471
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -26298,7 +26301,7 @@
 
     return-object p0
 
-    .line 8469
+    .line 8473
     :cond_6
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -26334,13 +26337,13 @@
 
     return v0
 
-    .line 9262
+    .line 9268
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 9263
+    .line 9269
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -26357,7 +26360,7 @@
 
     goto :goto_1
 
-    .line 9266
+    .line 9272
     :cond_1
     array-length v1, p1
 
@@ -26368,7 +26371,7 @@
 
     aget-object v3, p1, v2
 
-    .line 9267
+    .line 9273
     invoke-virtual {p0, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v3
@@ -26392,7 +26395,7 @@
 .method public static mayCloseNow(J)Z
     .locals 2
 
-    .line 3758
+    .line 3762
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -26407,7 +26410,7 @@
 .method public static mayStartScheduledRun(Landroid/content/Context;)Z
     .locals 4
 
-    .line 11309
+    .line 11315
     const-string v0, "account_cycle_pending"
 
     const/4 v1, 0x0
@@ -26416,7 +26419,7 @@
 
     return v1
 
-    .line 11313
+    .line 11319
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -26427,7 +26430,7 @@
 
     return v1
 
-    .line 11321
+    .line 11327
     :cond_1
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
@@ -26435,7 +26438,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 11323
+    .line 11329
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v3
@@ -26446,7 +26449,7 @@
 
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 11325
+    .line 11331
     :cond_2
     const-string v0, "schedule_enabled"
 
@@ -26463,7 +26466,7 @@
     :cond_3
     if-eqz v2, :cond_4
 
-    .line 11329
+    .line 11335
     const-string p0, "TBHelper"
 
     const-string v2, "event account_cycle_run_allowed {}"
@@ -26482,13 +26485,13 @@
 .method private static maybeRestartHostForMemory(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     .locals 6
 
-    .line 6156
+    .line 6160
     const-string v0, "rounds_since_host_restart"
 
     .line 0
     const-string v1, "event host_periodic_reset {\"rounds\":"
 
-    .line 6156
+    .line 6160
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -26501,7 +26504,7 @@
     :cond_0
     const/4 v3, 0x0
 
-    .line 6160
+    .line 6164
     invoke-interface {v2, v0, v3}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
 
     move-result v4
@@ -26512,7 +26515,7 @@
 
     if-ge v4, v5, :cond_1
 
-    .line 6162
+    .line 6166
     invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -26525,7 +26528,7 @@
 
     return-void
 
-    .line 6165
+    .line 6169
     :cond_1
     invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -26537,7 +26540,7 @@
 
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 6166
+    .line 6170
     const-string v0, "TBHelper"
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -26556,14 +26559,14 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 6172
+    .line 6176
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->forceStopHost(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    .line 6173
+    .line 6177
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->resetHostTask(Ljava/lang/Object;)Z
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -26576,7 +26579,7 @@
 .method private static maybeShowOverlayStopPrompt(Lcom/dualcore/teracookie/MainActivity;)V
     .locals 14
 
-    .line 13568
+    .line 13574
     sget-boolean v0, Lcom/dualcore/teracookie/Automation;->pendingOverlayStopPrompt:Z
 
     if-nez v0, :cond_0
@@ -26586,20 +26589,20 @@
     :cond_0
     const/4 v0, 0x0
 
-    .line 13571
+    .line 13577
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->pendingOverlayStopPrompt:Z
 
-    .line 13572
+    .line 13578
     sget-object v1, Lcom/dualcore/teracookie/Automation;->pausedOverlayService:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 13573
+    .line 13579
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->isFinishing()Z
 
     move-result v2
 
     if-nez v2, :cond_8
 
-    .line 13574
+    .line 13580
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->isDestroyed()Z
 
     move-result v2
@@ -26608,7 +26611,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 13575
+    .line 13581
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v1
@@ -26620,7 +26623,7 @@
     :cond_1
     const/4 v1, 0x0
 
-    .line 13580
+    .line 13586
     :try_start_0
     sget-object v2, Lcom/dualcore/teracookie/Automation;->overlayStopDialog:Landroid/app/Dialog;
 
@@ -26638,49 +26641,49 @@
 
     return-void
 
-    .line 13584
+    .line 13590
     :catch_0
     sput-object v1, Lcom/dualcore/teracookie/Automation;->overlayStopDialog:Landroid/app/Dialog;
 
-    .line 13586
+    .line 13592
     :cond_2
     new-instance v2, Landroid/app/Dialog;
 
     invoke-direct {v2, p0}, Landroid/app/Dialog;-><init>(Landroid/content/Context;)V
 
-    .line 13587
+    .line 13593
     sput-object v2, Lcom/dualcore/teracookie/Automation;->overlayStopDialog:Landroid/app/Dialog;
 
     const/4 v3, 0x1
 
-    .line 13588
+    .line 13594
     invoke-virtual {v2, v3}, Landroid/app/Dialog;->requestWindowFeature(I)Z
 
-    .line 13589
+    .line 13595
     new-instance v4, Landroid/widget/LinearLayout;
 
     invoke-direct {v4, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 13590
+    .line 13596
     invoke-virtual {v4, v3}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     const/16 v5, 0x14
 
-    .line 13591
+    .line 13597
     invoke-static {p0, v5}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v6
 
     const/16 v7, 0x1c
 
-    .line 13592
+    .line 13598
     invoke-static {p0, v7}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v7
 
     invoke-virtual {v4, v6, v7, v6, v6}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 13593
+    .line 13599
     new-instance v6, Landroid/graphics/drawable/GradientDrawable;
 
     sget-object v7, Landroid/graphics/drawable/GradientDrawable$Orientation;->TL_BR:Landroid/graphics/drawable/GradientDrawable$Orientation;
@@ -26699,7 +26702,7 @@
 
     const/16 v7, 0x1e
 
-    .line 13596
+    .line 13602
     invoke-static {p0, v7}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v7
@@ -26708,7 +26711,7 @@
 
     invoke-virtual {v6, v7}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
 
-    .line 13597
+    .line 13603
     invoke-static {p0, v3}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v7
@@ -26717,10 +26720,10 @@
 
     invoke-virtual {v6, v7, v8}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
 
-    .line 13598
+    .line 13604
     invoke-virtual {v4, v6}, Landroid/widget/LinearLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    .line 13599
+    .line 13605
     const-string v6, "\uc2dc\uccad\uc744 \uc911\uc9c0\ud560\uae4c\uc694?"
 
     invoke-static {p0, v6, v5, v3}, Lcom/dualcore/teracookie/Automation;->promptText(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;IZ)Landroid/widget/TextView;
@@ -26729,7 +26732,7 @@
 
     invoke-virtual {v4, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 13600
+    .line 13606
     const-string v5, "\ud655\uc778\uc744 \ub204\ub974\uba74 \uc790\ub3d9 \uc2dc\uccad\uc744 \uc911\uc9c0\ud569\ub2c8\ub2e4.\n\ucde8\uc18c\ub97c \ub204\ub974\uba74 \uad11\uace0 \ud654\uba74\uc73c\ub85c \ub3cc\uc544\uac11\ub2c8\ub2e4."
 
     const/16 v6, 0xe
@@ -26740,7 +26743,7 @@
 
     const/16 v6, 0xc
 
-    .line 13602
+    .line 13608
     invoke-static {p0, v6}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v6
@@ -26753,35 +26756,35 @@
 
     invoke-virtual {v5, v0, v6, v0, v7}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 13603
+    .line 13609
     invoke-virtual {v4, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 13604
+    .line 13610
     new-instance v5, Landroid/widget/LinearLayout;
 
     invoke-direct {v5, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 13605
+    .line 13611
     new-instance v6, Landroid/widget/Button;
 
     invoke-direct {v6, p0}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
 
-    .line 13606
+    .line 13612
     new-instance v7, Landroid/widget/Button;
 
     invoke-direct {v7, p0}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
 
-    .line 13607
+    .line 13613
     const-string v8, "\ucde8\uc18c"
 
     invoke-virtual {v6, v8}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
-    .line 13608
+    .line 13614
     const-string v8, "\ud655\uc778"
 
     invoke-virtual {v7, v8}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
-    .line 13609
+    .line 13615
     filled-new-array {v6, v7}, [Landroid/widget/Button;
 
     move-result-object v8
@@ -26797,20 +26800,20 @@
 
     aget-object v11, v8, v9
 
-    .line 13610
+    .line 13616
     invoke-virtual {v11, v1}, Landroid/widget/Button;->setStateListAnimator(Landroid/animation/StateListAnimator;)V
 
     const/4 v12, 0x0
 
-    .line 13611
+    .line 13617
     invoke-virtual {v11, v12}, Landroid/widget/Button;->setElevation(F)V
 
-    .line 13612
+    .line 13618
     invoke-virtual {v11, v1}, Landroid/widget/Button;->setBackgroundTintList(Landroid/content/res/ColorStateList;)V
 
     if-ne v11, v7, :cond_3
 
-    .line 13613
+    .line 13619
     const-string v12, "glassDark"
 
     goto :goto_1
@@ -26827,7 +26830,7 @@
 
     goto :goto_2
 
-    .line 13614
+    .line 13620
     :cond_4
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->text(Landroid/content/Context;)I
 
@@ -26838,27 +26841,27 @@
 
     const/high16 v12, 0x41800000    # 16.0f
 
-    .line 13615
+    .line 13621
     invoke-virtual {v11, v3, v12}, Landroid/widget/Button;->setTextSize(IF)V
 
-    .line 13616
+    .line 13622
     sget-object v12, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {v11, v12}, Landroid/widget/Button;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 13617
+    .line 13623
     invoke-virtual {v11, v0, v0, v0, v0}, Landroid/widget/Button;->setPadding(IIII)V
 
     const/16 v12, 0x36
 
-    .line 13618
+    .line 13624
     invoke-static {p0, v12}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v12
 
     invoke-virtual {v11, v12}, Landroid/widget/Button;->setMinHeight(I)V
 
-    .line 13619
+    .line 13625
     new-instance v12, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 v13, 0x3f800000    # 1.0f
@@ -26869,14 +26872,14 @@
 
     const/16 v10, 0x8
 
-    .line 13621
+    .line 13627
     invoke-static {p0, v10}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v10
 
     invoke-virtual {v12, v10}, Landroid/widget/LinearLayout$LayoutParams;->setMarginStart(I)V
 
-    .line 13622
+    .line 13628
     :cond_5
     invoke-virtual {v5, v11, v12}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
@@ -26884,65 +26887,65 @@
 
     goto :goto_0
 
-    .line 13624
+    .line 13630
     :cond_6
     new-instance v1, Lcom/dualcore/teracookie/Automation$23;
 
     invoke-direct {v1, p0}, Lcom/dualcore/teracookie/Automation$23;-><init>(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 13660
+    .line 13666
     new-instance v8, Lcom/dualcore/teracookie/Automation$24;
 
     invoke-direct {v8, v2, v1}, Lcom/dualcore/teracookie/Automation$24;-><init>(Landroid/app/Dialog;Ljava/lang/Runnable;)V
 
     invoke-virtual {v6, v8}, Landroid/widget/Button;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 13670
+    .line 13676
     new-instance v6, Lcom/dualcore/teracookie/Automation$25;
 
     invoke-direct {v6, v1}, Lcom/dualcore/teracookie/Automation$25;-><init>(Ljava/lang/Runnable;)V
 
     invoke-virtual {v2, v6}, Landroid/app/Dialog;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
 
-    .line 13680
+    .line 13686
     new-instance v1, Lcom/dualcore/teracookie/Automation$26;
 
     invoke-direct {v1}, Lcom/dualcore/teracookie/Automation$26;-><init>()V
 
     invoke-virtual {v2, v1}, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
 
-    .line 13689
+    .line 13695
     new-instance v1, Lcom/dualcore/teracookie/Automation$27;
 
     invoke-direct {v1, v2, p0}, Lcom/dualcore/teracookie/Automation$27;-><init>(Landroid/app/Dialog;Lcom/dualcore/teracookie/MainActivity;)V
 
     invoke-virtual {v7, v1}, Landroid/widget/Button;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 13723
+    .line 13729
     invoke-virtual {v4, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 13724
+    .line 13730
     new-instance v1, Landroid/widget/ScrollView;
 
     invoke-direct {v1, p0}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
 
-    .line 13725
+    .line 13731
     invoke-virtual {v1, v4}, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
 
-    .line 13726
+    .line 13732
     invoke-virtual {v2, v1}, Landroid/app/Dialog;->setContentView(Landroid/view/View;)V
 
-    .line 13727
+    .line 13733
     invoke-virtual {v2, v3}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
 
-    .line 13728
+    .line 13734
     invoke-virtual {v2}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
 
     move-result-object v1
 
     if-eqz v1, :cond_7
 
-    .line 13730
+    .line 13736
     new-instance v3, Landroid/graphics/drawable/ColorDrawable;
 
     invoke-direct {v3, v0}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
@@ -26951,17 +26954,17 @@
 
     const v0, 0x3ea3d70a    # 0.32f
 
-    .line 13731
+    .line 13737
     invoke-virtual {v1, v0}, Landroid/view/Window;->setDimAmount(F)V
 
     const/16 v0, 0x17c
 
-    .line 13732
+    .line 13738
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v0
 
-    .line 13733
+    .line 13739
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->getResources()Landroid/content/res/Resources;
 
     move-result-object v3
@@ -26980,20 +26983,20 @@
 
     sub-int/2addr v3, p0
 
-    .line 13732
+    .line 13738
     invoke-static {v0, v3}, Ljava/lang/Math;->min(II)I
 
     move-result p0
 
     invoke-virtual {v1, p0, v10}, Landroid/view/Window;->setLayout(II)V
 
-    .line 13735
+    .line 13741
     :cond_7
     invoke-virtual {v2}, Landroid/app/Dialog;->show()V
 
     return-void
 
-    .line 13576
+    .line 13582
     :cond_8
     :goto_3
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
@@ -27004,7 +27007,7 @@
 .method private static mergeStageLedgers(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .locals 0
 
-    .line 11043
+    .line 11049
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/StageLedger;->merge(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
@@ -27021,7 +27024,7 @@
 
     move-object/from16 v2, p2
 
-    .line 10928
+    .line 10934
     const-string v3, "account_order"
 
     const-string v4, "accounts_done_today"
@@ -27053,7 +27056,7 @@
 
     if-eqz v2, :cond_e
 
-    .line 10929
+    .line 10935
     invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v15
@@ -27074,7 +27077,7 @@
 
     goto/16 :goto_5
 
-    .line 10933
+    .line 10939
     :cond_0
     :try_start_0
     invoke-static/range {p0 .. p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -27085,7 +27088,7 @@
 
     return-void
 
-    .line 10937
+    .line 10943
     :cond_1
     invoke-interface {v15}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -27093,14 +27096,14 @@
 
     move-object/from16 v16, v3
 
-    .line 10938
+    .line 10944
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v3
 
     move-object/from16 v17, v7
 
-    .line 10941
+    .line 10947
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27127,7 +27130,7 @@
 
     if-eqz v7, :cond_2
 
-    .line 10942
+    .line 10948
     :try_start_1
     new-instance v7, Ljava/lang/StringBuilder;
 
@@ -27156,7 +27159,7 @@
 
     const/4 v5, 0x0
 
-    .line 10943
+    .line 10949
     :goto_0
     new-instance v7, Ljava/lang/StringBuilder;
 
@@ -27178,7 +27181,7 @@
 
     if-eqz v7, :cond_3
 
-    .line 10944
+    .line 10950
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27207,7 +27210,7 @@
     :goto_1
     if-lez v5, :cond_4
 
-    .line 10946
+    .line 10952
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27240,12 +27243,12 @@
 
     add-int/2addr v5, v6
 
-    .line 10948
+    .line 10954
     invoke-static {v8, v5}, Ljava/lang/Math;->min(II)I
 
     move-result v5
 
-    .line 10947
+    .line 10953
     invoke-interface {v7, v3, v5}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
 
     goto :goto_2
@@ -27255,7 +27258,7 @@
 
     move-object/from16 v22, v8
 
-    .line 10950
+    .line 10956
     :goto_2
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -27283,7 +27286,7 @@
 
     invoke-interface {v3, v4}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 10952
+    .line 10958
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27300,7 +27303,7 @@
 
     move-result-wide v6
 
-    .line 10953
+    .line 10959
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27319,7 +27322,7 @@
 
     if-lez v3, :cond_5
 
-    .line 10955
+    .line 10961
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27332,7 +27335,7 @@
 
     invoke-interface {v0, v3, v6, v7}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
 
-    .line 10957
+    .line 10963
     :cond_5
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -27346,7 +27349,7 @@
 
     invoke-interface {v0, v3}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 10958
+    .line 10964
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27369,7 +27372,7 @@
 
     invoke-static {v0, v15, v3, v4}, Lcom/dualcore/teracookie/Automation;->moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 10959
+    .line 10965
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27392,7 +27395,7 @@
 
     invoke-static {v0, v15, v3, v4}, Lcom/dualcore/teracookie/Automation;->moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 10960
+    .line 10966
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27415,7 +27418,7 @@
 
     invoke-static {v0, v15, v3, v4}, Lcom/dualcore/teracookie/Automation;->moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 10961
+    .line 10967
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27438,7 +27441,7 @@
 
     invoke-static {v0, v15, v3, v4}, Lcom/dualcore/teracookie/Automation;->moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 10963
+    .line 10969
     new-instance v3, Ljava/lang/StringBuilder;
 
     move-object/from16 v4, v22
@@ -27461,7 +27464,7 @@
 
     move-object/from16 v7, v21
 
-    .line 10964
+    .line 10970
     invoke-interface {v15, v3, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
@@ -27480,24 +27483,24 @@
 
     move-result-object v8
 
-    .line 10965
+    .line 10971
     invoke-interface {v15, v8, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
-    .line 10963
+    .line 10969
     invoke-static {v3, v8}, Lcom/dualcore/teracookie/Automation;->mergeStageLedgers(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 10966
+    .line 10972
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v8
 
     if-nez v8, :cond_6
 
-    .line 10967
+    .line 10973
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -27514,13 +27517,13 @@
 
     invoke-interface {v0, v6, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 10971
+    .line 10977
     :cond_6
     invoke-interface {v15}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
 
     move-result-object v3
 
-    .line 10972
+    .line 10978
     invoke-interface {v3}, Ljava/util/Map;->keySet()Ljava/util/Set;
 
     move-result-object v6
@@ -27543,7 +27546,7 @@
 
     check-cast v8, Ljava/lang/String;
 
-    .line 10973
+    .line 10979
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
@@ -27564,12 +27567,12 @@
 
     if-eqz v9, :cond_7
 
-    .line 10974
+    .line 10980
     invoke-interface {v0, v8}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     goto :goto_3
 
-    .line 10979
+    .line 10985
     :cond_8
     invoke-interface {v3}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
@@ -27593,7 +27596,7 @@
 
     check-cast v4, Ljava/util/Map$Entry;
 
-    .line 10980
+    .line 10986
     invoke-interface {v4}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     move-result-object v5
@@ -27602,7 +27605,7 @@
 
     if-eqz v5, :cond_9
 
-    .line 10981
+    .line 10987
     const-string v6, "acct_of_"
 
     invoke-virtual {v5, v6}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -27611,7 +27614,7 @@
 
     if-eqz v6, :cond_9
 
-    .line 10982
+    .line 10988
     invoke-interface {v4}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v4
@@ -27622,7 +27625,7 @@
 
     if-eqz v4, :cond_9
 
-    .line 10983
+    .line 10989
     invoke-interface {v0, v5, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     goto :goto_4
@@ -27630,12 +27633,12 @@
     :cond_a
     move-object/from16 v3, v18
 
-    .line 10986
+    .line 10992
     invoke-interface {v15, v3, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 10987
+    .line 10993
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -27658,7 +27661,7 @@
 
     if-eqz v5, :cond_b
 
-    .line 10988
+    .line 10994
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -27687,7 +27690,7 @@
 
     move-result-object v8
 
-    .line 10989
+    .line 10995
     invoke-virtual {v4, v5, v8}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     move-result-object v4
@@ -27696,18 +27699,18 @@
 
     move-result-object v4
 
-    .line 10988
+    .line 10994
     invoke-interface {v0, v3, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     :cond_b
     move-object/from16 v3, v16
 
-    .line 10991
+    .line 10997
     invoke-interface {v15, v3, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 10992
+    .line 10998
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -27728,7 +27731,7 @@
 
     if-eqz v5, :cond_c
 
-    .line 10993
+    .line 10999
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -27761,7 +27764,7 @@
 
     move-result-object v4
 
-    .line 10997
+    .line 11003
     :cond_c
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -27783,7 +27786,7 @@
 
     if-nez v5, :cond_d
 
-    .line 10998
+    .line 11004
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -27800,7 +27803,7 @@
 
     move-result-object v4
 
-    .line 11000
+    .line 11006
     :cond_d
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->pipeList(Ljava/lang/String;)Ljava/lang/String;
 
@@ -27808,10 +27811,10 @@
 
     invoke-interface {v0, v3, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 11001
+    .line 11007
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 11002
+    .line 11008
     const-string v0, "TBHelper"
 
     new-instance v3, Ljava/lang/StringBuilder;
@@ -27840,7 +27843,7 @@
 
     invoke-static {v0, v3}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 11004
+    .line 11010
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -27876,21 +27879,21 @@
 .method private static moveStringIfEmpty(Landroid/content/SharedPreferences$Editor;Landroid/content/SharedPreferences;Ljava/lang/String;Ljava/lang/String;)V
     .locals 2
 
-    .line 11012
+    .line 11018
     const-string v0, ""
 
     invoke-interface {p1, p3, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 11013
+    .line 11019
     invoke-interface {p1, p2, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
     if-eqz v1, :cond_0
 
-    .line 11014
+    .line 11020
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -27900,17 +27903,17 @@
     :cond_0
     if-eqz p1, :cond_1
 
-    .line 11015
+    .line 11021
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    .line 11016
+    .line 11022
     invoke-interface {p0, p3, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 11018
+    .line 11024
     :cond_1
     invoke-interface {p0, p2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
@@ -27920,19 +27923,19 @@
 .method private static nameAboveSwitchAccount(Lcom/dualcore/teracookie/RewardAccessibilityService;)Ljava/lang/String;
     .locals 7
 
-    .line 13323
+    .line 13329
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object p0
 
-    .line 13325
+    .line 13331
     const-string v0, ""
 
     if-nez p0, :cond_0
 
     return-object v0
 
-    .line 13328
+    .line 13334
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -27953,7 +27956,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 13329
+    .line 13335
     iget-object v3, v2, La/A;->c:Ljava/lang/String;
 
     if-eqz v3, :cond_1
@@ -27978,13 +27981,13 @@
 
     return-object v0
 
-    .line 13337
+    .line 13343
     :cond_3
     invoke-virtual {v2}, La/A;->b()I
 
     move-result v1
 
-    .line 13340
+    .line 13346
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -28007,14 +28010,14 @@
 
     if-eqz v3, :cond_4
 
-    .line 13341
+    .line 13347
     iget-boolean v4, v3, La/A;->h:Z
 
     if-nez v4, :cond_5
 
     goto :goto_1
 
-    .line 13344
+    .line 13350
     :cond_5
     invoke-virtual {v3}, La/A;->b()I
 
@@ -28032,7 +28035,7 @@
 
     goto :goto_1
 
-    .line 13349
+    .line 13355
     :cond_6
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -28042,7 +28045,7 @@
 
     move-result-object v3
 
-    .line 13350
+    .line 13356
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -28067,7 +28070,7 @@
 
     goto :goto_1
 
-    .line 13353
+    .line 13359
     :cond_7
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->isSideMenuChrome(Ljava/lang/String;)Z
 
@@ -28105,7 +28108,7 @@
 
     if-eqz p0, :cond_b
 
-    .line 7909
+    .line 7913
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -28116,7 +28119,7 @@
 
     goto/16 :goto_2
 
-    .line 7914
+    .line 7918
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -28144,7 +28147,7 @@
 
     if-eqz v4, :cond_1
 
-    .line 7915
+    .line 7919
     iget-boolean v6, v4, La/A;->h:Z
 
     if-eqz v6, :cond_1
@@ -28161,7 +28164,7 @@
 
     goto :goto_0
 
-    .line 7918
+    .line 7922
     :cond_2
     iget-object v6, v4, La/A;->c:Ljava/lang/String;
 
@@ -28174,13 +28177,13 @@
     :cond_3
     iget-object v6, v4, La/A;->c:Ljava/lang/String;
 
-    .line 7919
+    .line 7923
     :goto_1
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v7
 
-    .line 7920
+    .line 7924
     const-string v8, "\uc77c\uc77c \ud61c\ud0dd \uc81c\uacf5"
 
     invoke-virtual {v7, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -28191,7 +28194,7 @@
 
     move v3, v5
 
-    .line 7923
+    .line 7927
     :cond_4
     const-string v5, "/watch"
 
@@ -28211,7 +28214,7 @@
 
     const-string v5, "watch_process"
 
-    .line 7924
+    .line 7928
     invoke-virtual {v6, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v5
@@ -28226,7 +28229,7 @@
     :cond_6
     if-nez v3, :cond_7
 
-    .line 7928
+    .line 7932
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isDailyBenefitPanel(Ljava/util/List;)Z
 
     move-result v1
@@ -28235,7 +28238,7 @@
 
     return v0
 
-    .line 7931
+    .line 7935
     :cond_7
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->dailyRewardUsedUp(Ljava/util/List;)Z
 
@@ -28250,7 +28253,7 @@
 
     return v5
 
-    .line 7937
+    .line 7941
     :cond_9
     iget p0, v2, La/A;->l:I
 
@@ -28258,12 +28261,12 @@
 
     sub-int/2addr p0, v1
 
-    .line 7938
+    .line 7942
     invoke-virtual {v2}, La/A;->b()I
 
     move-result v1
 
-    .line 7939
+    .line 7943
     invoke-static {v5, p2}, Ljava/lang/Math;->max(II)I
 
     move-result p2
@@ -28287,7 +28290,7 @@
 .method private static notRespondingShowing(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
     .locals 2
 
-    .line 9222
+    .line 9228
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object p0
@@ -28298,7 +28301,7 @@
 
     return v0
 
-    .line 9226
+    .line 9232
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -28322,7 +28325,7 @@
 
     goto :goto_0
 
-    .line 9230
+    .line 9236
     :cond_2
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -28345,14 +28348,14 @@
 .method public static noteAdCloseDispatched()V
     .locals 1
 
-    .line 3531
+    .line 3535
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentBadgeService()Ljava/lang/Object;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    .line 3533
+    .line 3537
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->noteAdCloseDispatched(Ljava/lang/Object;)V
 
     :cond_0
@@ -28364,21 +28367,21 @@
 
     const-string v0, "event ad_verdict_decided {\"round\":"
 
-    .line 3495
+    .line 3499
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v1, :cond_0
 
     return-void
 
-    .line 3498
+    .line 3502
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 3499
+    .line 3503
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberService(Ljava/lang/Object;)V
 
-    .line 3500
+    .line 3504
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
     move-result-wide v1
@@ -28389,7 +28392,7 @@
 
     if-gez v5, :cond_1
 
-    .line 3504
+    .line 3508
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->badgeElapsedMs()J
 
     move-result-wide v1
@@ -28401,20 +28404,20 @@
 
     return-void
 
-    .line 3509
+    .line 3513
     :cond_2
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAttemptNumber()I
 
     move-result v3
 
-    .line 3510
+    .line 3514
     sget-boolean v4, Lcom/dualcore/teracookie/Automation;->usedFallbackCloseLastAd:Z
 
     invoke-static {v3, v1, v2, v4}, Lcom/dualcore/teracookie/Automation;->adVerdictForWatch(IJZ)I
 
     move-result v4
 
-    .line 3512
+    .line 3516
     :try_start_0
     const-string v5, "TBHelper"
 
@@ -28422,7 +28425,7 @@
 
     invoke-direct {v6, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 3513
+    .line 3517
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->lastRound(Landroid/content/Context;)I
 
     move-result p0
@@ -28445,7 +28448,7 @@
 
     invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 3516
+    .line 3520
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->adVerdictLabel(I)Ljava/lang/String;
 
     move-result-object p0
@@ -28460,7 +28463,7 @@
 
     move-result-object p0
 
-    .line 3512
+    .line 3516
     invoke-static {v5, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -28478,7 +28481,7 @@
 
     if-lez p0, :cond_0
 
-    .line 3857
+    .line 3861
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide p0
@@ -28498,31 +28501,31 @@
 
     const/4 v0, 0x0
 
-    .line 3620
+    .line 3624
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
-    .line 3621
+    .line 3625
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->pendingOverlayStopPrompt:Z
 
     const-wide/16 v1, 0x0
 
-    .line 3622
+    .line 3626
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->overlayPauseResumeUntil:J
 
-    .line 3623
+    .line 3627
     sget v1, Lcom/dualcore/teracookie/Automation;->adsThisRound:I
 
     add-int/lit8 v1, v1, 0x1
 
     sput v1, Lcom/dualcore/teracookie/Automation;->adsThisRound:I
 
-    .line 3627
+    .line 3631
     sput v0, Lcom/dualcore/teracookie/Automation;->consecutiveEntryFailures:I
 
-    .line 3628
+    .line 3632
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->usedFallbackCloseLastAd:Z
 
-    .line 3630
+    .line 3634
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 
     return-void
@@ -28533,21 +28536,21 @@
 
     const-string v0, "event ad_verdict_decided {\"round\":"
 
-    .line 3543
+    .line 3547
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v1, :cond_0
 
     return-void
 
-    .line 3546
+    .line 3550
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 3547
+    .line 3551
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberService(Ljava/lang/Object;)V
 
-    .line 3549
+    .line 3553
     :try_start_0
     const-string v1, "TBHelper"
 
@@ -28555,7 +28558,7 @@
 
     invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 3550
+    .line 3554
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->lastRound(Landroid/content/Context;)I
 
     move-result p0
@@ -28570,7 +28573,7 @@
 
     const/4 v0, 0x1
 
-    .line 3551
+    .line 3555
     invoke-static {v0, p0}, Ljava/lang/Math;->max(II)I
 
     move-result p0
@@ -28585,7 +28588,7 @@
 
     move-result-object p0
 
-    .line 3549
+    .line 3553
     invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -28597,7 +28600,7 @@
 .method public static noteAdvancePageTap()V
     .locals 2
 
-    .line 1195
+    .line 1199
     sget v0, Lcom/dualcore/teracookie/Automation;->advancePageTaps:I
 
     const/16 v1, 0x3e8
@@ -28606,7 +28609,7 @@
 
     add-int/lit8 v0, v0, 0x1
 
-    .line 1196
+    .line 1200
     sput v0, Lcom/dualcore/teracookie/Automation;->advancePageTaps:I
 
     :cond_0
@@ -28625,6 +28628,27 @@
 
     .line 212
     :cond_0
+    sget-object v0, Lcom/dualcore/teracookie/Automation;->lastService:Ljava/lang/Object;
+
+    instance-of v0, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
+
+    if-eqz v0, :cond_1
+
+    sget-object v0, Lcom/dualcore/teracookie/Automation;->lastService:Ljava/lang/Object;
+
+    check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
+
+    .line 213
+    invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    return-void
+
+    .line 216
+    :cond_1
     sget v0, Lcom/dualcore/teracookie/Automation;->consecutiveEntryFailures:I
 
     add-int/lit8 v0, v0, 0x1
@@ -28639,7 +28663,7 @@
 
     const/4 v0, 0x1
 
-    .line 3696
+    .line 3700
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->usedFallbackCloseLastAd:Z
 
     return-void
@@ -28648,7 +28672,7 @@
 .method public static noteGoldExchangeCatalogueSeen()Z
     .locals 3
 
-    .line 626
+    .line 630
     sget-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCatalogueSeenThisRound:Z
 
     if-eqz v0, :cond_0
@@ -28660,10 +28684,10 @@
     :cond_0
     const/4 v0, 0x1
 
-    .line 629
+    .line 633
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCatalogueSeenThisRound:Z
 
-    .line 630
+    .line 634
     const-string v1, "TBHelper"
 
     const-string v2, "event benefits_page_absent_gold_catalogue {}"
@@ -28676,7 +28700,7 @@
 .method public static notePromoBannerOnly()V
     .locals 2
 
-    .line 3599
+    .line 3603
     :try_start_0
     const-string v0, "TBHelper"
 
@@ -28693,7 +28717,7 @@
 .method public static notePromoDismissedThisAttempt()V
     .locals 1
 
-    .line 2844
+    .line 2848
     sget-object v0, Lcom/dualcore/teracookie/Automation;->promoCountThisAttempt:Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
@@ -28704,7 +28728,7 @@
 .method public static noteStoreForceStopped()V
     .locals 2
 
-    .line 4278
+    .line 4282
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -28717,7 +28741,7 @@
 .method public static noteWatchRequested()V
     .locals 2
 
-    .line 3866
+    .line 3870
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -28730,7 +28754,7 @@
 .method public static ok(Landroid/content/Context;)I
     .locals 2
 
-    .line 12146
+    .line 12152
     const-string v0, "tj_ok"
 
     const v1, -0x821c3d
@@ -28745,7 +28769,7 @@
 .method public static onAccent(Landroid/content/Context;)I
     .locals 2
 
-    .line 12144
+    .line 12150
     const-string v0, "tj_on_accent"
 
     const v1, -0xe8ede1
@@ -28762,44 +28786,44 @@
 
     const/4 v0, 0x1
 
-    .line 3362
+    .line 3366
     :try_start_0
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
-    .line 3363
+    .line 3367
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v1
 
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->overlayPauseTappedAt:J
 
-    .line 3364
+    .line 3368
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->pendingOverlayStopPrompt:Z
 
-    .line 3365
+    .line 3369
     sput-object p0, Lcom/dualcore/teracookie/Automation;->pausedOverlayService:Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 3366
+    .line 3370
     sget-object v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
     sput-object v0, Lcom/dualcore/teracookie/Automation;->pausedOverlayFamily:Ljava/lang/String;
 
-    .line 3367
+    .line 3371
     sget-object v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
     sput-object v0, Lcom/dualcore/teracookie/Automation;->pausedOverlayType:Ljava/lang/String;
 
-    .line 3368
+    .line 3372
     const-string v0, "TBHelper"
 
     const-string v1, "event ad_overlay_pause_tapped {}"
 
     invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 3369
+    .line 3373
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 
-    .line 3370
+    .line 3374
     new-instance v0, Landroid/content/Intent;
 
     const-class v1, Lcom/dualcore/teracookie/MainActivity;
@@ -28808,10 +28832,10 @@
 
     const/high16 v1, 0x30020000
 
-    .line 3371
+    .line 3375
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 3374
+    .line 3378
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -28821,10 +28845,10 @@
     :catch_0
     const/4 p0, 0x0
 
-    .line 3376
+    .line 3380
     sput-boolean p0, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
-    .line 3377
+    .line 3381
     sput-boolean p0, Lcom/dualcore/teracookie/Automation;->pendingOverlayStopPrompt:Z
 
     :goto_0
@@ -28840,7 +28864,7 @@
 
     if-lt p2, v0, :cond_0
 
-    .line 737
+    .line 741
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->onDailyRewardDone(Ljava/lang/Object;)Z
 
     move-result p1
@@ -28849,7 +28873,7 @@
 
     return-void
 
-    .line 741
+    .line 745
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->returnToHelperHome(Ljava/lang/Object;)V
 
@@ -28859,7 +28883,7 @@
 .method public static onDailyRewardDone(Ljava/lang/Object;)Z
     .locals 6
 
-    .line 8501
+    .line 8505
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x0
@@ -28868,11 +28892,11 @@
 
     return v1
 
-    .line 8504
+    .line 8508
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 8505
+    .line 8509
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -28881,7 +28905,7 @@
 
     return v1
 
-    .line 8506
+    .line 8510
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isMultiAccountEnabled(Landroid/content/Context;)Z
 
@@ -28891,7 +28915,7 @@
 
     return v1
 
-    .line 8509
+    .line 8513
     :cond_2
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->cycleCount(Landroid/content/Context;)I
 
@@ -28899,25 +28923,25 @@
 
     const/16 v2, 0xc
 
-    .line 8510
+    .line 8514
     const-string v3, "TBHelper"
 
     if-lt v0, v2, :cond_4
 
-    .line 8514
+    .line 8518
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->roundsToday(Landroid/content/Context;)I
 
     move-result v2
 
-    .line 8515
+    .line 8519
     const-string v4, "}"
 
     if-gtz v2, :cond_3
 
-    .line 8516
+    .line 8520
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->resetCycleCount(Landroid/content/Context;)V
 
-    .line 8518
+    .line 8522
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v5, "event account_cycle_limit_recovered {\"roundsToday\":"
@@ -28938,7 +28962,7 @@
 
     goto :goto_0
 
-    .line 8522
+    .line 8526
     :cond_3
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -28958,7 +28982,7 @@
 
     return v1
 
-    .line 8530
+    .line 8534
     :cond_4
     :goto_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
@@ -28967,14 +28991,14 @@
 
     if-eqz v2, :cond_5
 
-    .line 8531
+    .line 8535
     const-string p0, "event account_cycle_all_spent {}"
 
     invoke-static {v3, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return v1
 
-    .line 8537
+    .line 8541
     :cond_5
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -28984,14 +29008,14 @@
 
     move-result-object v1
 
-    .line 8538
+    .line 8542
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
 
     if-eqz v2, :cond_6
 
-    .line 8539
+    .line 8543
     const-string v1, "account_id"
 
     const-string v2, ""
@@ -29002,30 +29026,30 @@
 
     goto :goto_1
 
-    .line 8540
+    .line 8544
     :cond_6
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 8543
+    .line 8547
     :goto_1
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
 
-    .line 8546
+    .line 8550
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
     invoke-static {p0, v1, v2}, Lcom/dualcore/teracookie/Automation;->recordStageProgress(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 8547
+    .line 8551
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 8549
+    .line 8553
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->logSpentSnapshot(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 8550
+    .line 8554
     new-instance v2, Ljava/lang/StringBuilder;
 
     const-string v4, "event account_cycle_begin {\"cycles\":"
@@ -29050,7 +29074,7 @@
 
     invoke-static {v3, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 8554
+    .line 8558
     invoke-static {p0, v0, v1}, Lcom/dualcore/teracookie/Automation;->performAccountSwitch(Lcom/dualcore/teracookie/RewardAccessibilityService;ILjava/lang/String;)Z
 
     move-result p0
@@ -29065,7 +29089,7 @@
 
     move/from16 v7, p2
 
-    .line 255
+    .line 259
     const-string v8, "\"}"
 
     const-string v9, ",\"account\":\""
@@ -29087,7 +29111,7 @@
 
     const-string v4, "event account_cycle_limit {\"cycles\":"
 
-    .line 255
+    .line 259
     instance-of v5, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v14, 0x0
@@ -29096,13 +29120,13 @@
 
     return v14
 
-    .line 258
+    .line 262
     :cond_0
     move-object v15, v0
 
     check-cast v15, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 259
+    .line 263
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -29111,7 +29135,7 @@
 
     return v14
 
-    .line 261
+    .line 265
     :cond_1
     :try_start_0
     invoke-virtual {v15}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
@@ -29122,7 +29146,7 @@
 
     move-result-object v0
 
-    .line 262
+    .line 266
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -29135,7 +29159,7 @@
 
     if-eqz v5, :cond_2
 
-    .line 263
+    .line 267
     :try_start_1
     invoke-static {v15, v14, v6}, Lcom/dualcore/teracookie/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -29143,13 +29167,13 @@
 
     goto :goto_0
 
-    .line 264
+    .line 268
     :cond_2
     invoke-static {v15, v0}, Lcom/dualcore/teracookie/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 265
+    .line 269
     :goto_0
     invoke-static {v15, v0}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
@@ -29157,19 +29181,19 @@
 
     move-object/from16 v16, v11
 
-    .line 266
+    .line 270
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->countClaimedTiersOnScreen(Lcom/dualcore/teracookie/RewardAccessibilityService;)I
 
     move-result v11
 
     move-object/from16 v17, v8
 
-    .line 267
+    .line 271
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->hasLiveProgressCounterOnScreen(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v8
 
-    .line 268
+    .line 272
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->isMultiAccountEnabled(Landroid/content/Context;)Z
 
     move-result v18
@@ -29182,13 +29206,13 @@
 
     if-nez v18, :cond_5
 
-    .line 272
+    .line 276
     :try_start_2
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
     move-result v1
 
-    .line 271
+    .line 275
     invoke-static {v5, v11, v8, v1}, Lcom/dualcore/teracookie/Automation;->isCompletedByClaimedTiers(IIZI)Z
 
     move-result v1
@@ -29199,17 +29223,17 @@
 
     if-ge v5, v1, :cond_3
 
-    .line 274
+    .line 278
     invoke-static {v15, v0, v1}, Lcom/dualcore/teracookie/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
 
-    .line 276
+    .line 280
     :cond_3
     invoke-static {v15, v0}, Lcom/dualcore/teracookie/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
 
-    .line 277
+    .line 281
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->markDailyRewardComplete(Ljava/lang/Object;)V
 
-    .line 278
+    .line 282
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -29232,7 +29256,7 @@
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
 
-    .line 283
+    .line 287
     :try_start_3
     new-instance v0, Landroid/content/Intent;
 
@@ -29242,13 +29266,13 @@
 
     const/high16 v1, 0x34000000
 
-    .line 284
+    .line 288
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 287
+    .line 291
     invoke-virtual {v15, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
 
-    .line 288
+    .line 292
     const-string v0, "event daily_complete_return_home {}"
 
     invoke-static {v10, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -29261,7 +29285,7 @@
 
     return v0
 
-    .line 295
+    .line 299
     :cond_5
     :try_start_4
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->cycleCount(Landroid/content/Context;)I
@@ -29272,12 +29296,12 @@
 
     const/16 v2, 0xc
 
-    .line 296
+    .line 300
     const-string v8, "}"
 
     if-lt v0, v2, :cond_7
 
-    .line 301
+    .line 305
     :try_start_5
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->roundsToday(Landroid/content/Context;)I
 
@@ -29285,10 +29309,10 @@
 
     if-gtz v2, :cond_6
 
-    .line 303
+    .line 307
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->resetCycleCount(Landroid/content/Context;)V
 
-    .line 305
+    .line 309
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -29307,7 +29331,7 @@
 
     goto :goto_1
 
-    .line 309
+    .line 313
     :cond_6
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -29330,7 +29354,7 @@
     :cond_7
     move v11, v0
 
-    .line 314
+    .line 318
     :goto_1
     invoke-virtual {v15}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -29340,21 +29364,21 @@
 
     move-result-object v0
 
-    .line 315
+    .line 319
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
 
     if-eqz v2, :cond_8
 
-    .line 316
+    .line 320
     invoke-static {v15, v14, v6}, Lcom/dualcore/teracookie/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_2
 
-    .line 317
+    .line 321
     :cond_8
     invoke-static {v15, v0}, Lcom/dualcore/teracookie/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -29365,7 +29389,7 @@
 
     if-eqz p1, :cond_a
 
-    .line 321
+    .line 325
     invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -29379,7 +29403,7 @@
 
     goto :goto_4
 
-    .line 322
+    .line 326
     :cond_a
     :goto_3
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
@@ -29389,12 +29413,12 @@
     :goto_4
     const/4 v2, 0x0
 
-    .line 324
+    .line 328
     invoke-static {v2, v0, v2}, Lcom/dualcore/teracookie/Automation;->spentReason(ZLjava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 334
+    .line 338
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
     move-result v2
@@ -29412,28 +29436,28 @@
     :cond_b
     const/4 v2, 0x0
 
-    .line 335
+    .line 339
     :goto_5
     invoke-static {v15, v14}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v3
 
-    .line 336
+    .line 340
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->countClaimedTiersOnScreen(Lcom/dualcore/teracookie/RewardAccessibilityService;)I
 
     move-result v6
 
-    .line 337
+    .line 341
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->hasLiveProgressCounterOnScreen(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v4
 
-    .line 339
+    .line 343
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
     move-result v5
 
-    .line 338
+    .line 342
     invoke-static {v3, v6, v4, v5}, Lcom/dualcore/teracookie/Automation;->isCompletedByClaimedTiers(IIZI)Z
 
     move-result v5
@@ -29446,7 +29470,7 @@
 
     if-eqz v5, :cond_c
 
-    .line 346
+    .line 350
     :try_start_6
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -29487,7 +29511,7 @@
 
     if-nez v4, :cond_d
 
-    .line 353
+    .line 357
     const-string v0, "daily_reward_done"
 
     move-object v5, v0
@@ -29505,7 +29529,7 @@
     :goto_7
     if-eqz v9, :cond_e
 
-    .line 361
+    .line 365
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -29516,7 +29540,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 363
+    .line 367
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
     move-result v1
@@ -29531,19 +29555,19 @@
 
     move-result-object v0
 
-    .line 361
+    .line 365
     invoke-static {v10, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 367
+    .line 371
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->showProgressUnavailable(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
-    .line 370
+    .line 374
     :cond_e
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
 
     move-result v4
 
-    .line 371
+    .line 375
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
     move-result v21
@@ -29566,7 +29590,7 @@
 
     move/from16 v6, v21
 
-    .line 369
+    .line 373
     invoke-static/range {v0 .. v6}, Lcom/dualcore/teracookie/Automation;->shouldSwitchAccountOnEnd(Ljava/lang/String;ZIIZII)Z
 
     move-result v0
@@ -29581,7 +29605,7 @@
 
     if-nez v0, :cond_f
 
-    .line 372
+    .line 376
     :try_start_7
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -29597,7 +29621,7 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 375
+    .line 379
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
     move-result v2
@@ -29614,7 +29638,7 @@
 
     move-result-object v0
 
-    .line 372
+    .line 376
     invoke-static {v10, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const/4 v0, 0x0
@@ -29624,7 +29648,7 @@
     :cond_f
     move-object/from16 v4, v22
 
-    .line 379
+    .line 383
     new-instance v0, Ljava/lang/StringBuilder;
 
     move-object/from16 v5, v20
@@ -29639,7 +29663,7 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 382
+    .line 386
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
     move-result v2
@@ -29664,12 +29688,12 @@
 
     move-result-object v0
 
-    .line 379
+    .line 383
     invoke-static {v10, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-nez v9, :cond_11
 
-    .line 416
+    .line 420
     const-string v0, "not_spent"
 
     invoke-virtual {v0, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -29682,7 +29706,7 @@
 
     if-ge v13, v0, :cond_10
 
-    .line 417
+    .line 421
     invoke-static {v15, v14}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v0
@@ -29702,12 +29726,12 @@
     :goto_8
     if-eqz v0, :cond_12
 
-    .line 419
+    .line 423
     invoke-static {v15, v14}, Lcom/dualcore/teracookie/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
 
     goto :goto_9
 
-    .line 421
+    .line 425
     :cond_12
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -29727,7 +29751,7 @@
 
     invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 424
+    .line 428
     invoke-static {v15, v14}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v5
@@ -29744,10 +29768,10 @@
 
     move-result-object v1
 
-    .line 421
+    .line 425
     invoke-static {v10, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 427
+    .line 431
     :goto_9
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->progressForToday(Landroid/content/Context;)Ljava/lang/String;
 
@@ -29755,21 +29779,21 @@
 
     invoke-static {v15, v14, v1}, Lcom/dualcore/teracookie/Automation;->recordStageProgress(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 428
+    .line 432
     invoke-static {v15, v14}, Lcom/dualcore/teracookie/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
 
     if-eqz v0, :cond_13
 
     move-object/from16 v0, p1
 
-    .line 429
+    .line 433
     invoke-virtual {v0, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-eqz v0, :cond_13
 
-    .line 430
+    .line 434
     invoke-static {v15, v14}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v0
@@ -29778,14 +29802,14 @@
 
     if-ge v0, v1, :cond_13
 
-    .line 431
+    .line 435
     invoke-static {v15, v14, v1}, Lcom/dualcore/teracookie/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
 
-    .line 433
+    .line 437
     :cond_13
     invoke-static {v15, v14}, Lcom/dualcore/teracookie/Automation;->logSpentSnapshot(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 434
+    .line 438
     invoke-static {v15, v11, v14}, Lcom/dualcore/teracookie/Automation;->performAccountSwitch(Lcom/dualcore/teracookie/RewardAccessibilityService;ILjava/lang/String;)Z
 
     move-result v0
@@ -29794,7 +29818,7 @@
 
     return v0
 
-    .line 436
+    .line 440
     :catch_1
     const-string v0, "event account_handover_failed {}"
 
@@ -29808,7 +29832,7 @@
 .method public static onRunFinished(Landroid/content/Context;I)Z
     .locals 4
 
-    .line 763
+    .line 767
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const-string v1, "TBHelper"
@@ -29827,14 +29851,14 @@
 
     if-eqz v0, :cond_0
 
-    .line 764
+    .line 768
     const-string p0, "event stopped_run_no_followup {}"
 
     invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return v2
 
-    .line 767
+    .line 771
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->dailyGoalsMet(Landroid/content/Context;)Z
 
@@ -29842,10 +29866,10 @@
 
     if-eqz v0, :cond_1
 
-    .line 768
+    .line 772
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->clearRetries(Landroid/content/Context;)V
 
-    .line 770
+    .line 774
     :try_start_0
     new-instance p1, Landroid/content/Intent;
 
@@ -29855,13 +29879,13 @@
 
     const/high16 v0, 0x34000000
 
-    .line 771
+    .line 775
     invoke-virtual {p1, v0}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 774
+    .line 778
     invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
-    .line 775
+    .line 779
     const-string p0, "event daily_complete_return_home {}"
 
     invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -29873,7 +29897,7 @@
     :catch_0
     move-exception p0
 
-    .line 777
+    .line 781
     const-string p1, "daily_complete_return_failed"
 
     invoke-static {v1, p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
@@ -29884,10 +29908,10 @@
     :cond_1
     if-lez p1, :cond_2
 
-    .line 781
+    .line 785
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->clearRetries(Landroid/content/Context;)V
 
-    .line 785
+    .line 789
     :cond_2
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->bookOwedRounds(Landroid/content/Context;I)Z
 
@@ -29899,7 +29923,7 @@
 
     return v3
 
-    .line 798
+    .line 802
     :cond_3
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->cycleRunPending(Landroid/content/Context;)Z
 
@@ -29907,14 +29931,14 @@
 
     if-eqz v0, :cond_4
 
-    .line 799
+    .line 803
     const-string p0, "event retry_skipped_for_cycle_run {}"
 
     invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return v3
 
-    .line 814
+    .line 818
     :cond_4
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
@@ -29930,7 +29954,7 @@
 
     return v2
 
-    .line 818
+    .line 822
     :cond_5
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
 
@@ -29938,14 +29962,14 @@
 
     if-nez v0, :cond_6
 
-    .line 819
+    .line 823
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->allowanceDoneToday(Landroid/content/Context;)Z
 
     move-result v0
 
     if-nez v0, :cond_6
 
-    .line 820
+    .line 824
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->bookOwedRounds(Landroid/content/Context;I)Z
 
     move-result v0
@@ -29959,7 +29983,7 @@
 
     return v2
 
-    .line 827
+    .line 831
     :cond_7
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->scheduleRetry(Landroid/content/Context;I)Z
 
@@ -29973,7 +29997,7 @@
 
     move-object/from16 v0, p0
 
-    .line 1792
+    .line 1796
     instance-of v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v2, 0x0
@@ -29982,14 +30006,14 @@
 
     return v2
 
-    .line 1795
+    .line 1799
     :cond_0
     check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 1796
+    .line 1800
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->rememberService(Ljava/lang/Object;)V
 
-    .line 1797
+    .line 1801
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v3
@@ -29998,12 +30022,12 @@
 
     add-long/2addr v5, v3
 
-    .line 1804
+    .line 1808
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v1
 
-    .line 1805
+    .line 1809
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v7
@@ -30018,7 +30042,7 @@
 
     const-wide/16 v15, 0x0
 
-    .line 1809
+    .line 1813
     :goto_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -30032,7 +30056,7 @@
 
     if-gez v17, :cond_42
 
-    .line 1810
+    .line 1814
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v17
@@ -30041,7 +30065,7 @@
 
     return v2
 
-    .line 1813
+    .line 1817
     :cond_1
     iget-object v2, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
@@ -30063,19 +30087,19 @@
     :goto_1
     if-nez v11, :cond_3
 
-    .line 1814
+    .line 1818
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->isHomeLauncherPackage(Ljava/lang/String;)Z
 
     move-result v4
 
     if-eqz v4, :cond_3
 
-    .line 1816
+    .line 1820
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     move-result v4
 
-    .line 1817
+    .line 1821
     new-instance v11, Ljava/lang/StringBuilder;
 
     const-string v3, "event gift_card_relaunched_from_launcher {\"foreground\":\""
@@ -30100,7 +30124,7 @@
 
     const-wide/16 v2, 0x4b0
 
-    .line 1820
+    .line 1824
     invoke-static {v2, v3}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     move-wide/from16 v3, v21
@@ -30111,7 +30135,7 @@
 
     goto :goto_0
 
-    .line 1823
+    .line 1827
     :cond_3
     iget-object v2, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
@@ -30124,7 +30148,7 @@
     :cond_4
     iget-object v2, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
-    .line 1824
+    .line 1828
     :goto_2
     const-string v3, "widget.dialog.Loading"
 
@@ -30146,7 +30170,7 @@
 
     if-nez v2, :cond_5
 
-    .line 1826
+    .line 1830
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v12
@@ -30156,7 +30180,7 @@
     :cond_5
     if-nez v14, :cond_7
 
-    .line 1828
+    .line 1832
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v27
@@ -30167,12 +30191,12 @@
 
     if-ltz v2, :cond_7
 
-    .line 1830
+    .line 1834
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     move-result v2
 
-    .line 1831
+    .line 1835
     new-instance v12, Ljava/lang/StringBuilder;
 
     const-string v13, "event gift_card_relaunched_from_loading {\"relaunched\":"
@@ -30189,7 +30213,7 @@
 
     invoke-static {v9, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1835
+    .line 1839
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v8
@@ -30200,7 +30224,7 @@
 
     move-result-wide v5
 
-    .line 1836
+    .line 1840
     invoke-static/range {v25 .. v26}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     move-wide/from16 v12, v18
@@ -30218,7 +30242,7 @@
 
     move-wide/from16 v12, v18
 
-    .line 1842
+    .line 1846
     :cond_7
     :goto_3
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
@@ -30229,7 +30253,7 @@
 
     if-eqz v2, :cond_41
 
-    .line 1843
+    .line 1847
     invoke-interface {v2}, Ljava/util/List;->isEmpty()Z
 
     move-result v29
@@ -30238,7 +30262,7 @@
 
     goto/16 :goto_1c
 
-    .line 1847
+    .line 1851
     :cond_8
     invoke-static {v0, v2}, Lcom/dualcore/teracookie/Automation;->isActiveAdScreenForGiftCard(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/util/List;)Z
 
@@ -30250,19 +30274,19 @@
 
     if-eqz v10, :cond_a
 
-    .line 1852
+    .line 1856
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->dismissGiftCardInterstitial(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v2
 
-    .line 1853
+    .line 1857
     new-instance v4, Ljava/lang/StringBuilder;
 
     const-string v15, "event gift_card_interstitial_handled {\"window\":\""
 
     invoke-direct {v4, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 1855
+    .line 1859
     iget-object v15, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     if-nez v15, :cond_9
@@ -30289,12 +30313,12 @@
 
     move-result-object v4
 
-    .line 1853
+    .line 1857
     invoke-static {v9, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-eqz v2, :cond_a
 
-    .line 1859
+    .line 1863
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
@@ -30307,7 +30331,7 @@
 
     move-result-wide v5
 
-    .line 1860
+    .line 1864
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v15
@@ -30316,7 +30340,7 @@
 
     goto/16 :goto_1e
 
-    .line 1864
+    .line 1868
     :cond_a
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -30324,7 +30348,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 1866
+    .line 1870
     iget-object v2, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
     if-nez v2, :cond_b
@@ -30345,14 +30369,14 @@
 
     move-result-object v0
 
-    .line 1864
+    .line 1868
     invoke-static {v9, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const/4 v0, 0x0
 
     return v0
 
-    .line 1869
+    .line 1873
     :cond_c
     invoke-static {v0, v2, v1}, Lcom/dualcore/teracookie/Automation;->dismissAttendanceRewardPopup(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/util/List;I)Z
 
@@ -30375,7 +30399,7 @@
 
     goto/16 :goto_1d
 
-    .line 1872
+    .line 1876
     :cond_d
     invoke-static {v0, v2}, Lcom/dualcore/teracookie/Automation;->dismissEventImagePopup(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/util/List;)Z
 
@@ -30385,7 +30409,7 @@
 
     goto :goto_6
 
-    .line 1875
+    .line 1879
     :cond_e
     const-string v4, "/watch"
 
@@ -30407,7 +30431,7 @@
 
     if-nez v10, :cond_1f
 
-    .line 1877
+    .line 1881
     invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v13
@@ -30433,7 +30457,7 @@
 
     move/from16 v35, v14
 
-    .line 1878
+    .line 1882
     iget-boolean v14, v13, La/A;->h:Z
 
     if-eqz v14, :cond_12
@@ -30448,7 +30472,7 @@
 
     goto :goto_8
 
-    .line 1881
+    .line 1885
     :cond_f
     invoke-static {v13}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -30460,7 +30484,7 @@
 
     move-wide/from16 v37, v15
 
-    .line 1882
+    .line 1886
     const-string v15, "\uae30\ud504\ud2b8\uce74\ub4dc"
 
     invoke-virtual {v14, v15}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -30477,13 +30501,13 @@
 
     if-eqz v14, :cond_11
 
-    .line 1883
+    .line 1887
     :cond_10
     invoke-virtual {v13}, La/A;->a()I
 
     move-result v14
 
-    .line 1884
+    .line 1888
     invoke-virtual {v13}, La/A;->b()I
 
     move-result v15
@@ -30494,7 +30518,7 @@
 
     move-object/from16 v39, v13
 
-    .line 1890
+    .line 1894
     div-int/lit8 v13, v16, 0x64
 
     if-ge v14, v13, :cond_11
@@ -30541,7 +30565,7 @@
 
     goto :goto_a
 
-    .line 1897
+    .line 1901
     :cond_15
     invoke-virtual {v13}, La/A;->a()I
 
@@ -30554,7 +30578,7 @@
 
     goto :goto_b
 
-    .line 1898
+    .line 1902
     :cond_16
     invoke-virtual {v13}, La/A;->b()I
 
@@ -30567,13 +30591,13 @@
 
     goto/16 :goto_f
 
-    .line 1910
+    .line 1914
     :cond_17
     invoke-static {v0, v13}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v2
 
-    .line 1911
+    .line 1915
     new-instance v3, Ljava/lang/StringBuilder;
 
     const-string v10, "event gift_card_entry_tapped {\"centerX\":"
@@ -30604,13 +30628,13 @@
 
     return v2
 
-    .line 1919
+    .line 1923
     :cond_18
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v15
 
-    .line 1923
+    .line 1927
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
@@ -30619,7 +30643,7 @@
 
     add-long/2addr v2, v8
 
-    .line 1924
+    .line 1928
     :cond_19
     :goto_c
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -30632,10 +30656,10 @@
 
     const-wide/16 v8, 0xfa
 
-    .line 1925
+    .line 1929
     invoke-static {v8, v9}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
-    .line 1926
+    .line 1930
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v5
@@ -30644,7 +30668,7 @@
 
     goto :goto_c
 
-    .line 1931
+    .line 1935
     :cond_1a
     invoke-interface {v5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -30666,7 +30690,7 @@
 
     if-eqz v8, :cond_1b
 
-    .line 1932
+    .line 1936
     iget-boolean v9, v8, La/A;->h:Z
 
     if-eqz v9, :cond_1b
@@ -30681,7 +30705,7 @@
 
     goto :goto_d
 
-    .line 1935
+    .line 1939
     :cond_1c
     iget-object v9, v8, La/A;->c:Ljava/lang/String;
 
@@ -30694,7 +30718,7 @@
     :cond_1d
     iget-object v9, v8, La/A;->c:Ljava/lang/String;
 
-    .line 1936
+    .line 1940
     :goto_e
     invoke-static {v8}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -30704,7 +30728,7 @@
 
     move-result-object v8
 
-    .line 1937
+    .line 1941
     invoke-virtual {v9, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v10
@@ -30721,21 +30745,21 @@
 
     const-string v10, "watch_process"
 
-    .line 1938
+    .line 1942
     invoke-virtual {v9, v10}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v9
 
     if-nez v9, :cond_1e
 
-    .line 1939
+    .line 1943
     invoke-virtual {v8, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
 
     if-nez v9, :cond_1e
 
-    .line 1940
+    .line 1944
     invoke-virtual {v8, v11}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v8
@@ -30764,7 +30788,7 @@
 
     move-wide/from16 v37, v15
 
-    .line 1971
+    .line 1975
     :cond_20
     :goto_f
     invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -30804,7 +30828,7 @@
 
     move/from16 v39, v14
 
-    .line 1972
+    .line 1976
     iget-boolean v14, v13, La/A;->h:Z
 
     if-eqz v14, :cond_30
@@ -30819,7 +30843,7 @@
 
     goto/16 :goto_18
 
-    .line 1975
+    .line 1979
     :cond_21
     iget-object v14, v13, La/A;->c:Ljava/lang/String;
 
@@ -30832,7 +30856,7 @@
     :cond_22
     iget-object v14, v13, La/A;->c:Ljava/lang/String;
 
-    .line 1976
+    .line 1980
     :goto_11
     invoke-static {v13}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -30846,7 +30870,7 @@
 
     move/from16 v41, v10
 
-    .line 1977
+    .line 1981
     sget-object v10, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
     invoke-virtual {v6, v10}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
@@ -30855,7 +30879,7 @@
 
     move-object/from16 v43, v9
 
-    .line 1978
+    .line 1982
     const-string v9, "/bonus_bag"
 
     invoke-virtual {v14, v9}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
@@ -30875,7 +30899,7 @@
     :cond_23
     if-nez v8, :cond_24
 
-    .line 1979
+    .line 1983
     invoke-virtual {v13}, La/A;->a()I
 
     move-result v9
@@ -30890,7 +30914,7 @@
 
     move-object v8, v13
 
-    .line 1983
+    .line 1987
     :cond_24
     const-string v9, "Gold \uc13c\ud130"
 
@@ -30902,7 +30926,7 @@
 
     const-string v9, "\uae30\uac04\ud55c\uc815 \ud61c\ud0dd"
 
-    .line 1984
+    .line 1988
     invoke-virtual {v6, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
@@ -30911,7 +30935,7 @@
 
     const-string v9, "\uc5f0\uc18d \ucd9c\uc11d\uccb4\ud06c"
 
-    .line 1985
+    .line 1989
     invoke-virtual {v6, v9}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v9
@@ -30921,7 +30945,7 @@
     :cond_25
     const/16 v39, 0x1
 
-    .line 1988
+    .line 1992
     :cond_26
     invoke-virtual {v6, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -30933,7 +30957,7 @@
 
     if-nez v9, :cond_28
 
-    .line 1989
+    .line 1993
     invoke-virtual {v10, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v9
@@ -30954,14 +30978,14 @@
     :goto_13
     if-nez v9, :cond_2a
 
-    .line 1990
+    .line 1994
     invoke-virtual {v6, v11}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v6
 
     if-nez v6, :cond_2a
 
-    .line 1991
+    .line 1995
     invoke-virtual {v10, v8}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
     move-result v6
@@ -30979,7 +31003,7 @@
     :goto_14
     const/4 v6, 0x1
 
-    .line 1992
+    .line 1996
     :goto_15
     invoke-virtual {v14, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
@@ -30997,7 +31021,7 @@
 
     const-string v8, "watch_process"
 
-    .line 1993
+    .line 1997
     invoke-virtual {v14, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v8
@@ -31025,7 +31049,7 @@
     :goto_17
     if-eqz v9, :cond_2f
 
-    .line 2000
+    .line 2004
     invoke-virtual {v13}, La/A;->b()I
 
     move-result v6
@@ -31036,7 +31060,7 @@
 
     if-lt v6, v8, :cond_2f
 
-    .line 2001
+    .line 2005
     invoke-virtual {v13}, La/A;->b()I
 
     move-result v6
@@ -31049,7 +31073,7 @@
 
     if-eqz v32, :cond_2e
 
-    .line 2002
+    .line 2006
     invoke-virtual {v13}, La/A;->b()I
 
     move-result v6
@@ -31121,7 +31145,7 @@
 
     if-eqz v15, :cond_35
 
-    .line 2014
+    .line 2018
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v4
@@ -31132,21 +31156,21 @@
 
     if-eqz v2, :cond_33
 
-    .line 2015
+    .line 2019
     invoke-static {v0, v1, v7}, Lcom/dualcore/teracookie/Automation;->scrollDailyBenefitDown(Lcom/dualcore/teracookie/RewardAccessibilityService;II)Z
 
-    .line 2017
+    .line 2021
     :cond_33
     invoke-virtual {v15}, La/A;->a()I
 
     move-result v0
 
-    .line 2018
+    .line 2022
     invoke-virtual {v15}, La/A;->b()I
 
     move-result v1
 
-    .line 2019
+    .line 2023
     new-instance v2, Ljava/lang/StringBuilder;
 
     const-string v4, "event gift_card_watch_ready {\"centerX\":"
@@ -31163,7 +31187,7 @@
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 2023
+    .line 2027
     iget-object v0, v15, La/A;->c:Ljava/lang/String;
 
     if-nez v0, :cond_34
@@ -31186,7 +31210,7 @@
 
     move-object/from16 v3, v43
 
-    .line 2019
+    .line 2023
     invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const/4 v0, 0x1
@@ -31196,7 +31220,7 @@
     :cond_35
     move-object/from16 v3, v43
 
-    .line 2026
+    .line 2030
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v4
@@ -31207,12 +31231,12 @@
 
     if-eqz v4, :cond_36
 
-    .line 2027
+    .line 2031
     invoke-static {v0, v1, v7}, Lcom/dualcore/teracookie/Automation;->scrollDailyBenefitDown(Lcom/dualcore/teracookie/RewardAccessibilityService;II)Z
 
     goto/16 :goto_1d
 
-    .line 2030
+    .line 2034
     :cond_36
     const-string v4, "event gift_card_leftmost_coin_tapped {\"centerX\":"
 
@@ -31222,13 +31246,13 @@
 
     if-eqz v39, :cond_38
 
-    .line 2035
+    .line 2039
     :cond_37
     invoke-virtual/range {v32 .. v32}, La/A;->a()I
 
     move-result v6
 
-    .line 2036
+    .line 2040
     invoke-virtual/range {v32 .. v32}, La/A;->b()I
 
     move-result v9
@@ -31245,12 +31269,12 @@
 
     move-result v9
 
-    .line 2037
+    .line 2041
     invoke-virtual {v0, v6, v9}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
     move-result v10
 
-    .line 2038
+    .line 2042
     new-instance v11, Ljava/lang/StringBuilder;
 
     invoke-direct {v11, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -31279,7 +31303,7 @@
 
     if-eqz v10, :cond_39
 
-    .line 2045
+    .line 2049
     invoke-static/range {v25 .. v26}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     const/4 v0, 0x1
@@ -31296,23 +31320,23 @@
 
     if-eqz v39, :cond_3b
 
-    .line 2051
+    .line 2055
     :cond_3a
     invoke-virtual {v5}, La/A;->a()I
 
     move-result v1
 
-    .line 2052
+    .line 2056
     invoke-virtual {v5}, La/A;->b()I
 
     move-result v2
 
-    .line 2053
+    .line 2057
     invoke-static {v0, v5}, Lcom/dualcore/teracookie/Automation;->tapNodeOrBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;La/A;)Z
 
     move-result v0
 
-    .line 2054
+    .line 2058
     new-instance v4, Ljava/lang/StringBuilder;
 
     const-string v5, "event gift_card_watch_label_tapped {\"centerX\":"
@@ -31351,7 +31375,7 @@
     :cond_3c
     if-eqz v8, :cond_3f
 
-    .line 2061
+    .line 2065
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v9
@@ -31374,7 +31398,7 @@
 
     if-ltz v9, :cond_3f
 
-    .line 2064
+    .line 2068
     iget v9, v8, La/A;->k:I
 
     iget v10, v8, La/A;->i:I
@@ -31397,24 +31421,24 @@
 
     move-result v9
 
-    .line 2065
+    .line 2069
     invoke-virtual {v8}, La/A;->a()I
 
     move-result v11
 
-    .line 2066
+    .line 2070
     invoke-virtual {v8}, La/A;->b()I
 
     move-result v8
 
-    .line 2067
+    .line 2071
     invoke-static {v2, v11, v8, v9}, Lcom/dualcore/teracookie/Automation;->closeSitsNear(Ljava/util/List;III)Z
 
     move-result v2
 
     if-eqz v2, :cond_3e
 
-    .line 2068
+    .line 2072
     div-int/lit8 v2, v9, 0x4
 
     sub-int/2addr v11, v2
@@ -31423,7 +31447,7 @@
 
     move-result v11
 
-    .line 2069
+    .line 2073
     div-int/lit8 v9, v9, 0x6
 
     add-int/2addr v8, v9
@@ -31432,13 +31456,13 @@
 
     move-result v8
 
-    .line 2071
+    .line 2075
     :cond_3e
     invoke-virtual {v0, v11, v8}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
     move-result v2
 
-    .line 2072
+    .line 2076
     new-instance v9, Ljava/lang/StringBuilder;
 
     const-string v10, "event gift_card_bonus_bag_fallback_tapped {\"centerX\":"
@@ -31465,7 +31489,7 @@
 
     if-eqz v2, :cond_3f
 
-    .line 2077
+    .line 2081
     invoke-static/range {v25 .. v26}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     const/4 v0, 0x1
@@ -31475,7 +31499,7 @@
     :cond_3f
     if-eqz v41, :cond_40
 
-    .line 2082
+    .line 2086
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v8
@@ -31488,20 +31512,20 @@
 
     mul-int/lit16 v2, v1, 0x8f
 
-    .line 2087
+    .line 2091
     div-int/lit16 v2, v2, 0x3e8
 
     mul-int/lit16 v5, v1, 0x37f
 
-    .line 2088
+    .line 2092
     div-int/lit16 v5, v5, 0x3e8
 
-    .line 2089
+    .line 2093
     invoke-virtual {v0, v2, v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
     move-result v8
 
-    .line 2090
+    .line 2094
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -31528,14 +31552,14 @@
 
     if-eqz v8, :cond_40
 
-    .line 2096
+    .line 2100
     invoke-static/range {v25 .. v26}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     const/4 v0, 0x1
 
     return v0
 
-    .line 2100
+    .line 2104
     :cond_40
     invoke-static/range {v27 .. v28}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
@@ -31555,7 +31579,7 @@
 
     move-wide/from16 v37, v15
 
-    .line 1844
+    .line 1848
     invoke-static/range {v27 .. v28}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     :goto_1d
@@ -31587,14 +31611,14 @@
 
     move/from16 v41, v10
 
-    .line 2102
+    .line 2106
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "event gift_card_entry_timeout {\"elapsedMs\":"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 2104
+    .line 2108
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
@@ -31615,7 +31639,7 @@
 
     move-result-object v0
 
-    .line 2102
+    .line 2106
     invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const/4 v0, 0x0
@@ -31626,7 +31650,7 @@
 .method public static openDailyBenefitPanelFromHome(Ljava/lang/Object;)Z
     .locals 8
 
-    .line 6743
+    .line 6747
     sget-boolean v0, Lcom/dualcore/teracookie/Automation;->chestTappedThisRound:Z
 
     const/4 v1, 0x0
@@ -31639,11 +31663,11 @@
 
     goto/16 :goto_6
 
-    .line 6746
+    .line 6750
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 6748
+    .line 6752
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -31651,7 +31675,7 @@
 
     if-eqz v0, :cond_e
 
-    .line 6749
+    .line 6753
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result v2
@@ -31660,7 +31684,7 @@
 
     goto/16 :goto_5
 
-    .line 6752
+    .line 6756
     :cond_1
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->isDailyBenefitPanel(Ljava/util/List;)Z
 
@@ -31676,7 +31700,7 @@
 
     goto/16 :goto_5
 
-    .line 6755
+    .line 6759
     :cond_2
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->homeMarkersVisible(Ljava/util/List;)Z
 
@@ -31689,13 +31713,13 @@
     :cond_3
     const/4 v2, 0x1
 
-    .line 6758
+    .line 6762
     sput-boolean v2, Lcom/dualcore/teracookie/Automation;->chestTappedThisRound:Z
 
-    .line 6766
+    .line 6770
     const-string v3, "none"
 
-    .line 6767
+    .line 6771
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v4
@@ -31716,18 +31740,18 @@
 
     if-eqz v5, :cond_4
 
-    .line 6768
+    .line 6772
     iget-object v6, v5, La/A;->c:Ljava/lang/String;
 
     if-nez v6, :cond_5
 
     goto :goto_0
 
-    .line 6771
+    .line 6775
     :cond_5
     iget-object v6, v5, La/A;->c:Ljava/lang/String;
 
-    .line 6772
+    .line 6776
     const-string v7, "/bonus_bag"
 
     invoke-virtual {v6, v7}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
@@ -31744,13 +31768,13 @@
 
     if-eqz v6, :cond_4
 
-    .line 6778
+    .line 6782
     :cond_6
     invoke-virtual {v5}, La/A;->a()I
 
     move-result v4
 
-    .line 6779
+    .line 6783
     invoke-virtual {v5}, La/A;->b()I
 
     move-result v6
@@ -31761,7 +31785,7 @@
 
     goto :goto_3
 
-    .line 6791
+    .line 6795
     :cond_7
     iget v3, v5, La/A;->k:I
 
@@ -31783,19 +31807,19 @@
 
     move-result v2
 
-    .line 6794
+    .line 6798
     invoke-static {v0, v4, v6, v2}, Lcom/dualcore/teracookie/Automation;->closeSitsNear(Ljava/util/List;III)Z
 
     move-result v0
 
     if-eqz v0, :cond_8
 
-    .line 6796
+    .line 6800
     div-int/lit8 v0, v2, 0x4
 
     sub-int v0, v4, v0
 
-    .line 6797
+    .line 6801
     div-int/lit8 v2, v2, 0x6
 
     add-int/2addr v2, v6
@@ -31819,14 +31843,14 @@
 
     move v6, v2
 
-    .line 6803
+    .line 6807
     :cond_a
     :goto_2
     invoke-virtual {p0, v4, v6}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
     move-result v0
 
-    .line 6804
+    .line 6808
     const-string v3, "resource_id"
 
     goto :goto_4
@@ -31838,19 +31862,19 @@
     :goto_4
     if-nez v0, :cond_c
 
-    .line 6810
+    .line 6814
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v0
 
-    .line 6811
+    .line 6815
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v2
 
     mul-int/lit16 v0, v0, 0x35d
 
-    .line 6812
+    .line 6816
     div-int/lit16 v0, v0, 0x3e8
 
     mul-int/lit16 v2, v2, 0x294
@@ -31861,10 +31885,10 @@
 
     move-result v0
 
-    .line 6814
+    .line 6818
     const-string v3, "permille"
 
-    .line 6816
+    .line 6820
     :cond_c
     const-string v2, "TBHelper"
 
@@ -31888,7 +31912,7 @@
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 6819
+    .line 6823
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v3
@@ -31913,14 +31937,14 @@
 
     move-result-object p0
 
-    .line 6816
+    .line 6820
     invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-eqz v0, :cond_d
 
     const-wide/16 v2, 0x9c4
 
-    .line 6821
+    .line 6825
     invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
@@ -31934,7 +31958,7 @@
     :goto_5
     return v1
 
-    .line 6825
+    .line 6829
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -31950,7 +31974,7 @@
 .method public static openGoldCentreFromHome(Ljava/lang/Object;)Z
     .locals 8
 
-    .line 6662
+    .line 6666
     const-string v0, "TBHelper"
 
     .line 0
@@ -31958,7 +31982,7 @@
 
     const-string v2, "event gold_centre_avatar_tapped {\"dispatchAccepted\":"
 
-    .line 6662
+    .line 6666
     sget-boolean v3, Lcom/dualcore/teracookie/Automation;->goldMenuOpenedThisRound:Z
 
     const/4 v4, 0x0
@@ -31971,11 +31995,11 @@
 
     goto/16 :goto_1
 
-    .line 6665
+    .line 6669
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 6667
+    .line 6671
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -31983,7 +32007,7 @@
 
     if-eqz v3, :cond_7
 
-    .line 6668
+    .line 6672
     invoke-interface {v3}, Ljava/util/List;->isEmpty()Z
 
     move-result v5
@@ -31992,7 +32016,7 @@
 
     goto/16 :goto_0
 
-    .line 6671
+    .line 6675
     :cond_1
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->benefitsPanelVisible(Ljava/util/List;)Z
 
@@ -32002,7 +32026,7 @@
 
     return v4
 
-    .line 6674
+    .line 6678
     :cond_2
     invoke-static {v3}, Lcom/dualcore/teracookie/Automation;->homeMarkersVisible(Ljava/util/List;)Z
 
@@ -32015,22 +32039,22 @@
     :cond_3
     const/4 v3, 0x1
 
-    .line 6677
+    .line 6681
     sput-boolean v3, Lcom/dualcore/teracookie/Automation;->goldMenuOpenedThisRound:Z
 
-    .line 6683
+    .line 6687
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v3
 
-    .line 6684
+    .line 6688
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v5
 
     mul-int/lit8 v6, v3, 0x4f
 
-    .line 6685
+    .line 6689
     div-int/lit16 v6, v6, 0x3e8
 
     mul-int/lit8 v7, v5, 0x3e
@@ -32041,7 +32065,7 @@
 
     move-result v6
 
-    .line 6687
+    .line 6691
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -32077,10 +32101,10 @@
     :cond_4
     const-wide/16 v6, 0x708
 
-    .line 6693
+    .line 6697
     invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 6697
+    .line 6701
     const-string v2, "Gold \uc13c\ud130"
 
     invoke-static {p0, v2, v4}, Lcom/dualcore/teracookie/Automation;->tapLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;I)Z
@@ -32091,7 +32115,7 @@
 
     mul-int/lit16 v3, v3, 0x11a
 
-    .line 6702
+    .line 6706
     div-int/lit16 v3, v3, 0x3e8
 
     mul-int/lit16 v5, v5, 0x2cc
@@ -32102,7 +32126,7 @@
 
     move-result v2
 
-    .line 6705
+    .line 6709
     :cond_5
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -32124,7 +32148,7 @@
 
     const-wide/16 v0, 0xbb8
 
-    .line 6708
+    .line 6712
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
@@ -32138,7 +32162,7 @@
     :goto_0
     return v4
 
-    .line 6712
+    .line 6716
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -32156,7 +32180,7 @@
 
     if-gtz p0, :cond_0
 
-    .line 1006
+    .line 1010
     const-string p0, "nothing owed"
 
     return-object p0
@@ -32164,7 +32188,7 @@
     :cond_0
     if-eqz p1, :cond_1
 
-    .line 1009
+    .line 1013
     const-string p0, "account cycle pending"
 
     return-object p0
@@ -32183,7 +32207,7 @@
 
     if-lt p2, p0, :cond_3
 
-    .line 1015
+    .line 1019
     const-string p0, "daily follow-up limit"
 
     return-object p0
@@ -32193,7 +32217,7 @@
 
     return-object p0
 
-    .line 1012
+    .line 1016
     :cond_4
     :goto_0
     const-string p0, "allowance spent"
@@ -32204,12 +32228,12 @@
 .method private static pangleDiagnosticDue()Z
     .locals 6
 
-    .line 1180
+    .line 1184
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
-    .line 1181
+    .line 1185
     sget-wide v2, Lcom/dualcore/teracookie/Automation;->lastAdvanceDiagnosticAt:J
 
     sub-long v2, v0, v2
@@ -32224,7 +32248,7 @@
 
     return v0
 
-    .line 1184
+    .line 1188
     :cond_0
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->lastAdvanceDiagnosticAt:J
 
@@ -32240,7 +32264,7 @@
 
     if-eqz p0, :cond_1
 
-    .line 11819
+    .line 11825
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -32249,7 +32273,7 @@
 
     goto :goto_0
 
-    .line 11823
+    .line 11829
     :cond_0
     :try_start_0
     const-string v2, ","
@@ -32370,7 +32394,7 @@
 
     const-wide/16 v0, 0x4b0
 
-    .line 6427
+    .line 6431
     :try_start_0
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
@@ -32378,7 +32402,7 @@
 
     goto :goto_0
 
-    .line 6429
+    .line 6433
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -32393,7 +32417,7 @@
 .method private static performAccountSwitch(Lcom/dualcore/teracookie/RewardAccessibilityService;ILjava/lang/String;)Z
     .locals 1
 
-    .line 8682
+    .line 8688
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->beginPreparation(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -32404,7 +32428,7 @@
 
     return p0
 
-    .line 8684
+    .line 8690
     :cond_0
     :try_start_0
     invoke-static {p0, p1, p2}, Lcom/dualcore/teracookie/Automation;->switchAccountsWhileRunning(Lcom/dualcore/teracookie/RewardAccessibilityService;ILjava/lang/String;)Z
@@ -32413,7 +32437,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 8686
+    .line 8692
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->endPreparation()V
 
     return p0
@@ -32423,21 +32447,21 @@
 
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->endPreparation()V
 
-    .line 8687
+    .line 8693
     throw p0
 .end method
 
 .method private static pipeList(Ljava/lang/String;)Ljava/lang/String;
     .locals 5
 
-    .line 11023
+    .line 11029
     new-instance v0, Ljava/util/LinkedHashSet;
 
     invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
 
     if-eqz p0, :cond_1
 
-    .line 11025
+    .line 11031
     const-string v1, "\\|"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
@@ -32453,14 +32477,14 @@
 
     aget-object v3, p0, v2
 
-    .line 11026
+    .line 11032
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
 
     if-nez v4, :cond_0
 
-    .line 11027
+    .line 11033
     invoke-virtual {v0, v3}, Ljava/util/LinkedHashSet;->add(Ljava/lang/Object;)Z
 
     :cond_0
@@ -32468,13 +32492,13 @@
 
     goto :goto_0
 
-    .line 11031
+    .line 11037
     :cond_1
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 11032
+    .line 11038
     invoke-virtual {v0}, Ljava/util/LinkedHashSet;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
@@ -32494,14 +32518,14 @@
 
     check-cast v1, Ljava/lang/String;
 
-    .line 11033
+    .line 11039
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     goto :goto_1
 
-    .line 11035
+    .line 11041
     :cond_2
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->length()I
 
@@ -32509,10 +32533,10 @@
 
     if-lez v0, :cond_3
 
-    .line 11036
+    .line 11042
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 11038
+    .line 11044
     :cond_3
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -32524,7 +32548,7 @@
 .method private static pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .locals 0
 
-    .line 13405
+    .line 13411
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -32545,18 +32569,18 @@
 .method public static prepareRun(Ljava/lang/Object;)V
     .locals 1
 
-    .line 8667
+    .line 8672
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 8668
+    .line 8673
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 8669
+    .line 8674
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->beginPreparation(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -32565,12 +32589,15 @@
 
     return-void
 
-    .line 8671
+    .line 8676
     :cond_1
     :try_start_0
+    invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetBenefitEntryFailures()V
+
+    .line 8677
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->identifyAccount(Ljava/lang/Object;)V
 
-    .line 8672
+    .line 8678
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -32579,22 +32606,22 @@
 
     if-eqz v0, :cond_2
 
-    .line 8676
+    .line 8682
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->endPreparation()V
 
     return-void
 
-    .line 8673
+    .line 8679
     :cond_2
     :try_start_1
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetEmailsTried()V
 
-    .line 8674
+    .line 8680
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->runAliCheckin(Ljava/lang/Object;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 8676
+    .line 8682
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->endPreparation()V
 
     return-void
@@ -32604,14 +32631,14 @@
 
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->endPreparation()V
 
-    .line 8677
+    .line 8683
     throw p0
 .end method
 
 .method public static preparingRun()Z
     .locals 1
 
-    .line 8629
+    .line 8634
     sget-object v0, Lcom/dualcore/teracookie/Automation;->preparationWorker:Ljava/lang/Thread;
 
     if-eqz v0, :cond_0
@@ -32630,7 +32657,7 @@
 .method static progressForToday(Landroid/content/Context;)Ljava/lang/String;
     .locals 7
 
-    .line 7471
+    .line 7475
     const-string v0, ""
 
     :try_start_0
@@ -32642,7 +32669,7 @@
 
     return-object v0
 
-    .line 7475
+    .line 7479
     :cond_0
     const-string v1, "reward_progress"
 
@@ -32652,7 +32679,7 @@
 
     if-eqz v1, :cond_3
 
-    .line 7476
+    .line 7480
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -32661,7 +32688,7 @@
 
     goto :goto_0
 
-    .line 7479
+    .line 7483
     :cond_1
     const-string v2, "reward_progress_at"
 
@@ -32675,7 +32702,7 @@
 
     if-lez p0, :cond_3
 
-    .line 7480
+    .line 7484
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object p0
@@ -32715,7 +32742,7 @@
 .method public static promoDismissedThisAttempt(II)Z
     .locals 2
 
-    .line 2834
+    .line 2838
     sget v0, Lcom/dualcore/teracookie/Automation;->promoRoundSeen:I
 
     const/4 v1, 0x0
@@ -32726,19 +32753,19 @@
 
     if-eq p1, v0, :cond_1
 
-    .line 2835
+    .line 2839
     :cond_0
     sput p0, Lcom/dualcore/teracookie/Automation;->promoRoundSeen:I
 
-    .line 2836
+    .line 2840
     sput p1, Lcom/dualcore/teracookie/Automation;->promoAttemptSeen:I
 
-    .line 2837
+    .line 2841
     sget-object p0, Lcom/dualcore/teracookie/Automation;->promoCountThisAttempt:Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-virtual {p0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
 
-    .line 2839
+    .line 2843
     :cond_1
     sget-object p0, Lcom/dualcore/teracookie/Automation;->promoCountThisAttempt:Ljava/util/concurrent/atomic/AtomicInteger;
 
@@ -32759,7 +32786,7 @@
 .method public static promoLooksLikeRewardUi(Ljava/lang/Object;)Z
     .locals 5
 
-    .line 2868
+    .line 2872
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x0
@@ -32768,11 +32795,11 @@
 
     return v1
 
-    .line 2871
+    .line 2875
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 2873
+    .line 2877
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -32780,7 +32807,7 @@
 
     if-eqz p0, :cond_8
 
-    .line 2874
+    .line 2878
     invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
     move-result v0
@@ -32789,7 +32816,7 @@
 
     goto :goto_3
 
-    .line 2878
+    .line 2882
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
@@ -32801,7 +32828,7 @@
 
     return v2
 
-    .line 2881
+    .line 2885
     :cond_2
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -32825,7 +32852,7 @@
 
     goto :goto_0
 
-    .line 2885
+    .line 2889
     :cond_4
     iget-object v3, v0, La/A;->c:Ljava/lang/String;
 
@@ -32838,7 +32865,7 @@
     :cond_5
     iget-object v3, v0, La/A;->c:Ljava/lang/String;
 
-    .line 2886
+    .line 2890
     :goto_1
     const-string v4, "/tv_get_success"
 
@@ -32858,7 +32885,7 @@
 
     const-string v4, "mbridge_reward"
 
-    .line 2887
+    .line 2891
     invoke-virtual {v3, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -32867,13 +32894,13 @@
 
     goto :goto_2
 
-    .line 2890
+    .line 2894
     :cond_6
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 2891
+    .line 2895
     const-string v3, "\uc218\ub839 \uc131\uacf5"
 
     invoke-virtual {v0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -32884,7 +32911,7 @@
 
     const-string v3, "\uc601\uc0c1 \uacc4\uc18d \ubcf4\uae30"
 
-    .line 2892
+    .line 2896
     invoke-virtual {v0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -32893,7 +32920,7 @@
 
     const-string v3, "\ubcf4\uc0c1 \uc9c0\uae09"
 
-    .line 2893
+    .line 2897
     invoke-virtual {v0, v3}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v0
@@ -32915,24 +32942,24 @@
 .method private static promptText(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;IZ)Landroid/widget/TextView;
     .locals 1
 
-    .line 13439
+    .line 13445
     new-instance v0, Landroid/widget/TextView;
 
     invoke-direct {v0, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    .line 13440
+    .line 13446
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     const/4 p1, 0x1
 
     int-to-float p2, p2
 
-    .line 13441
+    .line 13447
     invoke-virtual {v0, p1, p2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     if-eqz p3, :cond_0
 
-    .line 13442
+    .line 13448
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->text(Landroid/content/Context;)I
 
     move-result p0
@@ -32949,12 +32976,12 @@
 
     const/16 p0, 0x11
 
-    .line 13443
+    .line 13449
     invoke-virtual {v0, p0}, Landroid/widget/TextView;->setGravity(I)V
 
     if-eqz p3, :cond_1
 
-    .line 13444
+    .line 13450
     sget-object p0, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {v0, p0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
@@ -32966,7 +32993,7 @@
 .method private static readAccountId(Lcom/dualcore/teracookie/RewardAccessibilityService;I)Z
     .locals 9
 
-    .line 8216
+    .line 8220
     const-string v0, "account_id"
 
     const-string v1, ""
@@ -32982,7 +33009,7 @@
     :goto_0
     if-ge v5, p1, :cond_6
 
-    .line 8217
+    .line 8221
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -32992,7 +33019,7 @@
 
     return v4
 
-    .line 8218
+    .line 8222
     :cond_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -33002,7 +33029,7 @@
 
     move-result-object v6
 
-    .line 8219
+    .line 8223
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v7
@@ -33011,7 +33038,7 @@
 
     return v4
 
-    .line 8220
+    .line 8224
     :cond_1
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
@@ -33019,30 +33046,30 @@
 
     if-nez v7, :cond_5
 
-    .line 8229
+    .line 8233
     invoke-static {p0, v6}, Lcom/dualcore/teracookie/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    .line 8230
+    .line 8234
     sput-object p1, Lcom/dualcore/teracookie/Automation;->verifiedAccount:Ljava/lang/String;
 
-    .line 8231
+    .line 8235
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v5
 
-    .line 8232
+    .line 8236
     invoke-interface {v5, v2, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
 
-    .line 8233
+    .line 8237
     invoke-interface {v5, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 8234
+    .line 8238
     invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v5
@@ -33051,7 +33078,7 @@
 
     move-result-object v0
 
-    .line 8235
+    .line 8239
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -33072,7 +33099,7 @@
 
     if-nez v5, :cond_3
 
-    .line 8236
+    .line 8240
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -33098,7 +33125,7 @@
 
     invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 8238
+    .line 8242
     :cond_3
     invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -33106,7 +33133,7 @@
 
     if-nez v1, :cond_4
 
-    .line 8241
+    .line 8245
     const-string v1, "reward_progress"
 
     invoke-interface {v0, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
@@ -33117,11 +33144,11 @@
 
     invoke-interface {v1, v2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 8243
+    .line 8247
     :cond_4
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 8244
+    .line 8248
     const-string v0, "TBHelper"
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -33144,7 +33171,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 8247
+    .line 8251
     invoke-virtual {p1, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
@@ -33163,10 +33190,10 @@
 
     move-result-object v1
 
-    .line 8244
+    .line 8248
     invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 8251
+    .line 8255
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->ensureAccountName(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
     return v3
@@ -33174,7 +33201,7 @@
     :cond_5
     const-wide/16 v6, 0x384
 
-    .line 8254
+    .line 8258
     invoke-static {v6, v7}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
@@ -33184,7 +33211,7 @@
 
     goto/16 :goto_0
 
-    .line 8257
+    .line 8261
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -33205,7 +33232,7 @@
         }
     .end annotation
 
-    .line 13244
+    .line 13250
     const-string v0, "nickname"
 
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->tapResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)Z
@@ -33218,7 +33245,7 @@
 
     if-nez v0, :cond_0
 
-    .line 13245
+    .line 13251
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -33237,7 +33264,7 @@
 
     return-void
 
-    .line 13249
+    .line 13255
     :cond_0
     const-string v0, "tv_email"
 
@@ -33249,7 +33276,7 @@
 
     if-nez v0, :cond_1
 
-    .line 13250
+    .line 13256
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -33268,7 +33295,7 @@
 
     return-void
 
-    .line 13254
+    .line 13260
     :cond_1
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -33278,14 +33305,14 @@
 
     move-result-object v0
 
-    .line 13255
+    .line 13261
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
 
     if-eqz v3, :cond_2
 
-    .line 13256
+    .line 13262
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -33304,13 +33331,13 @@
 
     return-void
 
-    .line 13260
+    .line 13266
     :cond_2
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 13261
+    .line 13267
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -33323,10 +33350,10 @@
 
     if-nez v3, :cond_3
 
-    .line 13262
+    .line 13268
     invoke-static {p0, v1, p1}, Lcom/dualcore/teracookie/Automation;->migrateAccount(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 13264
+    .line 13270
     :cond_3
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -33348,7 +33375,7 @@
 
     move-result-object v4
 
-    .line 13265
+    .line 13271
     invoke-interface {v3, v4, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v3
@@ -33365,7 +33392,7 @@
 
     move-result-object v4
 
-    .line 13266
+    .line 13272
     invoke-interface {v3, v4, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v3
@@ -33382,18 +33409,18 @@
 
     move-result-object v4
 
-    .line 13271
+    .line 13277
     invoke-interface {v3, v4, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v3
 
-    .line 13272
+    .line 13278
     invoke-interface {v3}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 13276
+    .line 13282
     invoke-static {p0, p1, v0}, Lcom/dualcore/teracookie/Automation;->rememberEmailAtStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 13284
+    .line 13290
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v3, "event account_email_read {\"account\":\""
@@ -33412,7 +33439,7 @@
 
     invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 13286
+    .line 13292
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -33439,7 +33466,7 @@
 
     move-result-object p0
 
-    .line 13284
+    .line 13290
     invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return-void
@@ -33458,12 +33485,12 @@
         }
     .end annotation
 
-    .line 8633
+    .line 8638
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
 
-    .line 8634
+    .line 8639
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v1
@@ -33474,7 +33501,7 @@
 
     return-object v2
 
-    .line 8635
+    .line 8640
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
@@ -33484,7 +33511,7 @@
 
     return-object v0
 
-    .line 8637
+    .line 8642
     :cond_1
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
@@ -33494,7 +33521,7 @@
 
     add-long/2addr v3, v5
 
-    .line 8638
+    .line 8643
     :goto_0
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
@@ -33518,13 +33545,13 @@
 
     const-wide/16 v0, 0x1f4
 
-    .line 8640
+    .line 8645
     :try_start_0
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 8645
+    .line 8650
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -33533,7 +33560,7 @@
 
     return-object v2
 
-    .line 8646
+    .line 8651
     :cond_2
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -33541,7 +33568,7 @@
 
     goto :goto_0
 
-    .line 8642
+    .line 8647
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -33551,7 +33578,7 @@
 
     return-object v2
 
-    .line 8648
+    .line 8653
     :cond_3
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -33561,7 +33588,7 @@
 
     return-object v2
 
-    .line 8649
+    .line 8654
     :cond_4
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
@@ -33571,16 +33598,16 @@
 
     return-object v0
 
-    .line 8650
+    .line 8655
     :cond_5
     iget-wide v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->q:J
 
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->unreadableRun:J
 
-    .line 8651
+    .line 8656
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetBenefitEntryFailures()V
 
-    .line 8652
+    .line 8657
     const-string p0, "TBHelper"
 
     const-string v0, "event opening_window_unreadable {}"
@@ -33603,14 +33630,14 @@
         }
     .end annotation
 
-    .line 10286
+    .line 10292
     const-string v0, "com.google.android.gms"
 
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
 
     move-result-object v1
 
-    .line 10287
+    .line 10293
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->countPickerEmails(Ljava/util/List;)I
 
     move-result v2
@@ -33629,18 +33656,18 @@
     :cond_0
     const-wide/16 v4, 0x258
 
-    .line 10293
+    .line 10299
     :try_start_0
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 10298
+    .line 10304
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
 
     move-result-object v4
 
-    .line 10299
+    .line 10305
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->countPickerEmails(Ljava/util/List;)I
 
     move-result v5
@@ -33659,7 +33686,7 @@
 
     goto :goto_0
 
-    .line 10295
+    .line 10301
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -33671,7 +33698,7 @@
     :goto_2
     if-lez v2, :cond_3
 
-    .line 10307
+    .line 10313
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v0, "event account_picker_read {\"emails\":"
@@ -33701,7 +33728,7 @@
 
     if-eqz p1, :cond_a
 
-    .line 7996
+    .line 8000
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -33712,7 +33739,7 @@
 
     goto/16 :goto_2
 
-    .line 7999
+    .line 8003
     :cond_0
     sget-object v0, Lcom/dualcore/teracookie/Automation;->PROGRESS:Ljava/util/regex/Pattern;
 
@@ -33720,7 +33747,7 @@
 
     move-result-object p2
 
-    .line 8000
+    .line 8004
     invoke-virtual {p2}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v0
@@ -33732,7 +33759,7 @@
     :cond_1
     const/4 v0, 0x1
 
-    .line 8006
+    .line 8010
     :try_start_0
     invoke-virtual {p2, v0}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
@@ -33744,7 +33771,7 @@
 
     const/4 v2, 0x2
 
-    .line 8007
+    .line 8011
     invoke-virtual {p2, v2}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object p2
@@ -33767,7 +33794,7 @@
 
     goto/16 :goto_2
 
-    .line 8018
+    .line 8022
     :cond_2
     :try_start_1
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -33778,25 +33805,25 @@
 
     return-void
 
-    .line 8022
+    .line 8026
     :cond_3
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->stageLedgerKey(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    .line 8023
+    .line 8027
     const-string v3, ""
 
     invoke-interface {p0, p1, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 8025
+    .line 8029
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 8026
+    .line 8030
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -33807,7 +33834,7 @@
 
     if-nez v5, :cond_8
 
-    .line 8027
+    .line 8031
     const-string v5, "\\|"
 
     invoke-virtual {v3, v5}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
@@ -33825,14 +33852,14 @@
 
     aget-object v10, v3, v9
 
-    .line 8028
+    .line 8032
     const-string v11, ":"
 
     invoke-virtual {v10, v11}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object v10
 
-    .line 8029
+    .line 8033
     array-length v11, v10
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
@@ -33841,7 +33868,7 @@
 
     goto :goto_1
 
-    .line 8035
+    .line 8039
     :cond_4
     :try_start_2
     aget-object v11, v10, v8
@@ -33850,7 +33877,7 @@
 
     move-result v11
 
-    .line 8036
+    .line 8040
     aget-object v10, v10, v0
 
     invoke-static {v10}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
@@ -33868,7 +33895,7 @@
 
     goto :goto_1
 
-    .line 8046
+    .line 8050
     :cond_5
     :try_start_3
     invoke-virtual {v4}, Ljava/lang/StringBuilder;->length()I
@@ -33877,10 +33904,10 @@
 
     if-lez v12, :cond_6
 
-    .line 8047
+    .line 8051
     invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 8049
+    .line 8053
     :cond_6
     invoke-virtual {v4, v11}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -33895,7 +33922,7 @@
 
     goto :goto_0
 
-    .line 8052
+    .line 8056
     :cond_8
     invoke-virtual {v4}, Ljava/lang/StringBuilder;->length()I
 
@@ -33903,10 +33930,10 @@
 
     if-lez v0, :cond_9
 
-    .line 8053
+    .line 8057
     invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    .line 8055
+    .line 8059
     :cond_9
     invoke-virtual {v4, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -33914,7 +33941,7 @@
 
     invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    .line 8056
+    .line 8060
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -33940,7 +33967,7 @@
 .method public static recoverTimedOutAd(Ljava/lang/Object;)Z
     .locals 3
 
-    .line 6233
+    .line 6237
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v1, 0x0
@@ -33951,7 +33978,7 @@
 
     check-cast v2, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 6234
+    .line 6238
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v2
@@ -33960,7 +33987,7 @@
 
     return v1
 
-    .line 6237
+    .line 6241
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->resetHostTask(Ljava/lang/Object;)Z
 
@@ -33968,12 +33995,12 @@
 
     if-eqz v0, :cond_1
 
-    .line 6238
+    .line 6242
     move-object v0, p0
 
     check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 6239
+    .line 6243
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -33985,7 +34012,7 @@
     :cond_1
     const/4 v0, 0x1
 
-    .line 6249
+    .line 6253
     invoke-static {v0, v2, v1}, Lcom/dualcore/teracookie/TimeoutRecoveryPolicy;->shouldEscalateAfterCleanHome(ZZZ)Z
 
     move-result v0
@@ -33994,17 +34021,17 @@
 
     if-eqz v0, :cond_2
 
-    .line 6250
+    .line 6254
     const-string v0, "event timeout_recovery_force_stop_started {\"reason\":\"home_not_confirmed\",\"expiredAd\":true}"
 
     invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 6253
+    .line 6257
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->forceStopHost(Ljava/lang/Object;)Z
 
     move-result v2
 
-    .line 6255
+    .line 6259
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v0, "event timeout_recovery_force_stop_result {\"homeReady\":"
@@ -34023,7 +34050,7 @@
 
     invoke-static {v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 6259
+    .line 6263
     :cond_2
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -34049,12 +34076,12 @@
 .method public static registerService(Ljava/lang/Object;)V
     .locals 1
 
-    .line 4036
+    .line 4040
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-eqz v0, :cond_0
 
-    .line 4037
+    .line 4041
     sget-object v0, Lcom/dualcore/teracookie/Automation;->activeService:Lcom/dualcore/teracookie/ServiceHandle;
 
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
@@ -34072,7 +34099,7 @@
 
     const/4 v1, 0x0
 
-    .line 10080
+    .line 10086
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostForeground(Landroid/content/Context;)Z
 
@@ -34082,7 +34109,7 @@
 
     return v1
 
-    .line 10084
+    .line 10090
     :cond_0
     const-string v2, "com.dubox.drive"
 
@@ -34092,7 +34119,7 @@
 
     move-result p0
 
-    .line 10085
+    .line 10091
     const-string v2, "TBHelper"
 
     new-instance v3, Ljava/lang/StringBuilder;
@@ -34119,7 +34146,7 @@
     :catch_0
     return v1
 
-    .line 10089
+    .line 10095
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -34133,7 +34160,7 @@
 .method public static rememberAccount(Landroid/content/Context;Ljava/lang/String;)V
     .locals 2
 
-    .line 7174
+    .line 7178
     const-string v0, "account_id"
 
     if-eqz p1, :cond_2
@@ -34146,21 +34173,21 @@
 
     goto :goto_0
 
-    .line 7178
+    .line 7182
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 7179
+    .line 7183
     const-string v1, ""
 
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 7180
+    .line 7184
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -34169,14 +34196,14 @@
 
     move-result-object p0
 
-    .line 7181
+    .line 7185
     invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
 
     if-nez p1, :cond_1
 
-    .line 7184
+    .line 7188
     const-string p1, "reward_progress"
 
     invoke-interface {p0, p1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
@@ -34187,7 +34214,7 @@
 
     invoke-interface {p1, v0}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 7186
+    .line 7190
     :cond_1
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
     :try_end_0
@@ -34206,7 +34233,7 @@
 
     if-eqz p1, :cond_1
 
-    .line 13038
+    .line 13044
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -34227,7 +34254,7 @@
 
     goto :goto_0
 
-    .line 13042
+    .line 13048
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -34248,7 +34275,7 @@
 
     move-result-object p1
 
-    .line 13043
+    .line 13049
     invoke-virtual {p2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p2
@@ -34257,7 +34284,7 @@
 
     move-result-object p0
 
-    .line 13044
+    .line 13050
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -34271,7 +34298,7 @@
 .method public static rememberAccountSnapshot(Ljava/lang/Object;Ljava/lang/String;)V
     .locals 8
 
-    .line 11907
+    .line 11913
     const-string v0, "account_order"
 
     .line 0
@@ -34281,18 +34308,18 @@
 
     const-string v3, "gold_"
 
-    .line 11907
+    .line 11913
     instance-of v4, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v4, :cond_0
 
     return-void
 
-    .line 11910
+    .line 11916
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 11911
+    .line 11917
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v4
@@ -34301,7 +34328,7 @@
 
     move-result-object v4
 
-    .line 11912
+    .line 11918
     invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
 
     move-result v5
@@ -34317,7 +34344,7 @@
 
     move-result-object v4
 
-    .line 11913
+    .line 11919
     :goto_0
     invoke-virtual {v4}, Ljava/lang/String;->isEmpty()Z
 
@@ -34327,33 +34354,33 @@
 
     return-void
 
-    .line 11915
+    .line 11921
     :cond_2
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object v5
 
-    .line 11916
+    .line 11922
     invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v6
 
-    .line 11917
+    .line 11923
     const-string v7, "account_id"
 
     invoke-interface {v6, v7, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     if-eqz p1, :cond_3
 
-    .line 11918
+    .line 11924
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v7
 
     if-nez v7, :cond_3
 
-    .line 11919
+    .line 11925
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -34366,20 +34393,20 @@
 
     invoke-interface {v6, v3, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 11924
+    .line 11930
     :cond_3
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->latestProgress(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 11925
+    .line 11931
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result p1
 
     if-nez p1, :cond_4
 
-    .line 11926
+    .line 11932
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -34392,7 +34419,7 @@
 
     invoke-interface {v6, p1, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 11929
+    .line 11935
     :cond_4
     const-string p0, ""
 
@@ -34400,7 +34427,7 @@
 
     move-result-object p0
 
-    .line 11930
+    .line 11936
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -34419,7 +34446,7 @@
 
     if-nez p1, :cond_6
 
-    .line 11931
+    .line 11937
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -34445,7 +34472,7 @@
 
     invoke-interface {v6, v0, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 11933
+    .line 11939
     :cond_6
     invoke-interface {v6}, Landroid/content/SharedPreferences$Editor;->apply()V
     :try_end_0
@@ -34458,21 +34485,21 @@
 .method public static rememberAccountSnapshotSafe(Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 6
 
-    .line 11804
+    .line 11810
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 11807
+    .line 11813
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 11808
+    .line 11814
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->registerService(Ljava/lang/Object;)V
 
-    .line 11809
+    .line 11815
     instance-of v0, p1, Ljava/lang/String;
 
     const-string v1, ""
@@ -34490,7 +34517,7 @@
     :cond_1
     move-object p1, v1
 
-    .line 11810
+    .line 11816
     :goto_0
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->parseGold(Ljava/lang/String;)J
 
@@ -34515,11 +34542,11 @@
     :cond_2
     move-object v1, p1
 
-    .line 11811
+    .line 11817
     :goto_1
     invoke-static {p0, v1}, Lcom/dualcore/teracookie/Automation;->rememberAccountSnapshot(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 11814
+    .line 11820
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->parseGold(Ljava/lang/String;)J
 
     move-result-wide v0
@@ -34536,7 +34563,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 10898
+    .line 10904
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -34553,7 +34580,7 @@
 
     goto :goto_0
 
-    .line 10905
+    .line 10911
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -34578,7 +34605,7 @@
 
     if-eqz v1, :cond_1
 
-    .line 10906
+    .line 10912
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -34591,17 +34618,17 @@
 
     if-nez v2, :cond_1
 
-    .line 10909
+    .line 10915
     invoke-static {p0, v1, p1}, Lcom/dualcore/teracookie/Automation;->isStorageSharedWithOtherEmail(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v2
 
     if-nez v2, :cond_1
 
-    .line 10910
+    .line 10916
     invoke-static {p0, v1, p2}, Lcom/dualcore/teracookie/Automation;->migrateAccount(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 10913
+    .line 10919
     :cond_1
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -34646,7 +34673,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 8402
+    .line 8406
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -34655,7 +34682,7 @@
 
     if-eqz p2, :cond_2
 
-    .line 8403
+    .line 8407
     invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -34664,7 +34691,7 @@
 
     goto :goto_0
 
-    .line 8407
+    .line 8411
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -34685,7 +34712,7 @@
 
     move-result-object v1
 
-    .line 8408
+    .line 8412
     invoke-interface {p0, v1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -34700,17 +34727,17 @@
 
     move-result-object v1
 
-    .line 8409
+    .line 8413
     invoke-interface {p0, v1, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
 
-    .line 8410
+    .line 8414
     invoke-static {p2}, Lcom/dualcore/teracookie/Automation;->maskEmail(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 8411
+    .line 8415
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -34723,7 +34750,7 @@
 
     if-nez p2, :cond_1
 
-    .line 8412
+    .line 8416
     new-instance p2, Ljava/lang/StringBuilder;
 
     invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -34736,7 +34763,7 @@
 
     invoke-interface {p0, p2, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 8414
+    .line 8418
     :cond_1
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
     :try_end_0
@@ -34763,13 +34790,13 @@
 
     monitor-enter v0
 
-    .line 7330
+    .line 7334
     :try_start_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v1
 
-    .line 7331
+    .line 7335
     sget-object v2, Lcom/dualcore/teracookie/Automation;->pickerDay:Ljava/lang/String;
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -34778,12 +34805,12 @@
 
     if-nez v2, :cond_0
 
-    .line 7332
+    .line 7336
     sget-object v2, Lcom/dualcore/teracookie/Automation;->pickerRoster:Ljava/util/Set;
 
     invoke-interface {v2}, Ljava/util/Set;->clear()V
 
-    .line 7333
+    .line 7337
     sput-object v1, Lcom/dualcore/teracookie/Automation;->pickerDay:Ljava/lang/String;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -34791,12 +34818,12 @@
     :cond_0
     if-nez p0, :cond_1
 
-    .line 7335
+    .line 7339
     monitor-exit v0
 
     return-void
 
-    .line 7336
+    .line 7340
     :cond_1
     :try_start_1
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -34819,20 +34846,20 @@
 
     if-eqz v1, :cond_2
 
-    .line 7337
+    .line 7341
     iget-boolean v2, v1, La/A;->h:Z
 
     if-nez v2, :cond_3
 
     goto :goto_0
 
-    .line 7338
+    .line 7342
     :cond_3
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 7339
+    .line 7343
     const-string v2, "@"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -34857,7 +34884,7 @@
 
     goto :goto_0
 
-    .line 7341
+    .line 7345
     :cond_4
     monitor-exit v0
 
@@ -34874,12 +34901,12 @@
 .method public static rememberService(Ljava/lang/Object;)V
     .locals 1
 
-    .line 3656
+    .line 3660
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-eqz v0, :cond_0
 
-    .line 3657
+    .line 3661
     sput-object p0, Lcom/dualcore/teracookie/Automation;->lastService:Ljava/lang/Object;
 
     :cond_0
@@ -34889,7 +34916,7 @@
 .method public static rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
     .locals 2
 
-    .line 7194
+    .line 7198
     const-string v0, ""
 
     :try_start_0
@@ -34916,13 +34943,13 @@
 
     const-string v0, "event ad_family_label_hidden {\"adGone\":"
 
-    .line 3432
+    .line 3436
     :try_start_0
     invoke-interface {p0, p1}, Landroid/view/WindowManager;->removeViewImmediate(Landroid/view/View;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 3436
+    .line 3440
     :catch_0
     sget-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelView:Landroid/view/View;
 
@@ -34930,32 +34957,32 @@
 
     const/4 p0, 0x0
 
-    .line 3437
+    .line 3441
     sput-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelView:Landroid/view/View;
 
-    .line 3438
+    .line 3442
     sput-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelText:Landroid/widget/TextView;
 
-    .line 3439
+    .line 3443
     sput-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelCard:Landroid/view/View;
 
-    .line 3440
+    .line 3444
     sput-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelWindow:Landroid/view/WindowManager;
 
     const/4 p0, 0x0
 
-    .line 3441
+    .line 3445
     sput-boolean p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
-    .line 3442
+    .line 3446
     const-string p0, ""
 
     sput-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3443
+    .line 3447
     sput-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
-    .line 3446
+    .line 3450
     :cond_0
     :try_start_1
     const-string p0, "TBHelper"
@@ -34991,12 +35018,12 @@
 .method public static reportProgressUnavailable(Ljava/lang/Object;)V
     .locals 1
 
-    .line 8584
+    .line 8588
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-eqz v0, :cond_0
 
-    .line 8585
+    .line 8589
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->showProgressUnavailable(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
@@ -35010,27 +35037,27 @@
 
     const-wide/16 v0, 0x0
 
-    .line 1409
+    .line 1413
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->pangleAdSeenAt:J
 
-    .line 1410
+    .line 1414
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->vungleAdSeenAt:J
 
-    .line 1411
+    .line 1415
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->vungleCloseSeenAt:J
 
-    .line 1412
+    .line 1416
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->countdownSeenAt:J
 
     const/4 v0, 0x0
 
-    .line 1413
+    .line 1417
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->mbridgePlayableSkipSeenThisAd:Z
 
-    .line 1417
+    .line 1421
     invoke-static {}, Lcom/dualcore/teracookie/AdPatternTrace;->resetForNewAd()V
 
-    .line 1418
+    .line 1422
     invoke-static {}, Lcom/dualcore/teracookie/AdCloseController;->resetVungleCloseAttempts()V
 
     return-void
@@ -35041,7 +35068,7 @@
 
     const/4 v0, 0x0
 
-    .line 7668
+    .line 7672
     sput v0, Lcom/dualcore/teracookie/Automation;->adStartFailures:I
 
     return-void
@@ -35052,7 +35079,7 @@
 
     const-wide/16 v0, 0x0
 
-    .line 3887
+    .line 3891
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->slowStartUntilMs:J
 
     return-void
@@ -35063,10 +35090,10 @@
 
     const/4 v0, 0x0
 
-    .line 3644
+    .line 3648
     sput v0, Lcom/dualcore/teracookie/Automation;->adsThisRound:I
 
-    .line 3645
+    .line 3649
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->usedFallbackCloseLastAd:Z
 
     return-void
@@ -35077,7 +35104,7 @@
 
     const/4 v0, 0x0
 
-    .line 1206
+    .line 1210
     sput v0, Lcom/dualcore/teracookie/Automation;->advancePageTaps:I
 
     return-void
@@ -35088,7 +35115,7 @@
 
     const/4 v0, 0x0
 
-    .line 240
+    .line 244
     sput v0, Lcom/dualcore/teracookie/Automation;->consecutiveEntryFailures:I
 
     return-void
@@ -35099,7 +35126,7 @@
 
     const/4 v0, 0x0
 
-    .line 6867
+    .line 6871
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->chestTappedThisRound:Z
 
     return-void
@@ -35110,15 +35137,15 @@
 
     const-wide/16 v0, 0x0
 
-    .line 2613
+    .line 2617
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->lastCloseTapAt:J
 
     const/4 v0, 0x0
 
-    .line 2614
+    .line 2618
     sput v0, Lcom/dualcore/teracookie/Automation;->lastCloseTapX:I
 
-    .line 2615
+    .line 2619
     sput v0, Lcom/dualcore/teracookie/Automation;->lastCloseTapY:I
 
     return-void
@@ -35127,7 +35154,7 @@
 .method static resetCycleCount(Landroid/content/Context;)V
     .locals 2
 
-    .line 11285
+    .line 11291
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -35139,7 +35166,7 @@
 
     const-string v0, "account_cycle_day"
 
-    .line 11286
+    .line 11292
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v1
@@ -35152,14 +35179,14 @@
 
     const/4 v1, 0x0
 
-    .line 11287
+    .line 11293
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 11288
+    .line 11294
     const-string p0, "TBHelper"
 
     const-string v0, "event account_cycle_count_reset {}"
@@ -35177,7 +35204,7 @@
 
     const-wide/16 v0, 0x0
 
-    .line 6589
+    .line 6593
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->lastProbeAt:J
 
     return-void
@@ -35186,7 +35213,7 @@
 .method public static resetEmailsTried()V
     .locals 1
 
-    .line 10806
+    .line 10812
     sget-object v0, Lcom/dualcore/teracookie/Automation;->emailsTriedThisRun:Ljava/util/Set;
 
     invoke-interface {v0}, Ljava/util/Set;->clear()V
@@ -35199,7 +35226,7 @@
 
     const/4 v0, 0x0
 
-    .line 612
+    .line 616
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCatalogueSeenThisRound:Z
 
     return-void
@@ -35210,16 +35237,16 @@
 
     const/4 v0, 0x0
 
-    .line 6630
+    .line 6634
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCentreTried:Z
 
-    .line 6631
+    .line 6635
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldMenuOpenedThisRound:Z
 
-    .line 6632
+    .line 6636
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->goldCatalogueSeenThisRound:Z
 
-    .line 6633
+    .line 6637
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->chestTappedThisRound:Z
 
     return-void
@@ -35228,18 +35255,18 @@
 .method public static resetHostIfStuck(Ljava/lang/Object;)V
     .locals 2
 
-    .line 1612
+    .line 1616
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 1615
+    .line 1619
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 1617
+    .line 1621
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isStuckOnSameScreen(Ljava/lang/Object;)Z
 
@@ -35249,36 +35276,36 @@
 
     return-void
 
-    .line 1620
+    .line 1624
     :cond_1
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetStuckScreen()V
 
     const/4 v0, 0x1
 
-    .line 1623
+    .line 1627
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->giftCardFallbackCooldown:Z
 
-    .line 1624
+    .line 1628
     const-string v0, "TBHelper"
 
     const-string v1, "event stuck_screen_reset_host {}"
 
     invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 1627
+    .line 1631
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->resetHostTask(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    .line 1628
+    .line 1632
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->forceStopHost(Ljava/lang/Object;)Z
 
     :cond_2
     const-wide/16 v0, 0x9c4
 
-    .line 1630
+    .line 1634
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
@@ -35286,7 +35313,7 @@
 
     goto :goto_0
 
-    .line 1632
+    .line 1636
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -35302,13 +35329,13 @@
 .method public static resetHostTask(Ljava/lang/Object;)Z
     .locals 6
 
-    .line 6196
+    .line 6200
     const-string v0, "TBHelper"
 
     .line 0
     const-string v1, "event host_task_reset {\"ready\":"
 
-    .line 6196
+    .line 6200
     instance-of v2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v3, 0x0
@@ -35317,45 +35344,45 @@
 
     return v3
 
-    .line 6199
+    .line 6203
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v2, 0x2
 
-    .line 6201
+    .line 6205
     :try_start_0
     invoke-virtual {p0, v2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     const-wide/16 v4, 0x4b0
 
-    .line 6202
+    .line 6206
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 6203
+    .line 6207
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     move-result v2
 
     if-nez v2, :cond_1
 
-    .line 6204
+    .line 6208
     invoke-static {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->s(Landroid/content/Context;)Z
 
     :cond_1
     const-wide/16 v4, 0x258
 
-    .line 6208
+    .line 6212
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
 
     const-wide/16 v4, 0x4e20
 
-    .line 6211
+    .line 6215
     invoke-static {p0, v4, v5}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
     move-result p0
 
-    .line 6212
+    .line 6216
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -35377,7 +35404,7 @@
 
     return p0
 
-    .line 6219
+    .line 6223
     :catch_0
     const-string p0, "event host_task_reset_failed {}"
 
@@ -35385,7 +35412,7 @@
 
     return v3
 
-    .line 6216
+    .line 6220
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -35401,7 +35428,7 @@
 
     const-wide/16 v0, 0x0
 
-    .line 2697
+    .line 2701
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->adStartForLoadCheck:J
 
     return-void
@@ -35410,7 +35437,7 @@
 .method public static resetLoadRetryBudget()V
     .locals 2
 
-    .line 2775
+    .line 2779
     sget-object v0, Lcom/dualcore/teracookie/Automation;->loadRetryCountThisRound:Ljava/util/concurrent/atomic/AtomicInteger;
 
     const/4 v1, 0x0
@@ -35425,7 +35452,7 @@
 
     const/4 v0, 0x0
 
-    .line 1261
+    .line 1265
     sput v0, Lcom/dualcore/teracookie/Automation;->mediaAdvanceTaps:I
 
     return-void
@@ -35434,7 +35461,7 @@
 .method public static resetPromoCount()V
     .locals 2
 
-    .line 2815
+    .line 2819
     sget-object v0, Lcom/dualcore/teracookie/Automation;->promoCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
     const/4 v1, 0x0
@@ -35449,10 +35476,10 @@
 
     const-wide/16 v0, 0x0
 
-    .line 5354
+    .line 5358
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->countdownSeenAt:J
 
-    .line 5356
+    .line 5360
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->lastRewardCountdownSampleAt:J
 
     return-void
@@ -35461,19 +35488,19 @@
 .method public static resetStallTracking()V
     .locals 2
 
-    .line 1398
+    .line 1402
     const-string v0, ""
 
     sput-object v0, Lcom/dualcore/teracookie/Automation;->stallSignature:Ljava/lang/String;
 
     const-wide/16 v0, 0x0
 
-    .line 1399
+    .line 1403
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->stallSince:J
 
     const/4 v0, 0x0
 
-    .line 1400
+    .line 1404
     sput v0, Lcom/dualcore/teracookie/Automation;->stallTaps:I
 
     return-void
@@ -35482,14 +35509,14 @@
 .method public static resetStuckScreen()V
     .locals 1
 
-    .line 7626
+    .line 7630
     const-string v0, ""
 
     sput-object v0, Lcom/dualcore/teracookie/Automation;->lastStuckSignature:Ljava/lang/String;
 
     const/4 v0, 0x0
 
-    .line 7627
+    .line 7631
     sput v0, Lcom/dualcore/teracookie/Automation;->stuckRepeats:I
 
     return-void
@@ -35500,10 +35527,10 @@
 
     const/4 v0, 0x0
 
-    .line 1644
+    .line 1648
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->wrongPageEscaped:Z
 
-    .line 1645
+    .line 1649
     sput-boolean v0, Lcom/dualcore/teracookie/Automation;->giftCardFallbackCooldown:Z
 
     return-void
@@ -35518,7 +35545,7 @@
 
     const-string v2, "email_at_"
 
-    .line 8284
+    .line 8288
     const-string v3, ""
 
     if-eqz p0, :cond_a
@@ -35533,14 +35560,14 @@
 
     goto/16 :goto_3
 
-    .line 8288
+    .line 8292
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 8289
+    .line 8293
     const-string v4, "account_id"
 
     invoke-interface {p0, v4, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -35549,7 +35576,7 @@
 
     if-eqz v4, :cond_1
 
-    .line 8290
+    .line 8294
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
@@ -35572,7 +35599,7 @@
 
     return-object v4
 
-    .line 8293
+    .line 8297
     :cond_1
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -35594,13 +35621,13 @@
 
     goto :goto_0
 
-    .line 8294
+    .line 8298
     :cond_2
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v2
 
-    .line 8295
+    .line 8299
     :goto_0
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
@@ -35610,7 +35637,7 @@
 
     return-object p1
 
-    .line 8298
+    .line 8302
     :cond_3
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -35628,7 +35655,7 @@
 
     if-eqz v5, :cond_4
 
-    .line 8299
+    .line 8303
     invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v6
@@ -35639,25 +35666,25 @@
 
     if-eqz v6, :cond_6
 
-    .line 8303
+    .line 8307
     :cond_4
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->maskEmail(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
-    .line 8304
+    .line 8308
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
     move-result v7
 
     if-eqz v7, :cond_5
 
-    .line 8305
+    .line 8309
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->fullEmailFor(Landroid/content/SharedPreferences;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
-    .line 8307
+    .line 8311
     :cond_5
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
@@ -35665,7 +35692,7 @@
 
     if-nez v7, :cond_6
 
-    .line 8308
+    .line 8312
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -35682,7 +35709,7 @@
 
     if-eqz p0, :cond_6
 
-    .line 8309
+    .line 8313
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v1
@@ -35702,7 +35729,7 @@
 
     goto :goto_1
 
-    .line 8315
+    .line 8319
     :cond_7
     invoke-virtual {v5}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -35713,26 +35740,26 @@
 
     goto :goto_2
 
-    .line 8316
+    .line 8320
     :cond_8
     invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v3
 
-    .line 8314
+    .line 8318
     :goto_2
     invoke-static {p1, v2, p0, v3}, Lcom/dualcore/teracookie/Automation;->resolveAccountKey(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    .line 8317
+    .line 8321
     invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
     if-nez v1, :cond_9
 
-    .line 8318
+    .line 8322
     const-string v1, "TBHelper"
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -35780,7 +35807,7 @@
 
     if-eqz p0, :cond_4
 
-    .line 8365
+    .line 8369
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -35792,7 +35819,7 @@
     :cond_0
     if-eqz p1, :cond_3
 
-    .line 8368
+    .line 8372
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result p1
@@ -35804,14 +35831,14 @@
     :cond_1
     if-eqz p2, :cond_3
 
-    .line 8371
+    .line 8375
     invoke-virtual {p2}, Ljava/lang/String;->isEmpty()Z
 
     move-result p1
 
     if-nez p1, :cond_3
 
-    .line 8372
+    .line 8376
     invoke-virtual {p2, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
@@ -35823,7 +35850,7 @@
     :cond_2
     if-eqz p3, :cond_3
 
-    .line 8378
+    .line 8382
     invoke-virtual {p2, p3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
@@ -35836,7 +35863,7 @@
     :goto_0
     return-object p0
 
-    .line 8366
+    .line 8370
     :cond_4
     :goto_1
     const-string p0, ""
@@ -35847,7 +35874,7 @@
 .method private static restMatches(Ljava/lang/String;Ljava/lang/String;II)Z
     .locals 4
 
-    .line 11217
+    .line 11223
     :cond_0
     :goto_0
     invoke-virtual {p1}, Ljava/lang/String;->length()I
@@ -35860,7 +35887,7 @@
 
     if-ge p2, v0, :cond_6
 
-    .line 11218
+    .line 11224
     invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
 
     move-result v0
@@ -35869,7 +35896,7 @@
 
     if-ne v0, v3, :cond_3
 
-    .line 11220
+    .line 11226
     :goto_1
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -35887,7 +35914,7 @@
 
     goto :goto_1
 
-    .line 11223
+    .line 11229
     :cond_1
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -35897,13 +35924,13 @@
 
     return v2
 
-    .line 11226
+    .line 11232
     :cond_2
     invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
 
     move-result v0
 
-    .line 11227
+    .line 11233
     invoke-virtual {p0, v0, p3}, Ljava/lang/String;->indexOf(II)I
 
     move-result p3
@@ -35912,7 +35939,7 @@
 
     return v1
 
-    .line 11233
+    .line 11239
     :cond_3
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -35939,7 +35966,7 @@
     :goto_2
     return v1
 
-    .line 11240
+    .line 11246
     :cond_6
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -35965,18 +35992,18 @@
 .method public static restartHost(Ljava/lang/Object;)V
     .locals 2
 
-    .line 5530
+    .line 5534
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 5533
+    .line 5537
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 5534
+    .line 5538
     const-string v0, "TBHelper"
 
     const-string v1, "event benefit_entry_host_restarting {}"
@@ -35985,19 +36012,19 @@
 
     const/4 v0, 0x2
 
-    .line 5536
+    .line 5540
     :try_start_0
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->t(I)Z
 
     const-wide/16 v0, 0x320
 
-    .line 5537
+    .line 5541
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 5538
+    .line 5542
     const-string v0, "activity"
 
-    .line 5539
+    .line 5543
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v0
@@ -36006,7 +36033,7 @@
 
     if-eqz v0, :cond_1
 
-    .line 5541
+    .line 5545
     const-string v1, "com.dubox.drive"
 
     invoke-virtual {v0, v1}, Landroid/app/ActivityManager;->killBackgroundProcesses(Ljava/lang/String;)V
@@ -36014,23 +36041,23 @@
     :cond_1
     const-wide/16 v0, 0x1f4
 
-    .line 5543
+    .line 5547
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 5544
+    .line 5548
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    .line 5545
+    .line 5549
     invoke-static {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->s(Landroid/content/Context;)Z
 
     :cond_2
     const-wide/16 v0, 0x9c4
 
-    .line 5547
+    .line 5551
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
@@ -36038,7 +36065,7 @@
 
     goto :goto_0
 
-    .line 5549
+    .line 5553
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -36056,29 +36083,29 @@
 
     const-string v0, "event blank_webview_restarting {\"noClose\":"
 
-    .line 4489
+    .line 4493
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v1, :cond_0
 
     return-void
 
-    .line 4492
+    .line 4496
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 4494
+    .line 4498
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
-    .line 4495
+    .line 4499
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->isBlankWebView(Ljava/util/List;)Z
 
     move-result v2
 
-    .line 4498
+    .line 4502
     sget-wide v3, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
     const-wide/16 v5, 0x0
@@ -36087,7 +36114,7 @@
 
     if-lez v3, :cond_1
 
-    .line 4499
+    .line 4503
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v3
@@ -36102,17 +36129,17 @@
 
     if-lez v3, :cond_1
 
-    .line 4500
+    .line 4504
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v3
 
-    .line 4501
+    .line 4505
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v4
 
-    .line 4500
+    .line 4504
     invoke-static {v1, v3, v4}, Lcom/dualcore/teracookie/ScreenClassifier;->noCloseAdSurface(Ljava/util/List;II)Z
 
     move-result v1
@@ -36133,7 +36160,7 @@
 
     return-void
 
-    .line 4505
+    .line 4509
     :cond_2
     const-string v2, "TBHelper"
 
@@ -36153,12 +36180,12 @@
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 4507
+    .line 4511
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
     const-wide/16 v0, 0x9c4
 
-    .line 4508
+    .line 4512
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
@@ -36166,7 +36193,7 @@
 
     goto :goto_1
 
-    .line 4510
+    .line 4514
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -36182,7 +36209,7 @@
 .method public static returnToHelperHome(Ljava/lang/Object;)V
     .locals 3
 
-    .line 745
+    .line 749
     const-string v0, "TBHelper"
 
     instance-of v1, p0, Landroid/content/Context;
@@ -36191,11 +36218,11 @@
 
     return-void
 
-    .line 748
+    .line 752
     :cond_0
     check-cast p0, Landroid/content/Context;
 
-    .line 750
+    .line 754
     :try_start_0
     new-instance v1, Landroid/content/Intent;
 
@@ -36205,13 +36232,13 @@
 
     const/high16 v2, 0x34020000
 
-    .line 751
+    .line 755
     invoke-virtual {v1, v2}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 755
+    .line 759
     invoke-virtual {p0, v1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
-    .line 756
+    .line 760
     const-string p0, "event run_complete_return_home {}"
 
     invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -36223,7 +36250,7 @@
     :catch_0
     move-exception p0
 
-    .line 758
+    .line 762
     const-string v1, "run_complete_return_failed"
 
     invoke-static {v0, v1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
@@ -36235,7 +36262,7 @@
 .method public static rewardCountdownActive()Z
     .locals 4
 
-    .line 5429
+    .line 5433
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->countdownSeenAt:J
 
     const-wide/16 v2, 0x0
@@ -36244,7 +36271,7 @@
 
     if-eqz v0, :cond_0
 
-    .line 5430
+    .line 5434
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -36281,14 +36308,14 @@
         }
     .end annotation
 
-    .line 5386
+    .line 5390
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
     move-result p0
 
     if-ltz p0, :cond_0
 
-    .line 5388
+    .line 5392
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->markRewardCountdownSeen()V
 
     :cond_0
@@ -36306,7 +36333,7 @@
         }
     .end annotation
 
-    .line 5419
+    .line 5423
     invoke-static {p0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
     move-result p0
@@ -36317,7 +36344,7 @@
 
     return p0
 
-    .line 5423
+    .line 5427
     :cond_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->markRewardCountdownSeen()V
 
@@ -36331,34 +36358,34 @@
 
     const-string v0, "event ad_verdict_final {\"earned\":"
 
-    .line 7522
+    .line 7526
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v1, :cond_0
 
     return p1
 
-    .line 7525
+    .line 7529
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 7526
+    .line 7530
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->registerService(Ljava/lang/Object;)V
 
-    .line 7529
+    .line 7533
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 
-    .line 7530
+    .line 7534
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
-    .line 7531
+    .line 7535
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->goldFromNodes(Ljava/util/List;)J
 
     move-result-wide v2
 
-    .line 7532
+    .line 7536
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->storedGold(Landroid/content/Context;)J
 
     move-result-wide v4
@@ -36391,7 +36418,7 @@
     :goto_0
     if-lez v8, :cond_2
 
-    .line 7535
+    .line 7539
     invoke-static {p0, v2, v3}, Lcom/dualcore/teracookie/Automation;->storeGold(Landroid/content/Context;J)V
 
     :cond_2
@@ -36404,17 +36431,17 @@
     :cond_3
     move v9, v10
 
-    .line 7538
+    .line 7542
     :cond_4
     :goto_1
     invoke-static {v9}, Lcom/dualcore/teracookie/AdCloseController;->onRewardVerdict(Z)V
 
-    .line 7544
+    .line 7548
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->isRewardConfirmedScreen(Ljava/util/List;)Z
 
     move-result v1
 
-    .line 7545
+    .line 7549
     new-instance v7, Ljava/lang/StringBuilder;
 
     const-string v8, "event reward_judged {\"byProgress\":"
@@ -36465,20 +36492,20 @@
 
     invoke-static {v1, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 7554
+    .line 7558
     :try_start_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAttemptNumber()I
 
     move-result p1
 
-    .line 7555
+    .line 7559
     sget-boolean v2, Lcom/dualcore/teracookie/Automation;->usedFallbackCloseLastAd:Z
 
     invoke-static {p1, v9, v2}, Lcom/dualcore/teracookie/Automation;->adVerdictFor(IZZ)I
 
     move-result v2
 
-    .line 7556
+    .line 7560
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -36495,7 +36522,7 @@
 
     invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 7559
+    .line 7563
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->adVerdictLabel(I)Ljava/lang/String;
 
     move-result-object p1
@@ -36510,7 +36537,7 @@
 
     move-result-object p1
 
-    .line 7556
+    .line 7560
     invoke-static {v1, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -36518,14 +36545,14 @@
     :catch_0
     if-eqz v9, :cond_5
 
-    .line 7564
+    .line 7568
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->countRound(Landroid/content/Context;)V
 
-    .line 7568
+    .line 7572
     :cond_5
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->maybeRestartHostForMemory(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
-    .line 7569
+    .line 7573
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberService(Ljava/lang/Object;)V
 
     return v9
@@ -36534,7 +36561,7 @@
 .method public static roundDeadlineMs(I)J
     .locals 2
 
-    .line 5472
+    .line 5476
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->rewardCountdownActive()Z
 
     move-result p0
@@ -36547,7 +36574,7 @@
 
     move-result v1
 
-    .line 5471
+    .line 5475
     invoke-static {p0, v0, v1}, Lcom/dualcore/teracookie/AdTimingPolicy;->roundDeadlineMs(ZZZ)J
 
     move-result-wide v0
@@ -36596,7 +36623,7 @@
 .method public static roundsToday(Landroid/content/Context;)I
     .locals 5
 
-    .line 7375
+    .line 7379
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->knownAccounts(Landroid/content/Context;)[Ljava/lang/String;
 
     move-result-object v0
@@ -36612,7 +36639,7 @@
 
     aget-object v4, v0, v2
 
-    .line 7376
+    .line 7380
     invoke-static {p0, v4}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v4
@@ -36632,7 +36659,7 @@
 
     move-object/from16 v0, p0
 
-    .line 11415
+    .line 11421
     const-string v1, "\ubc1b\uae30"
 
     const-string v2, "\uacc4\uc815"
@@ -36651,13 +36678,13 @@
 
     return-void
 
-    .line 11418
+    .line 11424
     :cond_0
     move-object v7, v0
 
     check-cast v7, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 11419
+    .line 11425
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -36672,7 +36699,7 @@
 
     goto/16 :goto_10
 
-    .line 11422
+    .line 11428
     :cond_1
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->aliDoneToday(Landroid/content/Context;)Z
 
@@ -36682,7 +36709,7 @@
 
     return-void
 
-    .line 11425
+    .line 11431
     :cond_2
     const-string v0, "event ali_checkin_begin {}"
 
@@ -36694,7 +36721,7 @@
 
     const-wide/16 v11, 0x2710
 
-    .line 11429
+    .line 11435
     :try_start_0
     invoke-virtual {v7}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getPackageManager()Landroid/content/pm/PackageManager;
 
@@ -36718,13 +36745,13 @@
     :catch_0
     const/4 v0, 0x0
 
-    .line 11433
+    .line 11439
     :goto_0
     const-string v13, "ali_checkin_failed"
 
     if-nez v0, :cond_3
 
-    .line 11437
+    .line 11443
     :try_start_1
     new-instance v0, Landroid/content/Intent;
 
@@ -36732,12 +36759,12 @@
 
     invoke-direct {v0, v14}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    .line 11438
+    .line 11444
     const-string v14, "android.intent.category.LAUNCHER"
 
     invoke-virtual {v0, v14}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 11439
+    .line 11445
     const-string v14, "com.aliexpress.app.FirstActivity"
 
     invoke-virtual {v0, v6, v14}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
@@ -36745,10 +36772,10 @@
     :cond_3
     const v14, 0x10008000
 
-    .line 11441
+    .line 11447
     invoke-virtual {v0, v14}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    .line 11442
+    .line 11448
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v14
@@ -36759,35 +36786,35 @@
 
     if-eqz v14, :cond_5
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_4
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_2
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_4
 
-    .line 11535
+    .line 11541
     invoke-static {v7, v9, v10}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_1
 
     goto :goto_1
 
-    .line 11538
+    .line 11544
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -36799,25 +36826,25 @@
     :goto_1
     return-void
 
-    .line 11443
+    .line 11449
     :cond_5
     :try_start_3
     invoke-virtual {v7, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->startActivity(Landroid/content/Intent;)V
 
     const-wide/16 v14, 0x5dc
 
-    .line 11444
+    .line 11450
     invoke-static {v14, v15}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 11448
+    .line 11454
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->closeAliPoplayer(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
-    .line 11449
+    .line 11455
     const-string v0, "launched"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11450
+    .line 11456
     invoke-static {v7, v6, v2, v11, v12}, Lcom/dualcore/teracookie/Automation;->tapForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
 
     move-result v0
@@ -36826,80 +36853,80 @@
 
     if-nez v0, :cond_7
 
-    .line 11453
+    .line 11459
     const-string v0, "promo_back_dismiss"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
     const/4 v0, 0x1
 
-    .line 11454
+    .line 11460
     invoke-virtual {v7, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
-    .line 11456
+    .line 11462
     invoke-static/range {v16 .. v17}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 11457
+    .line 11463
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->closeAliPoplayer(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
-    .line 11458
+    .line 11464
     invoke-static {v7, v6, v2, v11, v12}, Lcom/dualcore/teracookie/Automation;->tapForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
 
     move-result v0
 
     if-nez v0, :cond_7
 
-    .line 11459
+    .line 11465
     const-string v0, "account_tab_missing"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11460
+    .line 11466
     const-string v0, "account tab not found"
 
     invoke-static {v13, v0}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 11461
+    .line 11467
     const-string v0, "ali fail account_tab"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 11462
+    .line 11468
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->leaveAli(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_3
     .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_8
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_7
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_6
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_4
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_6
 
-    .line 11535
+    .line 11541
     invoke-static {v7, v9, v10}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     :try_end_4
     .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_2
 
     goto :goto_2
 
-    .line 11538
+    .line 11544
     :catch_2
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -36911,17 +36938,17 @@
     :goto_2
     return-void
 
-    .line 11466
+    .line 11472
     :cond_7
     :try_start_5
     const-string v0, "account_tab_tapped"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11467
+    .line 11473
     invoke-static {v14, v15}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 11468
+    .line 11474
     const-string v0, "\ucf54\uc778\ubc1b\uae30"
 
     const-wide/16 v14, 0x3a98
@@ -36932,57 +36959,57 @@
 
     if-nez v0, :cond_9
 
-    .line 11469
+    .line 11475
     const-string v0, "coin_entry_missing"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11470
+    .line 11476
     const-string v0, "coin entry not found"
 
     invoke-static {v13, v0}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 11471
+    .line 11477
     const-string v0, "ali fail coin_entry"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 11472
+    .line 11478
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->leaveAli(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_5
     .catch Ljava/lang/InterruptedException; {:try_start_5 .. :try_end_5} :catch_8
     .catch Ljava/lang/RuntimeException; {:try_start_5 .. :try_end_5} :catch_7
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_8
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_6
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_8
 
-    .line 11535
+    .line 11541
     invoke-static {v7, v9, v10}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     :try_end_6
     .catch Ljava/lang/InterruptedException; {:try_start_6 .. :try_end_6} :catch_3
 
     goto :goto_3
 
-    .line 11538
+    .line 11544
     :catch_3
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -36994,27 +37021,27 @@
     :goto_3
     return-void
 
-    .line 11475
+    .line 11481
     :cond_9
     :try_start_7
     const-string v0, "coin_entry_tapped"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11476
+    .line 11482
     invoke-static/range {v16 .. v17}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 11478
+    .line 11484
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->closeAliPoplayer(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
-    .line 11479
+    .line 11485
     const-string v0, "coin_page_opened"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
     const-wide/16 v14, 0xbb8
 
-    .line 11480
+    .line 11486
     invoke-static {v7, v6, v4, v14, v15}, Lcom/dualcore/teracookie/Automation;->awaitForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
 
     move-result v0
@@ -37029,7 +37056,7 @@
 
     if-nez v0, :cond_13
 
-    .line 11481
+    .line 11487
     :try_start_8
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->isAliDailyCheckmarkVisible(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -37042,21 +37069,21 @@
     :cond_a
     const-wide/16 v9, 0x4e20
 
-    .line 11488
+    .line 11494
     invoke-static {v7, v6, v1, v9, v10}, Lcom/dualcore/teracookie/Automation;->awaitForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
 
     move-result v0
 
     if-nez v0, :cond_e
 
-    .line 11489
+    .line 11495
     invoke-static {v7, v6, v4}, Lcom/dualcore/teracookie/Automation;->hasForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result v0
 
     if-nez v0, :cond_c
 
-    .line 11490
+    .line 11496
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->isAliDailyCheckmarkVisible(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -37065,36 +37092,36 @@
 
     goto :goto_4
 
-    .line 11495
+    .line 11501
     :cond_b
     const-string v0, "claim_button_missing"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11496
+    .line 11502
     const-string v0, "claim button not found"
 
     invoke-static {v13, v0}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 11497
+    .line 11503
     const-string v0, "ali fail claim_missing"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
     goto :goto_5
 
-    .line 11491
+    .line 11497
     :cond_c
     :goto_4
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->markAliDone(Landroid/content/Context;)V
 
-    .line 11492
+    .line 11498
     invoke-static {v8, v14}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 11493
+    .line 11499
     invoke-static {v7, v2}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 11499
+    .line 11505
     :goto_5
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->leaveAli(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_8
@@ -37102,21 +37129,21 @@
     .catch Ljava/lang/RuntimeException; {:try_start_8 .. :try_end_8} :catch_7
     .catchall {:try_start_8 .. :try_end_8} :catchall_0
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_d
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_9
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -37125,14 +37152,14 @@
 
     const-wide/16 v1, 0x1770
 
-    .line 11535
+    .line 11541
     invoke-static {v7, v1, v2}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     :try_end_9
     .catch Ljava/lang/InterruptedException; {:try_start_9 .. :try_end_9} :catch_4
 
     goto :goto_6
 
-    .line 11538
+    .line 11544
     :catch_4
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -37147,7 +37174,7 @@
     :cond_e
     const-wide/16 v9, 0x1388
 
-    .line 11502
+    .line 11508
     :try_start_a
     invoke-static {v7, v6, v1, v9, v10}, Lcom/dualcore/teracookie/Automation;->tapForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
 
@@ -37155,43 +37182,43 @@
 
     if-nez v0, :cond_10
 
-    .line 11503
+    .line 11509
     const-string v0, "claim_tap_failed"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11504
+    .line 11510
     const-string v0, "claim tap failed"
 
     invoke-static {v13, v0}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 11505
+    .line 11511
     const-string v0, "ali fail claim_tap"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 11506
+    .line 11512
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->leaveAli(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_a
     .catch Ljava/lang/InterruptedException; {:try_start_a .. :try_end_a} :catch_8
     .catch Ljava/lang/RuntimeException; {:try_start_a .. :try_end_a} :catch_7
     .catchall {:try_start_a .. :try_end_a} :catchall_0
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_f
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_b
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -37200,14 +37227,14 @@
 
     const-wide/16 v1, 0x1770
 
-    .line 11535
+    .line 11541
     invoke-static {v7, v1, v2}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     :try_end_b
     .catch Ljava/lang/InterruptedException; {:try_start_b .. :try_end_b} :catch_5
 
     goto :goto_7
 
-    .line 11538
+    .line 11544
     :catch_5
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -37219,7 +37246,7 @@
     :goto_7
     return-void
 
-    .line 11509
+    .line 11515
     :cond_10
     :try_start_c
     const-string v0, "claim_tapped"
@@ -37228,19 +37255,19 @@
 
     const-wide/16 v0, 0x9c4
 
-    .line 11510
+    .line 11516
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
 
     const-wide/16 v0, 0x3a98
 
-    .line 11511
+    .line 11517
     invoke-static {v7, v6, v4, v0, v1}, Lcom/dualcore/teracookie/Automation;->awaitForeignExact(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;J)Z
 
     move-result v0
 
     if-nez v0, :cond_12
 
-    .line 11512
+    .line 11518
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->isAliDailyCheckmarkVisible(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -37249,40 +37276,40 @@
 
     goto :goto_8
 
-    .line 11517
+    .line 11523
     :cond_11
     const-string v0, "done_not_confirmed"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11518
+    .line 11524
     const-string v0, "done state not confirmed"
 
     invoke-static {v13, v0}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 11519
+    .line 11525
     const-string v0, "ali fail done_unconfirmed"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
     goto :goto_9
 
-    .line 11513
+    .line 11519
     :cond_12
     :goto_8
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->markAliDone(Landroid/content/Context;)V
 
-    .line 11514
+    .line 11520
     const-string v0, "event ali_checkin_done {}"
 
     invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 11515
+    .line 11521
     const-string v0, "ali done"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 11521
+    .line 11527
     :goto_9
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->leaveAli(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_c
@@ -37290,21 +37317,21 @@
     .catch Ljava/lang/RuntimeException; {:try_start_c .. :try_end_c} :catch_7
     .catchall {:try_start_c .. :try_end_c} :catchall_0
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_15
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_d
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -37315,40 +37342,40 @@
 
     goto :goto_c
 
-    .line 11482
+    .line 11488
     :cond_13
     :goto_a
     :try_start_e
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->markAliDone(Landroid/content/Context;)V
 
-    .line 11483
+    .line 11489
     invoke-static {v8, v14}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 11484
+    .line 11490
     invoke-static {v7, v2}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 11485
+    .line 11491
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->leaveAli(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_e
     .catch Ljava/lang/InterruptedException; {:try_start_e .. :try_end_e} :catch_8
     .catch Ljava/lang/RuntimeException; {:try_start_e .. :try_end_e} :catch_7
     .catchall {:try_start_e .. :try_end_e} :catchall_0
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_14
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_f
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -37357,14 +37384,14 @@
 
     const-wide/16 v1, 0x1770
 
-    .line 11535
+    .line 11541
     invoke-static {v7, v1, v2}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     :try_end_f
     .catch Ljava/lang/InterruptedException; {:try_start_f .. :try_end_f} :catch_6
 
     goto :goto_b
 
-    .line 11538
+    .line 11544
     :catch_6
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -37376,39 +37403,39 @@
     :goto_b
     return-void
 
-    .line 11525
+    .line 11531
     :catch_7
     :try_start_10
     invoke-static {v7, v3}, Lcom/dualcore/teracookie/Automation;->logAliStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 11526
+    .line 11532
     invoke-static {v13, v3}, Lcom/dualcore/teracookie/Automation;->log(Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 11527
+    .line 11533
     const-string v0, "ali fail exception"
 
     invoke-static {v7, v0}, Lcom/dualcore/teracookie/Automation;->auditAppend(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 11528
+    .line 11534
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->leaveAli(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_10
     .catchall {:try_start_10 .. :try_end_10} :catchall_0
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_15
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_11
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -37419,7 +37446,7 @@
 
     goto :goto_c
 
-    .line 11523
+    .line 11529
     :catch_8
     :try_start_12
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
@@ -37430,21 +37457,21 @@
     :try_end_12
     .catchall {:try_start_12 .. :try_end_12} :catchall_0
 
-    .line 11530
+    .line 11536
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
 
     if-nez v0, :cond_15
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_13
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v0
@@ -37454,14 +37481,14 @@
     :goto_c
     const-wide/16 v1, 0x1770
 
-    .line 11535
+    .line 11541
     invoke-static {v7, v1, v2}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     :try_end_13
     .catch Ljava/lang/InterruptedException; {:try_start_13 .. :try_end_13} :catch_9
 
     goto :goto_d
 
-    .line 11538
+    .line 11544
     :catch_9
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -37473,7 +37500,7 @@
     :goto_d
     return-void
 
-    .line 11530
+    .line 11536
     :goto_e
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -37481,14 +37508,14 @@
 
     if-nez v1, :cond_16
 
-    .line 11531
+    .line 11537
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 11533
+    .line 11539
     :try_start_14
     invoke-static {v7, v5, v11, v12}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
-    .line 11534
+    .line 11540
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v1
@@ -37497,14 +37524,14 @@
 
     const-wide/16 v1, 0x1770
 
-    .line 11535
+    .line 11541
     invoke-static {v7, v1, v2}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
     :try_end_14
     .catch Ljava/lang/InterruptedException; {:try_start_14 .. :try_end_14} :catch_a
 
     goto :goto_f
 
-    .line 11538
+    .line 11544
     :catch_a
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -37512,7 +37539,7 @@
 
     invoke-virtual {v1}, Ljava/lang/Thread;->interrupt()V
 
-    .line 11541
+    .line 11547
     :cond_16
     :goto_f
     throw v0
@@ -37525,7 +37552,7 @@
 .method static sameAccountEmail(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Z
     .locals 5
 
-    .line 11092
+    .line 11098
     const-string v0, ""
 
     .line 0
@@ -37541,7 +37568,7 @@
 
     goto :goto_0
 
-    .line 11095
+    .line 11101
     :cond_0
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -37553,7 +37580,7 @@
 
     move-result-object p0
 
-    .line 11096
+    .line 11102
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
@@ -37570,13 +37597,13 @@
 
     goto :goto_0
 
-    .line 11099
+    .line 11105
     :cond_1
     invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p1
 
-    .line 11100
+    .line 11106
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
@@ -37585,14 +37612,14 @@
 
     return v3
 
-    .line 11104
+    .line 11110
     :cond_2
     :try_start_0
     invoke-static {p2}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p2
 
-    .line 11105
+    .line 11111
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -37607,7 +37634,7 @@
 
     move-result-object v2
 
-    .line 11106
+    .line 11112
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -37622,7 +37649,7 @@
 
     move-result-object p1
 
-    .line 11107
+    .line 11113
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->emailMatches(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p2
@@ -37651,7 +37678,7 @@
 .method public static sampleRewardCountdownFromService()V
     .locals 6
 
-    .line 3996
+    .line 4000
     :try_start_0
     sget-object v0, Lcom/dualcore/teracookie/Automation;->activeService:Lcom/dualcore/teracookie/ServiceHandle;
 
@@ -37665,20 +37692,20 @@
 
     return-void
 
-    .line 4005
+    .line 4009
     :cond_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
 
-    .line 4006
+    .line 4010
     const-class v3, Lcom/dualcore/teracookie/Automation;
 
     monitor-enter v3
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 4007
+    .line 4011
     :try_start_1
     sget-wide v4, Lcom/dualcore/teracookie/Automation;->lastRewardCountdownSampleAt:J
 
@@ -37688,21 +37715,21 @@
 
     if-nez v4, :cond_1
 
-    .line 4008
+    .line 4012
     monitor-exit v3
 
     return-void
 
-    .line 4010
+    .line 4014
     :cond_1
     sput-wide v1, Lcom/dualcore/teracookie/Automation;->lastRewardCountdownSampleAt:J
 
-    .line 4011
+    .line 4015
     monitor-exit v3
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 4012
+    .line 4016
     :try_start_2
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -37710,7 +37737,7 @@
 
     if-eqz v0, :cond_3
 
-    .line 4013
+    .line 4017
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -37719,7 +37746,7 @@
 
     goto :goto_0
 
-    .line 4016
+    .line 4020
     :cond_2
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->hasRewardCountdown(Ljava/util/List;)Z
     :try_end_2
@@ -37734,7 +37761,7 @@
     :catchall_0
     move-exception v0
 
-    .line 4011
+    .line 4015
     :try_start_3
     monitor-exit v3
     :try_end_3
@@ -37755,7 +37782,7 @@
 
     const/4 v0, 0x0
 
-    .line 11348
+    .line 11354
     :try_start_0
     const-string v1, "alarm"
 
@@ -37765,7 +37792,7 @@
 
     check-cast v1, Landroid/app/AlarmManager;
 
-    .line 11349
+    .line 11355
     invoke-static {p0, v0}, La/g;->q(Landroid/content/Context;I)Landroid/app/PendingIntent;
 
     move-result-object v2
@@ -37776,7 +37803,7 @@
 
     goto :goto_0
 
-    .line 11353
+    .line 11359
     :cond_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -37796,7 +37823,7 @@
 
     const-string v3, "account_cycle_booked_at"
 
-    .line 11354
+    .line 11360
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v5
@@ -37807,7 +37834,7 @@
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 11355
+    .line 11361
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v5
@@ -37831,7 +37858,7 @@
 .method public static scheduleRetry(Landroid/content/Context;I)Z
     .locals 9
 
-    .line 13809
+    .line 13815
     const-string v0, "schedule_retry_day"
 
     const/4 v1, 0x0
@@ -37842,7 +37869,7 @@
 
     goto :goto_2
 
-    .line 13814
+    .line 13820
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -37851,7 +37878,7 @@
 
     if-eqz p1, :cond_6
 
-    .line 13815
+    .line 13821
     const-string v2, "schedule_enabled"
 
     invoke-interface {p1, v2, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
@@ -37862,7 +37889,7 @@
 
     goto :goto_1
 
-    .line 13821
+    .line 13827
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
 
@@ -37870,7 +37897,7 @@
 
     if-eqz v2, :cond_2
 
-    .line 13822
+    .line 13828
     const-string p0, "TBHelper"
 
     const-string p1, "event schedule_retry_skipped_all_spent {}"
@@ -37879,7 +37906,7 @@
 
     return v1
 
-    .line 13825
+    .line 13831
     :cond_2
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
@@ -37901,7 +37928,7 @@
 
     if-eqz v2, :cond_3
 
-    .line 13826
+    .line 13832
     :try_start_1
     invoke-interface {p1, v3, v1}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
 
@@ -37919,7 +37946,7 @@
 
     return v1
 
-    .line 13830
+    .line 13836
     :cond_4
     const-string v4, "alarm"
 
@@ -37929,7 +37956,7 @@
 
     check-cast v4, Landroid/app/AlarmManager;
 
-    .line 13831
+    .line 13837
     invoke-static {p0, v1}, La/g;->q(Landroid/content/Context;I)Landroid/app/PendingIntent;
 
     move-result-object p0
@@ -37940,7 +37967,7 @@
 
     goto :goto_1
 
-    .line 13835
+    .line 13841
     :cond_5
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -37950,10 +37977,10 @@
 
     add-long/2addr v5, v7
 
-    .line 13836
+    .line 13842
     invoke-static {v4, v5, v6, p0}, Lcom/dualcore/teracookie/Automation;->setAlarm(Landroid/app/AlarmManager;JLandroid/app/PendingIntent;)V
 
-    .line 13837
+    .line 13843
     invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -37970,7 +37997,7 @@
 
     add-int/2addr v2, p1
 
-    .line 13838
+    .line 13844
     invoke-interface {p0, v3, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -37986,7 +38013,7 @@
     :goto_1
     return v1
 
-    .line 13810
+    .line 13816
     :cond_7
     :goto_2
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->clearRetries(Landroid/content/Context;)V
@@ -37999,7 +38026,7 @@
 
     const/4 v0, 0x0
 
-    .line 670
+    .line 674
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -38009,7 +38036,7 @@
 
     return v0
 
-    .line 674
+    .line 678
     :cond_0
     const-string v2, "rounds"
 
@@ -38029,7 +38056,7 @@
 
     move-result v1
 
-    .line 675
+    .line 679
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
@@ -38044,7 +38071,7 @@
 
     return v0
 
-    .line 681
+    .line 685
     :cond_1
     invoke-static {v1, v3}, Ljava/lang/Math;->min(II)I
 
@@ -38065,20 +38092,20 @@
 
     if-eqz p0, :cond_0
 
-    .line 7964
+    .line 7968
     div-int/lit8 p1, p1, 0x2
 
     mul-int/lit8 v1, p2, 0x48
 
-    .line 7965
+    .line 7969
     div-int/lit8 v1, v1, 0x64
 
     mul-int/lit8 p2, p2, 0x24
 
-    .line 7966
+    .line 7970
     div-int/lit8 p2, p2, 0x64
 
-    .line 7969
+    .line 7973
     :try_start_0
     new-instance v3, Landroid/graphics/Path;
 
@@ -38088,15 +38115,15 @@
 
     int-to-float v4, v1
 
-    .line 7970
+    .line 7974
     invoke-virtual {v3, v2, v4}, Landroid/graphics/Path;->moveTo(FF)V
 
     int-to-float v4, p2
 
-    .line 7971
+    .line 7975
     invoke-virtual {v3, v2, v4}, Landroid/graphics/Path;->lineTo(FF)V
 
-    .line 7972
+    .line 7976
     new-instance v8, Landroid/accessibilityservice/GestureDescription$StrokeDescription;
 
     const-wide/16 v4, 0x0
@@ -38107,31 +38134,31 @@
 
     invoke-direct/range {v2 .. v7}, Landroid/accessibilityservice/GestureDescription$StrokeDescription;-><init>(Landroid/graphics/Path;JJ)V
 
-    .line 7975
+    .line 7979
     new-instance v2, Landroid/accessibilityservice/GestureDescription$Builder;
 
     invoke-direct {v2}, Landroid/accessibilityservice/GestureDescription$Builder;-><init>()V
 
-    .line 7977
+    .line 7981
     invoke-virtual {v2, v8}, Landroid/accessibilityservice/GestureDescription$Builder;->addStroke(Landroid/accessibilityservice/GestureDescription$StrokeDescription;)Landroid/accessibilityservice/GestureDescription$Builder;
 
     move-result-object v2
 
-    .line 7978
+    .line 7982
     invoke-virtual {v2}, Landroid/accessibilityservice/GestureDescription$Builder;->build()Landroid/accessibilityservice/GestureDescription;
 
     move-result-object v2
 
     const/4 v3, 0x0
 
-    .line 7979
+    .line 7983
     invoke-virtual {p0, v2, v3, v3}, Lcom/dualcore/teracookie/RewardAccessibilityService;->dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
 
     move-result v0
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 7983
+    .line 7987
     :catch_0
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -38175,7 +38202,7 @@
 
     const-wide/16 p0, 0x1c2
 
-    .line 7989
+    .line 7993
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     :cond_0
@@ -38189,30 +38216,30 @@
 
     if-eqz p0, :cond_0
 
-    .line 10335
+    .line 10341
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v1
 
-    .line 10336
+    .line 10342
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v2
 
-    .line 10337
+    .line 10343
     div-int/lit8 v1, v1, 0x2
 
     mul-int/lit8 v3, v2, 0x42
 
-    .line 10338
+    .line 10344
     div-int/lit8 v3, v3, 0x64
 
     mul-int/lit8 v2, v2, 0x22
 
-    .line 10339
+    .line 10345
     div-int/lit8 v2, v2, 0x64
 
-    .line 10342
+    .line 10348
     :try_start_0
     new-instance v5, Landroid/graphics/Path;
 
@@ -38222,15 +38249,15 @@
 
     int-to-float v6, v3
 
-    .line 10343
+    .line 10349
     invoke-virtual {v5, v4, v6}, Landroid/graphics/Path;->moveTo(FF)V
 
     int-to-float v6, v2
 
-    .line 10344
+    .line 10350
     invoke-virtual {v5, v4, v6}, Landroid/graphics/Path;->lineTo(FF)V
 
-    .line 10345
+    .line 10351
     new-instance v10, Landroid/accessibilityservice/GestureDescription$StrokeDescription;
 
     const-wide/16 v6, 0x0
@@ -38241,31 +38268,31 @@
 
     invoke-direct/range {v4 .. v9}, Landroid/accessibilityservice/GestureDescription$StrokeDescription;-><init>(Landroid/graphics/Path;JJ)V
 
-    .line 10348
+    .line 10354
     new-instance v4, Landroid/accessibilityservice/GestureDescription$Builder;
 
     invoke-direct {v4}, Landroid/accessibilityservice/GestureDescription$Builder;-><init>()V
 
-    .line 10350
+    .line 10356
     invoke-virtual {v4, v10}, Landroid/accessibilityservice/GestureDescription$Builder;->addStroke(Landroid/accessibilityservice/GestureDescription$StrokeDescription;)Landroid/accessibilityservice/GestureDescription$Builder;
 
     move-result-object v4
 
-    .line 10351
+    .line 10357
     invoke-virtual {v4}, Landroid/accessibilityservice/GestureDescription$Builder;->build()Landroid/accessibilityservice/GestureDescription;
 
     move-result-object v4
 
     const/4 v5, 0x0
 
-    .line 10352
+    .line 10358
     invoke-virtual {p0, v4, v5, v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->dispatchGesture(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z
 
     move-result v0
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 10356
+    .line 10362
     :catch_0
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -38309,7 +38336,7 @@
 
     const-wide/16 v1, 0x226
 
-    .line 10362
+    .line 10368
     invoke-static {v1, v2}, Lcom/dualcore/teracookie/Automation;->sleepBriefly(J)V
 
     :cond_0
@@ -38327,7 +38354,7 @@
 
     if-eqz p1, :cond_1
 
-    .line 7788
+    .line 7792
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -38339,7 +38366,7 @@
     :cond_0
     const/16 v2, 0xc8
 
-    .line 7792
+    .line 7796
     :try_start_0
     invoke-static {v2, p2}, Ljava/lang/Math;->min(II)I
 
@@ -38351,7 +38378,7 @@
 
     move-result p2
 
-    .line 7793
+    .line 7797
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
@@ -38370,7 +38397,7 @@
 
     move-result-object v1
 
-    .line 7794
+    .line 7798
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v2
@@ -38389,12 +38416,12 @@
 
     move-result-object p1
 
-    .line 7795
+    .line 7799
     invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
 
-    .line 7796
+    .line 7800
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -38417,7 +38444,7 @@
     :cond_0
     const/4 v0, 0x0
 
-    .line 13854
+    .line 13860
     :try_start_0
     sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
 
@@ -38431,14 +38458,14 @@
 
     if-eqz v1, :cond_1
 
-    .line 13855
+    .line 13861
     invoke-virtual {p0, v0, p1, p2, p3}, Landroid/app/AlarmManager;->setExactAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-void
 
-    .line 13861
+    .line 13867
     :catch_0
     :cond_1
     invoke-virtual {p0, v0, p1, p2, p3}, Landroid/app/AlarmManager;->setAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V
@@ -38451,7 +38478,7 @@
 .method public static setAliCheckinEnabled(Landroid/content/Context;Z)V
     .locals 1
 
-    .line 11379
+    .line 11385
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -38478,7 +38505,7 @@
 .method private static setCycleCount(Landroid/content/Context;I)V
     .locals 2
 
-    .line 11263
+    .line 11269
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -38490,7 +38517,7 @@
 
     const-string v0, "account_cycle_day"
 
-    .line 11264
+    .line 11270
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->today()Ljava/lang/String;
 
     move-result-object v1
@@ -38501,7 +38528,7 @@
 
     const-string v0, "account_cycle_count"
 
-    .line 11265
+    .line 11271
     invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -38517,7 +38544,7 @@
 .method public static setMultiAccountEnabled(Landroid/content/Context;Z)V
     .locals 1
 
-    .line 7122
+    .line 7126
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -38554,14 +38581,14 @@
         }
     .end annotation
 
-    .line 6096
+    .line 6100
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    .line 6097
+    .line 6101
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result v1
@@ -38576,13 +38603,13 @@
 
     return-object v0
 
-    .line 6100
+    .line 6104
     :cond_0
     iget-object v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->o:Ljava/lang/String;
 
     if-eqz v1, :cond_1
 
-    .line 6101
+    .line 6105
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v2
@@ -38591,7 +38618,7 @@
 
     const-string v2, "com.dubox.drive"
 
-    .line 6102
+    .line 6106
     invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
@@ -38600,21 +38627,21 @@
 
     const-string v2, "com.dualcore.teracookie"
 
-    .line 6103
+    .line 6107
     invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
 
     if-nez v2, :cond_1
 
-    .line 6104
+    .line 6108
     invoke-virtual {p0, v1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
 
     move-result-object v1
 
     if-eqz v1, :cond_1
 
-    .line 6105
+    .line 6109
     invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
 
     move-result v2
@@ -38623,7 +38650,7 @@
 
     return-object v1
 
-    .line 6109
+    .line 6113
     :cond_1
     sget-object v1, Lcom/dualcore/teracookie/Automation;->SETTINGS_PACKAGES:[Ljava/lang/String;
 
@@ -38636,14 +38663,14 @@
 
     aget-object v4, v1, v3
 
-    .line 6110
+    .line 6114
     invoke-virtual {p0, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
 
     move-result-object v4
 
     if-eqz v4, :cond_2
 
-    .line 6111
+    .line 6115
     invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
 
     move-result v5
@@ -38662,7 +38689,7 @@
 
     goto :goto_1
 
-    .line 6115
+    .line 6119
     :cond_4
     invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
 
@@ -38677,7 +38704,7 @@
 
     if-eqz p0, :cond_3
 
-    .line 10705
+    .line 10711
     invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -38691,7 +38718,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 10708
+    .line 10714
     invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p2
@@ -38704,7 +38731,7 @@
 
     goto :goto_0
 
-    .line 10711
+    .line 10717
     :cond_1
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -38736,7 +38763,7 @@
     :goto_0
     return-object p0
 
-    .line 10706
+    .line 10712
     :cond_3
     :goto_1
     const-string p0, ""
@@ -38749,7 +38776,7 @@
 
     const/16 v0, 0x2f
 
-    .line 12974
+    .line 12980
     invoke-virtual {p0, v0}, Ljava/lang/String;->indexOf(I)I
 
     move-result v0
@@ -38758,7 +38785,7 @@
 
     const/4 v1, 0x0
 
-    .line 12975
+    .line 12981
     invoke-virtual {p0, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object p0
@@ -38822,7 +38849,7 @@
 .method public static shouldRetryAsLoadFailure()Z
     .locals 5
 
-    .line 2741
+    .line 2745
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->lastWatchDurationMs()J
 
     move-result-wide v0
@@ -38837,7 +38864,7 @@
 
     if-ltz v2, :cond_0
 
-    .line 2742
+    .line 2746
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->wasAdLoadFailure(J)Z
 
     move-result v2
@@ -38851,7 +38878,7 @@
     :cond_0
     move v2, v4
 
-    .line 2744
+    .line 2748
     :goto_0
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->clearLoadCheckStart()V
 
@@ -38859,13 +38886,13 @@
 
     return v4
 
-    .line 2748
+    .line 2752
     :cond_1
     sget-object v2, Lcom/dualcore/teracookie/Automation;->loadRetries:Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
 
-    .line 2749
+    .line 2753
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logAdLoadFailedRetry(J)V
 
     return v3
@@ -38874,7 +38901,7 @@
 .method static shouldSampleRewardCountdown(JJ)Z
     .locals 0
 
-    .line 4026
+    .line 4030
     invoke-static {p0, p1, p2, p3}, Lcom/dualcore/teracookie/AdTimingPolicy;->shouldSampleCountdown(JJ)Z
 
     move-result p0
@@ -38885,12 +38912,12 @@
 .method public static shouldSendCloseTap(II)Z
     .locals 6
 
-    .line 2596
+    .line 2600
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
-    .line 2597
+    .line 2601
     sget-wide v2, Lcom/dualcore/teracookie/Automation;->lastCloseTapAt:J
 
     const-wide/16 v4, 0x0
@@ -38915,7 +38942,7 @@
 
     if-ne v2, p1, :cond_0
 
-    .line 2601
+    .line 2605
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "event close_tap_suppressed {\"centerX\":"
@@ -38946,14 +38973,14 @@
 
     return p0
 
-    .line 2605
+    .line 2609
     :cond_0
     sput-wide v0, Lcom/dualcore/teracookie/Automation;->lastCloseTapAt:J
 
-    .line 2606
+    .line 2610
     sput p0, Lcom/dualcore/teracookie/Automation;->lastCloseTapX:I
 
-    .line 2607
+    .line 2611
     sput p1, Lcom/dualcore/teracookie/Automation;->lastCloseTapY:I
 
     const/4 p0, 0x1
@@ -39038,7 +39065,7 @@
     :cond_0
     if-eqz p1, :cond_2
 
-    .line 13388
+    .line 13394
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -39047,16 +39074,16 @@
 
     goto :goto_0
 
-    .line 13392
+    .line 13398
     :cond_1
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 13393
+    .line 13399
     invoke-virtual {p0, p2}, Landroid/widget/TextView;->setTextColor(I)V
 
     const/4 p1, 0x0
 
-    .line 13394
+    .line 13400
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setVisibility(I)V
 
     return-void
@@ -39065,7 +39092,7 @@
     :goto_0
     const/16 p1, 0x8
 
-    .line 13389
+    .line 13395
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setVisibility(I)V
 
     return-void
@@ -39074,17 +39101,17 @@
 .method private static showAccountDetails(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
     .locals 6
 
-    .line 12918
+    .line 12924
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v0
 
-    .line 12919
+    .line 12925
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountGold(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 12920
+    .line 12926
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -39113,7 +39140,7 @@
 
     if-lt v0, v3, :cond_1
 
-    .line 12921
+    .line 12927
     const-string v4, "\uc624\ub298 \ubcf4\uc0c1 \uc644\ub8cc"
 
     goto :goto_1
@@ -39160,7 +39187,7 @@
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 12924
+    .line 12930
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v0
@@ -39180,12 +39207,12 @@
 
     move-result-object v0
 
-    .line 12926
+    .line 12932
     new-instance v1, Landroid/app/AlertDialog$Builder;
 
     invoke-direct {v1, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
 
-    .line 12927
+    .line 12933
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->accountLabel(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
@@ -39202,7 +39229,7 @@
 
     invoke-direct {v1, p0, p1}, Lcom/dualcore/teracookie/Automation$20;-><init>(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)V
 
-    .line 12928
+    .line 12934
     const-string p0, "\uc790\ub3d9 \uc804\ud658 \uc81c\uc678"
 
     invoke-virtual {v0, p0, v1}, Landroid/app/AlertDialog$Builder;->setNegativeButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
@@ -39213,7 +39240,7 @@
 
     const/4 v0, 0x0
 
-    .line 12937
+    .line 12943
     invoke-virtual {p0, p1, v0}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     move-result-object p0
@@ -39226,7 +39253,7 @@
 .method public static showAdFamilyLabel(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
     .locals 9
 
-    .line 3037
+    .line 3041
     const-string v0, ""
 
     if-nez p2, :cond_0
@@ -39241,7 +39268,7 @@
     :goto_0
     if-eqz p1, :cond_b
 
-    .line 3038
+    .line 3042
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result p2
@@ -39250,7 +39277,7 @@
 
     goto/16 :goto_2
 
-    .line 3042
+    .line 3046
     :cond_1
     sget-boolean p2, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
@@ -39258,7 +39285,7 @@
 
     return-void
 
-    .line 3045
+    .line 3049
     :cond_2
     sget-object p2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
@@ -39270,7 +39297,7 @@
 
     sget-object p2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
-    .line 3046
+    .line 3050
     invoke-virtual {v5, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p2
@@ -39288,7 +39315,7 @@
     :cond_3
     return-void
 
-    .line 3050
+    .line 3054
     :cond_4
     instance-of p2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
@@ -39296,13 +39323,13 @@
 
     return-void
 
-    .line 3053
+    .line 3057
     :cond_5
     move-object v3, p0
 
     check-cast v3, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 3054
+    .line 3058
     invoke-static {v3, p1}, Lcom/dualcore/teracookie/Automation;->adLabelScreenOn(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)Z
 
     move-result p0
@@ -39311,7 +39338,7 @@
 
     return-void
 
-    .line 3057
+    .line 3061
     :cond_6
     iget-object p0, v3, Lcom/dualcore/teracookie/RewardAccessibilityService;->n:Ljava/lang/String;
 
@@ -39321,7 +39348,7 @@
 
     move-result-object p0
 
-    .line 3058
+    .line 3062
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->chipElapsedSeconds()I
 
     move-result p2
@@ -39330,32 +39357,32 @@
 
     move-result-object v6
 
-    .line 3059
+    .line 3063
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->adFamilyColor(Ljava/lang/String;)I
 
     move-result v7
 
-    .line 3064
+    .line 3068
     sget-object p2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelText:Landroid/widget/TextView;
 
     if-eqz p2, :cond_7
 
-    .line 3065
+    .line 3069
     sget-object v2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelText:Landroid/widget/TextView;
 
-    .line 3066
+    .line 3070
     sget-object v6, Lcom/dualcore/teracookie/Automation;->adFamilyLabelCard:Landroid/view/View;
 
-    .line 3067
+    .line 3071
     sput-object p1, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3068
+    .line 3072
     sput-object v5, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
-    .line 3069
+    .line 3073
     sput-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelHint:Ljava/lang/String;
 
-    .line 3071
+    .line 3075
     :try_start_0
     new-instance p2, Landroid/os/Handler;
 
@@ -39384,16 +39411,16 @@
     :catch_0
     return-void
 
-    .line 3100
+    .line 3104
     :cond_7
     sget-object p2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelView:Landroid/view/View;
 
     if-eqz p2, :cond_8
 
-    .line 3101
+    .line 3105
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
 
-    .line 3103
+    .line 3107
     :cond_8
     sget-boolean p2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
@@ -39404,25 +39431,25 @@
     :cond_9
     const/4 p2, 0x1
 
-    .line 3106
+    .line 3110
     sput-boolean p2, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
-    .line 3107
+    .line 3111
     sput-object p1, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3108
+    .line 3112
     sput-object v5, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
-    .line 3109
+    .line 3113
     sput-object p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelHint:Ljava/lang/String;
 
     const/4 p0, 0x0
 
-    .line 3111
+    .line 3115
     :try_start_1
     const-string p2, "window"
 
-    .line 3112
+    .line 3116
     invoke-virtual {v3, p2}, Lcom/dualcore/teracookie/RewardAccessibilityService;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p2
@@ -39433,18 +39460,18 @@
 
     if-nez v2, :cond_a
 
-    .line 3114
+    .line 3118
     sput-boolean p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
-    .line 3115
+    .line 3119
     sput-object v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3116
+    .line 3120
     sput-object v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
     return-void
 
-    .line 3119
+    .line 3123
     :cond_a
     new-instance p2, Landroid/os/Handler;
 
@@ -39468,20 +39495,20 @@
 
     goto :goto_1
 
-    .line 3127
+    .line 3131
     :catch_1
     sput-boolean p0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelRequested:Z
 
-    .line 3128
+    .line 3132
     sput-object v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelFamily:Ljava/lang/String;
 
-    .line 3129
+    .line 3133
     sput-object v0, Lcom/dualcore/teracookie/Automation;->adFamilyLabelType:Ljava/lang/String;
 
     :goto_1
     return-void
 
-    .line 3039
+    .line 3043
     :cond_b
     :goto_2
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->hideAdFamilyLabel()V
@@ -39492,20 +39519,20 @@
 .method private static showProgressUnavailable(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     .locals 4
 
-    .line 8591
+    .line 8595
     :try_start_0
     new-instance v0, Lorg/json/JSONObject;
 
     invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
 
-    .line 8592
+    .line 8596
     const-string v1, "state"
 
     const-string v2, "CANCELLED"
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 8593
+    .line 8597
     const-string v1, "detail"
 
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->progressUnavailableDetail()Ljava/lang/String;
@@ -39514,26 +39541,26 @@
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    .line 8594
+    .line 8598
     const-string v1, "progressUnavailable"
 
     const/4 v2, 0x1
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    .line 8595
+    .line 8599
     const-string v1, "dryRun"
 
     const/4 v2, 0x0
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
-    .line 8596
+    .line 8600
     const-string v1, "round"
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
 
-    .line 8597
+    .line 8601
     const-string v1, "completedRounds"
 
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->roundsToday(Landroid/content/Context;)I
@@ -39542,7 +39569,7 @@
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;I)Lorg/json/JSONObject;
 
-    .line 8598
+    .line 8602
     const-string v1, "updatedAtMs"
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -39551,7 +39578,7 @@
 
     invoke-virtual {v0, v1, v2, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;J)Lorg/json/JSONObject;
 
-    .line 8599
+    .line 8603
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
@@ -39595,40 +39622,40 @@
     :cond_0
     move v2, v1
 
-    .line 13493
+    .line 13499
     :goto_0
     new-instance v3, Landroid/app/Dialog;
 
     invoke-direct {v3, p0}, Landroid/app/Dialog;-><init>(Landroid/content/Context;)V
 
-    .line 13494
+    .line 13500
     invoke-virtual {v3, v0}, Landroid/app/Dialog;->requestWindowFeature(I)Z
 
-    .line 13495
+    .line 13501
     new-instance v4, Landroid/widget/LinearLayout;
 
     invoke-direct {v4, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 13496
+    .line 13502
     invoke-virtual {v4, v0}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     const/16 v5, 0x14
 
-    .line 13497
+    .line 13503
     invoke-static {p0, v5}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v6
 
     const/16 v7, 0x1c
 
-    .line 13498
+    .line 13504
     invoke-static {p0, v7}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v7
 
     invoke-virtual {v4, v6, v7, v6, v6}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
-    .line 13499
+    .line 13505
     new-instance v6, Landroid/graphics/drawable/GradientDrawable;
 
     sget-object v7, Landroid/graphics/drawable/GradientDrawable$Orientation;->TL_BR:Landroid/graphics/drawable/GradientDrawable$Orientation;
@@ -39647,7 +39674,7 @@
 
     const/16 v7, 0x1e
 
-    .line 13502
+    .line 13508
     invoke-static {p0, v7}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v7
@@ -39656,7 +39683,7 @@
 
     invoke-virtual {v6, v7}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
 
-    .line 13503
+    .line 13509
     invoke-static {p0, v0}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v7
@@ -39665,12 +39692,12 @@
 
     invoke-virtual {v6, v7, v8}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
 
-    .line 13504
+    .line 13510
     invoke-virtual {v4, v6}, Landroid/widget/LinearLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     if-eqz v2, :cond_1
 
-    .line 13505
+    .line 13511
     const-string v6, "\uc811\uadfc\uc131 \uc124\uc815\uc774 \ud544\uc694\ud574\uc694"
 
     goto :goto_1
@@ -39687,14 +39714,14 @@
 
     if-nez v2, :cond_7
 
-    .line 13508
+    .line 13514
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->isMultiAccountEnabled(Landroid/content/Context;)Z
 
     move-result v5
 
     if-nez v5, :cond_2
 
-    .line 13509
+    .line 13515
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
@@ -39705,7 +39732,7 @@
 
     rsub-int v5, v5, 0xc8
 
-    .line 13510
+    .line 13516
     invoke-static {p1, v5}, Ljava/lang/Math;->min(II)I
 
     move-result p1
@@ -39714,13 +39741,13 @@
 
     move-result p1
 
-    .line 13512
+    .line 13518
     :cond_2
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->viewingMinutes(Lcom/dualcore/teracookie/MainActivity;I)I
 
     move-result v5
 
-    .line 13513
+    .line 13519
     new-instance v6, Ljava/lang/StringBuilder;
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
@@ -39755,7 +39782,7 @@
     :goto_2
     invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 13514
+    .line 13520
     rem-int/lit8 v9, v5, 0x3c
 
     if-nez v9, :cond_4
@@ -39793,7 +39820,7 @@
 
     if-nez p1, :cond_6
 
-    .line 13515
+    .line 13521
     const-string p1, "\uc624\ub298 \ubaa9\ud45c \uc644\ub8cc"
 
     goto :goto_4
@@ -39824,39 +39851,39 @@
 
     const/16 v5, 0x10
 
-    .line 13516
+    .line 13522
     invoke-static {p0, v5}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v5
 
     invoke-virtual {p1, v1, v5, v1, v1}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 13517
+    .line 13523
     invoke-virtual {v4, p1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     :cond_7
     if-eqz v2, :cond_8
 
-    .line 13519
+    .line 13525
     const-string p1, "\uc811\uadfc\uc131\uc5d0\uc11c \ud14c\ub77c\ucac0\ucfe0\ub97c \ucf1c \uc8fc\uc138\uc694."
 
     goto :goto_5
 
-    .line 13520
+    .line 13526
     :cond_8
     const-string p1, "\uc54c\ub9bc\uc5d0\uc11c \uc5b8\uc81c\ub4e0 \uc911\uc9c0\ud560 \uc218 \uc788\uc5b4\uc694."
 
     :goto_5
     const/16 v5, 0xe
 
-    .line 13519
+    .line 13525
     invoke-static {p0, p1, v5, v1}, Lcom/dualcore/teracookie/Automation;->promptText(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;IZ)Landroid/widget/TextView;
 
     move-result-object p1
 
     const/16 v5, 0x8
 
-    .line 13521
+    .line 13527
     invoke-static {p0, v5}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v6
@@ -39869,32 +39896,32 @@
 
     invoke-virtual {p1, v1, v6, v1, v7}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    .line 13522
+    .line 13528
     invoke-virtual {v4, p1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 13523
+    .line 13529
     new-instance p1, Landroid/widget/LinearLayout;
 
     invoke-direct {p1, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
-    .line 13524
+    .line 13530
     new-instance v6, Landroid/widget/Button;
 
     invoke-direct {v6, p0}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
 
-    .line 13525
+    .line 13531
     new-instance v7, Landroid/widget/Button;
 
     invoke-direct {v7, p0}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
 
-    .line 13526
+    .line 13532
     const-string v8, "\ucde8\uc18c"
 
     invoke-virtual {v6, v8}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
     if-eqz v2, :cond_9
 
-    .line 13527
+    .line 13533
     const-string v2, "\uc124\uc815 \uc5f4\uae30"
 
     goto :goto_6
@@ -39905,7 +39932,7 @@
     :goto_6
     invoke-virtual {v7, v2}, Landroid/widget/Button;->setText(Ljava/lang/CharSequence;)V
 
-    .line 13528
+    .line 13534
     filled-new-array {v6, v7}, [Landroid/widget/Button;
 
     move-result-object v2
@@ -39923,20 +39950,20 @@
 
     const/4 v11, 0x0
 
-    .line 13529
+    .line 13535
     invoke-virtual {v10, v11}, Landroid/widget/Button;->setStateListAnimator(Landroid/animation/StateListAnimator;)V
 
     const/4 v12, 0x0
 
-    .line 13530
+    .line 13536
     invoke-virtual {v10, v12}, Landroid/widget/Button;->setElevation(F)V
 
-    .line 13531
+    .line 13537
     invoke-virtual {v10, v11}, Landroid/widget/Button;->setBackgroundTintList(Landroid/content/res/ColorStateList;)V
 
     if-ne v10, v7, :cond_a
 
-    .line 13532
+    .line 13538
     const-string v11, "glassDark"
 
     goto :goto_8
@@ -39953,7 +39980,7 @@
 
     goto :goto_9
 
-    .line 13533
+    .line 13539
     :cond_b
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->text(Landroid/content/Context;)I
 
@@ -39964,27 +39991,27 @@
 
     const/high16 v11, 0x41800000    # 16.0f
 
-    .line 13534
+    .line 13540
     invoke-virtual {v10, v0, v11}, Landroid/widget/Button;->setTextSize(IF)V
 
-    .line 13535
+    .line 13541
     sget-object v11, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
 
     invoke-virtual {v10, v11}, Landroid/widget/Button;->setTypeface(Landroid/graphics/Typeface;)V
 
-    .line 13536
+    .line 13542
     invoke-virtual {v10, v1, v1, v1, v1}, Landroid/widget/Button;->setPadding(IIII)V
 
     const/16 v11, 0x36
 
-    .line 13537
+    .line 13543
     invoke-static {p0, v11}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v11
 
     invoke-virtual {v10, v11}, Landroid/widget/Button;->setMinHeight(I)V
 
-    .line 13538
+    .line 13544
     new-instance v11, Landroid/widget/LinearLayout$LayoutParams;
 
     const/high16 v12, 0x3f800000    # 1.0f
@@ -39993,14 +40020,14 @@
 
     if-ne v10, v7, :cond_c
 
-    .line 13539
+    .line 13545
     invoke-static {p0, v5}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result v9
 
     invoke-virtual {v11, v9}, Landroid/widget/LinearLayout$LayoutParams;->setMarginStart(I)V
 
-    .line 13540
+    .line 13546
     :cond_c
     invoke-virtual {p1, v10, v11}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
@@ -40008,7 +40035,7 @@
 
     goto :goto_7
 
-    .line 13542
+    .line 13548
     :cond_d
     new-instance v2, Lcom/dualcore/teracookie/Automation$21;
 
@@ -40016,36 +40043,36 @@
 
     invoke-virtual {v6, v2}, Landroid/widget/Button;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 13545
+    .line 13551
     new-instance v2, Lcom/dualcore/teracookie/Automation$22;
 
     invoke-direct {v2, v3, p2}, Lcom/dualcore/teracookie/Automation$22;-><init>(Landroid/app/Dialog;Landroid/content/DialogInterface$OnClickListener;)V
 
     invoke-virtual {v7, v2}, Landroid/widget/Button;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 13551
+    .line 13557
     invoke-virtual {v4, p1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
-    .line 13552
+    .line 13558
     new-instance p1, Landroid/widget/ScrollView;
 
     invoke-direct {p1, p0}, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
 
-    .line 13553
+    .line 13559
     invoke-virtual {p1, v4}, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
 
-    .line 13554
+    .line 13560
     invoke-virtual {v3, p1}, Landroid/app/Dialog;->setContentView(Landroid/view/View;)V
 
-    .line 13555
+    .line 13561
     invoke-virtual {v3, v0}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
 
-    .line 13556
+    .line 13562
     invoke-virtual {v3}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
 
     move-result-object p1
 
-    .line 13557
+    .line 13563
     new-instance p2, Landroid/graphics/drawable/ColorDrawable;
 
     invoke-direct {p2, v1}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
@@ -40054,12 +40081,12 @@
 
     const p2, 0x3ea3d70a    # 0.32f
 
-    .line 13558
+    .line 13564
     invoke-virtual {p1, p2}, Landroid/view/Window;->setDimAmount(F)V
 
     const/16 p2, 0x17c
 
-    .line 13559
+    .line 13565
     invoke-static {p0, p2}, Lcom/dualcore/teracookie/Automation;->dp(Landroid/content/Context;I)I
 
     move-result p2
@@ -40088,7 +40115,7 @@
 
     invoke-virtual {p1, p0, v9}, Landroid/view/Window;->setLayout(II)V
 
-    .line 13560
+    .line 13566
     invoke-virtual {v3}, Landroid/app/Dialog;->show()V
 
     return-void
@@ -40097,7 +40124,7 @@
 .method private static sleepBriefly(J)V
     .locals 0
 
-    .line 2317
+    .line 2321
     :try_start_0
     invoke-static {p0, p1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
@@ -40105,7 +40132,7 @@
 
     goto :goto_0
 
-    .line 2319
+    .line 2323
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -40139,7 +40166,7 @@
 
     goto :goto_1
 
-    .line 6010
+    .line 6014
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -40163,7 +40190,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 6011
+    .line 6015
     iget-boolean v4, v3, La/A;->h:Z
 
     if-eqz v4, :cond_1
@@ -40174,7 +40201,7 @@
 
     goto :goto_0
 
-    .line 6014
+    .line 6018
     :cond_2
     iget v4, v3, La/A;->i:I
 
@@ -40202,7 +40229,7 @@
 
     goto :goto_0
 
-    .line 6017
+    .line 6021
     :cond_3
     iget v4, v3, La/A;->k:I
 
@@ -40286,7 +40313,7 @@
 .method static stageFloorFromLedger(Ljava/lang/String;)I
     .locals 0
 
-    .line 8092
+    .line 8096
     invoke-static {p0}, Lcom/dualcore/teracookie/StageLedger;->floor(Ljava/lang/String;)I
 
     move-result p0
@@ -40301,7 +40328,7 @@
 
     if-eqz p1, :cond_2
 
-    .line 8069
+    .line 8073
     invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -40310,7 +40337,7 @@
 
     goto :goto_0
 
-    .line 8073
+    .line 8077
     :cond_0
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -40321,7 +40348,7 @@
 
     return v0
 
-    .line 8077
+    .line 8081
     :cond_1
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->stageLedgerKey(Ljava/lang/String;)Ljava/lang/String;
 
@@ -40350,7 +40377,7 @@
 .method private static stageLedgerKey(Ljava/lang/String;)Ljava/lang/String;
     .locals 2
 
-    .line 7813
+    .line 7817
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "stages_"
@@ -40379,7 +40406,7 @@
 .method static stageTopOneShort(Ljava/lang/String;)Z
     .locals 0
 
-    .line 8097
+    .line 8101
     invoke-static {p0}, Lcom/dualcore/teracookie/StageLedger;->topOneShort(Ljava/lang/String;)Z
 
     move-result p0
@@ -40390,29 +40417,29 @@
 .method private static startAdFamilyLabelLifetime(Landroid/view/WindowManager;Landroid/view/View;Landroid/widget/TextView;Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     .locals 11
 
-    .line 3387
+    .line 3391
     new-instance v9, Landroid/os/Handler;
 
-    .line 3388
+    .line 3392
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     move-result-object v0
 
     invoke-direct {v9, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    .line 3389
+    .line 3393
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
     move-result-wide v3
 
     const/4 v0, -0x1
 
-    .line 3390
+    .line 3394
     filled-new-array {v0}, [I
 
     move-result-object v6
 
-    .line 3391
+    .line 3395
     new-instance v10, Lcom/dualcore/teracookie/Automation$4;
 
     move-object v0, v10
@@ -40439,7 +40466,7 @@
 .method public static stopBg(Landroid/content/Context;)I
     .locals 2
 
-    .line 12150
+    .line 12156
     const-string v0, "tj_stop_bg"
 
     const v1, -0xc5e0d8
@@ -40454,7 +40481,7 @@
 .method private static stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
     .locals 7
 
-    .line 8618
+    .line 8622
     iget-wide v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;->q:J
 
     sget-object v2, Lcom/dualcore/teracookie/RewardAccessibilityService;->t:Ljava/util/concurrent/atomic/AtomicLong;
@@ -40465,7 +40492,7 @@
 
     sget-wide v4, Lcom/dualcore/teracookie/Automation;->unreadableRun:J
 
-    .line 8619
+    .line 8623
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
     move-result-object v6
@@ -40498,7 +40525,7 @@
     :goto_1
     move v6, p0
 
-    .line 8618
+    .line 8622
     invoke-static/range {v0 .. v6}, Lcom/dualcore/teracookie/Automation;->suppressFollowup(JJJZ)Z
 
     move-result p0
@@ -40513,13 +40540,13 @@
 
     const-string v1, "gold_seen_"
 
-    .line 7729
+    .line 7733
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 7730
+    .line 7734
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
@@ -40538,7 +40565,7 @@
 
     move-result-object p0
 
-    .line 7731
+    .line 7735
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -40563,7 +40590,7 @@
     :goto_0
     invoke-interface {p0, v1, p1, p2}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
 
-    .line 7732
+    .line 7736
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v1
@@ -40586,7 +40613,7 @@
 
     invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 7733
+    .line 7737
     :cond_1
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
     :try_end_0
@@ -40607,7 +40634,7 @@
 .method public static storeWasJustKilled()Z
     .locals 4
 
-    .line 4288
+    .line 4292
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->storeKilledAtMs:J
 
     const-wide/16 v2, 0x0
@@ -40616,7 +40643,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 4289
+    .line 4293
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
@@ -40643,7 +40670,7 @@
 .method private static storedAccountEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
     .locals 5
 
-    .line 13156
+    .line 13162
     const-string v0, ""
 
     .line 0
@@ -40651,13 +40678,13 @@
 
     const-string v2, "email_of_"
 
-    .line 13156
+    .line 13162
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     move-result-object p0
 
-    .line 13157
+    .line 13163
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -40674,7 +40701,7 @@
 
     if-eqz v2, :cond_0
 
-    .line 13158
+    .line 13164
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -40690,7 +40717,7 @@
 
     if-lez v4, :cond_1
 
-    .line 13159
+    .line 13165
     invoke-virtual {p1, v3}, Ljava/lang/String;->indexOf(I)I
 
     move-result v3
@@ -40703,7 +40730,7 @@
 
     const/16 v4, 0x40
 
-    .line 13160
+    .line 13166
     invoke-virtual {v3, v4}, Ljava/lang/String;->indexOf(I)I
 
     move-result v4
@@ -40715,7 +40742,7 @@
     :cond_1
     if-eqz v2, :cond_2
 
-    .line 13164
+    .line 13170
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v3
@@ -40726,14 +40753,14 @@
 
     if-nez v3, :cond_2
 
-    .line 13165
+    .line 13171
     invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 
-    .line 13170
+    .line 13176
     :cond_2
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -40753,7 +40780,7 @@
 
     goto :goto_0
 
-    .line 13171
+    .line 13177
     :cond_3
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -40769,13 +40796,13 @@
 .method private static storedAccountName(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
     .locals 3
 
-    .line 13084
+    .line 13090
     const-string v0, ""
 
     .line 0
     const-string v1, "name_of_"
 
-    .line 13084
+    .line 13090
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -40814,7 +40841,7 @@
 
     const-wide/16 v0, 0x0
 
-    .line 7717
+    .line 7721
     :try_start_0
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -40824,7 +40851,7 @@
 
     return-wide v0
 
-    .line 7721
+    .line 7725
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->goldKey(Landroid/content/Context;)Ljava/lang/String;
 
@@ -40843,7 +40870,7 @@
 .method public static styleNavigation(Lcom/dualcore/teracookie/MainActivity;I)V
     .locals 8
 
-    .line 13422
+    .line 13428
     const-string v0, "navHistory"
 
     const-string v1, "navSettings"
@@ -40863,7 +40890,7 @@
 
     if-ge v2, v3, :cond_c
 
-    .line 13424
+    .line 13430
     aget-object v3, v0, v2
 
     invoke-static {p0, v3}, Lcom/dualcore/teracookie/Automation;->textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
@@ -40886,7 +40913,7 @@
     :cond_1
     move v4, v1
 
-    .line 13426
+    .line 13432
     :goto_1
     invoke-virtual {v3, v4}, Landroid/widget/TextView;->setVisibility(I)V
 
@@ -40902,7 +40929,7 @@
     :cond_3
     move v5, v1
 
-    .line 13427
+    .line 13433
     :goto_2
     invoke-virtual {v3, v5}, Landroid/widget/TextView;->setSelected(Z)V
 
@@ -40920,7 +40947,7 @@
     :goto_3
     if-eqz v5, :cond_5
 
-    .line 13429
+    .line 13435
     const-string v6, "glassDark"
 
     goto :goto_4
@@ -40942,7 +40969,7 @@
     :cond_6
     if-nez v2, :cond_7
 
-    .line 13430
+    .line 13436
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->text(Landroid/content/Context;)I
 
     move-result v7
@@ -40957,7 +40984,7 @@
     :goto_5
     invoke-virtual {v3, v7}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 13431
+    .line 13437
     invoke-virtual {v3}, Landroid/widget/TextView;->getCompoundDrawables()[Landroid/graphics/drawable/Drawable;
 
     move-result-object v7
@@ -40966,7 +40993,7 @@
 
     if-eqz v7, :cond_9
 
-    .line 13432
+    .line 13438
     invoke-virtual {v7}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
 
     move-result-object v7
@@ -40983,7 +41010,7 @@
     :goto_6
     invoke-virtual {v7, v6}, Landroid/graphics/drawable/Drawable;->setTint(I)V
 
-    .line 13433
+    .line 13439
     :cond_9
     sget-object v5, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
 
@@ -41012,7 +41039,7 @@
 .method public static styleRunButton(Lcom/dualcore/teracookie/MainActivity;Landroid/widget/TextView;)V
     .locals 3
 
-    .line 13761
+    .line 13767
     const-string v0, "runIcon"
 
     invoke-virtual {p0, v0}, Lcom/dualcore/teracookie/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
@@ -41021,7 +41048,7 @@
 
     check-cast v0, Landroid/widget/ImageView;
 
-    .line 13762
+    .line 13768
     invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
     move-result-object v1
@@ -41038,18 +41065,18 @@
 
     const/4 v2, 0x0
 
-    .line 13763
+    .line 13769
     invoke-virtual {p1, v2}, Landroid/widget/TextView;->setBackgroundTintList(Landroid/content/res/ColorStateList;)V
 
-    .line 13764
+    .line 13770
     const-string v2, "glassDark"
 
     invoke-static {p1, v2}, Lcom/dualcore/teracookie/GlassSurface;->apply(Landroid/view/View;Ljava/lang/String;)V
 
-    .line 13765
+    .line 13771
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->fillPill(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 13766
+    .line 13772
     invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
     move-result-object v2
@@ -41058,17 +41085,17 @@
 
     const/4 v2, 0x0
 
-    .line 13767
+    .line 13773
     invoke-virtual {p1, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    .line 13768
+    .line 13774
     invoke-virtual {p0}, Lcom/dualcore/teracookie/MainActivity;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
     if-eqz v1, :cond_0
 
-    .line 13769
+    .line 13775
     const-string v1, "stop"
 
     goto :goto_0
@@ -41083,7 +41110,7 @@
 
     move-result-object p0
 
-    .line 13768
+    .line 13774
     invoke-virtual {p1, v1, v2, p0}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
 
     move-result p0
@@ -41130,7 +41157,7 @@
 .method private static switchAccountsWhileRunning(Lcom/dualcore/teracookie/RewardAccessibilityService;ILjava/lang/String;)Z
     .locals 6
 
-    .line 8692
+    .line 8698
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p2
@@ -41141,7 +41168,7 @@
 
     return v0
 
-    .line 8694
+    .line 8700
     :cond_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->dailyGoalsMet(Landroid/content/Context;)Z
 
@@ -41151,7 +41178,7 @@
 
     return v0
 
-    .line 8698
+    .line 8704
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->resetHostTask(Ljava/lang/Object;)Z
 
@@ -41159,7 +41186,7 @@
 
     if-nez p2, :cond_3
 
-    .line 8699
+    .line 8705
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p2
@@ -41168,11 +41195,11 @@
 
     return v0
 
-    .line 8700
+    .line 8706
     :cond_2
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->forceStopHost(Ljava/lang/Object;)Z
 
-    .line 8703
+    .line 8709
     :cond_3
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -41182,7 +41209,7 @@
 
     return v0
 
-    .line 8704
+    .line 8710
     :cond_4
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->switchToNextAccount(Ljava/lang/Object;)Z
 
@@ -41190,7 +41217,7 @@
 
     move v1, v0
 
-    .line 8710
+    .line 8716
     :goto_0
     const-string v2, "}"
 
@@ -41202,7 +41229,7 @@
 
     if-ge v1, v4, :cond_9
 
-    .line 8714
+    .line 8720
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v4
@@ -41211,7 +41238,7 @@
 
     return v0
 
-    .line 8715
+    .line 8721
     :cond_5
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->allAccountsSpentToday(Landroid/content/Context;)Z
 
@@ -41219,7 +41246,7 @@
 
     if-eqz v4, :cond_6
 
-    .line 8716
+    .line 8722
     const-string v1, "event account_cycle_retry_skipped {}"
 
     invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -41229,13 +41256,13 @@
     :cond_6
     const-wide/16 v4, 0x2ee0
 
-    .line 8723
+    .line 8729
     :try_start_0
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 8728
+    .line 8734
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p2
@@ -41244,11 +41271,11 @@
 
     return v0
 
-    .line 8729
+    .line 8735
     :cond_7
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->dismissNotRespondingDialog(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
-    .line 8730
+    .line 8736
     new-instance p2, Ljava/lang/StringBuilder;
 
     const-string v4, "event account_cycle_retry {\"attempt\":"
@@ -41267,7 +41294,7 @@
 
     invoke-static {v3, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 8732
+    .line 8738
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p2
@@ -41276,7 +41303,7 @@
 
     return v0
 
-    .line 8733
+    .line 8739
     :cond_8
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->switchToNextAccount(Ljava/lang/Object;)Z
 
@@ -41284,7 +41311,7 @@
 
     goto :goto_0
 
-    .line 8725
+    .line 8731
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -41294,7 +41321,7 @@
 
     return v0
 
-    .line 8735
+    .line 8741
     :cond_9
     :goto_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
@@ -41308,14 +41335,14 @@
     :cond_a
     if-nez p2, :cond_b
 
-    .line 8737
+    .line 8743
     const-string p0, "event account_cycle_no_switch {}"
 
     invoke-static {v3, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return v0
 
-    .line 8745
+    .line 8751
     :cond_b
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->benefitEntryFailures()I
 
@@ -41334,16 +41361,16 @@
     :cond_c
     move p2, v0
 
-    .line 8746
+    .line 8752
     :goto_2
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->resetBenefitEntryFailures()V
 
-    .line 8747
+    .line 8753
     const-string v1, "event benefit_entry_failures_reset {}"
 
     invoke-static {v3, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 8748
+    .line 8754
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v1
@@ -41352,7 +41379,7 @@
 
     return v0
 
-    .line 8749
+    .line 8755
     :cond_d
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->scheduleCycleRun(Landroid/content/Context;)Z
 
@@ -41364,10 +41391,10 @@
 
     add-int/2addr p1, v4
 
-    .line 8762
+    .line 8768
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->setCycleCount(Landroid/content/Context;I)V
 
-    .line 8764
+    .line 8770
     :cond_e
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -41399,7 +41426,7 @@
 
     move-object/from16 v0, p0
 
-    .line 9338
+    .line 9344
     const-string v1, "account_order"
 
     const-string v2, "com.google.android.gms"
@@ -41421,7 +41448,7 @@
     .line 0
     const-string v10, "event registered_switch_names {\"count\":"
 
-    .line 9338
+    .line 9344
     instance-of v11, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v12, 0x0
@@ -41430,11 +41457,11 @@
 
     return v12
 
-    .line 9341
+    .line 9347
     :cond_0
     check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 9347
+    .line 9353
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v11
@@ -41443,7 +41470,7 @@
 
     move-result-object v11
 
-    .line 9348
+    .line 9354
     invoke-virtual {v11}, Ljava/lang/String;->isEmpty()Z
 
     move-result v13
@@ -41452,7 +41479,7 @@
 
     if-eqz v13, :cond_1
 
-    .line 9349
+    .line 9355
     const-string v11, "account_id"
 
     invoke-static {v0, v11, v14}, Lcom/dualcore/teracookie/Automation;->pref(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -41461,13 +41488,13 @@
 
     goto :goto_0
 
-    .line 9350
+    .line 9356
     :cond_1
     invoke-static {v0, v11}, Lcom/dualcore/teracookie/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v11
 
-    .line 9352
+    .line 9358
     :goto_0
     :try_start_0
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
@@ -41484,7 +41511,7 @@
     :cond_2
     const-wide/16 v12, 0x7530
 
-    .line 9358
+    .line 9364
     :try_start_1
     invoke-static {v0, v8, v12, v13}, Lcom/dualcore/teracookie/Automation;->awaitResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
@@ -41496,17 +41523,17 @@
 
     if-nez v12, :cond_3
 
-    .line 9363
+    .line 9369
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->dismissNotRespondingDialog(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
-    .line 9364
+    .line 9370
     invoke-static {v0, v8, v13, v14}, Lcom/dualcore/teracookie/Automation;->awaitResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
     move-result v12
 
     if-nez v12, :cond_3
 
-    .line 9365
+    .line 9371
     const-string v1, "host_main_not_reached"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41518,24 +41545,24 @@
     :cond_3
     const-wide/16 v13, 0x3a98
 
-    .line 9374
+    .line 9380
     invoke-static {v0, v13, v14}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
     const-wide/16 v15, 0x9c4
 
-    .line 9375
+    .line 9381
     invoke-static/range {v15 .. v16}, Ljava/lang/Thread;->sleep(J)V
 
     const/4 v12, 0x5
 
-    .line 9382
+    .line 9388
     invoke-static {v0, v8, v5, v12}, Lcom/dualcore/teracookie/Automation;->tapUntil(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;I)Z
 
     move-result v8
 
     if-nez v8, :cond_4
 
-    .line 9383
+    .line 9389
     const-string v1, "side_menu_not_opened"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41544,20 +41571,20 @@
 
     return v0
 
-    .line 9386
+    .line 9392
     :cond_4
     const-string v8, "ok_side_menu"
 
     invoke-static {v0, v8}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 9388
+    .line 9394
     invoke-static {v0, v5}, Lcom/dualcore/teracookie/Automation;->tapResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)Z
 
     move-result v5
 
     if-nez v5, :cond_5
 
-    .line 9389
+    .line 9395
     const-string v1, "switch_entry_not_found"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41569,14 +41596,14 @@
     :cond_5
     const-wide/16 v13, 0x4e20
 
-    .line 9393
+    .line 9399
     invoke-static {v0, v4, v13, v14}, Lcom/dualcore/teracookie/Automation;->awaitResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
     move-result v5
 
     if-nez v5, :cond_6
 
-    .line 9394
+    .line 9400
     const-string v1, "login_history_not_opened"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41585,13 +41612,13 @@
 
     return v0
 
-    .line 9397
+    .line 9403
     :cond_6
     const-string v5, "ok_login_history"
 
     invoke-static {v0, v5}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 9398
+    .line 9404
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v5
@@ -41602,14 +41629,14 @@
 
     sput-object v5, Lcom/dualcore/teracookie/Automation;->registeredSwitchNames:Ljava/util/Set;
 
-    .line 9399
+    .line 9405
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     sget-object v8, Lcom/dualcore/teracookie/Automation;->registeredSwitchNames:Ljava/util/Set;
 
-    .line 9400
+    .line 9406
     invoke-interface {v8}, Ljava/util/Set;->size()I
 
     move-result v8
@@ -41630,17 +41657,17 @@
 
     move-result-object v5
 
-    .line 9399
+    .line 9405
     invoke-static {v7, v5}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const-wide/16 v12, 0x5dc
 
-    .line 9402
+    .line 9408
     invoke-static {v12, v13}, Ljava/lang/Thread;->sleep(J)V
 
     const-wide/16 v12, 0x3e8
 
-    .line 9408
+    .line 9414
     invoke-static {v0, v6, v12, v13}, Lcom/dualcore/teracookie/Automation;->awaitLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
     move-result v5
@@ -41654,14 +41681,14 @@
 
     if-nez v5, :cond_8
 
-    .line 9410
+    .line 9416
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->tapLastResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)Z
 
     move-result v5
 
     if-nez v5, :cond_7
 
-    .line 9411
+    .line 9417
     const-string v1, "history_row_not_found"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41673,7 +41700,7 @@
     :cond_7
     const-wide/16 v12, 0x3a98
 
-    .line 9418
+    .line 9424
     invoke-static {v0, v6, v12, v13}, Lcom/dualcore/teracookie/Automation;->awaitLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
     move-result v5
@@ -41685,7 +41712,7 @@
     :cond_8
     if-nez v5, :cond_9
 
-    .line 9421
+    .line 9427
     const-string v1, "login_page_not_opened"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41694,7 +41721,7 @@
 
     return v0
 
-    .line 9424
+    .line 9430
     :cond_9
     const-string v4, "ok_login_page"
 
@@ -41702,10 +41729,10 @@
 
     const-wide/16 v4, 0x5dc
 
-    .line 9425
+    .line 9431
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 9427
+    .line 9433
     const-string v4, "Google"
 
     invoke-static {v0, v4, v6}, Lcom/dualcore/teracookie/Automation;->tapLabelBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
@@ -41714,7 +41741,7 @@
 
     if-nez v4, :cond_a
 
-    .line 9428
+    .line 9434
     const-string v1, "google_button_not_found"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41726,14 +41753,14 @@
     :cond_a
     const-wide/16 v4, 0x61a8
 
-    .line 9431
+    .line 9437
     invoke-static {v0, v2, v4, v5}, Lcom/dualcore/teracookie/Automation;->awaitPackage(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;J)Z
 
     move-result v6
 
     if-nez v6, :cond_b
 
-    .line 9432
+    .line 9438
     const-string v1, "google_picker_not_opened"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41742,7 +41769,7 @@
 
     return v0
 
-    .line 9437
+    .line 9443
     :cond_b
     const-string v4, "@"
 
@@ -41754,7 +41781,7 @@
 
     if-nez v2, :cond_c
 
-    .line 9438
+    .line 9444
     const-string v1, "google_picker_empty"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41763,7 +41790,7 @@
 
     return v0
 
-    .line 9441
+    .line 9447
     :cond_c
     const-string v2, "ok_picker_readable"
 
@@ -41771,10 +41798,10 @@
 
     const-wide/16 v4, 0x4b0
 
-    .line 9442
+    .line 9448
     invoke-static {v4, v5}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 9444
+    .line 9450
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v2
@@ -41791,7 +41818,7 @@
     :cond_d
     const/4 v2, 0x0
 
-    .line 9445
+    .line 9451
     :try_start_2
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->tapUntriedEmail(Lcom/dualcore/teracookie/RewardAccessibilityService;)Ljava/lang/String;
 
@@ -41799,12 +41826,12 @@
 
     if-nez v4, :cond_e
 
-    .line 9447
+    .line 9453
     const-string v1, "no_untried_email"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 9451
+    .line 9457
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->dismissAccountPicker(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_1
@@ -41812,12 +41839,12 @@
 
     return v2
 
-    .line 9454
+    .line 9460
     :cond_e
     :try_start_3
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->markEmailTried(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 9455
+    .line 9461
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
@@ -41836,7 +41863,7 @@
 
     invoke-static {v7, v2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 9458
+    .line 9464
     const-string v2, "com.dubox.drive"
 
     const-wide/32 v5, 0xea60
@@ -41847,7 +41874,7 @@
 
     if-nez v2, :cond_f
 
-    .line 9459
+    .line 9465
     const-string v1, "host_did_not_return"
 
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
@@ -41856,26 +41883,26 @@
 
     return v0
 
-    .line 9479
+    .line 9485
     :cond_f
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->dismissNotRespondingDialog(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     const-wide/16 v2, 0x4650
 
-    .line 9480
+    .line 9486
     invoke-static {v0, v2, v3}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
     move-result v5
 
     if-nez v5, :cond_10
 
-    .line 9481
+    .line 9487
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->dismissNotRespondingDialog(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
-    .line 9482
+    .line 9488
     invoke-static {v0, v2, v3}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
-    .line 9485
+    .line 9491
     :cond_10
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -41885,14 +41912,14 @@
 
     move-result-object v2
 
-    .line 9486
+    .line 9492
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
 
     if-eqz v3, :cond_12
 
-    .line 9492
+    .line 9498
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v2
@@ -41903,24 +41930,24 @@
 
     return v2
 
-    .line 9493
+    .line 9499
     :cond_11
     const-string v2, "after_unreadable_relaunch"
 
     invoke-static {v0, v2}, Lcom/dualcore/teracookie/Automation;->logStep(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)V
 
-    .line 9494
+    .line 9500
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->launchHostCleanTask(Landroid/content/Context;)Z
 
-    .line 9495
+    .line 9501
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->dismissNotRespondingDialog(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     const-wide/16 v2, 0x61a8
 
-    .line 9496
+    .line 9502
     invoke-static {v0, v2, v3}, Lcom/dualcore/teracookie/Automation;->awaitAccountLine(Lcom/dualcore/teracookie/RewardAccessibilityService;J)Z
 
-    .line 9497
+    .line 9503
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v2
@@ -41929,41 +41956,41 @@
 
     move-result-object v2
 
-    .line 9499
+    .line 9505
     :cond_12
     invoke-static {v4, v11, v0}, Lcom/dualcore/teracookie/Automation;->sameAccountEmail(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Z
 
     move-result v3
 
-    .line 9500
+    .line 9506
     invoke-static {v11, v2, v4, v3}, Lcom/dualcore/teracookie/Automation;->isAccountSwitchChanged(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v3
 
     if-eqz v3, :cond_16
 
-    .line 9504
+    .line 9510
     invoke-static {v0, v4, v2}, Lcom/dualcore/teracookie/Automation;->accountIdForEmailAndStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
-    .line 9505
+    .line 9511
     invoke-static {v0, v4, v5}, Lcom/dualcore/teracookie/Automation;->rememberEmailAccount(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 9506
+    .line 9512
     invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v6
 
     if-eqz v6, :cond_13
 
-    .line 9507
+    .line 9513
     invoke-static {v0, v2, v4}, Lcom/dualcore/teracookie/Automation;->rememberEmailAtStorage(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
     :try_end_3
     .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_2
     .catch Ljava/lang/RuntimeException; {:try_start_3 .. :try_end_3} :catch_3
 
-    .line 9510
+    .line 9516
     :cond_13
     :try_start_4
     invoke-static {v0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
@@ -41972,12 +41999,12 @@
 
     move-object/from16 v6, p0
 
-    .line 9511
+    .line 9517
     invoke-interface {v2, v1, v6}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
-    .line 9512
+    .line 9518
     invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v2
@@ -41996,7 +42023,7 @@
 
     move-result-object v8
 
-    .line 9513
+    .line 9519
     invoke-interface {v2, v8, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v2
@@ -42015,12 +42042,12 @@
 
     move-result-object v8
 
-    .line 9514
+    .line 9520
     invoke-interface {v2, v8, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v2
 
-    .line 9515
+    .line 9521
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
@@ -42041,12 +42068,12 @@
 
     if-nez v4, :cond_15
 
-    .line 9516
+    .line 9522
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 9517
+    .line 9523
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
     move-result v8
@@ -42066,29 +42093,29 @@
 
     move-result-object v4
 
-    .line 9516
+    .line 9522
     invoke-interface {v2, v1, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
-    .line 9519
+    .line 9525
     :cond_15
     invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->apply()V
     :try_end_4
     .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_0
     .catch Ljava/lang/InterruptedException; {:try_start_4 .. :try_end_4} :catch_2
 
-    .line 9523
+    .line 9529
     :catch_0
     :try_start_5
     invoke-static {v0, v5}, Lcom/dualcore/teracookie/Automation;->rememberAccount(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 9524
+    .line 9530
     sget-object v1, Lcom/dualcore/teracookie/Automation;->pickedDisplayName:Ljava/lang/String;
 
     invoke-static {v0, v5, v1}, Lcom/dualcore/teracookie/Automation;->rememberAccountName(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     move-object v2, v5
 
-    .line 9526
+    .line 9532
     :cond_16
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -42137,7 +42164,7 @@
 
     goto :goto_2
 
-    .line 9533
+    .line 9539
     :catch_3
     const-string v1, "exception"
 
@@ -42150,7 +42177,7 @@
     :catch_4
     move v0, v12
 
-    .line 9530
+    .line 9536
     :goto_2
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -42168,18 +42195,18 @@
 
     const-string v1, ",\"to\":200}"
 
-    .line 7823
+    .line 7827
     instance-of v2, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v2, :cond_0
 
     return-void
 
-    .line 7826
+    .line 7830
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 7828
+    .line 7832
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->rememberedAccount(Landroid/content/Context;)Ljava/lang/String;
 
@@ -42187,14 +42214,14 @@
 
     if-eqz v2, :cond_1
 
-    .line 7829
+    .line 7833
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
 
     if-eqz v3, :cond_2
 
-    .line 7830
+    .line 7834
     :cond_1
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -42204,14 +42231,14 @@
 
     move-result-object v3
 
-    .line 7831
+    .line 7835
     invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z
 
     move-result v4
 
     if-nez v4, :cond_2
 
-    .line 7832
+    .line 7836
     invoke-static {p0, v3}, Lcom/dualcore/teracookie/Automation;->resolveAccountKey(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
@@ -42219,7 +42246,7 @@
     :cond_2
     if-eqz v2, :cond_c
 
-    .line 7835
+    .line 7839
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     move-result v3
@@ -42230,7 +42257,7 @@
 
     goto/16 :goto_1
 
-    .line 7838
+    .line 7842
     :cond_3
     const-string v3, "TBHelper"
 
@@ -42249,7 +42276,7 @@
 
     goto/16 :goto_0
 
-    .line 7859
+    .line 7863
     :cond_4
     sget-object v1, Lcom/dualcore/teracookie/Automation;->PROGRESS:Ljava/util/regex/Pattern;
 
@@ -42257,7 +42284,7 @@
 
     move-result-object v1
 
-    .line 7860
+    .line 7864
     invoke-virtual {v1}, Ljava/util/regex/Matcher;->find()Z
 
     move-result v6
@@ -42269,7 +42296,7 @@
     :cond_5
     const/4 v6, 0x1
 
-    .line 7863
+    .line 7867
     invoke-virtual {v1, v6}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v6
@@ -42280,7 +42307,7 @@
 
     const/4 v7, 0x2
 
-    .line 7864
+    .line 7868
     invoke-virtual {v1, v7}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
     move-result-object v1
@@ -42289,17 +42316,17 @@
 
     move-result v1
 
-    .line 7865
+    .line 7869
     invoke-static {v6, v1}, Lcom/dualcore/teracookie/StageLedger;->cumulativeFloorFromReading(II)I
 
     move-result v7
 
-    .line 7866
+    .line 7870
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v8
 
-    .line 7867
+    .line 7871
     invoke-static {v1}, Lcom/dualcore/teracookie/StageLedger;->isKnownStageTotal(I)Z
 
     move-result v9
@@ -42326,7 +42353,7 @@
 
     if-lt v8, v4, :cond_7
 
-    .line 7872
+    .line 7876
     :try_start_2
     invoke-static {p0}, La/g;->s(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
@@ -42334,7 +42361,7 @@
 
     if-eqz v1, :cond_6
 
-    .line 7874
+    .line 7878
     invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object v1
@@ -42349,14 +42376,14 @@
 
     invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    .line 7876
+    .line 7880
     :cond_6
     invoke-static {p0, v2, v7}, Lcom/dualcore/teracookie/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
 
-    .line 7877
+    .line 7881
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->clearAccountDone(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 7878
+    .line 7882
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -42383,24 +42410,24 @@
 
     invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 7884
+    .line 7888
     :cond_7
     invoke-static {p0, v2, p1}, Lcom/dualcore/teracookie/Automation;->recordStageProgress(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    .line 7885
+    .line 7889
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->calibrateCountToStages(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 7886
+    .line 7890
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v0
 
     if-le v7, v0, :cond_8
 
-    .line 7888
+    .line 7892
     invoke-static {p0, v2, v7}, Lcom/dualcore/teracookie/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
 
-    .line 7889
+    .line 7893
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -42427,13 +42454,13 @@
 
     invoke-static {v3, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 7895
+    .line 7899
     :cond_8
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->ensureDailyBenefitWatchVisible(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
 
     goto :goto_1
 
-    .line 7841
+    .line 7845
     :cond_9
     :goto_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->countClaimedTiersOnScreen(Lcom/dualcore/teracookie/RewardAccessibilityService;)I
@@ -42444,28 +42471,28 @@
 
     if-lt p1, v0, :cond_b
 
-    .line 7842
+    .line 7846
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->hasLiveProgressCounterOnScreen(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result p1
 
     if-nez p1, :cond_b
 
-    .line 7843
+    .line 7847
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result p1
 
     if-ge p1, v4, :cond_a
 
-    .line 7845
+    .line 7849
     invoke-static {p0, v2, v4}, Lcom/dualcore/teracookie/Automation;->setAccountRounds(Landroid/content/Context;Ljava/lang/String;I)V
 
-    .line 7847
+    .line 7851
     :cond_a
     invoke-static {p0, v2}, Lcom/dualcore/teracookie/Automation;->markAccountDone(Landroid/content/Context;Ljava/lang/String;)Z
 
-    .line 7848
+    .line 7852
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -42488,7 +42515,7 @@
 
     goto :goto_1
 
-    .line 7855
+    .line 7859
     :cond_b
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->ensureDailyBenefitWatchVisible(Lcom/dualcore/teracookie/RewardAccessibilityService;)V
     :try_end_2
@@ -42505,7 +42532,7 @@
 
     move-object/from16 v0, p0
 
-    .line 1657
+    .line 1661
     instance-of v1, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v2, 0x0
@@ -42514,11 +42541,11 @@
 
     return v2
 
-    .line 1660
+    .line 1664
     :cond_0
     check-cast v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 1661
+    .line 1665
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v3
@@ -42529,7 +42556,7 @@
 
     move v1, v2
 
-    .line 1664
+    .line 1668
     :goto_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -42541,15 +42568,15 @@
 
     if-gez v7, :cond_f
 
-    .line 1665
+    .line 1669
     invoke-virtual {v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v7
 
-    .line 1666
+    .line 1670
     sput-object v7, Lcom/dualcore/teracookie/Automation;->lastBonusBagNodes:Ljava/util/List;
 
-    .line 1671
+    .line 1675
     invoke-static {v7}, Lcom/dualcore/teracookie/ScreenClassifier;->skipHomeBonusBagSearch(Ljava/util/List;)Z
 
     move-result v9
@@ -42558,14 +42585,14 @@
 
     if-eqz v9, :cond_1
 
-    .line 1672
+    .line 1676
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "event bonus_bag_search_shortcut {\"reason\":\"known_non_home_panel\",\"elapsedMs\":"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 1673
+    .line 1677
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v5
@@ -42580,25 +42607,25 @@
 
     move-result-object v0
 
-    .line 1672
+    .line 1676
     invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return v2
 
-    .line 1682
+    .line 1686
     :cond_1
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->isHostLoadingDialog(Ljava/util/List;)Z
 
     move-result v9
 
-    .line 1681
+    .line 1685
     invoke-static {v7, v9}, Lcom/dualcore/teracookie/ScreenClassifier;->bonusBagStopReason(Ljava/util/List;Z)Ljava/lang/String;
 
     move-result-object v9
 
     if-eqz v9, :cond_2
 
-    .line 1684
+    .line 1688
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "event bonus_bag_search_shortcut {\"reason\":\""
@@ -42611,7 +42638,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1686
+    .line 1690
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v5
@@ -42626,7 +42653,7 @@
 
     move-result-object v0
 
-    .line 1684
+    .line 1688
     invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return v2
@@ -42634,7 +42661,7 @@
     :cond_2
     if-eqz v7, :cond_b
 
-    .line 1690
+    .line 1694
     invoke-interface {v7}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v11
@@ -42655,7 +42682,7 @@
 
     if-eqz v12, :cond_3
 
-    .line 1691
+    .line 1695
     iget-boolean v13, v12, La/A;->h:Z
 
     if-eqz v13, :cond_3
@@ -42666,7 +42693,7 @@
 
     goto :goto_1
 
-    .line 1694
+    .line 1698
     :cond_4
     iget-object v13, v12, La/A;->c:Ljava/lang/String;
 
@@ -42682,7 +42709,7 @@
 
     const-string v14, "treasure_chest"
 
-    .line 1695
+    .line 1699
     invoke-virtual {v13, v14}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v13
@@ -42691,13 +42718,13 @@
 
     goto :goto_1
 
-    .line 1698
+    .line 1702
     :cond_5
     invoke-virtual {v12}, La/A;->a()I
 
     move-result v13
 
-    .line 1699
+    .line 1703
     invoke-virtual {v12}, La/A;->b()I
 
     move-result v14
@@ -42708,7 +42735,7 @@
 
     goto :goto_1
 
-    .line 1711
+    .line 1715
     :cond_6
     iget v15, v12, La/A;->k:I
 
@@ -42732,19 +42759,19 @@
 
     move-result v2
 
-    .line 1714
+    .line 1718
     invoke-static {v7, v13, v14, v2}, Lcom/dualcore/teracookie/Automation;->closeSitsNear(Ljava/util/List;III)Z
 
     move-result v9
 
     if-eqz v9, :cond_7
 
-    .line 1715
+    .line 1719
     div-int/lit8 v9, v2, 0x4
 
     sub-int v9, v13, v9
 
-    .line 1716
+    .line 1720
     div-int/lit8 v2, v2, 0x6
 
     add-int/2addr v2, v14
@@ -42768,7 +42795,7 @@
 
     move v13, v9
 
-    .line 1722
+    .line 1726
     :cond_9
     :goto_3
     const-string v2, "com.dubox.drive"
@@ -42779,7 +42806,7 @@
 
     if-eqz v2, :cond_a
 
-    .line 1723
+    .line 1727
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "event bonus_bag_tapped {\"resourceId\":\""
@@ -42812,7 +42839,7 @@
 
     const-wide/16 v0, 0x9c4
 
-    .line 1727
+    .line 1731
     :try_start_0
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
@@ -42823,7 +42850,7 @@
 
     goto :goto_5
 
-    .line 1729
+    .line 1733
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -42841,13 +42868,13 @@
 
     goto/16 :goto_1
 
-    .line 1742
+    .line 1746
     :cond_b
     sget-boolean v2, Lcom/dualcore/teracookie/Automation;->giftCardFallbackCooldown:Z
 
     if-nez v2, :cond_c
 
-    .line 1743
+    .line 1747
     invoke-static {v7}, Lcom/dualcore/teracookie/ScreenClassifier;->safeGiftCardFallbackVisible(Ljava/util/List;)Z
 
     move-result v2
@@ -42868,7 +42895,7 @@
 
     add-int/2addr v1, v7
 
-    .line 1747
+    .line 1751
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v11
@@ -42877,21 +42904,21 @@
 
     sget-boolean v7, Lcom/dualcore/teracookie/Automation;->giftCardFallbackCooldown:Z
 
-    .line 1746
+    .line 1750
     invoke-static {v11, v12, v1, v2, v7}, Lcom/dualcore/teracookie/ScreenClassifier;->giftCardFallbackReady(JIZZ)Z
 
     move-result v2
 
     if-eqz v2, :cond_d
 
-    .line 1749
+    .line 1753
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "event bonus_bag_alternative_ready {\"elapsedMs\":"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 1751
+    .line 1755
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
@@ -42906,7 +42933,7 @@
 
     move-result-object v0
 
-    .line 1749
+    .line 1753
     invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     const/4 v2, 0x0
@@ -42926,7 +42953,7 @@
     :goto_7
     const-wide/16 v7, 0x1f4
 
-    .line 1758
+    .line 1762
     :try_start_1
     invoke-static {v7, v8}, Ljava/lang/Thread;->sleep(J)V
     :try_end_1
@@ -42934,7 +42961,7 @@
 
     goto/16 :goto_0
 
-    .line 1760
+    .line 1764
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -42944,7 +42971,7 @@
 
     return v2
 
-    .line 1767
+    .line 1771
     :cond_f
     sget-object v0, Lcom/dualcore/teracookie/Automation;->lastBonusBagNodes:Ljava/util/List;
 
@@ -42952,12 +42979,12 @@
 
     if-eqz v0, :cond_10
 
-    .line 1768
+    .line 1772
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 1769
+    .line 1773
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
@@ -42972,7 +42999,7 @@
 
     sget-object v1, Lcom/dualcore/teracookie/Automation;->lastBonusBagNodes:Ljava/util/List;
 
-    .line 1770
+    .line 1774
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->bonusBagShape(Ljava/util/List;)Ljava/lang/String;
 
     move-result-object v1
@@ -42987,18 +43014,18 @@
 
     move-result-object v0
 
-    .line 1768
+    .line 1772
     invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     goto :goto_8
 
-    .line 1772
+    .line 1776
     :cond_10
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 1773
+    .line 1777
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
@@ -43015,7 +43042,7 @@
 
     move-result-object v0
 
-    .line 1772
+    .line 1776
     invoke-static {v8, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     :goto_8
@@ -43027,7 +43054,7 @@
 .method private static tapDialogRow(Lcom/dualcore/teracookie/RewardAccessibilityService;[Ljava/lang/String;Ljava/lang/String;)Z
     .locals 5
 
-    .line 9285
+    .line 9291
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
@@ -43038,7 +43065,7 @@
 
     return v1
 
-    .line 9289
+    .line 9295
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -43062,7 +43089,7 @@
 
     goto :goto_0
 
-    .line 9293
+    .line 9299
     :cond_2
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -43072,7 +43099,7 @@
 
     move-result-object v3
 
-    .line 9294
+    .line 9300
     invoke-static {v3, p1}, Lcom/dualcore/teracookie/Automation;->matchesDialogRow(Ljava/lang/String;[Ljava/lang/String;)Z
 
     move-result v4
@@ -43081,7 +43108,7 @@
 
     goto :goto_0
 
-    .line 9297
+    .line 9303
     :cond_3
     invoke-virtual {v2}, La/A;->a()I
 
@@ -43097,7 +43124,7 @@
 
     goto :goto_0
 
-    .line 9300
+    .line 9306
     :cond_4
     invoke-virtual {v2}, La/A;->a()I
 
@@ -43109,7 +43136,7 @@
 
     invoke-virtual {p0, p1, v0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
-    .line 9301
+    .line 9307
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string p1, "event "
@@ -43128,7 +43155,7 @@
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 9302
+    .line 9308
     invoke-virtual {v2}, La/A;->a()I
 
     move-result p1
@@ -43153,7 +43180,7 @@
 
     move-result-object p0
 
-    .line 9301
+    .line 9307
     const-string p1, "TBHelper"
 
     invoke-static {p1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
@@ -43174,14 +43201,14 @@
         }
     .end annotation
 
-    .line 11719
+    .line 11725
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
     add-long/2addr v0, p3
 
-    .line 11720
+    .line 11726
     :goto_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->stopped(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
@@ -43197,14 +43224,14 @@
 
     if-gez p3, :cond_5
 
-    .line 11721
+    .line 11727
     invoke-virtual {p0, p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->readForeignWindow(Ljava/lang/String;)Ljava/util/List;
 
     move-result-object p3
 
     if-eqz p3, :cond_4
 
-    .line 11723
+    .line 11729
     invoke-interface {p3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p3
@@ -43225,14 +43252,14 @@
 
     if-eqz p4, :cond_0
 
-    .line 11724
+    .line 11730
     iget-boolean v2, p4, La/A;->h:Z
 
     if-nez v2, :cond_1
 
     goto :goto_1
 
-    .line 11727
+    .line 11733
     :cond_1
     invoke-static {p4}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -43250,7 +43277,7 @@
 
     goto :goto_1
 
-    .line 11730
+    .line 11736
     :cond_2
     invoke-virtual {p4}, La/A;->a()I
 
@@ -43266,7 +43293,7 @@
 
     goto :goto_1
 
-    .line 11733
+    .line 11739
     :cond_3
     invoke-virtual {p4}, La/A;->a()I
 
@@ -43289,7 +43316,7 @@
     :cond_4
     const-wide/16 p3, 0x320
 
-    .line 11738
+    .line 11744
     invoke-static {p3, p4}, Ljava/lang/Thread;->sleep(J)V
 
     goto :goto_0
@@ -43305,7 +43332,7 @@
 
     move-object/from16 v0, p0
 
-    .line 4768
+    .line 4772
     const-string v1, "close"
 
     .line 0
@@ -43315,7 +43342,7 @@
 
     const-string v4, "event close_refused_countdown {\"remainingSeconds\":"
 
-    .line 4768
+    .line 4772
     sget-boolean v5, Lcom/dualcore/teracookie/Automation;->overlayPauseActive:Z
 
     const/4 v6, 0x0
@@ -43324,7 +43351,7 @@
 
     return v6
 
-    .line 4771
+    .line 4775
     :cond_0
     instance-of v5, v0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
@@ -43332,25 +43359,25 @@
 
     return v6
 
-    .line 4774
+    .line 4778
     :cond_1
     move-object v5, v0
 
     check-cast v5, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 4775
+    .line 4779
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->rememberService(Ljava/lang/Object;)V
 
-    .line 4781
+    .line 4785
     :try_start_0
     invoke-virtual {v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     const-wide/16 v7, 0x12c
 
-    .line 4782
+    .line 4786
     invoke-static {v7, v8}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 4783
+    .line 4787
     invoke-virtual {v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
@@ -43358,7 +43385,7 @@
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_4
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_2
 
-    .line 4784
+    .line 4788
     const-string v7, "TBHelper"
 
     if-eqz v0, :cond_38
@@ -43372,7 +43399,7 @@
 
     goto/16 :goto_1b
 
-    .line 4800
+    .line 4804
     :cond_2
     invoke-static {v0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
@@ -43381,12 +43408,12 @@
     .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_4
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_2
 
-    .line 4801
+    .line 4805
     const-string v9, "}"
 
     if-ltz v8, :cond_3
 
-    .line 4802
+    .line 4806
     :try_start_2
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -43404,7 +43431,7 @@
 
     return v6
 
-    .line 4820
+    .line 4824
     :cond_3
     invoke-static {v0}, Lcom/dualcore/teracookie/Automation;->isAdEndCard(Ljava/util/List;)Z
 
@@ -43414,7 +43441,7 @@
 
     if-eqz v4, :cond_6
 
-    .line 4824
+    .line 4828
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
     move-result-wide v12
@@ -43425,7 +43452,7 @@
 
     if-gez v4, :cond_4
 
-    .line 4826
+    .line 4830
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -43442,31 +43469,31 @@
 
     return v6
 
-    .line 4830
+    .line 4834
     :cond_4
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v3
 
-    .line 4831
+    .line 4835
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v4
 
     mul-int/lit16 v14, v3, 0x38a
 
-    .line 4832
+    .line 4836
     div-int/lit16 v14, v14, 0x3e8
 
     mul-int/lit8 v15, v4, 0x68
 
-    .line 4833
+    .line 4837
     div-int/lit16 v15, v15, 0x3e8
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_4
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_2
 
-    .line 4834
+    .line 4838
     :try_start_3
     invoke-virtual {v5, v14, v15}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
@@ -43474,13 +43501,13 @@
 
     if-eqz v6, :cond_5
 
-    .line 4838
+    .line 4842
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->noteFallbackCloseUsed()V
 
-    .line 4839
+    .line 4843
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->noteAdCloseDispatched(Ljava/lang/Object;)V
 
-    .line 4841
+    .line 4845
     :cond_5
     new-instance v8, Ljava/lang/StringBuilder;
 
@@ -43530,14 +43557,14 @@
 
     if-eqz v6, :cond_6
 
-    .line 4847
+    .line 4851
     invoke-static {v10, v11}, Ljava/lang/Thread;->sleep(J)V
 
     const/4 v0, 0x1
 
     return v0
 
-    .line 4907
+    .line 4911
     :cond_6
     invoke-static {v0}, Lcom/dualcore/teracookie/AdCountdownProbe;->fromSnapshot(Ljava/util/List;)I
 
@@ -43552,7 +43579,7 @@
     :cond_7
     const/4 v2, 0x0
 
-    .line 4909
+    .line 4913
     :goto_0
     sget-wide v3, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
@@ -43571,7 +43598,7 @@
     :cond_8
     const/4 v2, 0x0
 
-    .line 4912
+    .line 4916
     :goto_1
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -43601,14 +43628,14 @@
 
     if-eqz v4, :cond_9
 
-    .line 4913
+    .line 4917
     iget-boolean v12, v4, La/A;->h:Z
 
     if-nez v12, :cond_a
 
     goto :goto_2
 
-    .line 4916
+    .line 4920
     :cond_a
     iget-object v12, v4, La/A;->c:Ljava/lang/String;
 
@@ -43625,7 +43652,7 @@
 
     move-result-object v12
 
-    .line 4917
+    .line 4921
     :goto_3
     invoke-static {v4}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -43635,7 +43662,7 @@
 
     move-result-object v4
 
-    .line 4918
+    .line 4922
     invoke-virtual {v12, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v13
@@ -43652,7 +43679,7 @@
 
     const-string v12, "confirm to close"
 
-    .line 4919
+    .line 4923
     invoke-virtual {v4, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v12
@@ -43661,7 +43688,7 @@
 
     const-string v12, "\ud655\uc778 \ud6c4 \ub2eb"
 
-    .line 4920
+    .line 4924
     invoke-virtual {v4, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v12
@@ -43670,7 +43697,7 @@
 
     const-string v12, "\ubcf4\uc0c1\uc744 \ud3ec\uae30"
 
-    .line 4921
+    .line 4925
     invoke-virtual {v4, v12}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v4
@@ -43685,7 +43712,7 @@
     :cond_d
     const/4 v3, 0x0
 
-    .line 4926
+    .line 4930
     :goto_4
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -43717,7 +43744,7 @@
 
     if-eqz v12, :cond_e
 
-    .line 4927
+    .line 4931
     iget-boolean v10, v12, La/A;->h:Z
 
     if-eqz v10, :cond_22
@@ -43728,7 +43755,7 @@
 
     goto/16 :goto_f
 
-    .line 4930
+    .line 4934
     :cond_f
     iget-object v10, v12, La/A;->c:Ljava/lang/String;
 
@@ -43745,7 +43772,7 @@
 
     move-result-object v10
 
-    .line 4931
+    .line 4935
     :goto_6
     invoke-static {v12}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -43757,7 +43784,7 @@
 
     move-object/from16 v16, v4
 
-    .line 4933
+    .line 4937
     const-string v4, "alertview_confirm"
 
     invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
@@ -43768,7 +43795,7 @@
 
     const-string v4, "alertview_ok"
 
-    .line 4934
+    .line 4938
     invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v4
@@ -43777,7 +43804,7 @@
 
     const-string v4, "close it"
 
-    .line 4935
+    .line 4939
     invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -43786,7 +43813,7 @@
 
     const-string v4, "\uad11\uace0 \ub2eb\uae30"
 
-    .line 4936
+    .line 4940
     invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -43811,7 +43838,7 @@
 
     if-eqz v4, :cond_14
 
-    .line 4938
+    .line 4942
     invoke-virtual {v12}, La/A;->a()I
 
     move-result v4
@@ -43824,7 +43851,7 @@
 
     if-lez v4, :cond_14
 
-    .line 4939
+    .line 4943
     invoke-virtual {v12}, La/A;->a()I
 
     move-result v0
@@ -43837,7 +43864,7 @@
 
     move-result v0
 
-    .line 4940
+    .line 4944
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -43846,7 +43873,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4942
+    .line 4946
     iget-object v2, v12, La/A;->c:Ljava/lang/String;
 
     if-nez v2, :cond_13
@@ -43861,7 +43888,7 @@
 
     invoke-virtual {v1, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4943
+    .line 4947
     invoke-virtual {v12}, La/A;->a()I
 
     move-result v2
@@ -43880,7 +43907,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4944
+    .line 4948
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
     move-result-wide v2
@@ -43897,12 +43924,12 @@
 
     move-result-object v1
 
-    .line 4940
+    .line 4944
     invoke-static {v7, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return v0
 
-    .line 4949
+    .line 4953
     :cond_14
     const-string v4, "alertview_cancel"
 
@@ -43922,7 +43949,7 @@
 
     const-string v4, "resume"
 
-    .line 4950
+    .line 4954
     invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -43939,7 +43966,7 @@
 
     const-string v4, "\uc774\uc5b4 \ubcf4\uae30"
 
-    .line 4951
+    .line 4955
     invoke-virtual {v11, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -43954,7 +43981,7 @@
 
     if-eqz v4, :cond_21
 
-    .line 4952
+    .line 4956
     :cond_15
     invoke-virtual {v12}, La/A;->a()I
 
@@ -43968,7 +43995,7 @@
 
     if-lez v4, :cond_21
 
-    .line 4953
+    .line 4957
     invoke-virtual {v12}, La/A;->a()I
 
     move-result v0
@@ -43981,7 +44008,7 @@
 
     move-result v0
 
-    .line 4954
+    .line 4958
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -43990,7 +44017,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4956
+    .line 4960
     iget-object v2, v12, La/A;->c:Ljava/lang/String;
 
     if-nez v2, :cond_16
@@ -44007,7 +44034,7 @@
 
     invoke-virtual {v1, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4957
+    .line 4961
     invoke-virtual {v12}, La/A;->a()I
 
     move-result v2
@@ -44032,12 +44059,12 @@
 
     move-result-object v1
 
-    .line 4954
+    .line 4958
     invoke-static {v7, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-eqz v0, :cond_20
 
-    .line 4964
+    .line 4968
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -44046,7 +44073,7 @@
 
     add-long/2addr v0, v2
 
-    .line 4965
+    .line 4969
     :goto_b
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -44058,17 +44085,17 @@
 
     const-wide/16 v2, 0x5dc
 
-    .line 4966
+    .line 4970
     invoke-static {v2, v3}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 4967
+    .line 4971
     invoke-virtual {v5}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v2
 
     if-eqz v2, :cond_1f
 
-    .line 4968
+    .line 4972
     invoke-interface {v2}, Ljava/util/List;->isEmpty()Z
 
     move-result v3
@@ -44077,7 +44104,7 @@
 
     goto :goto_e
 
-    .line 4973
+    .line 4977
     :cond_17
     invoke-interface {v2}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -44103,14 +44130,14 @@
 
     if-eqz v7, :cond_18
 
-    .line 4974
+    .line 4978
     iget-boolean v9, v7, La/A;->h:Z
 
     if-nez v9, :cond_19
 
     goto :goto_c
 
-    .line 4977
+    .line 4981
     :cond_19
     iget-object v9, v7, La/A;->c:Ljava/lang/String;
 
@@ -44127,7 +44154,7 @@
 
     move-result-object v7
 
-    .line 4978
+    .line 4982
     :goto_d
     invoke-virtual {v7, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
@@ -44137,7 +44164,7 @@
 
     const/4 v3, 0x1
 
-    .line 4981
+    .line 4985
     :cond_1b
     const-string v9, "mbridge_vfpv"
 
@@ -44149,7 +44176,7 @@
 
     const-string v9, "tt_video_reward_container"
 
-    .line 4982
+    .line 4986
     invoke-virtual {v7, v9}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v7
@@ -44200,17 +44227,17 @@
     :cond_23
     const/4 v4, 0x1
 
-    .line 4998
+    .line 5002
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v2
 
-    .line 4999
+    .line 5003
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v3
 
-    .line 5000
+    .line 5004
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v6
@@ -44231,14 +44258,14 @@
 
     if-eqz v10, :cond_24
 
-    .line 5001
+    .line 5005
     iget-boolean v11, v10, La/A;->h:Z
 
     if-nez v11, :cond_25
 
     goto :goto_10
 
-    .line 5004
+    .line 5008
     :cond_25
     iget-object v11, v10, La/A;->c:Ljava/lang/String;
 
@@ -44255,7 +44282,7 @@
 
     move-result-object v11
 
-    .line 5005
+    .line 5009
     :goto_11
     invoke-virtual {v11, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -44263,7 +44290,7 @@
 
     if-eqz v12, :cond_27
 
-    .line 5006
+    .line 5010
     invoke-static {v10, v2, v3}, Lcom/dualcore/teracookie/AdCloseController;->isVerifiedTopRightClose(La/A;II)Z
 
     move-result v12
@@ -44277,7 +44304,7 @@
     :cond_27
     const/4 v12, 0x0
 
-    .line 5007
+    .line 5011
     :goto_12
     iget-boolean v4, v10, La/A;->f:Z
 
@@ -44290,7 +44317,7 @@
 
     goto :goto_10
 
-    .line 5010
+    .line 5014
     :cond_28
     invoke-static {v10}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -44300,7 +44327,7 @@
 
     move-result-object v4
 
-    .line 5021
+    .line 5025
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->rewardCountdownActive()Z
 
     move-result v12
@@ -44309,7 +44336,7 @@
 
     const-string v12, "m-playable-skip"
 
-    .line 5022
+    .line 5026
     invoke-virtual {v11, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v12
@@ -44318,7 +44345,7 @@
 
     const-string v12, "com.dubox.drive:id/m-playable-skip"
 
-    .line 5023
+    .line 5027
     invoke-virtual {v11, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v12
@@ -44337,7 +44364,7 @@
 
     const/4 v12, 0x0
 
-    .line 5024
+    .line 5028
     :goto_14
     const-string v2, "close-or-skip"
 
@@ -44349,7 +44376,7 @@
 
     const-string v2, "close_or_skip"
 
-    .line 5025
+    .line 5029
     invoke-virtual {v11, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v2
@@ -44360,14 +44387,14 @@
 
     const-string v2, ":id/close"
 
-    .line 5027
+    .line 5031
     invoke-virtual {v11, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v2
 
     if-nez v2, :cond_2c
 
-    .line 5035
+    .line 5039
     invoke-virtual {v11, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
@@ -44376,7 +44403,7 @@
 
     const-string v2, ":id/ivclose"
 
-    .line 5036
+    .line 5040
     invoke-virtual {v11, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
     move-result v2
@@ -44385,7 +44412,7 @@
 
     const-string v2, "closebutton"
 
-    .line 5037
+    .line 5041
     invoke-virtual {v11, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v2
@@ -44394,7 +44421,7 @@
 
     const-string v2, "tt_video_ad_close_layout"
 
-    .line 5038
+    .line 5042
     invoke-virtual {v11, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v2
@@ -44403,14 +44430,14 @@
 
     const-string v2, "close button"
 
-    .line 5039
+    .line 5043
     invoke-virtual {v4, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
 
     if-nez v2, :cond_2c
 
-    .line 5040
+    .line 5044
     invoke-virtual {v4, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
@@ -44428,7 +44455,7 @@
     :goto_15
     const/4 v2, 0x1
 
-    .line 5063
+    .line 5067
     :goto_16
     sget-wide v17, Lcom/dualcore/teracookie/Automation;->lastAdStartMs:J
 
@@ -44443,7 +44470,7 @@
     :cond_2d
     const-string v11, "skip"
 
-    .line 5064
+    .line 5068
     invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v11
@@ -44452,7 +44479,7 @@
 
     const-string v11, "skip ad"
 
-    .line 5065
+    .line 5069
     invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v11
@@ -44461,7 +44488,7 @@
 
     const-string v11, "\uac74\ub108\ub6f0\uae30"
 
-    .line 5066
+    .line 5070
     invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v11
@@ -44470,7 +44497,7 @@
 
     const-string v11, "\uad11\uace0 \uac74\ub108\ub6f0\uae30"
 
-    .line 5067
+    .line 5071
     invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -44493,7 +44520,7 @@
 
     if-eqz v4, :cond_31
 
-    .line 5069
+    .line 5073
     :cond_30
     invoke-virtual {v10}, La/A;->a()I
 
@@ -44520,7 +44547,7 @@
     :goto_19
     if-nez v10, :cond_33
 
-    .line 5082
+    .line 5086
     invoke-static {v0, v5}, Lcom/dualcore/teracookie/Automation;->findAnonymousTopRightClose(Ljava/util/List;Landroid/content/Context;)La/A;
 
     move-result-object v10
@@ -44538,7 +44565,7 @@
     :cond_34
     const/4 v0, 0x0
 
-    .line 5094
+    .line 5098
     :try_start_6
     invoke-virtual {v10}, La/A;->a()I
 
@@ -44559,7 +44586,7 @@
 
     return v0
 
-    .line 5097
+    .line 5101
     :cond_35
     :try_start_7
     invoke-virtual {v10}, La/A;->a()I
@@ -44574,7 +44601,7 @@
 
     move-result v0
 
-    .line 5098
+    .line 5102
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
@@ -44583,7 +44610,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 5099
+    .line 5103
     iget-object v2, v10, La/A;->c:Ljava/lang/String;
 
     if-nez v2, :cond_36
@@ -44606,7 +44633,7 @@
 
     invoke-virtual {v1, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 5100
+    .line 5104
     invoke-virtual {v10}, La/A;->b()I
 
     move-result v2
@@ -44623,23 +44650,23 @@
 
     move-result-object v1
 
-    .line 5098
+    .line 5102
     invoke-static {v7, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-eqz v0, :cond_37
 
-    .line 5103
+    .line 5107
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->noteAdCloseDispatched(Ljava/lang/Object;)V
 
     const-wide/16 v1, 0x4b0
 
-    .line 5104
+    .line 5108
     invoke-static {v1, v2}, Ljava/lang/Thread;->sleep(J)V
 
     :cond_37
     return v0
 
-    .line 4785
+    .line 4789
     :cond_38
     :goto_1b
     const-string v0, "event known_close_scan {\"nodes\":0}"
@@ -44673,7 +44700,7 @@
     :catch_4
     move v0, v6
 
-    .line 5108
+    .line 5112
     :catch_5
     :goto_1d
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
@@ -44688,7 +44715,7 @@
 .method private static tapLabel(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;I)Z
     .locals 4
 
-    .line 7041
+    .line 7045
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
@@ -44699,7 +44726,7 @@
 
     return v1
 
-    .line 7045
+    .line 7049
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -44721,14 +44748,14 @@
 
     if-eqz v2, :cond_1
 
-    .line 7046
+    .line 7050
     iget-boolean v3, v2, La/A;->h:Z
 
     if-nez v3, :cond_2
 
     goto :goto_0
 
-    .line 7049
+    .line 7053
     :cond_2
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -44742,13 +44769,13 @@
 
     goto :goto_0
 
-    .line 7052
+    .line 7056
     :cond_3
     invoke-virtual {v2}, La/A;->a()I
 
     move-result v3
 
-    .line 7053
+    .line 7057
     invoke-virtual {v2}, La/A;->b()I
 
     move-result v2
@@ -44761,7 +44788,7 @@
 
     goto :goto_0
 
-    .line 7057
+    .line 7061
     :cond_4
     const-string p1, "com.dubox.drive"
 
@@ -44778,7 +44805,7 @@
 .method private static tapLabelBlind(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;Ljava/lang/String;)Z
     .locals 5
 
-    .line 7070
+    .line 7074
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
@@ -44789,7 +44816,7 @@
 
     return v1
 
-    .line 7074
+    .line 7078
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -44811,20 +44838,20 @@
 
     if-eqz v2, :cond_1
 
-    .line 7075
+    .line 7079
     iget-boolean v3, v2, La/A;->h:Z
 
     if-nez v3, :cond_2
 
     goto :goto_0
 
-    .line 7078
+    .line 7082
     :cond_2
     invoke-static {v2}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v3
 
-    .line 7079
+    .line 7083
     invoke-virtual {v3, p1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v4
@@ -44836,7 +44863,7 @@
     :cond_3
     if-eqz p2, :cond_4
 
-    .line 7082
+    .line 7086
     invoke-virtual {v3, p2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v3
@@ -44845,7 +44872,7 @@
 
     goto :goto_0
 
-    .line 7085
+    .line 7089
     :cond_4
     invoke-virtual {v2}, La/A;->a()I
 
@@ -44861,7 +44888,7 @@
 
     goto :goto_0
 
-    .line 7088
+    .line 7092
     :cond_5
     invoke-virtual {v2}, La/A;->a()I
 
@@ -44884,7 +44911,7 @@
 .method private static tapLastResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)Z
     .locals 7
 
-    .line 10243
+    .line 10249
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
@@ -44895,7 +44922,7 @@
 
     return v1
 
-    .line 10248
+    .line 10254
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -44919,7 +44946,7 @@
 
     if-eqz v3, :cond_1
 
-    .line 10249
+    .line 10255
     iget-boolean v4, v3, La/A;->h:Z
 
     if-eqz v4, :cond_1
@@ -44930,7 +44957,7 @@
 
     goto :goto_0
 
-    .line 10252
+    .line 10258
     :cond_2
     iget-object v4, v3, La/A;->c:Ljava/lang/String;
 
@@ -44969,7 +44996,7 @@
     :cond_3
     if-eqz v2, :cond_4
 
-    .line 10255
+    .line 10261
     invoke-virtual {v3}, La/A;->b()I
 
     move-result v4
@@ -44988,7 +45015,7 @@
     :cond_5
     if-eqz v2, :cond_6
 
-    .line 10259
+    .line 10265
     invoke-virtual {v2}, La/A;->a()I
 
     move-result p1
@@ -45020,7 +45047,7 @@
 
     goto :goto_0
 
-    .line 5821
+    .line 5825
     :cond_0
     iget-boolean v1, p1, La/A;->f:Z
 
@@ -45036,13 +45063,13 @@
 
     return v2
 
-    .line 5824
+    .line 5828
     :cond_1
     invoke-virtual {p1}, La/A;->a()I
 
     move-result v1
 
-    .line 5825
+    .line 5829
     invoke-virtual {p1}, La/A;->b()I
 
     move-result p1
@@ -45051,7 +45078,7 @@
 
     if-lez p1, :cond_2
 
-    .line 5826
+    .line 5830
     invoke-virtual {p0, v1, p1}, Lcom/dualcore/teracookie/RewardAccessibilityService;->tapBlind(II)Z
 
     move-result p0
@@ -45070,18 +45097,18 @@
 
     const-string v0, "event pangle_close_tapped {\"centerX\":"
 
-    .line 5127
+    .line 5131
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-nez v1, :cond_0
 
     return-void
 
-    .line 5130
+    .line 5134
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 5132
+    .line 5136
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -45089,7 +45116,7 @@
 
     if-eqz v1, :cond_3
 
-    .line 5133
+    .line 5137
     invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
 
     move-result v2
@@ -45104,7 +45131,7 @@
 
     goto :goto_0
 
-    .line 5136
+    .line 5140
     :cond_1
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
@@ -45122,7 +45149,7 @@
 
     return-void
 
-    .line 5140
+    .line 5144
     :cond_2
     invoke-virtual {v1}, La/A;->a()I
 
@@ -45138,14 +45165,14 @@
 
     move-result v2
 
-    .line 5141
+    .line 5145
     const-string v3, "TBHelper"
 
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 5142
+    .line 5146
     invoke-virtual {v1}, La/A;->a()I
 
     move-result v0
@@ -45176,17 +45203,17 @@
 
     move-result-object v0
 
-    .line 5141
+    .line 5145
     invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-eqz v2, :cond_4
 
-    .line 5145
+    .line 5149
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->noteAdCloseDispatched(Ljava/lang/Object;)V
 
     const-wide/16 v0, 0x4b0
 
-    .line 5146
+    .line 5150
     invoke-static {v0, v1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
@@ -45198,7 +45225,7 @@
     :goto_0
     return-void
 
-    .line 5149
+    .line 5153
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -45215,7 +45242,7 @@
 .method private static tapResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)Z
     .locals 6
 
-    .line 10224
+    .line 10230
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v0
@@ -45226,7 +45253,7 @@
 
     return v1
 
-    .line 10228
+    .line 10234
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -45248,7 +45275,7 @@
 
     if-eqz v2, :cond_1
 
-    .line 10229
+    .line 10235
     iget-boolean v3, v2, La/A;->h:Z
 
     if-eqz v3, :cond_1
@@ -45259,7 +45286,7 @@
 
     goto :goto_0
 
-    .line 10232
+    .line 10238
     :cond_2
     iget-object v3, v2, La/A;->c:Ljava/lang/String;
 
@@ -45293,7 +45320,7 @@
 
     if-lez v3, :cond_1
 
-    .line 10235
+    .line 10241
     invoke-virtual {v2}, La/A;->a()I
 
     move-result p1
@@ -45326,7 +45353,7 @@
 
     move v2, v1
 
-    .line 9548
+    .line 9554
     :goto_0
     const-string v3, "}"
 
@@ -45340,7 +45367,7 @@
 
     if-ge v1, p3, :cond_4
 
-    .line 9549
+    .line 9555
     invoke-static {p0, p2}, Lcom/dualcore/teracookie/Automation;->findResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
 
     move-result-object v2
@@ -45349,7 +45376,7 @@
 
     return v7
 
-    .line 9552
+    .line 9558
     :cond_0
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/Automation;->tapResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)Z
 
@@ -45357,7 +45384,7 @@
 
     if-nez v2, :cond_1
 
-    .line 9553
+    .line 9559
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -45394,10 +45421,10 @@
 
     const-wide/16 v3, 0x2bc
 
-    .line 9560
+    .line 9566
     invoke-static {v3, v4}, Ljava/lang/Thread;->sleep(J)V
 
-    .line 9561
+    .line 9567
     invoke-static {p0, p2}, Lcom/dualcore/teracookie/Automation;->findResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
 
     move-result-object v3
@@ -45418,7 +45445,7 @@
 
     goto :goto_0
 
-    .line 9566
+    .line 9572
     :cond_4
     invoke-static {p0, p2}, Lcom/dualcore/teracookie/Automation;->findResource(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/lang/String;)La/A;
 
@@ -45431,7 +45458,7 @@
     :cond_5
     if-nez v0, :cond_6
 
-    .line 9571
+    .line 9577
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -45465,22 +45492,22 @@
 
     move-object/from16 v0, p0
 
-    .line 10368
+    .line 10374
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->readPickerFully(Lcom/dualcore/teracookie/RewardAccessibilityService;)Ljava/util/List;
 
     move-result-object v1
 
-    .line 10373
+    .line 10379
     new-instance v2, Ljava/util/HashSet;
 
     invoke-direct {v2}, Ljava/util/HashSet;-><init>()V
 
-    .line 10381
+    .line 10387
     new-instance v3, Ljava/lang/StringBuilder;
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 10393
+    .line 10399
     sget-object v4, Lcom/dualcore/teracookie/Automation;->lastPickedEmail:Ljava/lang/String;
 
     const/4 v5, 0x1
@@ -45497,7 +45524,7 @@
 
     const/4 v4, 0x0
 
-    .line 10394
+    .line 10400
     :goto_0
     invoke-interface {v1}, Ljava/util/List;->size()I
 
@@ -45505,7 +45532,7 @@
 
     if-ge v4, v7, :cond_1
 
-    .line 10395
+    .line 10401
     invoke-interface {v1, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v7
@@ -45514,7 +45541,7 @@
 
     if-eqz v7, :cond_0
 
-    .line 10396
+    .line 10402
     iget-boolean v8, v7, La/A;->h:Z
 
     if-eqz v8, :cond_0
@@ -45543,11 +45570,11 @@
     :cond_1
     const/4 v4, 0x0
 
-    .line 10406
+    .line 10412
     :goto_1
     invoke-static {v1}, Lcom/dualcore/teracookie/Automation;->rememberPickerRoster(Ljava/util/List;)V
 
-    .line 10407
+    .line 10413
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->dailyGoalsMet(Landroid/content/Context;)Z
 
     move-result v7
@@ -45558,18 +45585,18 @@
 
     return-object v8
 
-    .line 10408
+    .line 10414
     :cond_2
     invoke-static {v0, v1}, Lcom/dualcore/teracookie/Automation;->learnPickerNames(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/util/List;)V
 
-    .line 10409
+    .line 10415
     new-instance v7, Ljava/util/HashMap;
 
     invoke-direct {v7}, Ljava/util/HashMap;-><init>()V
 
     const/16 v9, 0x1e
 
-    .line 10410
+    .line 10416
     const-string v10, " "
 
     const-string v11, "@"
@@ -45578,7 +45605,7 @@
 
     if-eqz v1, :cond_8
 
-    .line 10412
+    .line 10418
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v13
@@ -45603,14 +45630,14 @@
 
     if-eqz v15, :cond_4
 
-    .line 10413
+    .line 10419
     iget-boolean v6, v15, La/A;->h:Z
 
     if-nez v6, :cond_5
 
     goto :goto_3
 
-    .line 10414
+    .line 10420
     :cond_5
     invoke-static {v15}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -45620,7 +45647,7 @@
 
     move-result-object v6
 
-    .line 10415
+    .line 10421
     invoke-virtual {v6}, Ljava/lang/String;->isEmpty()Z
 
     move-result v15
@@ -45629,7 +45656,7 @@
 
     goto :goto_3
 
-    .line 10416
+    .line 10422
     :cond_6
     invoke-virtual {v6, v11}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
@@ -45643,14 +45670,14 @@
 
     if-nez v15, :cond_7
 
-    .line 10417
+    .line 10423
     invoke-virtual {v14}, Ljava/lang/String;->isEmpty()Z
 
     move-result v15
 
     if-nez v15, :cond_3
 
-    .line 10418
+    .line 10424
     sget-object v15, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
     invoke-virtual {v14, v15}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
@@ -45661,7 +45688,7 @@
 
     goto :goto_2
 
-    .line 10421
+    .line 10427
     :cond_7
     invoke-virtual {v6}, Ljava/lang/String;->length()I
 
@@ -45673,11 +45700,11 @@
 
     goto :goto_3
 
-    .line 10426
+    .line 10432
     :cond_8
     sget-object v6, Lcom/dualcore/teracookie/Automation;->registeredSwitchNames:Ljava/util/Set;
 
-    .line 10427
+    .line 10433
     const-string v13, "\"}"
 
     const-string v14, ",\"skipped\":\""
@@ -45714,7 +45741,7 @@
 
     const/16 v25, 0x0
 
-    .line 10428
+    .line 10434
     :goto_4
     invoke-interface {v1}, Ljava/util/List;->size()I
 
@@ -45724,7 +45751,7 @@
 
     add-int v5, v4, v14
 
-    .line 10429
+    .line 10435
     invoke-interface {v1}, Ljava/util/List;->size()I
 
     move-result v27
@@ -45741,7 +45768,7 @@
 
     move/from16 v27, v4
 
-    .line 10430
+    .line 10436
     iget-boolean v4, v5, La/A;->h:Z
 
     if-nez v4, :cond_9
@@ -45751,12 +45778,12 @@
     :cond_9
     add-int/lit8 v22, v22, 0x1
 
-    .line 10434
+    .line 10440
     invoke-static {v5}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v4
 
-    .line 10435
+    .line 10441
     invoke-virtual {v4, v11}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v28
@@ -45771,7 +45798,7 @@
 
     goto/16 :goto_c
 
-    .line 10441
+    .line 10447
     :cond_a
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->isAccountExcluded(Landroid/content/Context;Ljava/lang/String;)Z
 
@@ -45779,12 +45806,12 @@
 
     if-eqz v28, :cond_b
 
-    .line 10442
+    .line 10448
     invoke-virtual {v2, v4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     const/16 v5, 0x20
 
-    .line 10443
+    .line 10449
     invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -45799,7 +45826,7 @@
 
     goto/16 :goto_9
 
-    .line 10446
+    .line 10452
     :cond_b
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -45813,14 +45840,14 @@
 
     if-eqz v6, :cond_c
 
-    .line 10447
+    .line 10453
     invoke-interface {v6}, Ljava/util/Set;->isEmpty()Z
 
     move-result v28
 
     if-nez v28, :cond_c
 
-    .line 10448
+    .line 10454
     invoke-virtual {v7, v4}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v28
@@ -45831,19 +45858,19 @@
 
     check-cast v7, Ljava/lang/String;
 
-    .line 10449
+    .line 10455
     invoke-static {v7, v6}, Lcom/dualcore/teracookie/Automation;->isRegisteredPickerName(Ljava/lang/String;Ljava/util/Set;)Z
 
     move-result v7
 
     if-nez v7, :cond_d
 
-    .line 10450
+    .line 10456
     invoke-virtual {v2, v4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     const/16 v5, 0x20
 
-    .line 10451
+    .line 10457
     invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -45857,13 +45884,13 @@
     :cond_c
     move-object/from16 v29, v7
 
-    .line 10455
+    .line 10461
     :cond_d
     invoke-virtual {v2, v4}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     add-int/lit8 v7, v23, 0x1
 
-    .line 10457
+    .line 10463
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->emailTried(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v23
@@ -45872,7 +45899,7 @@
 
     add-int/lit8 v24, v24, 0x1
 
-    .line 10463
+    .line 10469
     sget-object v5, Lcom/dualcore/teracookie/Automation;->emailsTriedThisRun:Ljava/util/Set;
 
     invoke-interface {v5, v4}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
@@ -45890,7 +45917,7 @@
 
     goto :goto_8
 
-    .line 10464
+    .line 10470
     :cond_e
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -45902,7 +45929,7 @@
 
     if-nez v5, :cond_f
 
-    .line 10465
+    .line 10471
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
@@ -45913,18 +45940,18 @@
 
     if-eqz v5, :cond_f
 
-    .line 10466
+    .line 10472
     const-string v5, "done_today"
 
     goto :goto_7
 
-    .line 10467
+    .line 10473
     :cond_f
     const-string v5, "in_use"
 
     goto :goto_7
 
-    .line 10468
+    .line 10474
     :goto_8
     invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
@@ -45936,7 +45963,7 @@
 
     invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 10472
+    .line 10478
     invoke-static {v0, v4}, Lcom/dualcore/teracookie/Automation;->emailAccountSpent(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v1
@@ -45951,7 +45978,7 @@
 
     if-lt v1, v7, :cond_10
 
-    .line 10482
+    .line 10488
     new-instance v4, Ljava/lang/StringBuilder;
 
     const-string v5, "event picker_all_spent_suspicious {\"emails\":"
@@ -45994,7 +46021,7 @@
     :cond_12
     move-object/from16 v28, v1
 
-    .line 10489
+    .line 10495
     invoke-virtual {v5}, La/A;->a()I
 
     move-result v1
@@ -46023,7 +46050,7 @@
 
     goto :goto_a
 
-    .line 10494
+    .line 10500
     :cond_13
     invoke-virtual {v5}, La/A;->a()I
 
@@ -46039,15 +46066,15 @@
 
     if-eqz v1, :cond_14
 
-    .line 10495
+    .line 10501
     sget-object v0, Lcom/dualcore/teracookie/Automation;->lastPickerLabel:Ljava/lang/String;
 
     sput-object v0, Lcom/dualcore/teracookie/Automation;->pickedDisplayName:Ljava/lang/String;
 
-    .line 10496
+    .line 10502
     sput-object v4, Lcom/dualcore/teracookie/Automation;->lastPickedEmail:Ljava/lang/String;
 
-    .line 10497
+    .line 10503
     new-instance v0, Ljava/lang/StringBuilder;
 
     move-object/from16 v1, v26
@@ -46066,7 +46093,7 @@
 
     invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 10500
+    .line 10506
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
@@ -46085,7 +46112,7 @@
 
     move-result-object v0
 
-    .line 10497
+    .line 10503
     invoke-static {v13, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return-object v4
@@ -46120,7 +46147,7 @@
 
     const/16 v12, 0x20
 
-    .line 10490
+    .line 10496
     :goto_a
     invoke-virtual {v3, v12}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
@@ -46152,7 +46179,7 @@
 
     move-object/from16 v21, v12
 
-    .line 10436
+    .line 10442
     invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v12
@@ -46173,7 +46200,7 @@
 
     if-gt v12, v9, :cond_19
 
-    .line 10437
+    .line 10443
     invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v4
@@ -46259,12 +46286,12 @@
     :goto_f
     const/4 v12, 0x2
 
-    .line 10508
+    .line 10514
     const-string v14, ",\"emails\":"
 
     if-ge v9, v12, :cond_34
 
-    .line 10509
+    .line 10515
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->scrollPickerDown(Lcom/dualcore/teracookie/RewardAccessibilityService;)Z
 
     move-result v12
@@ -46273,7 +46300,7 @@
 
     goto/16 :goto_1a
 
-    .line 10512
+    .line 10518
     :cond_1c
     const-string v12, "com.google.android.gms"
 
@@ -46283,7 +46310,7 @@
 
     if-eqz v12, :cond_34
 
-    .line 10513
+    .line 10519
     invoke-interface {v12}, Ljava/util/List;->isEmpty()Z
 
     move-result v22
@@ -46292,21 +46319,21 @@
 
     goto/16 :goto_1a
 
-    .line 10516
+    .line 10522
     :cond_1d
     invoke-static {v12}, Lcom/dualcore/teracookie/Automation;->rememberPickerRoster(Ljava/util/List;)V
 
-    .line 10517
+    .line 10523
     invoke-static {v0, v12}, Lcom/dualcore/teracookie/Automation;->learnPickerNames(Lcom/dualcore/teracookie/RewardAccessibilityService;Ljava/util/List;)V
 
     move/from16 v22, v4
 
-    .line 10518
+    .line 10524
     new-instance v4, Ljava/util/HashMap;
 
     invoke-direct {v4}, Ljava/util/HashMap;-><init>()V
 
-    .line 10520
+    .line 10526
     invoke-interface {v12}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v26
@@ -46334,7 +46361,7 @@
 
     move-object/from16 v30, v7
 
-    .line 10521
+    .line 10527
     iget-boolean v7, v13, La/A;->h:Z
 
     if-nez v7, :cond_1e
@@ -46344,7 +46371,7 @@
 
     goto :goto_13
 
-    .line 10522
+    .line 10528
     :cond_1e
     invoke-static {v13}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -46354,7 +46381,7 @@
 
     move-result-object v7
 
-    .line 10523
+    .line 10529
     invoke-virtual {v7}, Ljava/lang/String;->isEmpty()Z
 
     move-result v13
@@ -46363,7 +46390,7 @@
 
     goto :goto_11
 
-    .line 10524
+    .line 10530
     :cond_1f
     invoke-virtual {v7, v11}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
@@ -46377,14 +46404,14 @@
 
     if-nez v13, :cond_21
 
-    .line 10525
+    .line 10531
     invoke-virtual/range {v27 .. v27}, Ljava/lang/String;->isEmpty()Z
 
     move-result v13
 
     if-nez v13, :cond_20
 
-    .line 10526
+    .line 10532
     sget-object v13, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
     move-object/from16 v32, v5
@@ -46412,7 +46439,7 @@
 
     move-object/from16 v5, v27
 
-    .line 10529
+    .line 10535
     invoke-virtual {v7}, Ljava/lang/String;->length()I
 
     move-result v13
@@ -46449,7 +46476,7 @@
 
     move-object/from16 v31, v13
 
-    .line 10534
+    .line 10540
     invoke-interface {v12}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v5
@@ -46471,20 +46498,20 @@
 
     if-eqz v12, :cond_2f
 
-    .line 10535
+    .line 10541
     iget-boolean v13, v12, La/A;->h:Z
 
     if-nez v13, :cond_25
 
     goto/16 :goto_17
 
-    .line 10538
+    .line 10544
     :cond_25
     invoke-static {v12}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v13
 
-    .line 10539
+    .line 10545
     invoke-virtual {v13, v11}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v26
@@ -46499,7 +46526,7 @@
 
     goto/16 :goto_16
 
-    .line 10545
+    .line 10551
     :cond_26
     invoke-virtual {v2, v13}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
@@ -46509,7 +46536,7 @@
 
     goto/16 :goto_17
 
-    .line 10549
+    .line 10555
     :cond_27
     invoke-static {v0, v13}, Lcom/dualcore/teracookie/Automation;->isAccountExcluded(Landroid/content/Context;Ljava/lang/String;)Z
 
@@ -46519,7 +46546,7 @@
 
     const/16 v7, 0x20
 
-    .line 10550
+    .line 10556
     invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -46530,7 +46557,7 @@
 
     goto :goto_15
 
-    .line 10553
+    .line 10559
     :cond_28
     invoke-static {v0, v13}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -46544,21 +46571,21 @@
 
     if-eqz v6, :cond_29
 
-    .line 10554
+    .line 10560
     invoke-interface {v6}, Ljava/util/Set;->isEmpty()Z
 
     move-result v7
 
     if-nez v7, :cond_29
 
-    .line 10555
+    .line 10561
     invoke-virtual {v4, v13}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v7
 
     check-cast v7, Ljava/lang/String;
 
-    .line 10556
+    .line 10562
     invoke-static {v7, v6}, Lcom/dualcore/teracookie/Automation;->isRegisteredPickerName(Ljava/lang/String;Ljava/util/Set;)Z
 
     move-result v7
@@ -46567,7 +46594,7 @@
 
     const/16 v7, 0x20
 
-    .line 10557
+    .line 10563
     invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
@@ -46584,7 +46611,7 @@
 
     add-int/lit8 v7, v23, 0x1
 
-    .line 10562
+    .line 10568
     invoke-static {v0, v13}, Lcom/dualcore/teracookie/Automation;->emailTried(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v23
@@ -46593,7 +46620,7 @@
 
     add-int/lit8 v24, v24, 0x1
 
-    .line 10564
+    .line 10570
     invoke-static {v0, v13}, Lcom/dualcore/teracookie/Automation;->emailAccountSpent(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v12
@@ -46607,7 +46634,7 @@
 
     goto :goto_15
 
-    .line 10569
+    .line 10575
     :cond_2b
     invoke-virtual {v12}, La/A;->a()I
 
@@ -46637,15 +46664,15 @@
 
     if-eqz v2, :cond_2d
 
-    .line 10570
+    .line 10576
     sget-object v0, Lcom/dualcore/teracookie/Automation;->lastPickerLabel:Ljava/lang/String;
 
     sput-object v0, Lcom/dualcore/teracookie/Automation;->pickedDisplayName:Ljava/lang/String;
 
-    .line 10571
+    .line 10577
     sput-object v13, Lcom/dualcore/teracookie/Automation;->lastPickedEmail:Ljava/lang/String;
 
-    .line 10572
+    .line 10578
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -46670,7 +46697,7 @@
 
     invoke-virtual {v0, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 10576
+    .line 10582
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
@@ -46691,7 +46718,7 @@
 
     move-object/from16 v1, v31
 
-    .line 10572
+    .line 10578
     invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return-object v13
@@ -46732,7 +46759,7 @@
 
     const/16 v20, 0x20
 
-    .line 10540
+    .line 10546
     invoke-virtual {v13}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v30
@@ -46755,7 +46782,7 @@
 
     if-gt v3, v4, :cond_31
 
-    .line 10541
+    .line 10547
     invoke-virtual {v13}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v3
@@ -46849,7 +46876,7 @@
 
     move/from16 v5, v25
 
-    .line 10585
+    .line 10591
     new-instance v7, Ljava/lang/StringBuilder;
 
     const-string v8, "event account_picker_scan {\"visibleNodes\":"
@@ -46890,7 +46917,7 @@
 
     if-lt v4, v3, :cond_40
 
-    .line 10605
+    .line 10611
     invoke-interface/range {v28 .. v28}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v4
@@ -46911,20 +46938,20 @@
 
     if-eqz v7, :cond_35
 
-    .line 10606
+    .line 10612
     iget-boolean v9, v7, La/A;->h:Z
 
     if-nez v9, :cond_36
 
     goto :goto_1c
 
-    .line 10609
+    .line 10615
     :cond_36
     invoke-static {v7}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
     move-result-object v9
 
-    .line 10610
+    .line 10616
     invoke-virtual {v9, v11}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v12
@@ -46939,7 +46966,7 @@
 
     goto :goto_1c
 
-    .line 10613
+    .line 10619
     :cond_37
     invoke-static {v0, v9}, Lcom/dualcore/teracookie/Automation;->isAccountExcluded(Landroid/content/Context;Ljava/lang/String;)Z
 
@@ -46949,7 +46976,7 @@
 
     goto :goto_1c
 
-    .line 10616
+    .line 10622
     :cond_38
     invoke-static {v0, v9}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
@@ -46963,7 +46990,7 @@
 
     if-eqz v6, :cond_39
 
-    .line 10617
+    .line 10623
     invoke-interface {v6}, Ljava/util/Set;->isEmpty()Z
 
     move-result v12
@@ -46972,14 +46999,14 @@
 
     move-object/from16 v12, v29
 
-    .line 10618
+    .line 10624
     invoke-virtual {v12, v9}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v13
 
     check-cast v13, Ljava/lang/String;
 
-    .line 10619
+    .line 10625
     invoke-static {v13, v6}, Lcom/dualcore/teracookie/Automation;->isRegisteredPickerName(Ljava/lang/String;Ljava/util/Set;)Z
 
     move-result v13
@@ -46991,13 +47018,13 @@
     :cond_39
     move-object/from16 v12, v29
 
-    .line 10623
+    .line 10629
     :cond_3a
     invoke-static {v0, v9}, Lcom/dualcore/teracookie/Automation;->accountOfEmail(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v13
 
-    .line 10624
+    .line 10630
     invoke-virtual {v13}, Ljava/lang/String;->isEmpty()Z
 
     move-result v14
@@ -47009,7 +47036,7 @@
 
     goto :goto_1c
 
-    .line 10627
+    .line 10633
     :cond_3b
     const-string v14, "account_id"
 
@@ -47031,7 +47058,7 @@
 
     goto :goto_1c
 
-    .line 10632
+    .line 10638
     :cond_3c
     invoke-static {v0, v13}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
@@ -47051,16 +47078,16 @@
 
     goto :goto_1c
 
-    .line 10637
+    .line 10643
     :cond_3d
     invoke-static {v0, v13}, Lcom/dualcore/teracookie/Automation;->clearAccountDone(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 10638
+    .line 10644
     sget-object v4, Lcom/dualcore/teracookie/Automation;->emailsTriedThisRun:Ljava/util/Set;
 
     invoke-interface {v4, v9}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
 
-    .line 10640
+    .line 10646
     new-instance v4, Ljava/lang/StringBuilder;
 
     const-string v6, "event picker_revive_account {\"email\":\""
@@ -47079,7 +47106,7 @@
 
     invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 10643
+    .line 10649
     invoke-static {v0, v13}, Lcom/dualcore/teracookie/Automation;->accountRounds(Landroid/content/Context;Ljava/lang/String;)I
 
     move-result v6
@@ -47092,10 +47119,10 @@
 
     move-result-object v4
 
-    .line 10640
+    .line 10646
     invoke-static {v2, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    .line 10644
+    .line 10650
     invoke-virtual {v7}, La/A;->a()I
 
     move-result v4
@@ -47122,10 +47149,10 @@
 
     if-eqz v4, :cond_3f
 
-    .line 10645
+    .line 10651
     sput-object v9, Lcom/dualcore/teracookie/Automation;->lastPickedEmail:Ljava/lang/String;
 
-    .line 10646
+    .line 10652
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
@@ -47158,7 +47185,7 @@
 
     if-lt v5, v3, :cond_40
 
-    .line 10654
+    .line 10660
     invoke-static/range {p0 .. p0}, Lcom/dualcore/teracookie/Automation;->markAllAccountsSpent(Landroid/content/Context;)V
 
     :cond_40
@@ -47170,7 +47197,7 @@
 .method public static text(Landroid/content/Context;)I
     .locals 2
 
-    .line 12136
+    .line 12142
     const-string v0, "tj_text"
 
     const v1, -0xe0c09
@@ -47185,7 +47212,7 @@
 .method private static text(La/A;)Ljava/lang/String;
     .locals 1
 
-    .line 7095
+    .line 7099
     iget-object v0, p0, La/A;->d:Ljava/lang/String;
 
     if-eqz v0, :cond_0
@@ -47198,23 +47225,23 @@
 
     if-nez v0, :cond_0
 
-    .line 7096
+    .line 7100
     iget-object p0, p0, La/A;->d:Ljava/lang/String;
 
     return-object p0
 
-    .line 7098
+    .line 7102
     :cond_0
     iget-object v0, p0, La/A;->e:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
-    .line 7099
+    .line 7103
     iget-object p0, p0, La/A;->e:Ljava/lang/String;
 
     return-object p0
 
-    .line 7101
+    .line 7105
     :cond_1
     const-string p0, ""
 
@@ -47224,12 +47251,12 @@
 .method private static textView(Lcom/dualcore/teracookie/MainActivity;Ljava/lang/String;)Landroid/widget/TextView;
     .locals 0
 
-    .line 13380
+    .line 13386
     invoke-virtual {p0, p1}, Lcom/dualcore/teracookie/MainActivity;->findViewByName(Ljava/lang/String;)Landroid/view/View;
 
     move-result-object p0
 
-    .line 13381
+    .line 13387
     instance-of p1, p0, Landroid/widget/TextView;
 
     if-eqz p1, :cond_0
@@ -47248,7 +47275,7 @@
 .method private static today()Ljava/lang/String;
     .locals 2
 
-    .line 7441
+    .line 7445
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -47281,7 +47308,7 @@
 
     goto/16 :goto_2
 
-    .line 9983
+    .line 9989
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -47305,14 +47332,14 @@
 
     if-eqz v2, :cond_1
 
-    .line 9984
+    .line 9990
     iget-boolean v3, v2, La/A;->h:Z
 
     if-nez v3, :cond_2
 
     goto :goto_0
 
-    .line 9987
+    .line 9993
     :cond_2
     iget v3, v2, La/A;->k:I
 
@@ -47320,7 +47347,7 @@
 
     sub-int/2addr v3, v4
 
-    .line 9988
+    .line 9994
     iget v4, v2, La/A;->l:I
 
     iget v5, v2, La/A;->j:I
@@ -47333,7 +47360,7 @@
 
     goto :goto_0
 
-    .line 9992
+    .line 9998
     :cond_3
     iget v5, v2, La/A;->i:I
 
@@ -47345,7 +47372,7 @@
 
     div-int/2addr v5, v6
 
-    .line 9993
+    .line 9999
     iget v7, v2, La/A;->j:I
 
     iget v8, v2, La/A;->l:I
@@ -47356,7 +47383,7 @@
 
     mul-int/lit8 v8, p1, 0x51
 
-    .line 9994
+    .line 10000
     div-int/lit8 v8, v8, 0x64
 
     if-lt v5, v8, :cond_1
@@ -47371,7 +47398,7 @@
 
     goto :goto_0
 
-    .line 9997
+    .line 10003
     :cond_4
     iget-object v8, v2, La/A;->b:Ljava/lang/String;
 
@@ -47384,7 +47411,7 @@
     :cond_5
     iget-object v2, v2, La/A;->b:Ljava/lang/String;
 
-    .line 9998
+    .line 10004
     :goto_1
     const-string v8, "Image"
 
@@ -47406,7 +47433,7 @@
 
     if-nez v0, :cond_1
 
-    .line 10000
+    .line 10006
     new-array v0, v6, [I
 
     aput v5, v0, v10
@@ -47415,7 +47442,7 @@
 
     goto :goto_0
 
-    .line 10002
+    .line 10008
     :cond_6
     const-string v8, "View"
 
@@ -47441,7 +47468,7 @@
 
     if-nez v1, :cond_1
 
-    .line 10004
+    .line 10010
     new-array v1, v6, [I
 
     aput v5, v1, v10
@@ -47466,7 +47493,7 @@
 .method public static track(Landroid/content/Context;)I
     .locals 2
 
-    .line 12153
+    .line 12159
     const-string v0, "tj_track"
 
     const v1, -0xd8cebd
@@ -47481,7 +47508,7 @@
 .method public static tryAlternateAdEscape(Ljava/lang/Object;J)Z
     .locals 9
 
-    .line 3928
+    .line 3932
     const-string v0, "skip"
 
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
@@ -47492,7 +47519,7 @@
 
     return v2
 
-    .line 3931
+    .line 3935
     :cond_0
     invoke-static {p1, p2}, Lcom/dualcore/teracookie/Automation;->mayCloseNow(J)Z
 
@@ -47502,11 +47529,11 @@
 
     return v2
 
-    .line 3934
+    .line 3938
     :cond_1
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 3936
+    .line 3940
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
@@ -47514,7 +47541,7 @@
 
     if-eqz p1, :cond_b
 
-    .line 3937
+    .line 3941
     invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
 
     move-result p2
@@ -47523,7 +47550,7 @@
 
     goto/16 :goto_3
 
-    .line 3941
+    .line 3945
     :cond_2
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -47555,14 +47582,14 @@
 
     if-eqz p2, :cond_3
 
-    .line 3942
+    .line 3946
     iget-boolean v5, p2, La/A;->h:Z
 
     if-nez v5, :cond_4
 
     goto :goto_0
 
-    .line 3945
+    .line 3949
     :cond_4
     iget-object v5, p2, La/A;->c:Ljava/lang/String;
     :try_end_1
@@ -47585,7 +47612,7 @@
 
     move-result-object v5
 
-    .line 3946
+    .line 3950
     :goto_1
     invoke-static {p2}, Lcom/dualcore/teracookie/Automation;->text(La/A;)Ljava/lang/String;
 
@@ -47595,7 +47622,7 @@
 
     move-result-object v7
 
-    .line 3947
+    .line 3951
     const-string v8, ":id/close"
 
     invoke-virtual {v5, v8}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
@@ -47614,7 +47641,7 @@
 
     const-string v8, "dismiss"
 
-    .line 3948
+    .line 3952
     invoke-virtual {v5, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
     move-result v8
@@ -47629,7 +47656,7 @@
 
     const-string v5, "close"
 
-    .line 3949
+    .line 3953
     invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v5
@@ -47644,7 +47671,7 @@
 
     const-string v5, "close button"
 
-    .line 3950
+    .line 3954
     invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v5
@@ -47661,7 +47688,7 @@
 
     const-string v5, "\ub2eb\uae30"
 
-    .line 3951
+    .line 3955
     invoke-virtual {v7, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v5
@@ -47676,7 +47703,7 @@
 
     if-eqz v5, :cond_3
 
-    .line 3955
+    .line 3959
     :cond_6
     invoke-virtual {p2}, La/A;->a()I
 
@@ -47692,7 +47719,7 @@
 
     goto/16 :goto_0
 
-    .line 3958
+    .line 3962
     :cond_7
     invoke-virtual {p2}, La/A;->a()I
 
@@ -47706,7 +47733,7 @@
 
     move-result v5
 
-    .line 3959
+    .line 3963
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
@@ -47715,7 +47742,7 @@
 
     invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 3960
+    .line 3964
     iget-object v8, p2, La/A;->c:Ljava/lang/String;
 
     if-nez v8, :cond_8
@@ -47742,7 +47769,7 @@
 
     invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 3961
+    .line 3965
     invoke-virtual {p2}, La/A;->a()I
 
     move-result v6
@@ -47771,25 +47798,25 @@
 
     move-result-object p2
 
-    .line 3959
+    .line 3963
     invoke-static {v3, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     if-eqz v5, :cond_3
 
     const-wide/16 p0, 0x3e8
 
-    .line 3964
+    .line 3968
     invoke-static {p0, p1}, Ljava/lang/Thread;->sleep(J)V
 
     return v4
 
-    .line 3970
+    .line 3974
     :cond_9
     invoke-virtual {p0, v4}, Lcom/dualcore/teracookie/RewardAccessibilityService;->performGlobalAction(I)Z
 
     move-result p0
 
-    .line 3972
+    .line 3976
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -47812,7 +47839,7 @@
 
     const-wide/16 p1, 0x4b0
 
-    .line 3975
+    .line 3979
     invoke-static {p1, p2}, Ljava/lang/Thread;->sleep(J)V
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_1
@@ -47826,7 +47853,7 @@
     :goto_3
     return v2
 
-    .line 3979
+    .line 3983
     :catch_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -47842,7 +47869,7 @@
 
     const-string v0, "event ad_advance_page_tapped {\"centerX\":"
 
-    .line 1219
+    .line 1223
     instance-of v1, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     const/4 v2, 0x0
@@ -47851,11 +47878,11 @@
 
     return v2
 
-    .line 1222
+    .line 1226
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
-    .line 1223
+    .line 1227
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->advancePageBudgetLeft()Z
 
     move-result v1
@@ -47864,24 +47891,24 @@
 
     return v2
 
-    .line 1227
+    .line 1231
     :cond_1
     :try_start_0
     invoke-virtual {p0}, Lcom/dualcore/teracookie/RewardAccessibilityService;->F()Ljava/util/List;
 
     move-result-object v1
 
-    .line 1228
+    .line 1232
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenWidth(Landroid/content/Context;)I
 
     move-result v3
 
-    .line 1229
+    .line 1233
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->deviceScreenHeight(Landroid/content/Context;)I
 
     move-result v4
 
-    .line 1228
+    .line 1232
     invoke-static {v1, v3, v4}, Lcom/dualcore/teracookie/Automation;->findTopRightAdvance(Ljava/util/List;II)La/A;
 
     move-result-object v1
@@ -47890,13 +47917,13 @@
 
     return v2
 
-    .line 1233
+    .line 1237
     :cond_2
     invoke-virtual {v1}, La/A;->a()I
 
     move-result v3
 
-    .line 1234
+    .line 1238
     invoke-virtual {v1}, La/A;->b()I
 
     move-result v1
@@ -47907,7 +47934,7 @@
 
     goto :goto_0
 
-    .line 1238
+    .line 1242
     :cond_3
     const-string v4, "com.dubox.drive"
 
@@ -47917,10 +47944,10 @@
 
     if-eqz p0, :cond_4
 
-    .line 1240
+    .line 1244
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->noteAdvancePageTap()V
 
-    .line 1242
+    .line 1246
     :cond_4
     const-string v4, "TBHelper"
 
@@ -47948,7 +47975,7 @@
 
     invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 1246
+    .line 1250
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentAdElapsedMs()J
 
     move-result-wide v0
@@ -47969,7 +47996,7 @@
 
     move-result-object v0
 
-    .line 1242
+    .line 1246
     invoke-static {v4, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -47989,7 +48016,7 @@
 
     const/16 v1, 0x2e
 
-    .line 3146
+    .line 3150
     const-string v2, ""
 
     if-eqz p0, :cond_7
@@ -48004,12 +48031,12 @@
 
     if-nez v3, :cond_7
 
-    .line 3147
+    .line 3151
     invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 3148
+    .line 3152
     invoke-virtual {p0, v1}, Ljava/lang/String;->lastIndexOf(I)I
 
     move-result p1
@@ -48018,7 +48045,7 @@
 
     add-int/lit8 v1, p1, 0x1
 
-    .line 3149
+    .line 3153
     invoke-virtual {p0, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v1
@@ -48031,7 +48058,7 @@
     :goto_0
     const/16 v3, 0x24
 
-    .line 3150
+    .line 3154
     invoke-virtual {v1, v3}, Ljava/lang/String;->lastIndexOf(I)I
 
     move-result v3
@@ -48040,19 +48067,19 @@
 
     add-int/lit8 v3, v3, 0x1
 
-    .line 3151
+    .line 3155
     invoke-virtual {v1}, Ljava/lang/String;->length()I
 
     move-result v4
 
     if-ge v3, v4, :cond_1
 
-    .line 3152
+    .line 3156
     invoke-virtual {v1, v3}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v1
 
-    .line 3154
+    .line 3158
     :cond_1
     const-string v3, "AdActivity"
 
@@ -48073,7 +48100,7 @@
     :cond_2
     if-lez p1, :cond_6
 
-    .line 3156
+    .line 3160
     invoke-virtual {p0, v0, p1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object p0
@@ -48084,7 +48111,7 @@
 
     move-result-object p0
 
-    .line 3158
+    .line 3162
     array-length p1, p0
 
     add-int/lit8 p1, p1, -0x1
@@ -48092,10 +48119,10 @@
     :goto_1
     if-ltz p1, :cond_4
 
-    .line 3159
+    .line 3163
     aget-object v3, p0, p1
 
-    .line 3160
+    .line 3164
     const-string v4, "ads"
 
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -48122,7 +48149,7 @@
 
     const-string v4, "activity"
 
-    .line 3161
+    .line 3165
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -48139,7 +48166,7 @@
 
     const-string v4, "reward"
 
-    .line 3162
+    .line 3166
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -48156,7 +48183,7 @@
 
     const-string v4, "com"
 
-    .line 3163
+    .line 3167
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v4
@@ -48188,7 +48215,7 @@
 
     goto :goto_1
 
-    .line 3168
+    .line 3172
     :cond_4
     :goto_2
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
@@ -48225,7 +48252,7 @@
     :cond_7
     if-eqz p1, :cond_9
 
-    .line 3172
+    .line 3176
     invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
@@ -48244,12 +48271,12 @@
 
     if-nez p0, :cond_9
 
-    .line 3173
+    .line 3177
     invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object p0
 
-    .line 3174
+    .line 3178
     invoke-virtual {p0, v1}, Ljava/lang/String;->lastIndexOf(I)I
 
     move-result p1
@@ -48258,7 +48285,7 @@
 
     add-int/lit8 p1, p1, 0x1
 
-    .line 3175
+    .line 3179
     invoke-virtual {p0, p1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object p0
@@ -48266,7 +48293,7 @@
     :cond_8
     move-object v2, p0
 
-    .line 3177
+    .line 3181
     :cond_9
     :goto_4
     invoke-virtual {v2}, Ljava/lang/String;->length()I
@@ -48277,7 +48304,7 @@
 
     if-le p0, p1, :cond_a
 
-    .line 3178
+    .line 3182
     invoke-virtual {v2, v0, p1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v2
@@ -48289,12 +48316,12 @@
 .method public static unregisterService(Ljava/lang/Object;)V
     .locals 1
 
-    .line 4043
+    .line 4047
     instance-of v0, p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
 
     if-eqz v0, :cond_0
 
-    .line 4044
+    .line 4048
     sget-object v0, Lcom/dualcore/teracookie/Automation;->activeService:Lcom/dualcore/teracookie/ServiceHandle;
 
     check-cast p0, Lcom/dualcore/teracookie/RewardAccessibilityService;
@@ -48308,18 +48335,18 @@
 .method public static updateCtaBar(Ljava/lang/Object;I)V
     .locals 1
 
-    .line 13773
+    .line 13779
     instance-of v0, p0, Lcom/dualcore/teracookie/MainActivity;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 13776
+    .line 13782
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/MainActivity;
 
-    .line 13778
+    .line 13784
     :try_start_0
     const-string v0, "ctaBar"
 
@@ -48338,7 +48365,7 @@
     :cond_1
     const/16 p1, 0x8
 
-    .line 13780
+    .line 13786
     :goto_0
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
     :try_end_0
@@ -48352,40 +48379,40 @@
 .method public static updateHome(Ljava/lang/Object;)V
     .locals 1
 
-    .line 12165
+    .line 12171
     instance-of v0, p0, Lcom/dualcore/teracookie/MainActivity;
 
     if-nez v0, :cond_0
 
     return-void
 
-    .line 12168
+    .line 12174
     :cond_0
     check-cast p0, Lcom/dualcore/teracookie/MainActivity;
 
-    .line 12170
+    .line 12176
     :try_start_0
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->applyBottomNavigationInsets(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12171
+    .line 12177
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->calibrateAllAccounts(Landroid/content/Context;)V
 
-    .line 12172
+    .line 12178
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->fillRing(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12173
+    .line 12179
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->fillPill(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12174
+    .line 12180
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->fillTimeline(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12175
+    .line 12181
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->fillAccounts(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12176
+    .line 12182
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->bindExcludedAccountsResetRow(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12177
+    .line 12183
     invoke-static {p0}, Lcom/dualcore/teracookie/Automation;->maybeShowOverlayStopPrompt(Lcom/dualcore/teracookie/MainActivity;)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
@@ -48401,7 +48428,7 @@
 
     const-wide/16 v1, 0x0
 
-    .line 13463
+    .line 13469
     :try_start_0
     new-instance v3, Lorg/json/JSONArray;
 
@@ -48417,7 +48444,7 @@
 
     invoke-direct {v3, v4}, Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V
 
-    .line 13464
+    .line 13470
     invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
 
     move-result v4
@@ -48441,7 +48468,7 @@
 
     if-ge v5, v8, :cond_6
 
-    .line 13465
+    .line 13471
     :try_start_1
     invoke-virtual {v3, v4}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
@@ -48451,7 +48478,7 @@
 
     goto :goto_3
 
-    .line 13467
+    .line 13473
     :cond_0
     const-string v9, "type"
 
@@ -48461,7 +48488,7 @@
 
     move-result-object v9
 
-    .line 13468
+    .line 13474
     const-string v12, "run_"
 
     invoke-virtual {v9, v12}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -48488,7 +48515,7 @@
 
     goto :goto_2
 
-    .line 13472
+    .line 13478
     :cond_1
     const-string v12, "round_complete"
 
@@ -48500,7 +48527,7 @@
 
     goto :goto_3
 
-    .line 13473
+    .line 13479
     :cond_2
     const-string v9, "details"
 
@@ -48514,7 +48541,7 @@
 
     goto :goto_1
 
-    .line 13474
+    .line 13480
     :cond_3
     const-string v12, "round"
 
@@ -48524,7 +48551,7 @@
 
     move v14, v9
 
-    .line 13475
+    .line 13481
     :goto_1
     const-string v9, "timestampMs"
 
@@ -48536,7 +48563,7 @@
 
     move v12, v14
 
-    .line 13476
+    .line 13482
     invoke-static/range {v8 .. v13}, Lcom/dualcore/teracookie/Automation;->roundInterval(JJII)J
 
     move-result-wide v8
@@ -48580,7 +48607,7 @@
     :cond_6
     move/from16 v0, p1
 
-    .line 13487
+    .line 13493
     invoke-static {v0, v6, v7, v5}, Lcom/dualcore/teracookie/Automation;->estimateMinutes(IJI)I
 
     move-result v0
@@ -48591,7 +48618,7 @@
 .method private static waitForForeignWindow(J)V
     .locals 4
 
-    .line 6510
+    .line 6514
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
@@ -48604,7 +48631,7 @@
 
     add-long/2addr v0, p0
 
-    .line 6511
+    .line 6515
     :goto_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -48614,14 +48641,14 @@
 
     if-gez p0, :cond_2
 
-    .line 6512
+    .line 6516
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->currentNodes()Ljava/util/List;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    .line 6514
+    .line 6518
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
@@ -48641,7 +48668,7 @@
 
     if-eqz p1, :cond_0
 
-    .line 6515
+    .line 6519
     iget-boolean v2, p1, La/A;->h:Z
 
     if-eqz v2, :cond_0
@@ -48654,7 +48681,7 @@
 
     iget-object p1, p1, La/A;->a:Ljava/lang/String;
 
-    .line 6516
+    .line 6520
     invoke-virtual {v2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
@@ -48666,7 +48693,7 @@
     :cond_1
     const-wide/16 p0, 0xfa
 
-    .line 6522
+    .line 6526
     :try_start_0
     invoke-static {p0, p1}, Ljava/lang/Thread;->sleep(J)V
     :try_end_0
@@ -48674,7 +48701,7 @@
 
     goto :goto_0
 
-    .line 6524
+    .line 6528
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -48689,7 +48716,7 @@
 .method public static warn(Landroid/content/Context;)I
     .locals 2
 
-    .line 12148
+    .line 12154
     const-string v0, "tj_warn"
 
     const/16 v1, -0x705d
@@ -48704,7 +48731,7 @@
 .method public static wasAdLoadFailure(J)Z
     .locals 0
 
-    .line 2717
+    .line 2721
     invoke-static {p0, p1}, Lcom/dualcore/teracookie/AdTimingPolicy;->failedLoad(J)Z
 
     move-result p0
@@ -48715,7 +48742,7 @@
 .method public static watchRequestedElapsedMs()J
     .locals 4
 
-    .line 3873
+    .line 3877
     sget-wide v0, Lcom/dualcore/teracookie/Automation;->watchRequestedAtMs:J
 
     const-wide/16 v2, 0x0
@@ -48728,7 +48755,7 @@
 
     return-wide v0
 
-    .line 3877
+    .line 3881
     :cond_0
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -48756,7 +48783,7 @@
 
     move v2, v1
 
-    .line 11169
+    .line 11175
     :goto_0
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -48766,7 +48793,7 @@
 
     if-ge v1, v3, :cond_8
 
-    .line 11170
+    .line 11176
     invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
 
     move-result v3
@@ -48775,7 +48802,7 @@
 
     if-ne v3, v5, :cond_5
 
-    .line 11173
+    .line 11179
     :goto_1
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -48793,7 +48820,7 @@
 
     goto :goto_1
 
-    .line 11177
+    .line 11183
     :cond_0
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -48803,13 +48830,13 @@
 
     return v4
 
-    .line 11181
+    .line 11187
     :cond_1
     invoke-virtual {p1, v1}, Ljava/lang/String;->charAt(I)C
 
     move-result v3
 
-    .line 11188
+    .line 11194
     invoke-virtual {p0, v3, v2}, Ljava/lang/String;->indexOf(II)I
 
     move-result v2
@@ -48819,7 +48846,7 @@
     :goto_2
     if-ltz v2, :cond_3
 
-    .line 11190
+    .line 11196
     invoke-static {p0, p1, v1, v2}, Lcom/dualcore/teracookie/Automation;->restMatches(Ljava/lang/String;Ljava/lang/String;II)Z
 
     move-result v5
@@ -48831,7 +48858,7 @@
     :cond_2
     add-int/lit8 v2, v2, 0x1
 
-    .line 11189
+    .line 11195
     invoke-virtual {p0, v3, v2}, Ljava/lang/String;->indexOf(II)I
 
     move-result v2
@@ -48848,7 +48875,7 @@
 
     goto :goto_0
 
-    .line 11199
+    .line 11205
     :cond_5
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -48875,7 +48902,7 @@
     :goto_3
     return v0
 
-    .line 11206
+    .line 11212
     :cond_8
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -48888,7 +48915,7 @@
     :cond_9
     const/16 v1, 0x40
 
-    .line 11211
+    .line 11217
     invoke-virtual {p1, v1}, Ljava/lang/String;->indexOf(I)I
 
     move-result p1
