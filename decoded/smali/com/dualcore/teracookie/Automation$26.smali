@@ -21,7 +21,7 @@
 .method constructor <init>()V
     .locals 0
 
-    .line 13686
+    .line 13672
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -32,7 +32,7 @@
 .method public onDismiss(Landroid/content/DialogInterface;)V
     .locals 1
 
-    .line 13689
+    .line 13675
     invoke-static {}, Lcom/dualcore/teracookie/Automation;->access$2200()Landroid/app/Dialog;
 
     move-result-object v0
@@ -41,13 +41,13 @@
 
     const/4 p1, 0x0
 
-    .line 13690
+    .line 13676
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$2202(Landroid/app/Dialog;)Landroid/app/Dialog;
 
     :cond_0
     const/4 p1, 0x0
 
-    .line 13692
+    .line 13678
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$2102(Z)Z
 
     return-void

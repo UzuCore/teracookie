@@ -12895,27 +12895,13 @@ public final class Automation {
                             android.widget.Toast.LENGTH_SHORT).show();
                     return;
                 }
-                StringBuilder msg = new StringBuilder("아래 계정의 자동 전환 제외를 해제할까요?\n\n");
-                for (String s : cur) {
-                    msg.append("• ").append(s).append('\n');
-                }
-                new android.app.AlertDialog.Builder(a)
-                        .setTitle("제외 계정 초기화")
-                        .setMessage(msg.toString().trim())
-                        .setNegativeButton("취소", null)
-                        .setPositiveButton("초기화", new android.content.DialogInterface.OnClickListener() {
-                            @Override
-                            public void onClick(android.content.DialogInterface d, int w) {
-                                clearExcludedAccounts(a);
-                                fillRing(a);
-                                fillPill(a);
-                                fillAccounts(a);
-                                bindExcludedAccountsResetRow(a);
-                                android.widget.Toast.makeText(a, "제외 계정이 초기화되었습니다.",
-                                        android.widget.Toast.LENGTH_SHORT).show();
-                            }
-                        })
-                        .show();
+                clearExcludedAccounts(a);
+                fillRing(a);
+                fillPill(a);
+                fillAccounts(a);
+                bindExcludedAccountsResetRow(a);
+                android.widget.Toast.makeText(a, "제외 계정이 초기화되었습니다.",
+                        android.widget.Toast.LENGTH_SHORT).show();
             }
         });
     }

@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    .line 12934
+    .line 12920
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     iput-object p2, p0, Lcom/dualcore/teracookie/Automation$20;->val$id:Ljava/lang/String;
@@ -47,24 +47,24 @@
 .method public onClick(Landroid/content/DialogInterface;I)V
     .locals 0
 
-    .line 12937
+    .line 12923
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     iget-object p2, p0, Lcom/dualcore/teracookie/Automation$20;->val$id:Ljava/lang/String;
 
     invoke-static {p1, p2}, Lcom/dualcore/teracookie/Automation;->excludeAccount(Landroid/content/Context;Ljava/lang/String;)V
 
-    .line 12938
+    .line 12924
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1400(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12939
+    .line 12925
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1500(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12940
+    .line 12926
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$20;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1600(Lcom/dualcore/teracookie/MainActivity;)V
