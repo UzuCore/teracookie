@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 12889
+    .line 12925
     iput-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,14 +43,14 @@
 .method public onClick(Landroid/view/View;)V
     .locals 2
 
-    .line 12892
+    .line 12928
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->excludedAccountLabels(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object p1
 
-    .line 12893
+    .line 12929
     invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
 
     move-result p1
@@ -59,7 +59,7 @@
 
     if-eqz p1, :cond_0
 
-    .line 12894
+    .line 12930
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     const-string v1, "\uc81c\uc678\ub41c \uacc4\uc815\uc774 \uc5c6\uc2b5\ub2c8\ub2e4."
@@ -68,38 +68,38 @@
 
     move-result-object p1
 
-    .line 12895
+    .line 12931
     invoke-virtual {p1}, Landroid/widget/Toast;->show()V
 
     return-void
 
-    .line 12898
+    .line 12934
     :cond_0
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->clearExcludedAccounts(Landroid/content/Context;)V
 
-    .line 12899
+    .line 12935
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1400(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12900
+    .line 12936
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1500(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12901
+    .line 12937
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1600(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12902
+    .line 12938
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     invoke-static {p1}, Lcom/dualcore/teracookie/Automation;->access$1700(Lcom/dualcore/teracookie/MainActivity;)V
 
-    .line 12903
+    .line 12939
     iget-object p1, p0, Lcom/dualcore/teracookie/Automation$19;->val$a:Lcom/dualcore/teracookie/MainActivity;
 
     const-string v1, "\uc81c\uc678 \uacc4\uc815\uc774 \ucd08\uae30\ud654\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
@@ -108,7 +108,7 @@
 
     move-result-object p1
 
-    .line 12904
+    .line 12940
     invoke-virtual {p1}, Landroid/widget/Toast;->show()V
 
     return-void

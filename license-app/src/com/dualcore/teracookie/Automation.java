@@ -8137,8 +8137,10 @@ public final class Automation {
                 android.util.Log.i("TBHelper", "event round_count_calibrated {\"account\":\""
                         + accountId + "\",\"from\":" + n + ",\"to\":" + target
                         + ",\"final\":" + finalCredit + "}");
-                auditAppend(context, "calib " + accountId + " " + n + "->" + target
-                        + (finalCredit ? " final" : ""));
+                if (finalCredit || target - n >= 2) {
+                    auditAppend(context, "calib " + accountId + " " + n + "->" + target
+                            + (finalCredit ? " final" : ""));
+                }
             }
         } catch (RuntimeException ignored) {
             // bookkeeping only
@@ -9066,7 +9068,7 @@ public final class Automation {
                         return true;
                     }
                 }
-                if (host && rid.endsWith("/left_button")) {
+                if (host && rid.endsWith("/left_button") && !isGoldOrBenefitWebView(nodes)) {
                     boolean tapped = s.tapBlind(node.a(), node.b());
                     android.util.Log.i("TBHelper",
                             "event startup_popup_dismissed {\"id\":\"left_button\",\"accepted\":"
@@ -9133,6 +9135,31 @@ public final class Automation {
      * {@link #benefitsPanelVisible(List)} because that one also accepts the reward
      * list itself, while this asks specifically about the popup a home tap opens.
      */
+    /**
+     * True when the foreground TeraBox WebView is Gold Center or Benefits ("혜택"),
+     * so dismissStartupPopup must not press its top-left back arrow (`left_button`).
+     */
+    private static boolean isGoldOrBenefitWebView(List<a.A> nodes) {
+        if (nodes == null) {
+            return false;
+        }
+        for (a.A node : nodes) {
+            if (node == null || !node.h) {
+                continue;
+            }
+            String rid = node.c == null ? "" : node.c;
+            String t = text(node).trim();
+            if (rid.endsWith("/middle_title_text")
+                    && (t.equals("Gold 센터") || t.equals("혜택") || t.equals("기프트카드"))) {
+                return true;
+            }
+            if (t.equals("영상 시청") || t.equals("Gold 수령")) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     static boolean isDailyBenefitPanel(List<a.A> nodes) {
         if (nodes == null) {
             return false;
@@ -11429,6 +11456,7 @@ public final class Automation {
             return;
         }
         android.util.Log.i("TBHelper", "event ali_checkin_begin {}");
+        boolean aliLaunched = false;
         try {
             Intent intent = null;
             try {
@@ -11446,7 +11474,15 @@ public final class Automation {
             }
             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
             if (stopped(s)) return;
-            s.startActivity(intent);
+            try {
+                s.startActivity(intent);
+                aliLaunched = true;
+            } catch (android.content.ActivityNotFoundException notInstalled) {
+                markAliDone(s);
+                android.util.Log.i("TBHelper",
+                        "event ali_checkin_skipped {\"reason\":\"not_installed\"}");
+                return;
+            }
             Thread.sleep(1500L);
             // AliExpress opens a poplayer video on launch. It covers the account
             // and coin controls and made the claim button look absent. Close
@@ -11533,7 +11569,7 @@ public final class Automation {
             auditAppend(s, "ali fail exception");
             leaveAli(s);
         } finally {
-            if (!stopped(s)) {
+            if (aliLaunched && !stopped(s)) {
                 launchHostCleanTask(s);
                 try {
                     awaitPackage(s, "com.dubox.drive", 10000L);
