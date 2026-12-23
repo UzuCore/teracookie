@@ -12835,7 +12835,7 @@ public final class Automation {
         }
     }
 
-    private static final Object EXCLUDED_RESET_TAG = new Object();
+    private static final int EXCLUDED_RESET_VIEW_ID = 0x7f0e9901;
 
     public static java.util.List<String> excludedAccountLabels(Context context) {
         java.util.ArrayList<String> out = new java.util.ArrayList<>();
@@ -12894,14 +12894,14 @@ public final class Automation {
         android.widget.Button btn = null;
         for (int i = 0; i < parent.getChildCount(); i++) {
             android.view.View child = parent.getChildAt(i);
-            if (child instanceof android.widget.Button && EXCLUDED_RESET_TAG.equals(child.getTag())) {
+            if (child instanceof android.widget.Button && child.getId() == EXCLUDED_RESET_VIEW_ID) {
                 btn = (android.widget.Button) child;
                 break;
             }
         }
         if (btn == null) {
             btn = new android.widget.Button(a);
-            btn.setTag(EXCLUDED_RESET_TAG);
+            btn.setId(EXCLUDED_RESET_VIEW_ID);
             btn.setAllCaps(false);
             btn.setElevation(0);
             btn.setBackgroundTintList(null);

@@ -57,7 +57,7 @@
 
 .field static final ENTRY_FAILURE_LIMIT:I = 0x3
 
-.field private static final EXCLUDED_RESET_TAG:Ljava/lang/Object;
+.field private static final EXCLUDED_RESET_VIEW_ID:I = 0x7f0e9901
 
 .field private static final FAST_LOAD_WINDOW_MS:J = 0x1770L
 
@@ -732,13 +732,6 @@
     invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
 
     sput-object v1, Lcom/dualcore/teracookie/Automation;->registeredSwitchNames:Ljava/util/Set;
-
-    .line 12838
-    new-instance v1, Ljava/lang/Object;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    sput-object v1, Lcom/dualcore/teracookie/Automation;->EXCLUDED_RESET_TAG:Ljava/lang/Object;
 
     .line 13007
     sput-object v3, Lcom/dualcore/teracookie/Automation;->pickedDisplayName:Ljava/lang/String;
@@ -4897,7 +4890,9 @@
 
     move-result v4
 
-    const/4 v5, 0x0
+    const v5, 0x7f0e9901
+
+    const/4 v6, 0x0
 
     if-ge v3, v4, :cond_2
 
@@ -4907,21 +4902,15 @@
     move-result-object v4
 
     .line 12897
-    instance-of v6, v4, Landroid/widget/Button;
+    instance-of v7, v4, Landroid/widget/Button;
 
-    if-eqz v6, :cond_1
+    if-eqz v7, :cond_1
 
-    sget-object v6, Lcom/dualcore/teracookie/Automation;->EXCLUDED_RESET_TAG:Ljava/lang/Object;
+    invoke-virtual {v4}, Landroid/view/View;->getId()I
 
-    invoke-virtual {v4}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    move-result v7
 
-    move-result-object v7
-
-    invoke-virtual {v6, v7}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_1
+    if-ne v7, v5, :cond_1
 
     .line 12898
     check-cast v4, Landroid/widget/Button;
@@ -4934,7 +4923,7 @@
     goto :goto_0
 
     :cond_2
-    move-object v4, v5
+    move-object v4, v6
 
     :goto_1
     if-nez v4, :cond_4
@@ -4945,9 +4934,7 @@
     invoke-direct {v4, p0}, Landroid/widget/Button;-><init>(Landroid/content/Context;)V
 
     .line 12904
-    sget-object v3, Lcom/dualcore/teracookie/Automation;->EXCLUDED_RESET_TAG:Ljava/lang/Object;
-
-    invoke-virtual {v4, v3}, Landroid/widget/Button;->setTag(Ljava/lang/Object;)V
+    invoke-virtual {v4, v5}, Landroid/widget/Button;->setId(I)V
 
     .line 12905
     invoke-virtual {v4, v2}, Landroid/widget/Button;->setAllCaps(Z)V
@@ -4958,7 +4945,7 @@
     invoke-virtual {v4, v2}, Landroid/widget/Button;->setElevation(F)V
 
     .line 12907
-    invoke-virtual {v4, v5}, Landroid/widget/Button;->setBackgroundTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v4, v6}, Landroid/widget/Button;->setBackgroundTintList(Landroid/content/res/ColorStateList;)V
 
     const v2, 0x800013
 
